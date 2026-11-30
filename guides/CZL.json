@@ -1,0 +1,1234 @@
+{
+  "city_code": "CZL",
+  "ville": "Constantine",
+  "statut": "vérifié en autonomie, prix relevés le 30/11/2026 (1 € ≈ 151 dinars au taux officiel)",
+  "verifie_le": "2026-11-30",
+  "avant_de_partir": "Les Français ont besoin d'un visa pour l'Algérie (la carte d'identité ne suffit pas). Il se demande en personne au consulat d'Algérie de votre région (à Lyon pour la région lyonnaise), avec un passeport valable 6 mois après le retour, une réservation d'hôtel et une assurance voyage : environ 110 €. Comptez jusqu'à 3 semaines : déposez votre dossier au moins un mois avant le départ.",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "activites": [
+    {
+      "id": "sidi-mcid",
+      "nom": "Le pont suspendu de Sidi M'Cid",
+      "emoji": "🌉",
+      "type": "vue",
+      "quartier": "Nord de la vieille ville",
+      "lat": 36.37242,
+      "lng": 6.6143,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Traversée à pied",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "En fin d'après-midi pour la lumière dorée sur les falaises, puis à la nuit tombée quand le pont s'illumine",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Inauguré en 1912, il a été longtemps le pont suspendu le plus haut du monde : 164 mètres de tablier lancés au-dessus du vide, et le Rhumel 175 mètres plus bas. On le traverse à pied entre deux pylônes de pierre, le vent dans les câbles, avec la vieille ville accrochée à la falaise d'un côté et les gorges qui s'ouvrent sur la plaine de l'autre. L'image de Constantine, et un vrai frisson.",
+      "note": "Le tablier bouge légèrement au passage des voitures : impressionnant mais sans danger. Continuez à pied jusqu'au monument aux morts, à dix minutes, pour la vue d'ensemble.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Bernard Gagnon",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APont_de_Sidi_M%27Cid_04.jpg",
+        "src": "img/activites/CZL/sidi-mcid.jpg"
+      }
+    },
+    {
+      "id": "mellah-slimane",
+      "nom": "La passerelle Mellah-Slimane",
+      "emoji": "🚶",
+      "type": "balade",
+      "quartier": "Vieille ville (rue Tatache-Belkacem)",
+      "lat": 36.36652,
+      "lng": 6.61453,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Traversée à pied",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "En journée, pour voir le fond des gorges",
+      "enfants": true,
+      "texte": "Une passerelle de 125 mètres, large de deux mètres à peine, qui relie depuis 1925 la vieille ville à la gare en enjambant le ravin. Réservée aux piétons, elle tangue juste assez pour qu'on s'y tienne à la rambarde. Au milieu, regardez sous vos pieds : les gorges plongent à pic, et le pont de Sidi M'Cid se découpe au loin.",
+      "note": "Un ascenseur la relie à la rue Tatache-Belkacem quand il fonctionne ; sinon, ce sont des escaliers. Déconseillée aux personnes sujettes au vertige.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Bernard Gagnon",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APasserelle_Mellah-Slimane_01.jpg",
+        "src": "img/activites/CZL/mellah-slimane.jpg"
+      }
+    },
+    {
+      "id": "sidi-rached",
+      "nom": "Le pont Sidi-Rached et le pont d'El-Kantara",
+      "emoji": "🌁",
+      "type": "vue",
+      "quartier": "Sud de la vieille ville",
+      "lat": 36.36316,
+      "lng": 6.61226,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Le matin, quand le soleil éclaire les arches",
+      "enfants": true,
+      "texte": "Vingt-sept arches de pierre et une arche maîtresse de 70 mètres : achevé en 1912, Sidi-Rached reste l'un des plus grands ponts en maçonnerie du monde. Descendez dans le jardin en contrebas pour le voir en entier, avec les maisons de la vieille ville perchées au-dessus. À l'autre bout du rocher, le pont d'El-Kantara reprend le passage d'un pont romain, puis ottoman, au-dessus d'un ravin vertigineux.",
+      "note": "Les deux ponts sont routiers : marchez sur le trottoir. Le meilleur point de vue sur Sidi-Rached est en face, depuis la route du viaduc Salah-Bey.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Maghnia-algeria",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMagnia.jpg",
+        "src": "img/activites/CZL/sidi-rached.jpg"
+      }
+    },
+    {
+      "id": "salah-bey",
+      "nom": "Le viaduc Salah-Bey",
+      "emoji": "🌃",
+      "type": "vue",
+      "quartier": "Sud de la ville (Bardo)",
+      "lat": 36.35752,
+      "lng": 6.61455,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "Le soir, quand ses haubans s'éclairent",
+      "enfants": true,
+      "texte": "Le petit dernier des ponts de Constantine, ouvert en 2014 : un viaduc à haubans de plus d'un kilomètre, dont les deux grands pylônes blancs dominent la vallée du Rhumel. Depuis son trottoir, on embrasse toute la ville d'un regard, de la vieille ville sur son rocher jusqu'aux minarets de la mosquée Émir-Abdelkader : le contraste entre le pont moderne et les ponts de pierre est saisissant.",
+      "note": "Une voie rapide passe sur le viaduc : venez en taxi et marchez sur le trottoir réservé aux piétons.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Comunicação Zagope",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AViaduto_Constantine.jpg",
+        "src": "img/activites/CZL/salah-bey.jpg"
+      }
+    },
+    {
+      "id": "monument-aux-morts",
+      "nom": "Le monument aux morts et sa vue sur les gorges",
+      "emoji": "🏛️",
+      "type": "vue",
+      "quartier": "Colline de Sidi M'Cid",
+      "lat": 36.3752,
+      "lng": 6.61369,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "Au coucher du soleil",
+      "enfants": true,
+      "texte": "Un arc de triomphe de 21 mètres, coiffé d'une Victoire ailée en bronze, posé au sommet de la colline de l'autre côté du pont de Sidi M'Cid. On y vient moins pour le monument, élevé en 1930 à la mémoire des soldats de la Première Guerre mondiale, que pour la vue : la vieille ville entière, ses ponts suspendus au-dessus du vide et les gorges qui s'enfoncent dans la roche.",
+      "note": "Comptez dix minutes de montée à pied depuis le pont de Sidi M'Cid. Le lieu est fréquenté par les familles le week-end ; évitez-le à la nuit noire.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Habib kaki",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMonument_aux_morts_-_Constantine_%D9%85%D8%B9%D9%84%D9%85_%D8%AA%D8%B0%D9%83%D8%A7%D8%B1%D9%8A_-_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9.jpg",
+        "src": "img/activites/CZL/monument-aux-morts.jpg"
+      }
+    },
+    {
+      "id": "telepherique",
+      "nom": "Le téléphérique au-dessus du Rhumel",
+      "emoji": "🚠",
+      "type": "vue",
+      "quartier": "Rue Tatache-Belkacem",
+      "lat": 36.3679,
+      "lng": 6.61423,
+      "prix": 0.2,
+      "prix_detail": [
+        [
+          "Un trajet",
+          "≈ 20 à 30 DA (≈ 0,15 à 0,20 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0.2,
+        "enfants": [
+          [
+            5,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "15 min",
+      "moment": "En journée ; vérifiez qu'il circule avant de vous déplacer",
+      "enfants": true,
+      "texte": "Remis en service en avril 2025 après sept ans d'arrêt, il file au-dessus des gorges entre le centre et la cité Émir-Abdelkader, en passant par l'hôpital. Ses cabines de dix places survolent le Rhumel et offrent, pour quelques dinars, une vue plongeante sur les falaises et les ponts qu'on ne voit nulle part ailleurs.",
+      "note": "C'est un transport en commun utilisé par les habitants : évitez les heures de pointe. Le ticket se prend en espèces à la station.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Algérie Presse Service",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AT%C3%A9l%C3%A9cabine_de_Constantine,_essais_techniques_2024_-_3101242024.jpg",
+        "src": "img/activites/CZL/telepherique.jpg"
+      }
+    },
+    {
+      "id": "mosquee-emir",
+      "nom": "La mosquée Émir-Abdelkader",
+      "emoji": "🕌",
+      "type": "culture",
+      "quartier": "Kouhil Lakhdar",
+      "lat": 36.34684,
+      "lng": 6.60332,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Visite",
+          "gratuite, en dehors des heures de prière"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "En matinée, hors vendredi",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Deux minarets de 107 mètres, une coupole de 64 mètres et des salles tapissées de marbre blanc, de bois sculpté et de vitraux : inaugurée en 1994, c'est l'une des plus grandes mosquées d'Afrique. Le patio et ses arcades ciselées, la lumière colorée des vitraux sur les tapis bleus… même sans être croyant, on reste saisi par l'ampleur et la finesse du lieu.",
+      "note": "Tenue couvrante (épaules et genoux), foulard pour les femmes, chaussures retirées à l'entrée. Les visites se font en dehors des cinq prières et pas le vendredi midi.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Bernard Gagnon",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEmir_Abdelkader_Mosque_04.jpg",
+        "src": "img/activites/CZL/mosquee-emir.jpg"
+      }
+    },
+    {
+      "id": "palais-ahmed-bey",
+      "nom": "Le palais d'Ahmed Bey",
+      "emoji": "🏰",
+      "type": "culture",
+      "quartier": "Vieille ville (place Si-El-Haouès)",
+      "lat": 36.36775,
+      "lng": 6.61164,
+      "prix": 1.3,
+      "prix_detail": [
+        [
+          "Entrée",
+          "≈ 200 DA (≈ 1,30 €), en espèces"
+        ],
+        [
+          "Enfants",
+          "≈ 100 DA (≈ 0,70 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 1.3,
+        "enfants": [
+          [
+            15,
+            0.7
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Le matin, ouvert en général de 9 h à 17 h, fermé le vendredi",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le dernier bey de Constantine fit bâtir ce palais entre 1826 et 1835, juste avant la prise de la ville par les Français. Derrière des murs austères se cachent trois jardins plantés d'orangers, des galeries aux colonnes de marbre, des carreaux de faïence par milliers et de grandes fresques naïves qui racontent les voyages du bey. Le plus beau palais ottoman d'Algérie, devenu musée des arts et traditions.",
+      "site_officiel": "https://en.wikipedia.org/wiki/Ahmed_Bey_Palace",
+      "note": "Billet au guichet, en espèces. Les photos sont autorisées sans flash. Le palais est au cœur de la vieille ville : enchaînez avec la Souika à pied.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Bernard Gagnon",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAhmed_Bey_Palace_08.jpg",
+        "src": "img/activites/CZL/palais-ahmed-bey.jpg"
+      }
+    },
+    {
+      "id": "musee-cirta",
+      "nom": "Le musée national Cirta",
+      "emoji": "🏺",
+      "type": "culture",
+      "quartier": "Coudiat",
+      "lat": 36.36285,
+      "lng": 6.60711,
+      "prix": 1.3,
+      "prix_detail": [
+        [
+          "Entrée",
+          "≈ 200 DA (≈ 1,30 €)"
+        ],
+        [
+          "Étudiants",
+          "≈ 100 DA (≈ 0,70 €)"
+        ],
+        [
+          "Moins de 16 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 1.3,
+        "enfants": [
+          [
+            15,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Le matin, fermé le vendredi",
+      "enfants": true,
+      "texte": "Le plus ancien musée d'Algérie, ouvert en 1931 sur la colline du Coudiat, raconte 3 000 ans d'histoire de Cirta, la capitale des rois numides. Stèles puniques, bronzes, monnaies de Massinissa et surtout des mosaïques romaines spectaculaires, dont le Triomphe de Vénus. À l'étage, une belle salle de peintures orientalistes complète la visite.",
+      "note": "Le musée est à dix minutes à pied du centre. Les cartels sont en arabe et en français.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Amazighmed",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APhoto_de_la_mosa%C3%AFque_du_triomphe_de_V%C3%A9nus_Marine,_trouv%C3%A9e_%C3%A0_Khenchela_(Est_alg%C3%A9rien)_._Collection_du_mus%C3%A9e_de_Cirta._Constantine.jpg",
+        "src": "img/activites/CZL/musee-cirta.jpg"
+      }
+    },
+    {
+      "id": "souika",
+      "nom": "La Souika, la vieille ville",
+      "emoji": "🏘️",
+      "type": "balade",
+      "quartier": "Vieille ville",
+      "lat": 36.36302,
+      "lng": 6.61352,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "Le matin, quand les ateliers et les échoppes sont ouverts",
+      "enfants": true,
+      "texte": "Ruelles en pente, passages voûtés, portes cloutées et maisons à encorbellement : la médina de Constantine dégringole jusqu'au bord des gorges. On y croise les dinandiers qui martèlent le cuivre, spécialité de la ville, des marchands d'épices, la Grande Mosquée et la mosquée Sidi-Lakhdar. Un quartier vivant, populaire, où le temps semble ralentir.",
+      "note": "Partez de la place Si-El-Haouès (palais d'Ahmed Bey) et descendez vers le pont Sidi-Rached. Visitez-la de jour et restez discret avec votre téléphone dans les ruelles désertes.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Mouhieddine Kherouatou",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AConstantine_medina.jpg",
+        "src": "img/activites/CZL/souika.jpg"
+      }
+    },
+    {
+      "id": "universite-niemeyer",
+      "nom": "L'université Mentouri d'Oscar Niemeyer",
+      "emoji": "📐",
+      "type": "culture",
+      "quartier": "Route de l'aéroport",
+      "lat": 36.33913,
+      "lng": 6.62246,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Vue depuis l'extérieur",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "En journée, en semaine",
+      "enfants": true,
+      "texte": "Le grand architecte brésilien, père de Brasília, a dessiné ce campus dans les années 1970 : une immense barre de béton de 300 mètres posée sur des piliers, un amphithéâtre en coupole, des rampes et des courbes. Un ensemble moderniste unique en Afrique du Nord, que les amateurs d'architecture viennent voir du monde entier.",
+      "note": "C'est une université en activité : on admire les bâtiments depuis les allées ; pour entrer, présentez-vous à l'accueil avec une pièce d'identité. Le tramway s'arrête devant.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Youcefabdarhman",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABloc_des_lettres_-_Universit%C3%A9_Mentouri_de_Constantine.jpg",
+        "src": "img/activites/CZL/universite-niemeyer.jpg"
+      }
+    },
+    {
+      "id": "theatre",
+      "nom": "Une soirée au théâtre régional",
+      "emoji": "🎭",
+      "type": "sortir",
+      "quartier": "Centre (place du 1er-Novembre)",
+      "lat": 36.36518,
+      "lng": 6.61073,
+      "prix": 2,
+      "prix_detail": [
+        [
+          "Place pour une pièce ou un concert",
+          "≈ 200 à 500 DA (≈ 1,30 à 3,30 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2,
+        "enfants": [
+          [
+            11,
+            1
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "2 h",
+      "moment": "Le soir ; le festival international du malouf a lieu chaque année",
+      "enfants": false,
+      "texte": "Une salle à l'italienne inaugurée en 1883, avec ses balcons dorés et son grand lustre, au cœur de la place du 1er-Novembre. Constantine est la capitale du malouf, la musique arabo-andalouse de l'Est algérien : si un concert est programmé pendant votre séjour, ne le manquez pas. Sinon, pièces de théâtre et spectacles pour le prix d'un café.",
+      "note": "Le programme est affiché à l'entrée et sur la page Facebook du théâtre ; billets au guichet, en espèces.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Mouhieddinek",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AInt%C3%A9rieur_du_th%C3%A9%C3%A2tre_de_Constantine.jpg",
+        "src": "img/activites/CZL/theatre.jpg"
+      }
+    },
+    {
+      "id": "djebel-ouahch",
+      "nom": "La forêt et les lacs du Djebel El Ouahch",
+      "emoji": "🌲",
+      "type": "nature",
+      "quartier": "Djebel El Ouahch (15 min)",
+      "lat": 36.3925,
+      "lng": 6.646,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ],
+        [
+          "Taxi depuis le centre",
+          "≈ 400 à 600 DA (≈ 2,60 à 4 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Demi-journée",
+      "moment": "Au printemps et en automne ; le vendredi, les familles y pique-niquent",
+      "enfants": true,
+      "texte": "À un quart d'heure du centre, la montagne qui domine la ville se couvre de pins, de chênes et de cèdres autour de petits lacs où se reflètent les arbres. C'est le poumon vert des Constantinois : on y marche, on y pique-nique, on y respire après le béton et les falaises. En hiver, il arrive qu'il neige.",
+      "note": "Venez en taxi et convenez d'une heure de retour avec le chauffeur. Restez sur les sentiers fréquentés.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Berrahma.lamine",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALac_de_jebel_El_wahch.jpg",
+        "src": "img/activites/CZL/djebel-ouahch.jpg"
+      }
+    },
+    {
+      "id": "tiddis",
+      "nom": "Tiddis, la cité rouge",
+      "emoji": "🏜️",
+      "type": "culture",
+      "quartier": "Beni Hamidene (40 min)",
+      "lat": 36.4755,
+      "lng": 6.4962,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Entrée du site",
+          "≈ 100 à 200 DA (≈ 0,70 à 1,30 €)"
+        ],
+        [
+          "Taxi aller-retour avec attente (par voiture)",
+          "≈ 3 000 à 4 000 DA (≈ 20 à 26 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            11,
+            6
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "Demi-journée",
+      "moment": "Le matin ou en fin d'après-midi, le site est sans ombre",
+      "enfants": true,
+      "texte": "À trente kilomètres au nord-ouest, une petite ville romaine taillée à flanc de montagne dans une roche rouge. On grimpe par une rue dallée sous un arc d'entrée, entre les citernes, les ateliers de potiers et les maisons creusées dans la pierre, jusqu'à une vue immense sur la vallée du Rhumel. Hors des sentiers battus : vous y serez presque seul.",
+      "note": "Chaussures fermées et eau indispensables, le terrain est raide. Il n'y a pas de transport en commun : prenez un taxi qui vous attend sur place.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Carole Raddato",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACastellum_Tidditanorum_(Tiddis),_Numidia,_Algeria_-_52574068083.jpg",
+        "src": "img/activites/CZL/tiddis.jpg"
+      }
+    },
+    {
+      "id": "soumaa-khroub",
+      "nom": "La Soumaâ du Khroub, tombeau de Massinissa",
+      "emoji": "⚱️",
+      "type": "culture",
+      "quartier": "El Khroub (20 min)",
+      "lat": 36.27219,
+      "lng": 6.7251,
+      "prix": 4,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ],
+        [
+          "Taxi aller-retour (par voiture)",
+          "≈ 1 000 à 1 500 DA (≈ 7 à 10 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 4,
+        "enfants": [
+          [
+            11,
+            2
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "En fin d'après-midi",
+      "enfants": true,
+      "texte": "Sur une butte au-dessus d'El Khroub se dresse un mausolée numide de pierre taillée, vieux de plus de 2 000 ans, que la tradition attribue au roi Massinissa, fondateur du royaume de Numidie dont Cirta était la capitale. Une ruine massive et solitaire, face à la plaine, qui donne le vertige du temps.",
+      "note": "Combinez la visite avec le trajet vers l'aéroport, sur la même route.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Numidix",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATomb_of_Massinissa_01.jpg",
+        "src": "img/activites/CZL/soumaa-khroub.jpg"
+      }
+    },
+    {
+      "id": "djemila",
+      "nom": "Djemila, la cité romaine classée par l'Unesco",
+      "emoji": "🏛️",
+      "type": "culture",
+      "quartier": "Wilaya de Sétif (1 h 45)",
+      "lat": 36.3209,
+      "lng": 5.73679,
+      "prix": 35,
+      "prix_detail": [
+        [
+          "Site et musée",
+          "≈ 200 DA (≈ 1,30 €)"
+        ],
+        [
+          "Voiture avec chauffeur à la journée (par voiture)",
+          "≈ 10 000 à 14 000 DA (≈ 65 à 95 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 35,
+        "enfants": [
+          [
+            15,
+            17
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "Journée",
+      "moment": "Au printemps, quand les collines sont vertes ; tôt le matin en été",
+      "enfants": true,
+      "texte": "L'antique Cuicul déroule ses rues dallées, son forum, son théâtre, ses temples et son grand arc de Caracalla sur une crête entre deux ravins, au milieu des montagnes. Un des sites romains les mieux conservés au monde, classé par l'Unesco, avec un musée de mosaïques éblouissant. La plus belle excursion depuis Constantine.",
+      "site_officiel": "https://whc.unesco.org/fr/list/191/",
+      "note": "Prévoyez la journée entière avec le trajet, de l'eau et un chapeau. Le musée ferme à la mi-journée le vendredi.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Alioueche Mokhtar",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARoman_Ruins_of_Djemila_in_S%C3%A9tif,_Algeria.jpg",
+        "src": "img/activites/CZL/djemila.jpg"
+      }
+    },
+    {
+      "id": "hammam-debagh",
+      "nom": "La cascade chaude de Hammam Debagh",
+      "emoji": "♨️",
+      "type": "nature",
+      "quartier": "Wilaya de Guelma (1 h 30)",
+      "lat": 36.46027,
+      "lng": 7.26769,
+      "prix": 30,
+      "prix_detail": [
+        [
+          "Cascade",
+          "accès libre"
+        ],
+        [
+          "Bain dans les bassins aménagés",
+          "≈ 200 à 500 DA (≈ 1,30 à 3,30 €)"
+        ],
+        [
+          "Voiture avec chauffeur à la journée (par voiture)",
+          "≈ 9 000 à 12 000 DA (≈ 60 à 80 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 30,
+        "enfants": [
+          [
+            15,
+            15
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "Journée",
+      "moment": "En hiver et au printemps ; l'eau fume surtout le matin",
+      "enfants": true,
+      "texte": "Une muraille de travertin orange et blanc, haute d'une vingtaine de mètres, d'où ruisselle une eau qui sort de terre à près de 95 °C dans un nuage de vapeur. Les anciens l'appelaient Hammam Meskoutine, « les bains maudits ». Spectaculaire en toute saison, avec des bassins thermaux aménagés en contrebas pour se baigner.",
+      "note": "On ne touche pas l'eau de la cascade, brûlante ; la baignade se fait dans les établissements thermaux voisins.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "LBM1948",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHammam_Meskoutine_02.jpg",
+        "src": "img/activites/CZL/hammam-debagh.jpg"
+      }
+    },
+    {
+      "id": "match-csc",
+      "nom": "Un match du CS Constantine",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Stade Chahid-Hamlaoui",
+      "lat": 36.34934,
+      "lng": 6.62596,
+      "prix": 3,
+      "prix_detail": [
+        [
+          "Place en virage",
+          "≈ 300 à 500 DA (≈ 2 à 3,30 €)"
+        ],
+        [
+          "Tribune",
+          "≈ 500 à 1 000 DA (≈ 3,30 à 6,60 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billets en vente aux guichets du stade les jours précédant le match",
+      "duree": "2 h 30",
+      "moment": "Le week-end, pendant la saison (août à mai)",
+      "enfants": false,
+      "club": "CS Constantine",
+      "texte": "Le CSC, les « Sanafir » (les Aigles noirs), champion d'Algérie et habitué des coupes africaines, joue dans un stade de 40 000 places où le public de l'Est donne de la voix du premier au dernier coup de sifflet : tambours, fumigènes et tifos vert et noir. Une ambiance à vivre au moins une fois.",
+      "note": "Match annoncé quelques jours avant seulement : vérifiez la date sur la page du club. Préférez la tribune au virage, et évitez d'y emmener de jeunes enfants.",
+      "lien_billets": "https://www.google.com/search?q=billets+CS+Constantine+match",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Faycal.09",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMohamed_Hamlaoui_Stadium_(Constantine,_Algeria).jpg",
+        "src": "img/activites/CZL/match-csc.jpg"
+      }
+    },
+    {
+      "id": "visite-guidee",
+      "nom": "Les ponts et la vieille ville avec un guide",
+      "emoji": "🧭",
+      "type": "culture",
+      "quartier": "Départ place du 1er-Novembre",
+      "lat": 36.36553,
+      "lng": 6.61019,
+      "prix": 23,
+      "prix_detail": [
+        [
+          "Visite guidée privée à pied, téléphérique compris",
+          "≈ 20 à 25 € par personne"
+        ],
+        [
+          "Enfants de moins de 12 ans",
+          "demi-tarif"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 23,
+        "enfants": [
+          [
+            11,
+            12
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservez quelques jours avant, en ligne",
+      "duree": "5 à 6 h",
+      "moment": "Départ en fin de matinée, pour finir au téléphérique au coucher du soleil",
+      "enfants": true,
+      "texte": "Un guide constantinois vous fait traverser les ponts suspendus, la Souika, le palais d'Ahmed Bey et les belvédères qu'on ne trouve pas seul, en racontant 2 500 ans d'histoire, de Cirta la numide à la ville du malouf. La balade se termine par un tour de téléphérique au-dessus des gorges. Le meilleur moyen de tout voir en une journée, sans se perdre dans les ruelles.",
+      "site_officiel": "https://www.getyourguide.com/constantine-l181641/constantine-private-walking-tour-with-cable-car-ride-t1079253/",
+      "note": "Visite en français ou en anglais selon le guide ; entrées des monuments comprises. Chaussures confortables : ça monte et ça descend.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Yelles",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A1_Pont_de_Sidi_M%27Cid.JPG",
+        "src": "img/activites/CZL/visite-guidee.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "centre",
+      "nom": "Centre-ville (place du 1er-Novembre)",
+      "lat": 36.3655,
+      "lng": 6.6102,
+      "texte": "Le cœur de Constantine, sur le rocher : théâtre, palais d'Ahmed Bey, Souika et ponts à quelques minutes à pied, hôtels historiques et taxis partout. Le plus pratique pour un premier séjour."
+    },
+    {
+      "id": "coudiat",
+      "nom": "Coudiat",
+      "lat": 36.3628,
+      "lng": 6.6065,
+      "texte": "La colline voisine du centre, avec le musée Cirta, le Novotel, les grands boulevards et des restaurants traditionnels. Calme et bien placé, à dix minutes à pied des ponts."
+    },
+    {
+      "id": "belle-vue",
+      "nom": "Belle Vue",
+      "lat": 36.355,
+      "lng": 6.6075,
+      "texte": "Le quartier vivant des cafés, des pâtisseries et des restaurants à la mode, au sud du centre. Animé jusque tard, pratique pour sortir le soir, à quinze minutes à pied ou deux arrêts de tramway du rocher."
+    },
+    {
+      "id": "sidi-mabrouk",
+      "nom": "Sidi Mabrouk",
+      "lat": 36.356,
+      "lng": 6.63,
+      "texte": "Un quartier résidentiel de l'autre côté du Rhumel, avec ses villas, ses boulangeries et ses petits restaurants. Plus calme et souvent moins cher, relié au centre par le tramway."
+    },
+    {
+      "id": "ali-mendjeli",
+      "nom": "Ali Mendjeli (ville nouvelle)",
+      "lat": 36.2539,
+      "lng": 6.5759,
+      "texte": "La ville nouvelle, à 15 km au sud : centres commerciaux, restaurants récents et hôtels modernes, près de l'aéroport. Pratique en voiture ou pour un vol tôt le matin, mais comptez 30 à 40 minutes de tramway pour rejoindre les ponts."
+    }
+  ],
+  "hotel_petit_prix_max": 55,
+  "prix_match": 3,
+  "transport": "le tramway ou un taxi",
+  "restaurants": [
+    {
+      "id": "kaadat-zmen",
+      "nom": "Kaadat Zmen",
+      "emoji": "🍲",
+      "gamme": "petit",
+      "genre": "Cuisine constantinoise d'autrefois",
+      "quartier": "Coudiat",
+      "adresse": "9 rue des Frères-Neghigroud",
+      "lat": 36.36216,
+      "lng": 6.60483,
+      "prix": "4 à 10 €",
+      "prix_min": 4,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "« Les veillées d'antan » : une petite salle décorée comme une maison constantinoise, où une famille sert les plats que l'on mange ici les jours de fête. Chakhchoukha à la galette émiettée, couscous blanc mhawer, boureks, rfiss au beurre et aux dattes, le tout arrosé de lben. L'adresse que les Constantinois conseillent à leurs invités.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; fermeture vers 20 h, venez plutôt le midi",
+      "photo": {
+        "auteur": "Slothtysloth",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AChakhchoukha.jpg",
+        "src": "img/restos/CZL/kaadat-zmen.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "palais-saveurs",
+      "nom": "Palais des saveurs",
+      "emoji": "🍯",
+      "gamme": "petit",
+      "genre": "Djouzia et douceurs constantinoises",
+      "quartier": "Belle Vue",
+      "adresse": "16 rue Diabaoui-Hadda",
+      "lat": 36.35553,
+      "lng": 6.6087,
+      "prix": "2 à 6 €",
+      "prix_min": 2,
+      "badges": [],
+      "texte": "La djouzia, nougat au miel et aux noix, est la fierté sucrée de Constantine. Dans cette petite boutique, Fayçal la prépare à l'ancienne avec les autres douceurs de la ville : tamina aux amandes parfumée à l'eau de rose, kalb el louz, baklawa. Il fait goûter avant d'acheter et raconte l'histoire de chaque gâteau. Idéal pour rapporter un souvenir.",
+      "reservation": "sur_place",
+      "reservation_delai": "boutique : pas de réservation",
+      "photo": {
+        "auteur": "Adonit",
+        "licence": "Copyrighted free use",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKalb-el-louz.jpg",
+        "src": "img/restos/CZL/palais-saveurs.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "malek-loubia",
+      "nom": "Le Roi de la loubia",
+      "emoji": "🫘",
+      "gamme": "petit",
+      "genre": "La loubia, petit-déjeuner populaire",
+      "quartier": "Bardo, près du centre",
+      "adresse": "21 avenue Rahmani-Achour (ex-Bardo)",
+      "lat": 36.36182,
+      "lng": 6.60871,
+      "prix": "1 à 2 €",
+      "prix_min": 1,
+      "badges": [],
+      "texte": "Un bol de haricots blancs mijotés au cumin et à l'ail, un filet d'huile d'olive, du pain pour saucer : la loubia est le petit-déjeuner des travailleurs constantinois depuis des générations. Ce comptoir modeste en a fait sa spécialité, au point que son patron a gagné le surnom de « roi des haricots ». Une expérience simple, chaleureuse et très locale.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; ouvert le matin jusqu'à 15 h",
+      "photo": {
+        "auteur": "Ovva olfa",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A%D9%85%D8%B1%D9%82%D8%A9_%D9%84%D9%88%D8%A8%D9%8A%D8%A7.JPG",
+        "src": "img/restos/CZL/malek-loubia.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "la-banquise",
+      "nom": "La Banquise",
+      "emoji": "🍕",
+      "gamme": "petit",
+      "genre": "Pizza napolitaine au feu de bois",
+      "quartier": "Belle Vue",
+      "adresse": "Rue Baghriche-Mostefa, Belle Vue",
+      "lat": 36.35725,
+      "lng": 6.60429,
+      "prix": "4 à 8 €",
+      "prix_min": 4,
+      "badges": [],
+      "texte": "Une petite salle, un four à bois et une pâte qui lève pendant des heures : beaucoup de clients la disent la meilleure pizza d'Algérie, et certains vont jusqu'à la comparer avec celles qu'ils mangent en France. Sauce tomate parfumée, mozzarella fondante, bords gonflés et croustillants, avec un mojito sans alcool pour accompagner.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; vente à emporter possible",
+      "photo": {
+        "auteur": "Fabryx98",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APizza-napoletana.jpg",
+        "src": "img/restos/CZL/la-banquise.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "crepes-coffee",
+      "nom": "Crêpes & Coffee",
+      "emoji": "🍔",
+      "gamme": "petit",
+      "genre": "Burgers, crêpes et desserts",
+      "quartier": "Belle Vue",
+      "adresse": "49 rue Bourefrouf-Slimane",
+      "lat": 36.35279,
+      "lng": 6.60623,
+      "prix": "4 à 8 €",
+      "prix_min": 4,
+      "badges": [],
+      "texte": "Une institution des étudiants et des familles de Belle Vue depuis plus de dix ans. Malgré son nom, on y vient d'abord pour les burgers, réputés les meilleurs de la ville, avant de finir sur une crêpe, un cheesecake ou une crème brûlée. Des produits frais, des prix doux et une adresse qui ne déçoit jamais.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation",
+      "photo": {
+        "auteur": "Kurtkaiser",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACheeseburger_and_fries_2.jpg",
+        "src": "img/restos/CZL/crepes-coffee.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "nabeul",
+      "nom": "Restaurant Nabeul",
+      "emoji": "🐟",
+      "gamme": "petit",
+      "genre": "Cuisine tunisienne",
+      "quartier": "Centre-ville",
+      "adresse": "36 rue Abane-Ramdane",
+      "lat": 36.36033,
+      "lng": 6.60697,
+      "prix": "5 à 10 €",
+      "prix_min": 5,
+      "badges": [],
+      "texte": "À deux pas du centre, une table tunisienne familiale où l'on vient pour le couscous au poisson : dorade ou crevettes posées sur une semoule fine et un bouillon relevé, en portions très généreuses. Avec une brick au poulet bien épicée et une salade méchouia, de quoi reprendre des forces après une journée dans les gorges.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation",
+      "photo": {
+        "auteur": "Habib M'henni",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APlat_couscous_au_poisson_%28dorade%29%2C_Tunisie.JPG",
+        "src": "img/restos/CZL/nabeul.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "igherssan",
+      "nom": "Igherssan",
+      "emoji": "🌉",
+      "gamme": "moyen",
+      "genre": "Cuisine constantinoise avec vue sur les ponts",
+      "quartier": "Vieille ville",
+      "adresse": "58 rue Larbi-Ben-M'hidi",
+      "lat": 36.36676,
+      "lng": 6.61456,
+      "prix": "10 à 20 €",
+      "prix_min": 10,
+      "badges": [
+        "institution",
+        "tendance"
+      ],
+      "texte": "La table la plus célèbre de Constantine, accrochée au rebord des gorges à côté de la passerelle Mellah-Slimane. Serveurs en costume traditionnel, décor foisonnant, et depuis la terrasse une vue à couper le souffle sur les ponts suspendus. Dans l'assiette, trida, chakhchoukha, tajines et quelques spécialités tunisiennes : la carte est longue, prenez le temps de choisir.",
+      "reservation": "conseille",
+      "reservation_delai": "réservez la veille pour une table en terrasse, surtout le week-end",
+      "photo": {
+        "auteur": "Habib kaki",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AVille_de_Constantine_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9_3.jpg",
+        "src": "img/restos/CZL/igherssan.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "takeoff-lounge",
+      "nom": "TakeOff Lounge",
+      "emoji": "✈️",
+      "gamme": "moyen",
+      "genre": "Cuisine internationale dans un décor d'aviation",
+      "quartier": "Belle Vue",
+      "adresse": "Rue Diabaoui-Hadda",
+      "lat": 36.35557,
+      "lng": 6.60883,
+      "prix": "10 à 20 €",
+      "prix_min": 10,
+      "badges": [],
+      "texte": "Hublots, sièges de cabine et clins d'œil à l'aéronautique : ce lounge est devenu l'adresse branchée de Belle Vue. On y partage des pizzas généreuses, des lasagnes, une burrata, une salade César ou des tacos dans une ambiance musicale détendue. Parfait pour une soirée entre amis après une journée de visites.",
+      "reservation": "conseille",
+      "reservation_delai": "réservez le soir et le week-end, la salle se remplit vite",
+      "photo": {
+        "auteur": "Geoff Peters from Vancouver, BC, Canada",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACaesar_salad_%282%29.jpg",
+        "src": "img/restos/CZL/takeoff-lounge.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "omyam",
+      "nom": "O'Myam",
+      "emoji": "🥐",
+      "gamme": "moyen",
+      "genre": "Brunch et pâtisserie fine",
+      "quartier": "Bab El Kantara",
+      "adresse": "Parking à 5 niveaux, près du pont d'El-Kantara",
+      "lat": 36.36399,
+      "lng": 6.61628,
+      "prix": "8 à 17 €",
+      "prix_min": 8,
+      "badges": [],
+      "texte": "À la fois pâtisserie chic et lounge, à deux pas du pont d'El-Kantara. Viennoiseries pur beurre, tartes en trompe-l'œil, gâteaux à la pistache et brunchs copieux : la vitrine est aussi soignée que l'accueil. Une parenthèse douce et calme, idéale pour un petit-déjeuner tardif avant d'attaquer la vieille ville.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas besoin de réserver en semaine ; le week-end, arrivez avant 11 h pour le brunch",
+      "photo": {
+        "auteur": "Japanexperterna.se",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APlatt_brunch.jpg",
+        "src": "img/restos/CZL/omyam.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "legend-tandoor",
+      "nom": "Legend of Tandoor",
+      "emoji": "🍛",
+      "gamme": "moyen",
+      "genre": "Cuisine indienne et thaïe",
+      "quartier": "Ali Mendjeli",
+      "adresse": "UV 17, 3e cité, Ali Mendjeli",
+      "lat": 36.2422,
+      "lng": 6.5678,
+      "prix": "10 à 17 €",
+      "prix_min": 10,
+      "badges": [],
+      "texte": "Une vraie cuisine indienne à Constantine, ce n'est pas courant. Butter chicken crémeux, naans tout juste sortis du four tandoor, currys bien parfumés et quelques plats thaïs, servis avec chaleur dans la ville nouvelle d'Ali Mendjeli. Un vrai moment d'évasion, que les clients notent parmi les meilleurs de la région.",
+      "reservation": "conseille",
+      "reservation_delai": "ouvert le soir à partir de 17 h ; réservez le week-end",
+      "photo": {
+        "auteur": "Radhika41",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AButter_naan_and_butter_chicken.jpg",
+        "src": "img/restos/CZL/legend-tandoor.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "le-verdant",
+      "nom": "Le Verdant",
+      "emoji": "🥩",
+      "gamme": "moyen",
+      "genre": "Viandes fumées et cuisine moderne",
+      "quartier": "Ali Mendjeli",
+      "adresse": "Ali Mendjeli (UV 6)",
+      "lat": 36.26051,
+      "lng": 6.58916,
+      "prix": "10 à 20 €",
+      "prix_min": 10,
+      "badges": [],
+      "texte": "Un décor moderne et végétal, une ambiance zen et une carte qui fait la part belle aux viandes fumées maison, à l'agneau et aux grandes salades. Le Verdant est aussi un coffee-shop, où l'on vient pour un café de barista l'après-midi. Une adresse soignée et très propre, appréciée des familles d'Ali Mendjeli.",
+      "reservation": "conseille",
+      "reservation_delai": "réservez le soir et le week-end",
+      "photo": {
+        "auteur": "Johnsparks75",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASmoked_Brisket_with_smoke_ring.jpg",
+        "src": "img/restos/CZL/le-verdant.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "w10-journey",
+      "nom": "W10 Journey",
+      "emoji": "🍣",
+      "gamme": "moyen",
+      "genre": "Cuisines du monde sous un même toit",
+      "quartier": "Ali Mendjeli",
+      "adresse": "Ali Mendjeli (UV 10)",
+      "lat": 36.24166,
+      "lng": 6.57962,
+      "prix": "9 à 18 €",
+      "prix_min": 9,
+      "badges": [],
+      "texte": "Un concept original de « voyage » culinaire : sushis, lasagnes, tacos, kebabs au chicken masala et lassi à la mangue se partagent la carte, dans une salle où chaque coin évoque un pays. Le service est attentionné et les prix restent sages. Idéal pour mettre tout le monde d'accord à table.",
+      "reservation": "conseille",
+      "reservation_delai": "réservez le week-end",
+      "photo": {
+        "auteur": "chidorian from Japan",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASushi_platter.jpg",
+        "src": "img/restos/CZL/w10-journey.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "jannah",
+      "nom": "Jannah, au Marriott",
+      "emoji": "🍽️",
+      "gamme": "haut",
+      "genre": "Table méditerranéenne à partager",
+      "quartier": "Route de l'aéroport",
+      "adresse": "Constantine Marriott Hotel, rue Oued-Rhumel (cité des Arcades romaines)",
+      "lat": 36.34762,
+      "lng": 6.61657,
+      "prix": "25 à 45 €",
+      "prix_min": 25,
+      "badges": [],
+      "texte": "Le restaurant du soir du plus grand hôtel de la ville, un palais de style mauresque posé face aux arcades romaines. Sa formule « lemlema », héritée des grandes tablées algériennes, fait circuler des plats méditerranéens à partager au milieu de la table. Service soigné, cadre élégant : l'adresse des grandes occasions.",
+      "reservation": "conseille",
+      "reservation_delai": "ouvert du mardi au samedi soir, de 19 h à 23 h 30 ; réservez par téléphone à l'hôtel",
+      "photo": {
+        "auteur": "Askeja",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AThana_Fine_Dining_plate.jpg",
+        "src": "img/restos/CZL/jannah.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "les-palmiers",
+      "nom": "Les Palmiers",
+      "emoji": "🌴",
+      "gamme": "haut",
+      "genre": "Restaurant gastronomique",
+      "quartier": "Les Quatre-Chemins (entrée d'Ali Mendjeli)",
+      "adresse": "Les Quatre-Chemins, El Khroub",
+      "lat": 36.26075,
+      "lng": 6.60206,
+      "prix": "17 à 33 €",
+      "prix_min": 17,
+      "badges": [
+        "institution"
+      ],
+      "texte": "L'une des tables les plus anciennes et les plus réputées de la région, dans une grande salle élégante à l'entrée de la ville nouvelle. Grillades tendres, calamars, plats algériens et méditerranéens, avec une kesra croustillante servie à table. Un service à l'ancienne, attentif, pour un repas de fête.",
+      "reservation": "conseille",
+      "reservation_delai": "réservez pour le vendredi et le samedi soir",
+      "photo": {
+        "auteur": "Shixart1985",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AGrilled_steak_on_black_slate_with_herbs_ready_for_serving.jpg",
+        "src": "img/restos/CZL/les-palmiers.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "sabri-belbey",
+      "nom": "Sabri Belbey",
+      "emoji": "🏺",
+      "gamme": "haut",
+      "genre": "Cuisine constantinoise dans un restaurant-musée",
+      "quartier": "Zouaghi (route de l'aéroport)",
+      "adresse": "Zouaghi Slimane, Aïn El Bey",
+      "lat": 36.3064,
+      "lng": 6.61952,
+      "prix": "20 à 33 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Un restaurant qui tient du musée : cuivres martelés, vieilles portes, objets de famille et souvenirs de la vieille ville couvrent chaque mur. Le chef, personnage haut en couleur, y cuisine les grands plats constantinois avec un soin d'orfèvre. Un voyage dans le temps, à garder pour un dîner qui compte.",
+      "reservation": "conseille",
+      "reservation_delai": "réservez la veille par téléphone et demandez les prix au moment de commander",
+      "photo": {
+        "auteur": "Wicanto",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATagine_aux_olives_alg%C3%A9rien.jpg",
+        "src": "img/restos/CZL/sabri-belbey.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "osmose",
+      "nom": "L'Osmose",
+      "emoji": "🍴",
+      "gamme": "haut",
+      "genre": "Cuisine française et méditerranéenne",
+      "quartier": "Ali Mendjeli",
+      "adresse": "Ali Mendjeli (près de l'UV 1), El Khroub",
+      "lat": 36.26718,
+      "lng": 6.57707,
+      "prix": "13 à 26 €",
+      "prix_min": 13,
+      "badges": [],
+      "texte": "Une salle cosy et lumineuse, une décoration soignée et une équipe aux petits soins : L'Osmose s'est fait une place parmi les adresses les mieux notées de Constantine. Escalope à la crème, belles salades, viandes bien cuites et desserts maison, servis dans des assiettes copieuses et joliment présentées.",
+      "reservation": "conseille",
+      "reservation_delai": "réservez le week-end",
+      "photo": {
+        "auteur": "Davidwbaker",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASteak_Frites_with_Bordelaise%2C_July_2020.jpg",
+        "src": "img/restos/CZL/osmose.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "massinissa-novotel",
+      "nom": "Massinissa, au Novotel",
+      "emoji": "🥂",
+      "gamme": "haut",
+      "genre": "Brasserie d'hôtel, buffet le soir",
+      "quartier": "Centre-ville (Coudiat)",
+      "adresse": "Novotel Constantine, boulevard Rahmani-Achour",
+      "lat": 36.36543,
+      "lng": 6.60797,
+      "prix": "20 à 33 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Au cœur de la ville, à dix minutes à pied des ponts, le restaurant du Novotel sert une cuisine française à la carte le midi et un grand buffet le soir, avec des spécialités constantinoises. Une valeur sûre, au calme, pour un repas sans surprise entre deux visites.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas besoin de réserver en semaine",
+      "photo": {
+        "auteur": "Benoît Prieur",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARisotto_de_gambas%2C_restaurant_Danieli_%28Vienne%2C_Autriche%29.jpg",
+        "src": "img/restos/CZL/massinissa-novotel.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "touareg",
+      "nom": "Le Touareg",
+      "emoji": "🏮",
+      "gamme": "haut",
+      "genre": "Cuisine algérienne et grillades, salle feutrée",
+      "quartier": "Sidi Mabrouk",
+      "adresse": "5 chemin Forestier, Sidi Mabrouk",
+      "lat": 36.35894,
+      "lng": 6.62339,
+      "prix": "17 à 30 €",
+      "prix_min": 17,
+      "badges": [],
+      "texte": "« Un restaurant au sens propre du terme », disent ses habitués : nappes blanches, salle calme et décorée, serveur qui connaît son métier. Grillades, plats algériens et cuisine variée, à des prix qui restent raisonnables. Une bonne adresse pour un dîner tranquille, en amoureux ou entre amis.",
+      "reservation": "conseille",
+      "reservation_delai": "réservez le soir du week-end",
+      "photo": {
+        "auteur": "Lucyin",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMechwi_noices.JPG",
+        "src": "img/restos/CZL/touareg.jpg",
+        "illustration": true
+      }
+    }
+  ]
+}

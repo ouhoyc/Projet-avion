@@ -299,3 +299,7 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   espacepourlavie.ca (Biodôme, Jardin botanique, Planétarium…) bloqué par Cloudflare : le lecteur `https://r.jina.ai/<adresse>` (curl) donne la grille 2026 ; il marche aussi pour d'autres sites bloqués.
   Prix québécois souvent hors taxes (+14,975 %) et pourboire 15-20 % au restaurant : tout compté dans les prix en euros. Tour du Parc olympique fermée jusqu'au printemps 2027.
   Commons : peu de photos de restaurants ; catégorie `Restaurants_in_Montreal` (sous-catégories Mastard, Toqué!, Mon_Lapin, Schwartz's, La_Banquise). Apify : 0,42 $.
+- Constantine (nov. 2026) : Wanderlog vide ; Google Maps en affichage limité (méthode d'Annaba, 100 points dont Ali Mendjeli, ~810 lieux notés, C ≈ 4,03, garde-fou ~4,0).
+  Les fiches de lieu Google Maps (Playwright, cookie `SOCS`, onglet « Avis ») donnent les mots-clés et extraits d'avis : utile pour écrire les textes. winrouh.com mince (66 fiches).
+  Pas de tarif officiel en ligne : musées nationaux ≈ 200 DA (palais d'Ahmed Bey, Cirta, moins de 16 ans gratuit). Téléphérique remis en service le 17/04/2025 ; chemin des Touristes encore en réhabilitation.
+  Restaurants du Marriott (Qasar, Jannah) : horaires sur marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/. Commons : recherche HTML (`ns6=1`) + `thumb.php`, la page `File:` répond « 429 » à urllib (passer par `curl`).
