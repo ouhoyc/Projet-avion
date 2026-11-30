@@ -294,3 +294,8 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   suspendus pour travaux), museocasanatalpicasso.malaga.eu (onglets dans `textContent`), laconcepcion.malaga.eu/es/visitas/, caminitodelrey.info ; centrepompidou-malaga.eu
   et cuevadenerja.es (tarifs) ne répondent pas d'ici. Outil Booking (attractions) utile pour flamenco, catamaran, excursions. Apify a marché (crédit renouvelé).
 
+- Montréal (nov. 2026) : code ville YMQ (aéroport YUL). Wanderlog géo 58046, départ `geoCategory/30341`, listes contenant « montreal » : 130 listes, ~2 350 lieux,
+  927 restaurants notés (C = 4,38). Michelin (`guide.michelin.com/ca/...`) répond 403 (CloudFront), même avec Playwright : liste des étoiles et Bib par la presse (Time Out, Narcity).
+  espacepourlavie.ca (Biodôme, Jardin botanique, Planétarium…) bloqué par Cloudflare : le lecteur `https://r.jina.ai/<adresse>` (curl) donne la grille 2026 ; il marche aussi pour d'autres sites bloqués.
+  Prix québécois souvent hors taxes (+14,975 %) et pourboire 15-20 % au restaurant : tout compté dans les prix en euros. Tour du Parc olympique fermée jusqu'au printemps 2027.
+  Commons : peu de photos de restaurants ; catégorie `Restaurants_in_Montreal` (sous-catégories Mastard, Toqué!, Mon_Lapin, Schwartz's, La_Banquise). Apify : 0,42 $.

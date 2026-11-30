@@ -1,0 +1,1670 @@
+{
+  "city_code": "YMQ",
+  "statut": "préparé en autonomie, prix relevés le 30/11/2026 (1 $ CA ≈ 0,64 €, taxes comprises)",
+  "verifie_le": "2026-11-30",
+  "avant_de_partir": "Passeport valable pendant tout le séjour, et autorisation de voyage électronique (AVE) à demander avant le départ sur le site officiel du gouvernement du Canada (canada.ca) : 7 $ CA (≈ 4,50 €) par personne, enfants compris, valable 5 ans. Sans elle, la compagnie refuse l'embarquement ; méfiez-vous des sites qui la revendent plus cher. Sur place, les prix s'affichent hors taxes (environ 15 % en plus) et le pourboire de 15 à 20 % est attendu au restaurant : les prix de ce guide en tiennent compte.",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "activites": [
+    {
+      "id": "vieux-montreal",
+      "nom": "Vieux-Montréal et place Jacques-Cartier",
+      "emoji": "🏛️",
+      "type": "balade",
+      "quartier": "Vieux-Montréal",
+      "lat": 45.50756,
+      "lng": -73.55392,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 à 3 h",
+      "moment": "De jour pour les boutiques, puis à la tombée de la nuit quand les façades s'illuminent",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Des rues pavées, des maisons de pierre du XVIIIe siècle, des calèches et des terrasses : on se croirait en Europe, mais avec l'accent québécois. La place Jacques-Cartier descend vers le fleuve entre les artistes de rue, et la rue Saint-Paul aligne galeries et boutiques sur un kilomètre.",
+      "site_officiel": "https://www.vieux.montreal.qc.ca/",
+      "note": "Le marché Bonsecours (coupole argentée) et la chapelle Notre-Dame-de-Bon-Secours sont sur le chemin, gratuits.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Ken Lund from Reno, Nevada, USA",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Place_Jacques-Cartier,_Vieux-Montr%C3%A9al,_Montreal,_Quebec_(30068046525).jpg",
+        "src": "img/activites/YMQ/vieux-montreal.jpg"
+      }
+    },
+    {
+      "id": "visite-guidee",
+      "nom": "Visite guidée du Vieux-Montréal",
+      "emoji": "🧭",
+      "type": "balade",
+      "quartier": "Vieux-Montréal",
+      "lat": 45.50883,
+      "lng": -73.55168,
+      "prix": 23,
+      "prix_detail": [
+        [
+          "Visite à pied de 2 h (en français ou en anglais)",
+          23
+        ],
+        [
+          "Visite « légendes et fantômes » le soir",
+          23
+        ]
+      ],
+      "tarifs": {
+        "adulte": 23,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille ou quelques jours avant ; départs devant le marché Bonsecours",
+      "duree": "2 h",
+      "moment": "Le matin ou en fin d'après-midi ; la version « fantômes » se fait à la nuit tombée",
+      "enfants": true,
+      "texte": "Un guide passionné raconte Ville-Marie, les marchands de fourrures, les incendies et les secrets des façades que l'on ne remarque pas seul. La meilleure façon de commencer le séjour et de comprendre la ville.",
+      "site_officiel": "https://www.guidatour.qc.ca/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Tony Webster from Minneapolis, Minnesota, United States",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rue_Saint-Paul,_Old_Montreal_(18161886918).jpg",
+        "src": "img/activites/YMQ/visite-guidee.jpg"
+      }
+    },
+    {
+      "id": "notre-dame",
+      "nom": "Basilique Notre-Dame et spectacle AURA",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Vieux-Montréal",
+      "lat": 45.50456,
+      "lng": -73.55621,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Visite de jour (adulte)",
+          12
+        ],
+        [
+          "6 à 16 ans",
+          7
+        ],
+        [
+          "Spectacle AURA le soir (adulte)",
+          27
+        ],
+        [
+          "AURA 6 à 16 ans",
+          16
+        ],
+        [
+          "Visite + AURA",
+          32
+        ],
+        [
+          "Moins de 6 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            5,
+            0
+          ],
+          [
+            16,
+            7
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne quelques jours avant pour AURA (séances souvent complètes le week-end) ; la visite de jour se prend sur place",
+      "duree": "1 h (visite) · 45 min (AURA)",
+      "moment": "Visite du lundi au samedi de 9 h à 16 h, le dimanche de 12 h 30 à 16 h ; AURA en soirée",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "De l'extérieur, une église néogothique ; à l'intérieur, une explosion de bleu nuit, d'or et de bois sculpté qui laisse tout le monde bouche bée. Le soir, AURA fait danser lumières et musique sur les voûtes et l'orgue de 7 000 tuyaux : le moment le plus photographié de Montréal.",
+      "site_officiel": "https://www.basiliquenotredame.ca/",
+      "note": "Prix hors taxes sur le site officiel : comptez 15 % de plus au paiement (déjà compté ici).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Diego Delso",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_22-24_HDR.jpg",
+        "src": "img/activites/YMQ/notre-dame.jpg"
+      }
+    },
+    {
+      "id": "pointe-a-calliere",
+      "nom": "Pointe-à-Callière, cité d'archéologie",
+      "emoji": "🏺",
+      "type": "culture",
+      "quartier": "Vieux-Montréal",
+      "lat": 45.50262,
+      "lng": -73.55425,
+      "prix": 19,
+      "prix_detail": [
+        [
+          "Adulte (31 à 64 ans)",
+          19
+        ],
+        [
+          "18 à 30 ans",
+          13
+        ],
+        [
+          "13 à 17 ans",
+          10
+        ],
+        [
+          "5 à 12 ans",
+          6
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Billet famille",
+          38
+        ]
+      ],
+      "tarifs": {
+        "adulte": 19,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet au guichet ou en ligne le jour même",
+      "duree": "2 h",
+      "moment": "Du mardi au vendredi de 10 h à 17 h, le week-end de 11 h à 17 h ; fermé le lundi",
+      "enfants": true,
+      "texte": "Le musée est construit sur le lieu exact de la fondation de Montréal en 1642 : on descend sous la ville, entre les vestiges du premier cimetière, du fort et du grand égout collecteur. Les enfants adorent cette chasse au trésor souterraine.",
+      "site_officiel": "https://pacmusee.qc.ca/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Antony-22",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pointe-%C3%A0-Calli%C3%A8re_Museum_2023j.jpg",
+        "src": "img/activites/YMQ/pointe-a-calliere.jpg"
+      }
+    },
+    {
+      "id": "grande-roue",
+      "nom": "Grande roue de Montréal",
+      "emoji": "🎡",
+      "type": "vue",
+      "quartier": "Vieux-Port",
+      "lat": 45.50945,
+      "lng": -73.54767,
+      "prix": 22,
+      "prix_detail": [
+        [
+          "Adulte",
+          22
+        ],
+        [
+          "13 à 17 ans",
+          18
+        ],
+        [
+          "5 à 12 ans",
+          12
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Cabine VIP au plancher de verre (2 personnes)",
+          62
+        ]
+      ],
+      "tarifs": {
+        "adulte": 22,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            17,
+            18
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet sur place ou en ligne ; attente courte en semaine",
+      "duree": "20 min",
+      "moment": "Tous les jours, de 10 h à 22 h (23 h du jeudi au samedi) ; magique au coucher du soleil",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La plus haute grande roue du Canada (60 m) tourne au bout du Vieux-Port, avec des cabines chauffées l'hiver et climatisées l'été. Trois tours pour embrasser le fleuve, le pont Jacques-Cartier et les toits du Vieux-Montréal.",
+      "site_officiel": "https://lagranderouedemontreal.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Armineaghayan",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Grande_Roue_de_Montr%C3%A9al,_ArmAg.jpg",
+        "src": "img/activites/YMQ/grande-roue.jpg"
+      }
+    },
+    {
+      "id": "mont-royal",
+      "nom": "Mont Royal et belvédère Kondiaronk",
+      "emoji": "⛰️",
+      "type": "vue",
+      "quartier": "Mont Royal",
+      "lat": 45.50404,
+      "lng": -73.58737,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "En fin d'après-midi pour le coucher du soleil sur les gratte-ciel ; superbe à l'automne",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La « montagne » qui a donné son nom à la ville : une forêt en plein centre, dessinée par le créateur de Central Park. En 30 minutes de marche, on débouche au belvédère Kondiaronk et sur la vue la plus célèbre de Montréal, les tours du centre-ville et le fleuve au loin.",
+      "site_officiel": "https://www.lemontroyal.qc.ca/",
+      "note": "Montée à pied par l'escalier depuis la rue Peel, ou bus 11 jusqu'au lac aux Castors.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Andre Carrotflower",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:20160903_-_02_-_Montreal_(Mount_Royal_Park).jpg",
+        "src": "img/activites/YMQ/mont-royal.jpg"
+      }
+    },
+    {
+      "id": "tam-tams",
+      "nom": "Tam-tams du mont Royal",
+      "emoji": "🥁",
+      "type": "sortir",
+      "quartier": "Mont Royal (avenue du Parc)",
+      "lat": 45.51441,
+      "lng": -73.58607,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 à 2 h",
+      "moment": "Le dimanche après-midi, de mai à septembre (s'il fait beau)",
+      "enfants": true,
+      "texte": "Chaque dimanche d'été, des dizaines de percussionnistes se retrouvent au pied du monument George-Étienne-Cartier ; autour, on danse, on pique-nique, on jongle. Une fête improvisée qui dure depuis les années 1970 et qui résume l'esprit montréalais.",
+      "site_officiel": "https://www.lemontroyal.qc.ca/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Matias Garabedian from Montreal, Canada",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Les_Tam-Tams_du_Mont_Royal_(9398591674).jpg",
+        "src": "img/activites/YMQ/tam-tams.jpg"
+      }
+    },
+    {
+      "id": "patin-castors",
+      "nom": "Patin sur le lac aux Castors",
+      "emoji": "⛸️",
+      "type": "nature",
+      "quartier": "Mont Royal",
+      "lat": 45.49822,
+      "lng": -73.59713,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Patinoire",
+          "gratuit"
+        ],
+        [
+          "Location de patins (2 h), adulte",
+          16
+        ],
+        [
+          "Location de patins, 17 ans et moins",
+          8
+        ],
+        [
+          "Raquettes (2 h), adulte",
+          13
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            17,
+            8
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "location au pavillon du lac, sans réservation",
+      "duree": "1 à 2 h",
+      "moment": "De mi-décembre à mars, de 9 h à 20 h (21 h le vendredi et le samedi) ; glissades sur chambre à air juste à côté",
+      "enfants": true,
+      "texte": "L'hiver, le lac du mont Royal devient une patinoire réfrigérée entourée de sapins et éclairée le soir. On loue des patins au pavillon, puis on se réchauffe avec un chocolat chaud : la carte postale de l'hiver québécois.",
+      "site_officiel": "https://www.lemontroyal.qc.ca/fr/location-d-quipement-de-plein-air-et-glissade-sur-chambres-air",
+      "note": "Habillez-vous très chaudement : -10 °C est courant en janvier.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jami430",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Night_ice_skating_on_Mount_Royal.JPG",
+        "src": "img/activites/YMQ/patin-castors.jpg"
+      }
+    },
+    {
+      "id": "oratoire",
+      "nom": "Oratoire Saint-Joseph",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Côte-des-Neiges",
+      "lat": 45.49251,
+      "lng": -73.61776,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Basilique et jardins",
+          "gratuit (don libre)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Tous les jours ; récital d'orgue gratuit le dimanche après-midi de fin août à mai",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le plus grand sanctuaire du Canada et l'un des plus hauts dômes du monde, perché sur le flanc du mont Royal. Les pèlerins gravissent à genoux les 99 marches du milieu ; vous, vous profitez de la vue sur l'ouest de la ville depuis le parvis.",
+      "site_officiel": "https://www.saint-joseph.org/",
+      "note": "Des navettes gratuites et des escaliers mécaniques mènent à la basilique depuis l'entrée du chemin Queen-Mary.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Taxiarchos228",
+        "licence": "FAL",
+        "page": "https://commons.wikimedia.org/wiki/File:Montreal_-_QC_-_St.-Josephs-Oratorium.jpg",
+        "src": "img/activites/YMQ/oratoire.jpg"
+      }
+    },
+    {
+      "id": "mbam",
+      "nom": "Musée des beaux-arts de Montréal",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Centre-ville (Golden Square Mile)",
+      "lat": 45.49853,
+      "lng": -73.57937,
+      "prix": 20,
+      "prix_detail": [
+        [
+          "Adulte (26 ans et plus)",
+          20
+        ],
+        [
+          "Mercredi soir de 17 h à 21 h (expositions)",
+          10
+        ],
+        [
+          "25 ans et moins",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 20,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservation en ligne demandée pour les grandes expositions",
+      "duree": "2 à 3 h",
+      "moment": "Du mardi au dimanche de 10 h à 17 h, jusqu'à 21 h le mercredi ; fermé le lundi",
+      "enfants": true,
+      "texte": "Cinq pavillons reliés sous la rue Sherbrooke : maîtres européens, art québécois et inuit, design… et des expositions qui attirent toute l'Amérique du Nord. Gratuit jusqu'à 25 ans, ce qui en fait une sortie parfaite en famille ou entre jeunes.",
+      "site_officiel": "https://www.mbam.qc.ca/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Pierre5018",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_beaux-arts_de_Montr%C3%A9al,_panorama.jpg",
+        "src": "img/activites/YMQ/mbam.jpg"
+      }
+    },
+    {
+      "id": "biodome",
+      "nom": "Biodôme",
+      "emoji": "🐧",
+      "type": "nature",
+      "quartier": "Parc olympique",
+      "lat": 45.55971,
+      "lng": -73.54997,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Adulte",
+          16
+        ],
+        [
+          "5 à 17 ans",
+          9
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Famille (2 adultes + 3 enfants)",
+          44
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "billet en ligne pour choisir son heure d'entrée (week-ends et vacances très demandés)",
+      "duree": "2 h",
+      "moment": "De 9 h à 17 h ; fermé le lundi hors saison (tous les jours en été)",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Sous l'ancien vélodrome olympique, quatre écosystèmes des Amériques reconstitués à l'échelle : forêt tropicale moite, forêt laurentienne, golfe du Saint-Laurent et pôle Sud avec ses manchots. Le coup de cœur des familles, par tous les temps.",
+      "site_officiel": "https://espacepourlavie.ca/biodome",
+      "note": "Biodôme, Insectarium, Jardin botanique et Planétarium sont voisins (métro Viau ou Pie-IX) : faites-en une journée.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Pierre André",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Montr%C3%A9al_Biodome_Pygoscelis_papua_.jpg",
+        "src": "img/activites/YMQ/biodome.jpg"
+      }
+    },
+    {
+      "id": "insectarium",
+      "nom": "Insectarium",
+      "emoji": "🦋",
+      "type": "nature",
+      "quartier": "Jardin botanique",
+      "lat": 45.56072,
+      "lng": -73.55693,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Adulte",
+          16
+        ],
+        [
+          "5 à 17 ans",
+          9
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Famille (2 adultes + 3 enfants)",
+          44
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "billet en ligne avec heure d'entrée",
+      "duree": "1 h 30",
+      "moment": "De 9 h à 17 h ; fermé le lundi hors saison",
+      "enfants": true,
+      "texte": "Rouvert dans un bâtiment entièrement repensé, l'Insectarium se visite comme une immersion : on passe sous la terre avec les fourmis, puis on entre dans une grande serre où les papillons volent librement autour de vous. Fascinant, même pour ceux qui n'aiment pas les bêtes.",
+      "site_officiel": "https://espacepourlavie.ca/insectarium",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "elisabeth tonglet",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Montr%C3%A9al,_Insectarium_(15572895924).jpg",
+        "src": "img/activites/YMQ/insectarium.jpg"
+      }
+    },
+    {
+      "id": "jardin-botanique",
+      "nom": "Jardin botanique",
+      "emoji": "🌸",
+      "type": "nature",
+      "quartier": "Rosemont (face au Parc olympique)",
+      "lat": 45.56002,
+      "lng": -73.56297,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Adulte",
+          16
+        ],
+        [
+          "5 à 17 ans",
+          9
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Famille (2 adultes + 3 enfants)",
+          44
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "billet en ligne ; indispensable pour les Jardins de lumière (septembre-octobre)",
+      "duree": "2 à 3 h",
+      "moment": "De mai à octobre pour les jardins extérieurs ; les serres se visitent toute l'année ; lanternes chinoises le soir en septembre-octobre",
+      "enfants": true,
+      "texte": "L'un des plus grands jardins botaniques du monde : un jardin chinois avec pavillons et pont en arc, un jardin japonais zen, des serres tropicales… À l'automne, les Jardins de lumière allument des centaines de lanternes sur l'eau.",
+      "site_officiel": "https://espacepourlavie.ca/jardin-botanique",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "KimonBerlin",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardin_chinois_(528697822).jpg",
+        "src": "img/activites/YMQ/jardin-botanique.jpg"
+      }
+    },
+    {
+      "id": "planetarium",
+      "nom": "Planétarium Rio Tinto Alcan",
+      "emoji": "🔭",
+      "type": "culture",
+      "quartier": "Parc olympique",
+      "lat": 45.56015,
+      "lng": -73.55077,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Adulte",
+          16
+        ],
+        [
+          "5 à 17 ans",
+          9
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Famille (2 adultes + 3 enfants)",
+          44
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "billet en ligne pour choisir sa séance",
+      "duree": "1 h 30",
+      "moment": "De 9 h à 17 h (jusqu'à 21 h du jeudi au samedi) ; fermé le lundi hors saison",
+      "enfants": true,
+      "texte": "Deux dômes de projection en forme de cônes argentés : on s'allonge presque pour voyager parmi les étoiles et les aurores boréales. Une sortie idéale quand il pleut ou qu'il fait -15 °C dehors.",
+      "site_officiel": "https://espacepourlavie.ca/planetarium",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "TheSwordfish",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rio_Tinto_Alcan_Planetarium,_Montreal.jpg",
+        "src": "img/activites/YMQ/planetarium.jpg"
+      }
+    },
+    {
+      "id": "biosphere",
+      "nom": "Biosphère et parc Jean-Drapeau",
+      "emoji": "🌐",
+      "type": "culture",
+      "quartier": "Île Sainte-Hélène",
+      "lat": 45.51414,
+      "lng": -73.53134,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Adulte",
+          16
+        ],
+        [
+          "5 à 17 ans",
+          9
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Famille (2 adultes + 3 enfants)",
+          44
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet sur place",
+      "duree": "2 h",
+      "moment": "De 9 h à 17 h ; fermé le lundi hors saison ; parc agréable de mai à octobre",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La grande sphère de métal de Buckminster Fuller, pavillon des États-Unis à l'Expo 67, abrite un musée de l'environnement. Autour, les îles du parc Jean-Drapeau offrent pistes cyclables, plage et une vue de carte postale sur les gratte-ciel.",
+      "site_officiel": "https://espacepourlavie.ca/biosphere",
+      "note": "Métro jaune, station Jean-Drapeau, à 5 minutes du centre.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Guilhem Vellut from Annecy, France",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Biosph%C3%A8re_@_Montr%C3%A9al_(29906137013).jpg",
+        "src": "img/activites/YMQ/biosphere.jpg"
+      }
+    },
+    {
+      "id": "habitat-67",
+      "nom": "Habitat 67",
+      "emoji": "🧊",
+      "type": "vue",
+      "quartier": "Cité-du-Havre",
+      "lat": 45.49985,
+      "lng": -73.54348,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Vue depuis l'extérieur",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "En fin de journée, lumière dorée sur les cubes ; vue d'ensemble depuis le Vieux-Port",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "354 cubes de béton empilés comme des Lego par l'architecte Moshe Safdie pour l'Expo 67 : un immeuble d'habitation devenu icône mondiale de l'architecture. Une courte balade le long du fleuve, et l'une des photos les plus originales du séjour.",
+      "site_officiel": "https://www.habitat67.com/",
+      "note": "Ce sont des logements habités : on admire depuis l'avenue Pierre-Dupuy, sans entrer.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Sylvain Pastor",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Habitat-67.jpg",
+        "src": "img/activites/YMQ/habitat-67.jpg"
+      }
+    },
+    {
+      "id": "plateau",
+      "nom": "Plateau Mont-Royal et ses escaliers",
+      "emoji": "🏘️",
+      "type": "balade",
+      "quartier": "Plateau Mont-Royal",
+      "lat": 45.51711,
+      "lng": -73.56988,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 à 3 h",
+      "moment": "Toute l'année ; le parc La Fontaine et les terrasses de l'avenue Duluth sont à leur meilleur de mai à octobre",
+      "enfants": true,
+      "texte": "Le Montréal des cartes postales : maisons victoriennes colorées autour du carré Saint-Louis, escaliers extérieurs en colimaçon, ruelles vertes et terrasses de la rue Saint-Denis. Le quartier où l'on a vraiment l'impression de vivre comme un Montréalais.",
+      "site_officiel": "https://www.mtl.org/fr/quoi-faire/quartiers/plateau-mont-royal",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Chicoutimi",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Carr%C3%A9_Saint-Louis.jpg",
+        "src": "img/activites/YMQ/plateau.jpg"
+      }
+    },
+    {
+      "id": "mile-end",
+      "nom": "Mile End et murales du boulevard Saint-Laurent",
+      "emoji": "🎨",
+      "type": "balade",
+      "quartier": "Mile End",
+      "lat": 45.52398,
+      "lng": -73.59716,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "De jour ; le festival MURAL ajoute de nouvelles fresques chaque juin",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le quartier des artistes et des studios de jeux vidéo : friperies, disquaires, cafés italiens et fresques géantes sur le boulevard Saint-Laurent. Entre deux murales, vous passerez devant les fours à bois des bagels les plus célèbres de la ville.",
+      "site_officiel": "https://www.mtl.org/fr/quoi-faire/quartiers/mile-end",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Andre Carrotflower",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:20181013_-_11_-_Montreal_(Mile_End).jpg",
+        "src": "img/activites/YMQ/mile-end.jpg"
+      }
+    },
+    {
+      "id": "canal-lachine",
+      "nom": "Canal de Lachine à vélo BIXI",
+      "emoji": "🚲",
+      "type": "nature",
+      "quartier": "Saint-Henri / Griffintown",
+      "lat": 45.48056,
+      "lng": -73.57683,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "BIXI « aller simple » pour 1 h (vélo classique)",
+          10
+        ],
+        [
+          "BIXI électrique, 1 h",
+          15
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [
+          [
+            13,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "vélo en libre-service, payé à la borne ou avec l'application",
+      "duree": "2 à 3 h",
+      "moment": "D'avril à novembre ; le dimanche matin, la piste est tranquille",
+      "enfants": true,
+      "texte": "Une piste cyclable de 14 km longe l'ancien canal industriel, entre écluses, usines de brique reconverties et graffitis. On s'arrête au marché Atwater pour un pique-nique au bord de l'eau : la balade préférée des Montréalais le week-end.",
+      "site_officiel": "https://bixi.com/fr/",
+      "note": "BIXI est réservé aux 14 ans et plus : les plus jeunes suivent à pied.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Coastal Elite from Halifax, Canada",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Lachine_Canal_Street_Art_-_Montreal_(27671424910).jpg",
+        "src": "img/activites/YMQ/canal-lachine.jpg"
+      }
+    },
+    {
+      "id": "souterrain",
+      "nom": "Montréal souterrain (RÉSO)",
+      "emoji": "🚇",
+      "type": "balade",
+      "quartier": "Centre-ville",
+      "lat": 45.50196,
+      "lng": -73.56935,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 à 2 h",
+      "moment": "Les jours de grand froid ou de pluie",
+      "enfants": true,
+      "texte": "Plus de 30 km de galeries relient sous terre stations de métro, centres commerciaux, gares et salles de spectacle. L'hiver, on traverse tout le centre-ville en t-shirt : une curiosité unique au monde, avec quelques belles verrières.",
+      "site_officiel": "https://www.mtl.org/fr/experience/guide-montreal-souterrain",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Bohemian Baltimore",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Underground_City_Montreal_Quebec_20.jpg",
+        "src": "img/activites/YMQ/souterrain.jpg"
+      }
+    },
+    {
+      "id": "quartier-spectacles",
+      "nom": "Quartier des spectacles et festivals",
+      "emoji": "🎭",
+      "type": "sortir",
+      "quartier": "Quartier des spectacles",
+      "lat": 45.50855,
+      "lng": -73.56637,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Places publiques et spectacles extérieurs",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "Festival de jazz fin juin-début juillet, Francos en juin, Montréal en lumière en février, marché de Noël de mi-novembre à début janvier",
+      "enfants": true,
+      "texte": "Le cœur festif de la ville : la place des Festivals et l'esplanade de la Place des Arts accueillent des concerts gratuits tout l'été, puis des installations lumineuses et une patinoire l'hiver. Il se passe presque toujours quelque chose.",
+      "site_officiel": "https://www.quartierdesspectacles.com/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jeangagnon",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Quartier_des_spectacles_-_2022-07-01_-_08.jpg",
+        "src": "img/activites/YMQ/quartier-spectacles.jpg"
+      }
+    },
+    {
+      "id": "chinatown",
+      "nom": "Quartier chinois",
+      "emoji": "🏮",
+      "type": "balade",
+      "quartier": "Quartier chinois",
+      "lat": 45.50771,
+      "lng": -73.56037,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Le midi, pour les dim sum et les nouilles tirées à la main",
+      "enfants": true,
+      "texte": "Quatre portes monumentales, des lanternes rouges au-dessus de la rue piétonne De La Gauchetière, des boulangeries et des épiceries. Petit mais très vivant, à deux pas du Vieux-Montréal.",
+      "site_officiel": "https://www.mtl.org/fr/quoi-faire/quartiers/quartier-chinois",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Ken Lund from Reno, Nevada, USA",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Quartier_Chinois_de_Montr%C3%A9al,_Montreal,_Quebec_(29773660810).jpg",
+        "src": "img/activites/YMQ/chinatown.jpg"
+      }
+    },
+    {
+      "id": "canadiens",
+      "nom": "Match des Canadiens au Centre Bell",
+      "emoji": "🏒",
+      "type": "sport",
+      "quartier": "Centre-ville",
+      "lat": 45.49609,
+      "lng": -73.56931,
+      "prix": 110,
+      "prix_detail": [
+        [
+          "Billet en haut des gradins (selon le match)",
+          "dès 110"
+        ],
+        [
+          "Billet au niveau intermédiaire",
+          "dès 200"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 110,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs semaines avant sur le site des Canadiens ou Ticketmaster ; les matchs contre Toronto et Boston partent très vite",
+      "duree": "3 h",
+      "moment": "Saison d'octobre à avril, le plus souvent le soir à 19 h",
+      "enfants": true,
+      "texte": "Le hockey est une religion à Montréal et le Centre Bell (21 000 places) en est la cathédrale : 24 coupes Stanley suspendues au plafond, une foule qui chante en français et une ambiance électrique du premier au dernier engagement.",
+      "site_officiel": "https://www.nhl.com/fr/canadiens/",
+      "note": "Méfiez-vous des sites de revente : passez par la billetterie officielle ou la revente de Ticketmaster.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Ken Lund from Reno, Nevada, USA",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Huge_Centre_Bell_and_Bright_Scoreboard_TV_Panels,_Montreal_Canadiens_3,_Ottawa_Senators_4,_Centre_Bell,_Montreal,_Quebec_(30033589926).jpg",
+        "src": "img/activites/YMQ/canadiens.jpg"
+      }
+    },
+    {
+      "id": "bota-bota",
+      "nom": "Bota Bota, spa sur l'eau",
+      "emoji": "♨️",
+      "type": "bains",
+      "quartier": "Vieux-Port",
+      "lat": 45.50052,
+      "lng": -73.55069,
+      "prix": 60,
+      "prix_detail": [
+        [
+          "Circuit d'eaux, 4 h (selon le jour)",
+          "60 à 75"
+        ],
+        [
+          "Circuit d'eaux, 6 h",
+          "77 à 92"
+        ],
+        [
+          "Massage de 60 min",
+          "dès 96"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 60,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservez votre créneau en ligne quelques jours avant, surtout le week-end",
+      "duree": "4 h",
+      "moment": "Toute l'année ; le plus beau quand il neige : bain chaud dehors et vue sur les toits du Vieux-Montréal",
+      "enfants": false,
+      "texte": "Un ancien traversier amarré au Vieux-Port transformé en spa nordique : saunas, hammams, bains chauds et froids sur cinq ponts, avec le fleuve et les toits du Vieux-Montréal en toile de fond. Le rituel chaud-froid-détente, à la québécoise.",
+      "site_officiel": "https://botabota.ca/",
+      "note": "Réservé aux 18 ans et plus ; maillot de bain obligatoire.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jeangagnon",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:BOTA_BOTA_SPA-SUR-L-EAU.JPG",
+        "src": "img/activites/YMQ/bota-bota.jpg"
+      }
+    },
+    {
+      "id": "excursion-quebec",
+      "nom": "Excursion d'une journée à Québec",
+      "emoji": "🏰",
+      "type": "culture",
+      "quartier": "Départ du centre-ville",
+      "lat": 45.4995,
+      "lng": -73.5714,
+      "prix": 95,
+      "prix_detail": [
+        [
+          "Excursion guidée en autocar avec prise en charge à l'hôtel",
+          95
+        ],
+        [
+          "Excursion Québec + chute Montmorency (départ du square Dorchester)",
+          55
+        ],
+        [
+          "Train VIA Rail aller-retour, en autonomie",
+          "dès 65"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 95,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant",
+      "duree": "Journée (12 h)",
+      "moment": "Toute l'année ; 3 h de route dans chaque sens",
+      "enfants": true,
+      "texte": "La seule ville fortifiée d'Amérique du Nord au nord du Mexique : le château Frontenac, les remparts, le Petit-Champlain et ses ruelles de conte de Noël. Une journée bien remplie, souvent combinée avec la chute Montmorency, plus haute que celles du Niagara.",
+      "site_officiel": "https://www.quebec-cite.com/fr",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Bernard Gagnon",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac01.jpg",
+        "src": "img/activites/YMQ/excursion-quebec.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "vieux-montreal",
+      "nom": "Vieux-Montréal",
+      "lat": 45.5075,
+      "lng": -73.5545,
+      "texte": "Rues pavées, maisons de pierre et Vieux-Port à vos pieds : le décor le plus romantique, à pied de la basilique et des meilleurs restaurants. Idéal pour un premier séjour, mais plus cher et calme le soir en hiver."
+    },
+    {
+      "id": "centre-ville",
+      "nom": "Centre-ville",
+      "lat": 45.501,
+      "lng": -73.571,
+      "texte": "Les tours, la rue Sainte-Catherine, le Centre Bell et le musée des Beaux-Arts, reliés par le Montréal souterrain : pratique l'hiver et bien desservi par le métro, avec le plus grand choix d'hôtels."
+    },
+    {
+      "id": "quartier-latin",
+      "nom": "Quartier latin et Quartier des spectacles",
+      "lat": 45.513,
+      "lng": -73.5625,
+      "texte": "Entre la place des Festivals et la rue Saint-Denis : les concerts et festivals en bas de l'hôtel, beaucoup de bars, et le Vieux-Montréal comme le Plateau à 15 minutes à pied. Animé, parfois bruyant."
+    },
+    {
+      "id": "plateau",
+      "nom": "Plateau Mont-Royal",
+      "lat": 45.5225,
+      "lng": -73.5795,
+      "texte": "Maisons colorées, escaliers extérieurs, cafés et restaurants à chaque coin de rue, au pied du mont Royal. Plutôt des petits hôtels et des appartements : on y vit comme un Montréalais."
+    },
+    {
+      "id": "mile-end",
+      "nom": "Mile End et Petite-Italie",
+      "lat": 45.526,
+      "lng": -73.6,
+      "texte": "Le quartier bohème des bagels, des friperies et des cafés italiens, à deux pas du marché Jean-Talon. Calme et authentique, un peu excentré : comptez 20 minutes de métro ou de bus jusqu'au Vieux-Montréal."
+    }
+  ],
+  "hotel_petit_prix_max": 120,
+  "restaurants": [
+    {
+      "id": "schwartz",
+      "nom": "Schwartz's",
+      "emoji": "🥪",
+      "gamme": "petit",
+      "genre": "Smoked meat (charcuterie hébraïque)",
+      "quartier": "Plateau Mont-Royal",
+      "adresse": "3895, boulevard Saint-Laurent, Montréal",
+      "lat": 45.51632,
+      "lng": -73.57766,
+      "prix": "15 à 25 €",
+      "prix_min": 15,
+      "badges": [
+        "institution",
+        "tendance"
+      ],
+      "texte": "Depuis 1928, la file d'attente sur le trottoir fait partie du rituel : on s'assoit coude à coude pour le sandwich au smoked meat, une poitrine de bœuf fumée et tranchée à la main, avec cornichon et frites. LE goût de Montréal.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; file plus courte en milieu d'après-midi, ou plats à emporter à côté",
+      "photo": {
+        "auteur": "D. Benjamin Miller",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Schwartz%27s_Deli,_February_23,_2024.jpg",
+        "src": "img/restos/YMQ/schwartz.jpg"
+      }
+    },
+    {
+      "id": "fairmount-bagel",
+      "nom": "Fairmount Bagel",
+      "emoji": "🥯",
+      "gamme": "petit",
+      "genre": "Bagels cuits au four à bois",
+      "quartier": "Mile End",
+      "adresse": "74, avenue Fairmount Ouest, Montréal",
+      "lat": 45.52288,
+      "lng": -73.59517,
+      "prix": "2 à 10 €",
+      "prix_min": 2,
+      "badges": [
+        "institution",
+        "tendance"
+      ],
+      "texte": "Ouvert 24 h sur 24, ce comptoir prépare depuis 1919 des bagels roulés à la main, pochés dans l'eau au miel et cuits au feu de bois. On les mange encore chauds sur le trottoir, au sésame, nature ou avec du fromage à la crème.",
+      "reservation": "sur_place",
+      "reservation_delai": "comptoir à emporter, ouvert jour et nuit",
+      "photo": {
+        "auteur": "Jamie",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Iconic_Storefront_Fairmount_Bagel.png",
+        "src": "img/restos/YMQ/fairmount-bagel.jpg"
+      }
+    },
+    {
+      "id": "la-banquise",
+      "nom": "La Banquise",
+      "emoji": "🍟",
+      "gamme": "petit",
+      "genre": "Poutine",
+      "quartier": "Plateau Mont-Royal",
+      "adresse": "994, rue Rachel Est, Montréal",
+      "lat": 45.52532,
+      "lng": -73.57479,
+      "prix": "10 à 20 €",
+      "prix_min": 10,
+      "badges": [
+        "institution",
+        "tendance"
+      ],
+      "texte": "La poutine (frites, fromage en grains qui « couine » et sauce brune) dans plus de 30 versions, servie 24 h sur 24 depuis 1968 face au parc La Fontaine. L'adresse où finissent toutes les soirées montréalaises.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; attente possible le soir et la nuit le week-end",
+      "photo": {
+        "auteur": "Yuri Long from Arlington, VA, USA",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Banquise_Poutine_(cropped).jpg",
+        "src": "img/restos/YMQ/la-banquise.jpg"
+      }
+    },
+    {
+      "id": "ma-poule-mouillee",
+      "nom": "Ma Poule Mouillée",
+      "emoji": "🍗",
+      "gamme": "petit",
+      "genre": "Poulet grillé portugais",
+      "quartier": "Plateau Mont-Royal",
+      "adresse": "969, rue Rachel Est, Montréal",
+      "lat": 45.52517,
+      "lng": -73.57526,
+      "prix": "10 à 20 €",
+      "prix_min": 10,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le poulet grillé sur la braise à la portugaise, piquant et fumé, avec frites et riz : la petite salle du Plateau ne désemplit pas. Les habitués commandent la poutine au poulet portugais et chorizo, version locale du plat national.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; à emporter pour pique-niquer au parc La Fontaine",
+      "photo": {
+        "auteur": "Kolforn",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2018-02-03_Chicken_Piri-Piri,_Albufeira_(1).JPG",
+        "src": "img/restos/YMQ/ma-poule-mouillee.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "olive-gourmando",
+      "nom": "Olive et Gourmando",
+      "emoji": "🥐",
+      "gamme": "petit",
+      "genre": "Café-boulangerie et brunch",
+      "quartier": "Vieux-Montréal",
+      "adresse": "351, rue Saint-Paul Ouest, Montréal",
+      "lat": 45.50119,
+      "lng": -73.55642,
+      "prix": "12 à 25 €",
+      "prix_min": 12,
+      "badges": [
+        "institution"
+      ],
+      "texte": "L'adresse chérie du Vieux-Montréal pour le petit-déjeuner et le déjeuner : viennoiseries maison, sandwichs chauds généreux et grandes tablées de bois. On y fait la queue le week-end, on y revient le lendemain.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; venez avant 10 h le week-end ; ouvert en journée seulement",
+      "photo": {
+        "auteur": "Ajay Suresh from New York, NY, USA",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Paris-Day1-5_(37702232851).jpg",
+        "src": "img/restos/YMQ/olive-gourmando.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "lan-zhou",
+      "nom": "Nouilles de Lan Zhou",
+      "emoji": "🍜",
+      "gamme": "petit",
+      "genre": "Nouilles tirées à la main",
+      "quartier": "Quartier chinois",
+      "adresse": "1006, boulevard Saint-Laurent, Montréal",
+      "lat": 45.50774,
+      "lng": -73.55963,
+      "prix": "10 à 15 €",
+      "prix_min": 10,
+      "badges": [],
+      "texte": "Derrière la vitre, le cuisinier étire et replie la pâte jusqu'à obtenir des nouilles fines comme des cheveux, servies dans un bouillon de bœuf parfumé. Le spectacle est gratuit, le bol réconfortant, l'addition légère.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; file rapide à l'heure du midi",
+      "photo": {
+        "auteur": "N509FZ",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Beef_noodles_set_in_Anning,_Lanzhou_(20171005085705).jpg",
+        "src": "img/restos/YMQ/lan-zhou.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "pied-de-cochon",
+      "nom": "Au Pied de Cochon",
+      "emoji": "🐷",
+      "gamme": "moyen",
+      "genre": "Cuisine québécoise généreuse",
+      "quartier": "Plateau Mont-Royal",
+      "adresse": "536, avenue Duluth Est, Montréal",
+      "lat": 45.52216,
+      "lng": -73.57446,
+      "prix": "45 à 60 €",
+      "prix_min": 45,
+      "badges": [
+        "institution",
+        "tendance"
+      ],
+      "texte": "Le temple de la cuisine québécoise décomplexée du chef Martin Picard : poutine au foie gras, tourtière, « duck in a can » ouvert à table. Portions démesurées, ambiance de taverne bruyante : on vient ici pour se faire plaisir.",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 3 semaines avant pour le week-end ; ouvert le soir seulement",
+      "photo": {
+        "auteur": "Craig Dugas",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Warm_Tourtiere_(cropped).jpg",
+        "src": "img/restos/YMQ/pied-de-cochon.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "l-express",
+      "nom": "L'Express",
+      "emoji": "🥂",
+      "gamme": "moyen",
+      "genre": "Bistro parisien",
+      "quartier": "Plateau Mont-Royal",
+      "adresse": "3927, rue Saint-Denis, Montréal",
+      "lat": 45.52031,
+      "lng": -73.57445,
+      "prix": "30 à 50 €",
+      "prix_min": 30,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le bistro le plus parisien d'Amérique, ouvert depuis 1980 : carrelage en damier, longues banquettes, os à moelle, tartare et pot de cornichons sur chaque table. Il reste ouvert tard, idéal après un spectacle.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant ; places au comptoir sans réservation",
+      "photo": {
+        "auteur": "Ludovic Péron",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Os_%C3%A0_moelle_-_1.jpg",
+        "src": "img/restos/YMQ/l-express.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "elena",
+      "nom": "Elena",
+      "emoji": "🍕",
+      "gamme": "moyen",
+      "genre": "Pizzeria napolitaine",
+      "quartier": "Saint-Henri",
+      "adresse": "5090, rue Notre-Dame Ouest, Montréal",
+      "lat": 45.46983,
+      "lng": -73.59171,
+      "prix": "25 à 45 €",
+      "prix_min": 25,
+      "badges": [],
+      "texte": "Une pizzeria lumineuse de Saint-Henri, sœur du célèbre Nora Gray : pâte longuement fermentée, cuisson au four à bois et une carte de vins nature qui fait la réputation de la maison. Le brunch du week-end est aussi très couru.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour le soir",
+      "photo": {
+        "auteur": "CDibisceglia",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pizza_Napoletana_Contemporanea.jpg",
+        "src": "img/restos/YMQ/elena.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "ichigo-ichie",
+      "nom": "Ichigo Ichie",
+      "emoji": "🏮",
+      "gamme": "moyen",
+      "genre": "Izakaya japonais",
+      "quartier": "Plateau Mont-Royal",
+      "adresse": "360, rue Rachel Est, Montréal",
+      "lat": 45.52131,
+      "lng": -73.57846,
+      "prix": "25 à 45 €",
+      "prix_min": 25,
+      "badges": [],
+      "texte": "Un vrai izakaya, le bistro-bar japonais : poulet frit karaage, brochettes, sashimis et saké, servis dans une salle chaleureuse et animée. Les plats à partager font de ce dîner un moment convivial.",
+      "reservation": "conseille",
+      "reservation_delai": "2 à 3 jours avant, surtout le week-end",
+      "photo": {
+        "auteur": "Ocdp",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Chicken_karaage_003.jpg",
+        "src": "img/restos/YMQ/ichigo-ichie.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "cadet",
+      "nom": "Cadet",
+      "emoji": "🍷",
+      "gamme": "moyen",
+      "genre": "Bar à vin et petites assiettes",
+      "quartier": "Quartier des spectacles",
+      "adresse": "1431, boulevard Saint-Laurent, Montréal",
+      "lat": 45.51029,
+      "lng": -73.56443,
+      "prix": "35 à 55 €",
+      "prix_min": 35,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Bib Gourmand du guide Michelin",
+      "texte": "Un bar à vin moderne où l'on partage de petites assiettes de produits québécois (huîtres, charcuteries, légumes du marché) avec une belle sélection de vins au verre. Parfait avant un concert du Quartier des spectacles.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant",
+      "photo": {
+        "auteur": "Mathieu Bloch",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Planche_de_fromages_affin%C3%A9s_et_charcuterie,_Le_Bistrot_du_Fromager,_Vieux-Nice.jpg",
+        "src": "img/restos/YMQ/cadet.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "garde-manger",
+      "nom": "Garde Manger",
+      "emoji": "🦞",
+      "gamme": "moyen",
+      "genre": "Fruits de mer, ambiance festive",
+      "quartier": "Vieux-Montréal",
+      "adresse": "408, rue Saint-François-Xavier, Montréal",
+      "lat": 45.50284,
+      "lng": -73.55555,
+      "prix": "45 à 60 €",
+      "prix_min": 45,
+      "badges": [],
+      "texte": "La table du chef-vedette Chuck Hughes, dans une maison de pierre du Vieux-Montréal : poutine au homard, huîtres, crabe, et une musique qui monte à mesure que la soirée avance. Plus fête que dîner guindé.",
+      "reservation": "indispensable",
+      "reservation_delai": "1 à 2 semaines avant ; le soir seulement",
+      "photo": {
+        "auteur": "Gzen92",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rago%C3%BBt_de_homard.jpg",
+        "src": "img/restos/YMQ/garde-manger.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "joe-beef",
+      "nom": "Joe Beef",
+      "emoji": "🥩",
+      "gamme": "haut",
+      "genre": "Bistro québécois, fruits de mer et viandes",
+      "quartier": "Petite-Bourgogne",
+      "adresse": "2491, rue Notre-Dame Ouest, Montréal",
+      "lat": 45.48304,
+      "lng": -73.57525,
+      "prix": "70 à 120 €",
+      "prix_min": 70,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le restaurant qui a rendu Montréal célèbre chez les gourmets du monde entier : homard spaghetti, côte de bœuf, huîtres et vins d'exception, dans une petite salle bondée et joyeuse. Une adresse mythique, sans chichis.",
+      "reservation": "indispensable",
+      "reservation_delai": "jusqu'à 1 mois avant (les tables partent vite) ; le soir seulement",
+      "photo": {
+        "auteur": "GluteGod84",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Joe_Beef_Restaurant_Montreal.jpg",
+        "src": "img/restos/YMQ/joe-beef.jpg"
+      }
+    },
+    {
+      "id": "europea",
+      "nom": "Jérôme Ferrer – Europea",
+      "emoji": "✨",
+      "gamme": "haut",
+      "genre": "Grande table gastronomique",
+      "quartier": "Centre-ville",
+      "adresse": "1065, rue de la Montagne, Montréal",
+      "lat": 45.4966,
+      "lng": -73.57193,
+      "prix": "50 à 190 €",
+      "prix_min": 50,
+      "badges": [
+        "recompense",
+        "tendance"
+      ],
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Le grand spectacle gastronomique de Jérôme Ferrer : un menu signature de neuf services le soir, plein d'effets et de surprises. Le midi, la même cuisine étoilée est proposée à prix plus doux (« midis gourmands »).",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 3 semaines avant pour le soir ; quelques jours pour le midi",
+      "photo": {
+        "auteur": "Syced",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Amuse-bouche,_L%27Anthocyane,_Lannion_(46776).jpg",
+        "src": "img/restos/YMQ/europea.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "mastard",
+      "nom": "Mastard",
+      "emoji": "🌿",
+      "gamme": "haut",
+      "genre": "Menu dégustation québécois",
+      "quartier": "Rosemont–Petite-Patrie",
+      "adresse": "1879, rue Bélanger, Montréal",
+      "lat": 45.54718,
+      "lng": -73.60295,
+      "prix": "85 à 130 €",
+      "prix_min": 85,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Une petite salle de quartier où le chef Simon Mathys compose un menu en cinq services au gré des arrivages des fermes québécoises. Étoilé dès la première édition du guide Michelin au Québec, et parmi les étoilés les plus abordables.",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 4 semaines avant ; le soir seulement",
+      "photo": {
+        "auteur": "Bobak Ha'Eri",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2025-0604_Mastard_01_canap%C3%A9s.jpg",
+        "src": "img/restos/YMQ/mastard.jpg"
+      }
+    },
+    {
+      "id": "mon-lapin",
+      "nom": "Mon Lapin",
+      "emoji": "🐇",
+      "gamme": "haut",
+      "genre": "Bar à vin gastronomique",
+      "quartier": "Petite-Italie",
+      "adresse": "150, rue Saint-Zotique Est, Montréal",
+      "lat": 45.533,
+      "lng": -73.61043,
+      "prix": "60 à 100 €",
+      "prix_min": 60,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "5e au classement North America's 50 Best Restaurants 2026",
+      "texte": "Le petit bar à vin de la Petite-Italie devenu l'une des meilleures tables du continent : assiettes inventives à partager et une cave pointue tenue par la meilleure sommelière d'Amérique du Nord 2025. Il faut s'y prendre tôt.",
+      "reservation": "indispensable",
+      "reservation_delai": "dès l'ouverture des réservations en ligne, environ 1 mois avant ; quelques places au bar sans réservation",
+      "photo": {
+        "auteur": "Bobak Ha'Eri",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2025-0606_Mon_Lapin_exterior.jpg",
+        "src": "img/restos/YMQ/mon-lapin.jpg"
+      }
+    },
+    {
+      "id": "toque",
+      "nom": "Toqué!",
+      "emoji": "🍽️",
+      "gamme": "haut",
+      "genre": "Pionnier du terroir québécois",
+      "quartier": "Quartier international",
+      "adresse": "900, place Jean-Paul-Riopelle, Montréal",
+      "lat": 45.5029,
+      "lng": -73.56113,
+      "prix": "120 à 190 €",
+      "prix_min": 120,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Depuis 1993, Normand Laprise a inventé la grande cuisine québécoise moderne avec les produits des fermiers locaux. Le menu dégustation reste une référence, servi dans une salle élégante près du Vieux-Montréal.",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 3 semaines avant ; le soir seulement",
+      "photo": {
+        "auteur": "Bobak Ha'Eri",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2025-0605_Toqu%C3%A9!_entrance.jpg",
+        "src": "img/restos/YMQ/toque.jpg"
+      }
+    },
+    {
+      "id": "damas",
+      "nom": "Damas",
+      "emoji": "🫒",
+      "gamme": "haut",
+      "genre": "Gastronomie syrienne",
+      "quartier": "Outremont",
+      "adresse": "1209, avenue Van Horne, Outremont",
+      "lat": 45.52257,
+      "lng": -73.61323,
+      "prix": "60 à 100 €",
+      "prix_min": 60,
+      "badges": [],
+      "texte": "Une salle somptueuse aux lanternes ciselées pour la grande cuisine de Damas : mezzés raffinés, kebbés, agneau braisé et desserts à la fleur d'oranger. L'une des tables les mieux notées de la ville, idéale pour un dîner à plusieurs.",
+      "reservation": "indispensable",
+      "reservation_delai": "1 à 2 semaines avant pour le week-end",
+      "photo": {
+        "auteur": "Dan from Brussels, Europe",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Typical_Syrian_Mezze_(2254636467).jpg",
+        "src": "img/restos/YMQ/damas.jpg",
+        "illustration": true
+      }
+    }
+  ]
+}

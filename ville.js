@@ -112,6 +112,9 @@ const PARTNER_LINKS = {
     'mucem': tiqets('activites-attractions-marseille-c66825/billets-pour-mucem-musee-des-civilisations-de-l-europe-de-la-mediterranee-entree-rapide-p976518'),
     'chateau-if': tiqets('activites-attractions-marseille-c66825/billets-pour-chateau-dif-billet-d-entree-p974828'),
   },
+  YMQ: {
+    'grande-roue': tiqets('les-choses-a-faire-a-montreal-c25/billets-pour-la-grande-roue-de-montreal-billet-d-entree-a-la-grande-roue-p1012787'),
+  },
 };
 const partnerLink = (a) => PARTNER_LINKS[guide.city_code]?.[a.id];
 
