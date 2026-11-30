@@ -115,6 +115,10 @@ const PARTNER_LINKS = {
   YMQ: {
     'grande-roue': tiqets('les-choses-a-faire-a-montreal-c25/billets-pour-la-grande-roue-de-montreal-billet-d-entree-a-la-grande-roue-p1012787'),
   },
+  PMI: {
+    'aquarium': tiqets('activites-attractions-palma-de-majorque-c65915/billets-pour-palma-aquarium-billet-coupe-file-cinema-3d-aquadome-en-option-p977088'),
+    'miro': tiqets('activites-attractions-palma-de-majorque-c65915/billets-pour-fondation-joan-miro-a-palma-de-majorque-billet-d-entree-p1002327'),
+  },
 };
 const partnerLink = (a) => PARTNER_LINKS[guide.city_code]?.[a.id];
 

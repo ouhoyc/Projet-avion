@@ -308,3 +308,10 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   les mots spécialisés (« sushi », « steakhouse ») renvoient des lieux du monde entier : filtrer par position. winrouh.com (`/restaurants/setif` + catégories) donne
   le genre de cuisine ; cartes avec prix sur lapastillasetif.vercel.app et marinasetif.com (par `curl`). Fermés : Illusia, La Colombe. Commons : catégories
   `Ain_El_Fouara`, `Sétif_Museum`, `Triumph_of_Dionysos_mosaic_(Sétif_Museum)`, `Jardin_Abd_el_Kader_de_Sétif`, `Cuisine_of_Biskra` (doubara).
+- Palma de Majorque (nov. 2026) : Wanderlog géo 9680 (départ `geoCategory/47496`), listes finissant par « -in-palma-de-mallorca » (~190 pages, ~1 000 lieux, 645 restaurants ;
+  le filtre laisse passer des listes en allemand/néerlandais, sans gêne). Michelin (`guide.michelin.com/es/es/islas-baleares/palma/restaurantes`) répond 403 même avec Playwright :
+  `https://r.jina.ai/<adresse>` donne la liste (étoiles = icône `michelin-star`). Bloqués ou en panne d'ici : catedraldemallorca.org (Cloudflare), cartujadevalldemossa.com,
+  barcosazules.com, lluc.cat (503), palma.es/banysarabs (404) ; lisibles : esbaluard.org/en/visit, miromallorca.com/visitans, palmaaquarium.com/en/plan-your-visit,
+  cuevasdeldrach.com/horarios-y-tarifas.php, trendesoller.com (fermetures d'hiver en page d'accueil), castelldebellver.palma.es, patrimonionacional.es (Almudaina).
+  Tiqets Palma : `activites-attractions-palma-de-majorque-c65915` (`"priceEur"` par `curl`). Commons : l'API a vite répondu « 429 » ; recherche HTML (`ns6=1`), pages de
+  catégories et page `File:` (auteur, licence) ont pris le relais. Attention : mon script de planches réutilisait les vignettes d'une recherche précédente au même nom.

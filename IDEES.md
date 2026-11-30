@@ -345,6 +345,21 @@ visibles via ?da=… (barre d'essai seulement dans ce cas) ; à supprimer une fo
   Colonnades. Adresses très citées absentes des fiches, à regarder à la prochaine révision : All'Antico Vinaio (Milan) ; Bunzy, Spesso,
   Street Food Labs (Stockholm) ; Harkness Pies, Uplands Roast, The Palmerston, The Little Chartroom, The Milkman, Tipo, Dogstar (Édimbourg).
   Attention : le filtre « publicité » du comptage doit lire la légende, pas le champ `isSponsored` (présent dans toutes les vidéos TikTok).
+- ✅ (30/11/2026) **Page guide de Palma de Majorque** (`guides/PMI.json`), préparée en autonomie : 27 activités (cathédrale 10 € (Tiqets 11 €, sans lien),
+  terrasses 25 € de mars à novembre, fermée aux visites le dimanche ; Almudaina 8 € (gratuit mercredi et dimanche 15-18 h pour l'UE ; Tiqets 9,50 €, sans lien) ;
+  Bellver 4 € (gratuit le dimanche, avant 14 ans) ; bains arabes (≈ 3 €) ; Sant Francesc (≈ 5 €) ; Es Baluard 8 € (vendredi au choix) ; fondation Miró 10 €
+  (lien Tiqets, même prix) ; parc de la Mar ; vieille ville et patios ; Santa Catalina et Es Jonquet ; Portixol à vélo ; Illetas ; aquarium 30,50 € (lien Tiqets,
+  même prix) ; voilier ≈ 95 € (outil Booking) ; match du RCD Mallorca (`club` = Mallorca, **descendu en 2e division**, `prix_match` 25 €) ; train de Sóller
+  30 € A/R, 40 € avec le tramway (**fermé du 23/11/2026 au 01/02/2027**, dit dans la fiche) ; Valldemossa (chartreuse ≈ 12,50 €) ; Deià ; Sa Foradada ; Fornalutx ;
+  Sa Calobra ; Formentor ; Pollença ; Alcúdia ; grottes du Drach 18,50 € en ligne (11,50 € de 3 à 12 ans) ; Caló des Moro ; Es Trenc), 18 restaurants (note pondérée,
+  C = 4,385, ~645 restaurants lus via ~190 listes Wanderlog ; Michelin 2026 : Marc Fosh, DINS Santi Taura et Zaranda 1 étoile (Zaranda fermé de novembre à mars),
+  La Vieja, Adrián Quetglas et La Bodeguilla sélection ; pas de Bib Gourmand dans Palma), 5 quartiers (vieille ville, Santa Catalina, Portixol, Illetas, Sóller),
+  `ile` = true, pas de formalités (Union européenne). **Réseaux sociaux (Apify) lancés** (un lancement, 0,61 $ ; Reddit vide comme d'habitude) : tendance si 2 réseaux
+  et au moins 5 citations (cathédrale, Almudaina, Bellver, parc de la Mar, Santa Catalina, Sóller, Valldemossa, Deià, Formentor, Sa Calobra, Alcúdia, Caló des Moro ;
+  El Camino, La Rosa, marché de l'Olivar, La Bodeguilla). Écartés : Celler Sa Premsa (4,2), Ca n'Eduardo (4,2), Patrón Lunares (4,2), Aromata (4,2), Botànic (changement
+  de chef en cours, prix inconnus), Bar Espanya (doublon tapas avec La Rosa). Prix estimés : bains arabes, Sant Francesc, chartreuse, voilier, match, et les restaurants
+  sans carte en ligne. 16 photos de restaurants d'illustration (vraies : Ca'n Joan de s'Aigo, marché de l'Olivar). Photo de Bellver sous licence GPL (libre).
+
 - ✅ (23/11/2026) **Page guide de Málaga** (`guides/AGP.json`), préparée en autonomie : 26 activités (Alcazaba 7 € et Gibralfaro 7 €, billet
   commun 10 € (nouvelle grille), gratuits le dimanche dès 14 h et avant 6 ans ; cathédrale 10 € (toits suspendus pour travaux) ; musée Picasso 13 €
   (gratuit avant 17 ans) ; maison natale 3 € ; Pompidou 9 € (fermé le mardi) ; Thyssen 12 € (fermé le lundi) ; musée de Málaga gratuit pour
