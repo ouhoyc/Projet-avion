@@ -1,0 +1,1000 @@
+{
+ "city_code": "QSF",
+ "ville": "Sétif",
+ "statut": "vérifié en autonomie, prix relevés le 30/11/2026 (1 € ≈ 151 dinars au taux officiel)",
+ "verifie_le": "2026-11-30",
+ "avant_de_partir": "Les Français ont besoin d'un visa pour l'Algérie (la carte d'identité ne suffit pas). Il se demande en personne au consulat d'Algérie de votre région (à Lyon pour la région lyonnaise), avec un passeport valable 6 mois après le retour, une réservation d'hôtel et une assurance voyage : environ 110 €. Comptez jusqu'à 3 semaines : déposez votre dossier au moins un mois avant le départ. France Diplomatie déconseille, sauf raison impérative, la wilaya de Sétif (trafics autour de la ville) : restez dans les quartiers centraux, circulez en taxi, partez en excursion de jour avec un chauffeur local et inscrivez-vous sur Ariane.",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "activites": [
+  {
+   "id": "ain-el-fouara",
+   "nom": "La fontaine d'Aïn El Fouara",
+   "emoji": "⛲",
+   "type": "vue",
+   "quartier": "Centre-ville",
+   "lat": 36.18939,
+   "lng": 5.40488,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Fontaine",
+     "accès libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "20 min",
+   "moment": "En fin de journée, quand la place s'anime, ou un matin d'hiver sous la neige",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le cœur et le symbole de Sétif : une nymphe de marbre blanc sculptée par Francis de Saint-Vidal et installée en 1898 au-dessus d'une source. La légende veut que quiconque boit son eau reviendra un jour à Sétif, et les Sétifiens tiennent à leur rendez-vous : on se retrouve ici, on fait la queue aux robinets, on pose pour la photo.",
+   "note": "Buvez à la fontaine comme tout le monde, c'est le rituel. Le tramway s'arrête juste à côté (station Bouzid-Saâl).",
+   "photo": {
+    "auteur": "Benoudina samir",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ain_El_Fouara.JPG",
+    "src": "img/activites/QSF/ain-el-fouara.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "avenue-8-mai",
+   "nom": "L'avenue du 8-Mai-1945 et la stèle de Saâl Bouzid",
+   "emoji": "🕊️",
+   "type": "balade",
+   "quartier": "Centre-ville",
+   "lat": 36.18995,
+   "lng": 5.408,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade et stèle",
+     "accès libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "L'après-midi, quand l'avenue piétonne est la plus animée",
+   "enfants": true,
+   "texte": "Le 8 mai 1945, un cortège remonte cette avenue pour fêter la victoire et réclamer l'indépendance ; un jeune scout, Saâl Bouzid, est abattu parce qu'il refuse de baisser le drapeau algérien. Ce jour-là commencent les massacres de Sétif, Guelma et Kherrata. Aujourd'hui l'avenue est piétonne, parcourue par le tramway, bordée de boutiques et de cafés, et une stèle marque l'endroit où il est tombé : une balade dans la ville d'aujourd'hui, sur les pas d'une page d'histoire.",
+   "note": "Les commémorations du 8 mai rassemblent chaque année une grande marche sur le parcours de 1945.",
+   "photo": {
+    "auteur": "Zach1055",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tram_in_S%C3%A9tif_pedestrianised_city_centre%2C_S%C3%A9tif%2C_Algeria_June_2024.jpg",
+    "src": "img/activites/QSF/avenue-8-mai.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "musee-setif",
+   "nom": "Le musée national et ses mosaïques romaines",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Centre-ville (face au siège de la wilaya)",
+   "lat": 36.19185,
+   "lng": 5.40991,
+   "prix": 1.3,
+   "prix_detail": [
+    [
+     "Entrée",
+     "≈ 200 DA (≈ 1,30 €), en espèces"
+    ],
+    [
+     "Enfants",
+     "≈ 100 DA (≈ 0,70 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 1.3,
+    "enfants": [
+     [
+      15,
+      0.7
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Le matin, ouvert en général de 9 h à 17 h ; horaires réduits le vendredi",
+   "enfants": true,
+   "texte": "Sétif fut la capitale d'une province romaine, Sitifis, et ce musée en garde le trésor : des mosaïques parmi les plus belles d'Algérie. La pièce maîtresse, le « Triomphe de Dionysos », montre le dieu du vin revenant des Indes sur un char tiré par des tigres, entouré de satyres et d'éléphants. Autour, une Vénus au bain, des statues, des monnaies numides et des céramiques des dynasties musulmanes : 2 000 ans d'histoire en une visite.",
+   "note": "Billet au guichet, en espèces. La grande salle des mosaïques est au rez-de-chaussée ; la citadelle byzantine et le parc sont à cinq minutes à pied.",
+   "photo": {
+    "auteur": "Carole Raddato",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_panel_of_the_Indian_Triumph_of_Dionysus_mosaic%2C_early_4th_century_AD%2C_it_once_decorated_a_dining_room_%28triclinium%29_in_Setifis%2C_Archaeological_Museum_of_Setif_%2852483643483%29.jpg",
+    "src": "img/activites/QSF/musee-setif.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "mosquee-el-atik",
+   "nom": "La mosquée El Atik",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Centre-ville",
+   "lat": 36.18901,
+   "lng": 5.40421,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Visite",
+     "gratuit, en dehors des prières"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "20 min",
+   "moment": "En milieu de matinée, loin des heures de prière ; pas le vendredi midi",
+   "enfants": true,
+   "texte": "La « vieille mosquée », bâtie de 1845 à 1848, est le plus ancien lieu de culte musulman de la ville. Sa façade blanche et ocre, ses portes ouvragées et son minaret de brique élancé tranchent avec les immeubles coloniaux autour, à deux pas d'Aïn El Fouara. Un monument discret mais très photogénique, au cœur de la vie du centre.",
+   "note": "Tenue couvrante (épaules et genoux) ; les femmes se couvrent les cheveux. Demandez avant d'entrer : la visite se fait en dehors des prières.",
+   "photo": {
+    "auteur": "habib kaki",
+    "licence": "domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Setif_-_mosqu%C3%A9e_El_Atik_%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82_-_%D8%B3%D8%B7%D9%8A%D9%81_%2848374574172%29.jpg",
+    "src": "img/activites/QSF/mosquee-el-atik.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "parc-setifis",
+   "nom": "Le parc d'attractions et la citadelle byzantine",
+   "emoji": "🎡",
+   "type": "sortir",
+   "quartier": "Centre-ville",
+   "lat": 36.19114,
+   "lng": 5.40703,
+   "prix": 2,
+   "prix_detail": [
+    [
+     "Entrée du parc",
+     "libre ou symbolique"
+    ],
+    [
+     "Manèges, grande roue, pédalo",
+     "≈ 100 à 300 DA chacun (≈ 0,70 à 2 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 2,
+    "enfants": [
+     [
+      15,
+      2
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "2 h",
+   "moment": "En fin d'après-midi et le soir, ouvert jusque vers 23 h ; très fréquenté le vendredi et le samedi",
+   "enfants": true,
+   "texte": "Un grand parc vert en plein centre, aménagé au milieu des années 1980 dans l'ancienne caserne de la ville : pelouses, deux lacs à pédalos, grande roue, manèges et mini-zoo, où les familles sétifiennes viennent se promener le soir. Au bord du parc se dressent les murailles de la citadelle byzantine, élevée au VIe siècle par le général Solomon sur les ruines de Sitifis : on passe en quelques pas des barbes à papa aux remparts de l'empereur Justinien.",
+   "note": "Les manèges se paient un par un au guichet, en espèces. L'enceinte byzantine se voit très bien depuis le parc, même quand sa porte est fermée.",
+   "photo": {
+    "auteur": "Fella mimo",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Setif_grand_roue.jpg",
+    "src": "img/activites/QSF/parc-setifis.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "jardin-emir-abdelkader",
+   "nom": "Le jardin Émir-Abdelkader et ses pierres romaines",
+   "emoji": "🌳",
+   "type": "balade",
+   "quartier": "Centre-ville (ouest)",
+   "lat": 36.18974,
+   "lng": 5.4023,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Jardin",
+     "accès libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "Le matin ou en fin d'après-midi, à l'ombre des grands arbres",
+   "enfants": true,
+   "texte": "L'ancien jardin d'Orléans, ouvert au XIXe siècle, fut le premier musée de Sétif : sous ses platanes, des dizaines de stèles, de bornes milliaires et d'inscriptions latines de Sitifis sont alignées à ciel ouvert, au milieu des bancs où les retraités refont le monde. Une pause verte à deux pas d'Aïn El Fouara, et une leçon d'histoire en passant.",
+   "note": "Cherchez la borne milliaire de Septime Sévère et Caracalla, et les tombes de soldats romains.",
+   "photo": {
+    "auteur": "Bernard Gagnon",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_%C3%89mir_Abdelkader_01.jpg",
+    "src": "img/activites/QSF/jardin-emir-abdelkader.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "tombeau-scipion",
+   "nom": "Le mausolée dit « de Scipion »",
+   "emoji": "🏺",
+   "type": "culture",
+   "quartier": "Nord-ouest, face à l'université",
+   "lat": 36.19772,
+   "lng": 5.392,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Monument",
+     "accès libre (vue depuis la rue)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "20 min",
+   "moment": "En journée, en passant en taxi ou en tramway",
+   "enfants": true,
+   "texte": "Une tour funéraire romaine du IVe siècle, haute de plusieurs mètres, restée debout au milieu d'un quartier de maisons modernes. La tradition l'attribue à Scipion l'Africain, vainqueur d'Hannibal, mais il a vécu cinq siècles plus tôt : le mystère de son vrai propriétaire fait partie du charme. Un vestige insolite pour les amateurs d'Antiquité.",
+   "note": "Aucun panneau ni guichet : le monument se regarde depuis la rue. À combiner avec un autre trajet, il est un peu excentré.",
+   "photo": {
+    "auteur": "Hadjer2020",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B9%D9%84%D9%85_%D8%B3%D9%8A%D8%A8%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A_3.jpg",
+    "src": "img/activites/QSF/tombeau-scipion.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "park-mall",
+   "nom": "Le Park Mall, la tour emblème de la ville",
+   "emoji": "🛍️",
+   "type": "sortir",
+   "quartier": "Centre-ville",
+   "lat": 36.19077,
+   "lng": 5.41031,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuit"
+    ],
+    [
+     "Salle de jeux et laser game",
+     "payants sur place"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "2 h",
+   "moment": "En soirée, ouvert jusqu'à 22 h ; évitez le vendredi après-midi, bondé",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Ses tours de verre de 85 mètres dominent tout Sétif : ouvert en 2016, le Park Mall est l'un des plus grands centres commerciaux d'Algérie et le lieu de sortie préféré des familles de la région. Boutiques, hypermarché, aire de restauration, immense salle de jeux et laser game pour les enfants : on vient y flâner, prendre un café et voir la ville moderne.",
+   "site_officiel": "https://parkmallsetif-dz.com",
+   "note": "Juste en face du parc d'attractions : enchaînez les deux.",
+   "photo": {
+    "auteur": "Rawen Ab",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Mall_Setif.jpg",
+    "src": "img/activites/QSF/park-mall.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "theatre",
+   "nom": "Une soirée au théâtre communal",
+   "emoji": "🎭",
+   "type": "sortir",
+   "quartier": "Centre-ville",
+   "lat": 36.18895,
+   "lng": 5.40609,
+   "prix": 2,
+   "prix_detail": [
+    [
+     "Spectacle",
+     "gratuit à ≈ 500 DA (≈ 3,30 €) selon la soirée"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 2,
+    "enfants": [
+     [
+      15,
+      1
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets au guichet le jour même",
+   "duree": "2 h",
+   "moment": "Le soir ; festival « Fouara Show » de fin décembre à début janvier",
+   "enfants": true,
+   "texte": "Le théâtre communal Hassan-Belkired, sa façade à colonnes et son balcon de l'époque coloniale, se dresse à deux pas d'Aïn El Fouara. On y joue pièces, concerts et one-man-shows, et chaque hiver le festival « Fouara Show » y réunit les humoristes du pays. Une sortie locale, au milieu du public sétifien.",
+   "note": "Spectacles surtout en arabe algérien : la musique et l'ambiance se comprennent sans traduction. Programme affiché à l'entrée et sur les réseaux de la ville.",
+   "photo": {
+    "auteur": "ToufikHedna",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_de_S%C3%A9tif.jpg",
+    "src": "img/activites/QSF/theatre.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "match-ess",
+   "nom": "Un match de l'ES Sétif",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Stade du 8-Mai-1945",
+   "lat": 36.1872,
+   "lng": 5.39317,
+   "prix": 3,
+   "prix_detail": [
+    [
+     "Place en virage",
+     "≈ 200 à 300 DA (≈ 1,30 à 2 €)"
+    ],
+    [
+     "Tribune",
+     "≈ 600 à 1 000 DA (≈ 4 à 6,60 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets en vente aux guichets du stade les jours précédant le match",
+   "duree": "2 h 30",
+   "moment": "Le week-end, pendant la saison (août à mai)",
+   "enfants": false,
+   "club": "ES Sétif",
+   "texte": "L'Entente, les « Aigles noirs », est l'un des clubs les plus titrés d'Algérie : huit fois championne, deux fois reine d'Afrique, et la fierté de toute une ville. Dans son stade de 25 000 places, le public noir et blanc chante sans relâche, tambours et fumigènes à l'appui. Pour vivre Sétif de l'intérieur, rien ne vaut un soir de match.",
+   "note": "Match annoncé quelques jours avant seulement : vérifiez la date sur la page du club. Préférez la tribune au virage, et évitez d'y emmener de jeunes enfants.",
+   "lien_billets": "https://www.google.com/search?q=billets+ES+S%C3%A9tif+match",
+   "photo": {
+    "auteur": "Adel Kamel",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stade_8_Mai_1945_%28vue_a%C3%A9rienne%29.jpg",
+    "src": "img/activites/QSF/match-ess.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "djemila",
+   "nom": "Djemila, la cité romaine classée par l'Unesco",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Wilaya de Sétif (1 h)",
+   "lat": 36.32096,
+   "lng": 5.73679,
+   "prix": 20,
+   "prix_detail": [
+    [
+     "Site et musée",
+     "≈ 200 DA (≈ 1,30 €)"
+    ],
+    [
+     "Taxi ou chauffeur, aller-retour avec attente (par voiture)",
+     "≈ 5 000 à 7 000 DA (≈ 35 à 45 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 20,
+    "enfants": [
+     [
+      15,
+      10
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "Le matin, au printemps quand les collines sont vertes ; tôt en été. Site ouvert en général de 8 h à 17 h (plus tard en été)",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "À une heure de Sétif, l'antique Cuicul déroule ses rues dallées, son forum, son théâtre, ses temples et son grand arc de Caracalla sur une crête entre deux ravins, face aux montagnes. Un des sites romains les mieux conservés au monde, classé par l'Unesco, avec un musée de mosaïques éblouissant à l'entrée. La raison numéro un de venir à Sétif.",
+   "site_officiel": "https://whc.unesco.org/fr/list/191/",
+   "note": "Partez de jour avec un chauffeur de la ville (votre hôtel peut en réserver un). Prévoyez de l'eau, un chapeau et de bonnes chaussures : le site est vaste et en pente.",
+   "photo": {
+    "auteur": "Bernard Gagnon",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arch_of_Caracalla_%28Djemila%29_01.jpg",
+    "src": "img/activites/QSF/djemila.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "gorges-kherrata",
+   "nom": "Les gorges de Kherrata et leurs singes magots",
+   "emoji": "🏞️",
+   "type": "nature",
+   "quartier": "Route de Béjaïa (1 h 15)",
+   "lat": 36.53052,
+   "lng": 5.28485,
+   "prix": 25,
+   "prix_detail": [
+    [
+     "Gorges",
+     "accès libre"
+    ],
+    [
+     "Voiture avec chauffeur, demi-journée (par voiture)",
+     "≈ 6 000 à 9 000 DA (≈ 40 à 60 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 25,
+    "enfants": [
+     [
+      15,
+      12
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "Au printemps et en automne, de jour",
+   "enfants": true,
+   "texte": "Au nord de Sétif, la route de Béjaïa plonge dans le Chabet El Akhra : sept kilomètres de gorges où la chaussée, taillée dans la roche, longe des falaises de plusieurs centaines de mètres au-dessus de l'oued. Des singes magots, les macaques de Berbérie, attendent les voyageurs au bord de la route. Une des plus belles routes d'Algérie, à faire en chemin vers la mer.",
+   "note": "Ne nourrissez pas les singes (c'est mauvais pour eux, et ils peuvent mordre). Possible de continuer jusqu'à Béjaïa et ses plages, à 1 h 30 de plus.",
+   "photo": {
+    "auteur": "Sagehomme",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Route_des_gorges_de_Kherrata.jpg",
+    "src": "img/activites/QSF/gorges-kherrata.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "hammam-guergour",
+   "nom": "Hammam Guergour, le village thermal dans les gorges",
+   "emoji": "♨️",
+   "type": "nature",
+   "quartier": "Wilaya de Sétif (1 h 15)",
+   "lat": 36.32694,
+   "lng": 5.05928,
+   "prix": 25,
+   "prix_detail": [
+    [
+     "Bain thermal",
+     "≈ 200 à 500 DA (≈ 1,30 à 3,30 €)"
+    ],
+    [
+     "Voiture avec chauffeur, demi-journée (par voiture)",
+     "≈ 6 000 à 8 000 DA (≈ 40 à 55 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 25,
+    "enfants": [
+     [
+      15,
+      12
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "De l'automne au printemps, quand l'eau chaude fait le plus de bien",
+   "enfants": true,
+   "texte": "Un village blanc accroché aux falaises des gorges de l'oued Bou Sellam, où jaillit à 44 °C une des sources les plus réputées d'Algérie, connue depuis les Romains : on y voit encore les restes de leurs thermes. Les Sétifiens viennent s'y baigner pour soigner rhumatismes et peau, et pour la route, superbe, à travers les montagnes.",
+   "note": "Les installations sont simples et vieillissantes : préférez une cabine privée au bain collectif. Prenez serviette et sandales.",
+   "photo": {
+    "auteur": "LAKEHAL13",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Guergour_2018.jpg",
+    "src": "img/activites/QSF/hammam-guergour.jpg"
+   },
+   "a_verifier": false
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "centre",
+   "nom": "Centre-ville (Aïn El Fouara)",
+   "lat": 36.1895,
+   "lng": 5.4065,
+   "texte": "Le cœur de Sétif : la fontaine, le musée, la mosquée El Atik, le théâtre et le parc à quelques minutes à pied, avec le tramway au pied des hôtels. Le plus pratique pour un premier séjour."
+  },
+  {
+   "id": "park-mall",
+   "nom": "Park Mall et avenue de l'ALN",
+   "lat": 36.1915,
+   "lng": 5.4105,
+   "texte": "Autour des tours du Park Mall et du parc d'attractions : les hôtels les plus récents de la ville, les restaurants et la vie du soir, à cinq minutes à pied d'Aïn El Fouara."
+  },
+  {
+   "id": "dallas",
+   "nom": "Cité Dallas (avenue du 1er-Novembre)",
+   "lat": 36.1905,
+   "lng": 5.423,
+   "texte": "La grande avenue commerçante à l'est du centre, desservie par le tramway : glaciers, cafés, pâtisseries et boutiques, très animée le soir. Hôtels plus simples et souvent moins chers."
+  },
+  {
+   "id": "maabouda",
+   "nom": "Maâbouda (ouest)",
+   "lat": 36.1905,
+   "lng": 5.3925,
+   "texte": "Un quartier résidentiel calme à l'ouest, près du stade du 8-Mai-1945 : quelques-unes des meilleures tables de la ville et des hôtels récents, à dix minutes du centre en taxi."
+  },
+  {
+   "id": "tbinet",
+   "nom": "Aïn Tebinet (est)",
+   "lat": 36.186,
+   "lng": 5.44,
+   "texte": "À l'est, le long du tramway : un quartier vivant et populaire, pratique pour rejoindre la route de Constantine et l'autoroute. À vingt minutes du centre en tramway."
+  }
+ ],
+ "hotel_petit_prix_max": 50,
+ "prix_match": 3,
+ "transport": "le tramway ou un taxi",
+ "restaurants": [
+  {
+   "id": "dobara-biskria",
+   "nom": "La Doubara de Biskra",
+   "emoji": "🫘",
+   "gamme": "petit",
+   "genre": "Doubara, le plat de rue de Biskra",
+   "quartier": "Centre-ville",
+   "adresse": "Rue Djebel-Boutaleb, à deux pas d'Aïn El Fouara",
+   "lat": 36.18773,
+   "lng": 5.4069,
+   "prix": "1,50 à 3 €",
+   "prix_min": 1.5,
+   "texte": "Une petite adresse populaire pour goûter la doubara : fèves et pois chiches mijotés dans une sauce tomate relevée au cumin et au piment, arrosés d'huile d'olive et servis avec du pain pour saucer. Un plat chaud, nourrissant et presque donné, que les Sétifiens avalent sur le pouce entre deux courses.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; plutôt le midi, le plat part vite",
+   "photo": {
+    "auteur": "Nassima1Nilsen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3A%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87_%D8%A8%D8%B3%D9%83%D8%B1%D9%8A%D9%87.jpg",
+    "src": "img/restos/QSF/dobara-biskria.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "khaima-el-hodna",
+   "nom": "Khaïma El Hodna",
+   "emoji": "🍲",
+   "gamme": "petit",
+   "genre": "Chakhchoukha et plats de M'Sila sous la tente",
+   "quartier": "Nord du centre",
+   "adresse": "Rue des Frères-Raïs",
+   "lat": 36.20586,
+   "lng": 5.4199,
+   "prix": "4 à 9 €",
+   "prix_min": 4,
+   "texte": "Comme son nom l'indique (« khaïma », la tente), une salle à l'ambiance nomade où l'on sert les grands plats des Hauts Plateaux, à commencer par la chakhchoukha de M'Sila : galette émiettée noyée d'une sauce rouge parfumée, avec sa viande. Une cuisine de famille généreuse et bon marché, saluée jusque par les visiteurs tunisiens.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Plwnt",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAlgerian_Chakhchoukha.jpg",
+    "src": "img/restos/QSF/khaima-el-hodna.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "crepolio",
+   "nom": "Crêpolio",
+   "emoji": "🥞",
+   "gamme": "petit",
+   "genre": "Crêpes salées garnies et crêpes sucrées",
+   "quartier": "Centre-ville",
+   "adresse": "Rue Saoula-Lakhdar",
+   "lat": 36.18941,
+   "lng": 5.4153,
+   "prix": "3 à 6 €",
+   "prix_min": 3,
+   "texte": "La crêperie qui a converti Sétif à la crêpe salée : de grandes crêpes roulées autour de viande, de poulet, de fromage et de crudités, à manger comme un sandwich, puis une crêpe sucrée pour finir. Bien garnies, préparées à la minute et pas chères.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; service parfois lent aux heures de pointe",
+   "photo": {
+    "auteur": "Andy Li",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGalettes_-_Oui_Cr%C3%AAperie_2023-08-14.jpg",
+    "src": "img/restos/QSF/crepolio.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "tasty-crousty",
+   "nom": "Tasty Crousty",
+   "emoji": "🍗",
+   "gamme": "petit",
+   "genre": "Poulet croustillant sur riz, le « crousty »",
+   "quartier": "Est (avenue du 1er-Novembre)",
+   "adresse": "Avenue du 1er-Novembre",
+   "lat": 36.18521,
+   "lng": 5.43994,
+   "prix": "4 à 7 €",
+   "prix_min": 4,
+   "texte": "Le « crousty », ce poulet frit très croustillant posé sur du riz et nappé de sauces, devenu un phénomène des réseaux sociaux en France, a son adresse à Sétif. Servi bien chaud, il fait l'unanimité, même auprès des clients venus de France, et certains font 50 kilomètres pour venir.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert jusqu'à minuit",
+   "photo": {
+    "auteur": "Banej",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATori_Karaage_Don_With_Onsen_Tamago_by_Banej.jpg",
+    "src": "img/restos/QSF/tasty-crousty.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "elysium",
+   "nom": "Elysium",
+   "emoji": "🧋",
+   "gamme": "petit",
+   "genre": "Bubble tea, crêpes et desserts",
+   "quartier": "Centre-ville",
+   "adresse": "Rue Rukaif-Ali",
+   "lat": 36.18901,
+   "lng": 5.41357,
+   "prix": "2 à 6 €",
+   "prix_min": 2,
+   "texte": "Le café-dessert le mieux noté de la ville : une salle claire et feutrée où l'on s'attarde autour d'un bubble tea au sucre brun, d'un café glacé, d'une crêpe préparée à la commande ou d'un gâteau individuel. La pause douceur préférée de la jeunesse sétifienne, à quelques pas du centre.",
+   "reservation": "sur_place",
+   "reservation_delai": "ouvert de 10 h à 23 h, le vendredi à partir de 15 h",
+   "photo": {
+    "auteur": "~delta",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABrown_sugar_boba_tea_at_Boba_Heaven%2C_downtown_Evanston%2C_IL.jpg",
+    "src": "img/restos/QSF/elysium.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "zitouni-creme",
+   "nom": "Zitouni Crème",
+   "emoji": "🍨",
+   "gamme": "petit",
+   "genre": "Glaces artisanales à l'italienne",
+   "quartier": "Cité Dallas",
+   "adresse": "Avenue du 1er-Novembre",
+   "lat": 36.18932,
+   "lng": 5.42109,
+   "prix": "1,50 à 4 €",
+   "prix_min": 1.5,
+   "texte": "Le glacier dont les Sétifiens parlent : des gelatos crémeux, en cornet ou en coupe, sur l'avenue la plus animée de la ville. Parfait pour une balade du soir, même quand l'air des Hauts Plateaux fraîchit.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert jusqu'à 23 h",
+   "photo": {
+    "auteur": "Robot8A",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABallabeni_ice_cream_cup%2C_Munich_Aug_2023.jpg",
+    "src": "img/restos/QSF/zitouni-creme.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "casa-tranquilo",
+   "nom": "Casa Tranquilo",
+   "emoji": "🥘",
+   "gamme": "moyen",
+   "genre": "Cuisine traditionnelle sétifienne",
+   "quartier": "Ouest (boulevard Guessab-Lahcen)",
+   "adresse": "Boulevard Guessab-Lahcen",
+   "lat": 36.19433,
+   "lng": 5.39814,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "texte": "L'adresse pour goûter ce qu'on mange vraiment à Sétif, à commencer par la mferemsa : de grandes feuilles de pâte nappées d'une sauce sucrée-salée aux oignons, raisins secs et viande, le plat de fête de la ville. Une cuisine traditionnelle préparée avec soin, une salle chaleureuse et un accueil de maison de famille.",
+   "reservation": "sur_place",
+   "reservation_delai": "réservez par téléphone pour un groupe le week-end",
+   "photo": {
+    "auteur": "Waran18",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChorba_setif.jpg",
+    "src": "img/restos/QSF/casa-tranquilo.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "migusto",
+   "nom": "Mi Gusto",
+   "emoji": "🥙",
+   "gamme": "moyen",
+   "genre": "Cuisine turque et internationale",
+   "quartier": "Centre-ville",
+   "adresse": "Rue El-Mokrani-Hadj-Mohamed",
+   "lat": 36.1884,
+   "lng": 5.41229,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "texte": "Le restaurant le plus apprécié du centre-ville : grillades et kebabs à la turque, tajines, soupe de lentilles corail réputée, puis gaufres et desserts, dans une salle soignée avec terrasse. Des assiettes copieuses et joliment dressées, que les visiteurs de France saluent dans leurs avis.",
+   "reservation": "sur_place",
+   "reservation_delai": "ouvert de 11 h à 22 h, le vendredi à partir de 16 h",
+   "photo": {
+    "auteur": "Scott Dexter",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AIskender_kebab_on_plate.jpg",
+    "src": "img/restos/QSF/migusto.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "naturalia-grill",
+   "nom": "Naturalia Grill",
+   "emoji": "🔥",
+   "gamme": "moyen",
+   "genre": "Grillades au feu de bois",
+   "quartier": "Maâbouda (ouest)",
+   "adresse": "Cité des 650-Logements, Maâbouda",
+   "lat": 36.18982,
+   "lng": 5.3923,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "texte": "Des viandes grillées à l'ancienne sur la braise, avec ce goût de fumée qui fait revenir les habitués, accompagnées de salades, de soupes et de pain chaud. Une grande salle propre et un service rapide : la valeur sûre des amateurs de viande.",
+   "reservation": "sur_place",
+   "reservation_delai": "ouvert de midi à 23 h, le vendredi à partir de 17 h",
+   "photo": {
+    "auteur": "Abdulsalam Al Dabbagh",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AIraqi_Mixed_Grill_Platter_with_Traditional_Accompaniments.jpg",
+    "src": "img/restos/QSF/naturalia-grill.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "nineteen",
+   "nom": "Nineteen",
+   "emoji": "🍳",
+   "gamme": "moyen",
+   "genre": "Brunch et cafés de spécialité",
+   "quartier": "Maâbouda (ouest)",
+   "adresse": "Cité des 650-Logements, bâtiment A1",
+   "lat": 36.18992,
+   "lng": 5.39034,
+   "prix": "7 à 13 €",
+   "prix_min": 7,
+   "texte": "Le brunch qui a conquis Sétif : grandes assiettes salées et sucrées à partager, cocktails de fruits frais et vrais cafés, dans une salle agréable et décontractée un peu à l'écart du centre. Idéal pour commencer la journée tranquillement avant les visites.",
+   "reservation": "sur_place",
+   "reservation_delai": "ouvert jusqu'à 19 h 30 ; service parfois long, venez sans être pressé",
+   "photo": {
+    "auteur": "Gerda Arendt",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABrunch_plate%2C_Berlin.jpg",
+    "src": "img/restos/QSF/nineteen.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "maison-de-la-pizza",
+   "nom": "Maison de la Pizza",
+   "emoji": "🍕",
+   "gamme": "moyen",
+   "genre": "Pizza à l'italienne",
+   "quartier": "Sud du centre",
+   "adresse": "Avenue du 17-Octobre-1961",
+   "lat": 36.18498,
+   "lng": 5.40883,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "texte": "Une petite salle calme et soignée où l'on sert l'une des meilleures pizzas italiennes de la ville, à déguster tout juste sortie du four. Une pause simple et réussie quand on a envie d'autre chose que de grillades.",
+   "reservation": "sur_place",
+   "reservation_delai": "ferme vers 19 h 30 : venez le midi ou en début de soirée",
+   "photo": {
+    "auteur": "Fabryx98",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APizza-napoletana.jpg",
+    "src": "img/restos/QSF/maison-de-la-pizza.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "yasmin-al-sham",
+   "nom": "Yasmin Al-Sham",
+   "emoji": "🌯",
+   "gamme": "moyen",
+   "genre": "Cuisine syrienne et chawarma",
+   "quartier": "Nord (boulevard Chelihi-Kouider)",
+   "adresse": "Boulevard Chelihi-Kouider",
+   "lat": 36.20683,
+   "lng": 5.41804,
+   "prix": "5 à 12 €",
+   "prix_min": 5,
+   "texte": "« Le jasmin de Damas » : une cuisine syrienne comme on la mange là-bas, chawarma découpé à la broche, grillades, houmous et taboulé. Une adresse simple et appréciée, pour un repas rapide et parfumé.",
+   "reservation": "sur_place",
+   "reservation_delai": "ouvert jusqu'à 22 h",
+   "photo": {
+    "auteur": "Abd Alsattar Ardati",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AShawarma_at_Al_Sediq_Restaurant%2C_Damascus%2C_Syria.jpg",
+    "src": "img/restos/QSF/yasmin-al-sham.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "lapinede",
+   "nom": "Lapinède",
+   "emoji": "🍽️",
+   "gamme": "haut",
+   "genre": "Restaurant gastronomique",
+   "quartier": "Centre-ville (ouest)",
+   "adresse": "À deux pas du jardin Émir-Abdelkader",
+   "lat": 36.19032,
+   "lng": 5.40135,
+   "prix": "20 à 33 €",
+   "prix_min": 20,
+   "texte": "La table chic de Sétif : une salle élégante et chaleureuse, une carte courte de plats soignés et joliment dressés, et un service aux petits soins. Les clients saluent un vrai niveau gastronomique, rare dans la région. L'adresse pour un dîner d'occasion, au calme, tout près du centre.",
+   "reservation": "conseille",
+   "reservation_delai": "service de midi à 14 h 30 et à partir de 18 h ; réservez par téléphone",
+   "photo": {
+    "auteur": "Wiki.cullin",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APan_seared_scallops_with_grilled_asparagus_fine_dining_appetizer.jpg",
+    "src": "img/restos/QSF/lapinede.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "la-pastilla",
+   "nom": "La Pastilla",
+   "emoji": "🥧",
+   "gamme": "haut",
+   "genre": "Tajines et pastillas de tradition",
+   "quartier": "Cité Dallas",
+   "adresse": "5 rue Aïssa-Malki, cité Dallas",
+   "lat": 36.19134,
+   "lng": 5.43023,
+   "prix": "13 à 23 €",
+   "prix_min": 13,
+   "texte": "Une salle feutrée et très soignée où le chef fait mijoter de vrais tajines en terre cuite : veau confit aux pruneaux et amandes, poulet aux olives et citron confit, tanjia, et bien sûr la pastilla, feuilletée croustillante au poulet et aux amandes ou aux fruits de mer. Le thé à la menthe est servi dans une théière d'argent.",
+   "site_officiel": "https://lapastillasetif.vercel.app",
+   "reservation": "conseille",
+   "reservation_delai": "du lundi au samedi, 11 h 30-15 h 30 et 18 h 30-23 h ; réservez en ligne ou par téléphone",
+   "photo": {
+    "auteur": "Basili",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATajin_aux_pruneaux.JPG",
+    "src": "img/restos/QSF/la-pastilla.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "marina",
+   "nom": "Marina",
+   "emoji": "🌇",
+   "gamme": "haut",
+   "genre": "Cuisine française et du Levant avec vue",
+   "quartier": "Centre-ville (au bord du parc)",
+   "adresse": "Au bord du parc d'attractions",
+   "lat": 36.19468,
+   "lng": 5.40548,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "texte": "Une grande salle vitrée et une terrasse qui donnent sur le parc et la ville : on y vient pour la vue et le cadre, surtout le soir. La carte mélange bistrot français (escalope à la crème, entrecôte, pâtes) et Levant (mezze, kebabs, kunafa au fromage), avec des boureks aux crevettes très appréciés.",
+   "site_officiel": "https://marinasetif.com",
+   "reservation": "conseille",
+   "reservation_delai": "réservez la veille pour une table en terrasse",
+   "photo": {
+    "auteur": "Kaissm10",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEscalope_%C3%A0_la_normande.jpg",
+    "src": "img/restos/QSF/marina.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "la-hotte",
+   "nom": "La Hotte",
+   "emoji": "🦐",
+   "gamme": "haut",
+   "genre": "Poissons, fruits de mer et grillades",
+   "quartier": "Maâbouda (ouest)",
+   "adresse": "Avenue Saïd-Boukhrissa",
+   "lat": 36.18993,
+   "lng": 5.39023,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "texte": "Une salle élégante réputée pour ses poissons et fruits de mer, rares si loin de la mer, mais aussi pour ses grillades et ses plats algériens. Une table d'occasion pour les Sétifiens, avec un espace café pour finir sur un dessert maison.",
+   "reservation": "conseille",
+   "reservation_delai": "fermé l'après-midi (de 15 h à 18 h) ; demandez les prix des plateaux avant de commander",
+   "photo": {
+    "auteur": "Tupungato",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3A01_Food_in_Gran_Canaria_-_fish_and_seafood_mixed_grill_plate.jpg",
+    "src": "img/restos/QSF/la-hotte.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "park-mall-hotel",
+   "nom": "Le restaurant du Park Mall Hotel",
+   "emoji": "🏨",
+   "gamme": "haut",
+   "genre": "Buffet d'hôtel international",
+   "quartier": "Centre-ville (Park Mall)",
+   "adresse": "Park Mall Hotel, avenue de l'ALN",
+   "lat": 36.19099,
+   "lng": 5.40901,
+   "prix": "20 à 33 €",
+   "prix_min": 20,
+   "texte": "Le restaurant de l'hôtel installé dans les tours du Park Mall, l'un des mieux notés de la ville : un buffet de cuisine algérienne et internationale dans un cadre moderne et calme. Une valeur sûre pour un dîner confortable en plein centre.",
+   "reservation": "conseille",
+   "reservation_delai": "ouvert aux clients extérieurs ; réservez à la réception de l'hôtel",
+   "photo": {
+    "auteur": "V Malik",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABuffet_spread_at_1911_restaurant%2C_the_Imperial_Hotel%2C_New_Delhi.jpg",
+    "src": "img/restos/QSF/park-mall-hotel.jpg",
+    "illustration": true
+   },
+   "badges": []
+  },
+  {
+   "id": "la-citadelle",
+   "nom": "La Citadelle",
+   "emoji": "🧆",
+   "gamme": "haut",
+   "genre": "Mezze et grillades syro-libanais",
+   "quartier": "Ouest de la ville",
+   "adresse": "Ouest de la ville, à l'entrée de Sétif",
+   "lat": 36.19028,
+   "lng": 5.38474,
+   "prix": "13 à 26 €",
+   "prix_min": 13,
+   "texte": "Une grande maison au décor chic et oriental, réputée pour ses mezze (houmous, moutabal, taboulé), ses grillades et sa soupe de lentilles corail. Parfait pour une grande tablée où tout se partage, en famille ou entre amis, jusqu'à minuit.",
+   "reservation": "conseille",
+   "reservation_delai": "réservez pour un groupe ; ouvert de 9 h à minuit, le vendredi à partir de 17 h",
+   "photo": {
+    "auteur": "Tatakdh",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANourriture_terreste_dans_un_restaurant_libanais%2C_quartie_des_Grottes_%C3%A0_Gen%C3%AAve.jpg",
+    "src": "img/restos/QSF/la-citadelle.jpg",
+    "illustration": true
+   },
+   "badges": []
+  }
+ ]
+}

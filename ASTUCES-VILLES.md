@@ -303,3 +303,8 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   Les fiches de lieu Google Maps (Playwright, cookie `SOCS`, onglet « Avis ») donnent les mots-clés et extraits d'avis : utile pour écrire les textes. winrouh.com mince (66 fiches).
   Pas de tarif officiel en ligne : musées nationaux ≈ 200 DA (palais d'Ahmed Bey, Cirta, moins de 16 ans gratuit). Téléphérique remis en service le 17/04/2025 ; chemin des Touristes encore en réhabilitation.
   Restaurants du Marriott (Qasar, Jannah) : horaires sur marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/. Commons : recherche HTML (`ns6=1`) + `thumb.php`, la page `File:` répond « 429 » à urllib (passer par `curl`).
+- Sétif (nov. 2026) : France Diplomatie classe la **wilaya de Sétif en orange** (« trafics autour de ce centre urbain ») : mention dans `avant_de_partir`,
+  randonnées (Babor, Megres) écartées, excursions seulement de jour avec chauffeur. Google Maps en affichage limité (70 points, ~840 lieux, C ≈ 3,91, garde-fou ~3,9) ;
+  les mots spécialisés (« sushi », « steakhouse ») renvoient des lieux du monde entier : filtrer par position. winrouh.com (`/restaurants/setif` + catégories) donne
+  le genre de cuisine ; cartes avec prix sur lapastillasetif.vercel.app et marinasetif.com (par `curl`). Fermés : Illusia, La Colombe. Commons : catégories
+  `Ain_El_Fouara`, `Sétif_Museum`, `Triumph_of_Dionysos_mosaic_(Sétif_Museum)`, `Jardin_Abd_el_Kader_de_Sétif`, `Cuisine_of_Biskra` (doubara).
