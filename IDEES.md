@@ -360,6 +360,19 @@ visibles via ?da=… (barre d'essai seulement dans ce cas) ; à supprimer une fo
   de chef en cours, prix inconnus), Bar Espanya (doublon tapas avec La Rosa). Prix estimés : bains arabes, Sant Francesc, chartreuse, voilier, match, et les restaurants
   sans carte en ligne. 16 photos de restaurants d'illustration (vraies : Ca'n Joan de s'Aigo, marché de l'Olivar). Photo de Bellver sous licence GPL (libre).
 
+- ✅ (30/11/2026) **Page guide de Valence** (`guides/VLC.json`), préparée en autonomie : 27 activités (cathédrale 12 € (6 € de 8 à 17 ans) et tour du Micalet 2 € ;
+  Lonja 2 €, Torres de Serranos 2 €, Almoina 2 €, musée des Fallas 2 € (musées municipaux : gratuits le dimanche et avant 16 ans) ; San Nicolás 16 € en ligne (18 € au
+  guichet, fermée le lundi) ; palais de Dos Aguas 3 € ; centre d'art Hortensia Herrero 12 € (ouvert fin 2023) ; Beaux-Arts gratuit ; IVAM 5 € ; Centre del Carme gratuit ;
+  Cité des arts (balade gratuite, musée des sciences 8,90 €) ; Oceanogràfic 37 à 43 € en ligne selon la date (lien Tiqets, même prix) ; Bioparc dès 29,50 € (lien Tiqets,
+  même prix ; enfant à 1 € jusqu'au 06/01/2027) ; jardin du Turia ; Carmen ; Ruzafa ; Cabanyal ; Malvarrosa ; Saler ; Albufera (barque ≈ 6 €) ; match du Valencia CF
+  (`club` = Valencia CF) et du Valencia Basket au Roig Arena (`club` = Valencia Basket) ; Sagonte (gratuit) ; Xàtiva 6 €), 18 restaurants (note pondérée, C = 4,381,
+  ~820 restaurants lus via 91 listes Wanderlog ; Michelin 2026 : Ricard Camarena 2 étoiles, La Salita, Kaido et Fierro 1 étoile, 2 Estaciones Bib Gourmand ; Flores Raras
+  (2 étoiles) écarté pour ne pas avoir deux grandes tables du même genre), 5 quartiers (Ciutat Vella, Ruzafa, Eixample, bord de mer, Cité des arts), pas de formalités
+  (Union européenne). **Réseaux sociaux (Apify) lancés** (un lancement, 0,48 $ ; Reddit vide) : tendance si 2 réseaux et au moins 5 citations (cathédrale, Micalet, Lonja,
+  San Nicolás, Serranos, Cité des arts, Oceanogràfic, Turia, Carmen, Ruzafa, Cabanyal, Malvarrosa, Albufera, Bioparc ; Casa Carmela, Voltereta). Écartés : La Pepica (3,9),
+  Horchatería de Santa Catalina (4,2, remplacée par Daniel), La Pilareta (4,0), Bodega La Pascuala (4,2), La Más Bonita (4,1), marché central et marché de Colón (halles :
+  rôle des restaurants, via Central Bar et Daniel). Prix estimés : barque de l'Albufera, matchs, location de vélo, et les restaurants sans carte en ligne.
+
 - ✅ (23/11/2026) **Page guide de Málaga** (`guides/AGP.json`), préparée en autonomie : 26 activités (Alcazaba 7 € et Gibralfaro 7 €, billet
   commun 10 € (nouvelle grille), gratuits le dimanche dès 14 h et avant 6 ans ; cathédrale 10 € (toits suspendus pour travaux) ; musée Picasso 13 €
   (gratuit avant 17 ans) ; maison natale 3 € ; Pompidou 9 € (fermé le mardi) ; Thyssen 12 € (fermé le lundi) ; musée de Málaga gratuit pour

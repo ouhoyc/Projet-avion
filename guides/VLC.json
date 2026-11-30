@@ -1,0 +1,1538 @@
+{
+  "city_code": "VLC",
+  "statut": "préparé en autonomie, prix relevés le 30/11/2026",
+  "verifie_le": "2026-11-30",
+  "prix_match": 25,
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "activites": [
+    {
+      "id": "catedral",
+      "nom": "Cathédrale de Valence et Saint Graal",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Ciutat Vella",
+      "lat": 39.47557,
+      "lng": -0.37511,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Entrée avec audioguide (et musée)",
+          "12 €"
+        ],
+        [
+          "De 8 à 17 ans, plus de 65 ans",
+          "6 €"
+        ],
+        [
+          "Famille (2 adultes, 3 enfants)",
+          "22 €"
+        ],
+        [
+          "Moins de 8 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            7,
+            0
+          ],
+          [
+            17,
+            6
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet au guichet (Puerta de los Hierros) ; peu d'attente hors week-end",
+      "duree": "1 h",
+      "moment": "Du lundi au samedi de 10 h 30 à 18 h 30 (17 h 30 le samedi), le dimanche de 14 h à 17 h 30. Pas de visite le 8 et le 25 décembre ni le 1er et le 6 janvier",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Trois portails, trois styles (roman, gothique, baroque) et, dans une chapelle gothique, le calice que la tradition tient pour le Saint Graal de la Cène. Levez les yeux vers les anges musiciens de la Renaissance, retrouvés sous une voûte baroque en 2004 : ils comptent parmi les plus belles fresques d'Espagne.",
+      "site_officiel": "https://catedraldevalencia.es/visita-cultural/horarios-y-tarifas/",
+      "note": "Entrée gratuite (sans visite des chapelles) aux heures de messe, tôt le matin et le soir. Le jeudi à midi, le Tribunal des eaux, plus vieille justice d'Europe, siège devant le portail des Apôtres.",
+      "a_verifier": false
+    },
+    {
+      "id": "micalet",
+      "nom": "Tour du Micalet",
+      "emoji": "🔔",
+      "type": "vue",
+      "quartier": "Ciutat Vella",
+      "lat": 39.47593,
+      "lng": -0.37538,
+      "prix": 2,
+      "prix_detail": [
+        [
+          "Adulte",
+          "2 €"
+        ],
+        [
+          "Enfant",
+          "1 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2,
+        "enfants": [
+          [
+            12,
+            1
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "au pied de la tour, place de la Reine",
+      "duree": "45 min",
+      "moment": "De novembre à mars : en semaine 10 h-18 h 30, samedi 10 h-19 h, dimanche 10 h-13 h et 17 h 30-19 h ; d'avril à octobre tous les jours 10 h-19 h 30. En fin d'après-midi pour la lumière dorée",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "207 marches en colimaçon, sans ascenseur, pour gagner le clocher octogonal de la cathédrale. En haut, sous la grosse cloche, toute Valence s'étale à 360° : coupoles bleues, toits de la vieille ville, les tours blanches de la Cité des arts et la mer au loin.",
+      "site_officiel": "https://museocatedralvalencia.com/",
+      "note": "Escalier étroit et raide : déconseillé si vous êtes sujet au vertige.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Mihael Grmek",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Valencia_-_El_Micalet_01.jpg",
+        "src": "img/activites/VLC/micalet.jpg"
+      }
+    },
+    {
+      "id": "lonja",
+      "nom": "Lonja de la Seda (Bourse de la soie)",
+      "emoji": "🏛️",
+      "type": "culture",
+      "quartier": "Ciutat Vella (Mercat)",
+      "lat": 39.47443,
+      "lng": -0.37826,
+      "prix": 2,
+      "prix_detail": [
+        [
+          "Entrée",
+          "2 €"
+        ],
+        [
+          "Plus de 65 ans, étudiants",
+          "1 €"
+        ],
+        [
+          "Dimanche et jours fériés",
+          "gratuit"
+        ],
+        [
+          "Moins de 16 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2,
+        "enfants": [
+          [
+            15,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "au guichet, sans attente",
+      "duree": "45 min",
+      "moment": "Du lundi au samedi de 10 h à 19 h, le dimanche de 10 h à 14 h",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le chef-d'œuvre gothique civil d'Europe, inscrit au patrimoine mondial : dans la salle des colonnes, huit piliers torsadés s'élèvent comme des palmiers jusqu'à la voûte. Les marchands de soie y signaient leurs contrats au XVe siècle ; ne manquez pas le patio des orangers et les gargouilles coquines de la façade.",
+      "site_officiel": "https://www.valencia.es/cas/cultura/museos-y-monumentos",
+      "note": "Le marché central est juste en face : enchaînez les deux.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Emilio García from Parla, Spain",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Lonja_de_la_Seda_de_Valencia.jpg",
+        "src": "img/activites/VLC/lonja.jpg"
+      }
+    },
+    {
+      "id": "san-nicolas",
+      "nom": "Église San Nicolás, la « chapelle Sixtine » valencienne",
+      "emoji": "🎨",
+      "type": "culture",
+      "quartier": "Ciutat Vella (El Carme)",
+      "lat": 39.47647,
+      "lng": -0.37858,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Entrée avec audioguide, en ligne",
+          "16 €"
+        ],
+        [
+          "Au guichet",
+          "18 €"
+        ],
+        [
+          "Étudiants, plus de 65 ans (en ligne)",
+          "13 €"
+        ],
+        [
+          "Moins de 13 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            12,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne la veille (2 € moins cher qu'au guichet)",
+      "duree": "45 min",
+      "moment": "Du mardi au samedi de 10 h 30 à 19 h, le dimanche de 13 h à 20 h ; fermée le lundi",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Une porte discrète dans une ruelle, et soudain un plafond entièrement couvert de fresques baroques, restaurées en 2016 : 2 000 m² d'or, de bleu et de rouge qui ont valu à l'église son surnom de « chapelle Sixtine valencienne ». Le billet comprend un spectacle de lumière projeté sur la voûte.",
+      "site_officiel": "https://www.sannicolasvalencia.com/compra-tu-entrada/",
+      "note": "On entre par la petite rue des Caballeros (calle Caballeros, 35).",
+      "a_verifier": false
+    },
+    {
+      "id": "ceramica",
+      "nom": "Palais du marquis de Dos Aguas (musée de la céramique)",
+      "emoji": "🏺",
+      "type": "culture",
+      "quartier": "Ciutat Vella (Xerea)",
+      "lat": 39.4725,
+      "lng": -0.3748,
+      "prix": 3,
+      "prix_detail": [
+        [
+          "Entrée",
+          "3 €"
+        ],
+        [
+          "Réduit",
+          "1,50 €"
+        ],
+        [
+          "Samedi après 16 h et dimanche matin",
+          "gratuit"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "au guichet",
+      "duree": "1 h",
+      "moment": "Du mardi au samedi de 10 h à 14 h et de 16 h à 20 h, le dimanche de 10 h à 14 h ; fermé le lundi",
+      "enfants": true,
+      "texte": "La façade la plus folle d'Espagne : un portail d'albâtre rococo où deux géants versent l'eau des « deux rivières » du marquis. Dedans, salons de bal, carrosse doré et la plus belle collection de céramique du pays, de la vaisselle de Manises aux assiettes de Picasso, et une cuisine valencienne carrelée du XIXe siècle.",
+      "site_officiel": "https://www.cultura.gob.es/mnceramica/home.html",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Dorieo",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Marques_de_Dos_Aguas_12.JPG",
+        "src": "img/activites/VLC/ceramica.jpg"
+      }
+    },
+    {
+      "id": "cahh",
+      "nom": "Centre d'art Hortensia Herrero",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Ciutat Vella (Xerea)",
+      "lat": 39.47386,
+      "lng": -0.37321,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Entrée",
+          "12 €"
+        ],
+        [
+          "De 13 à 25 ans, plus de 65 ans",
+          "8 €"
+        ],
+        [
+          "Visite guidée",
+          "15 €"
+        ],
+        [
+          "Moins de 13 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            12,
+            0
+          ],
+          [
+            17,
+            8
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne la veille, créneaux horaires",
+      "duree": "1 h 30",
+      "moment": "Du mardi au samedi de 10 h à 20 h, le dimanche de 10 h à 15 h ; fermé le lundi",
+      "enfants": true,
+      "texte": "Ouvert fin 2023 dans un palais du XVIIe siècle, ce musée privé expose les stars de l'art contemporain dans un décor spectaculaire : l'immense ciel étoilé d'Anselm Kiefer, une cascade de pétales de Tony Cragg, Olafur Eliasson, Sorolla en contrepoint. La belle surprise des visiteurs, à deux pas de la cathédrale.",
+      "site_officiel": "https://www.cahh.es/visita/",
+      "a_verifier": false
+    },
+    {
+      "id": "bellas-artes",
+      "nom": "Musée des Beaux-Arts (Sorolla, Goya, Velázquez)",
+      "emoji": "🖌️",
+      "type": "culture",
+      "quartier": "Trinitat",
+      "lat": 39.47929,
+      "lng": -0.37103,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "entrée libre",
+      "duree": "1 h 30",
+      "moment": "Du mardi au dimanche de 10 h à 20 h ; fermé le lundi",
+      "enfants": true,
+      "texte": "Le deuxième musée de peinture d'Espagne après le Prado, et il est gratuit : retables gothiques dorés, un autoportrait de Velázquez, des Goya, et surtout une grande salle de Sorolla, l'enfant du pays, avec ses plages éblouissantes de lumière méditerranéenne. Juste en face du jardin du Real (Viveros).",
+      "site_officiel": "https://museobellasartesvalencia.gva.es/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "MCAE Consulting",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Museo_de_Bellas_Artes_-_viewed_across_the_Jard%C3%ADn_del_Turia_in_Autumn_-_Valencia_Spain.jpg",
+        "src": "img/activites/VLC/bellas-artes.jpg"
+      }
+    },
+    {
+      "id": "ivam",
+      "nom": "IVAM, musée d'art moderne",
+      "emoji": "🧩",
+      "type": "culture",
+      "quartier": "El Carme",
+      "lat": 39.47961,
+      "lng": -0.38287,
+      "prix": 5,
+      "prix_detail": [
+        [
+          "Entrée",
+          "5 €"
+        ],
+        [
+          "Étudiants",
+          "2,50 €"
+        ],
+        [
+          "Dimanche, et mercredi de 16 h à 19 h",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "au guichet",
+      "duree": "1 h 30",
+      "moment": "Du mardi au dimanche de 10 h à 19 h (20 h le vendredi) ; fermé le lundi",
+      "enfants": true,
+      "texte": "Le premier musée d'art moderne d'Espagne, ouvert en 1989 : sculptures en fer de Julio González, photo, design et grandes expositions temporaires, dans un bâtiment lumineux au bord du quartier del Carmen. Gratuit le dimanche.",
+      "site_officiel": "https://ivam.es/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Juan García",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Fachada_del_IVAM_febrero_2018.jpg",
+        "src": "img/activites/VLC/ivam.jpg"
+      }
+    },
+    {
+      "id": "museo-fallero",
+      "nom": "Musée des Fallas",
+      "emoji": "🔥",
+      "type": "culture",
+      "quartier": "Montolivet",
+      "lat": 39.45883,
+      "lng": -0.35923,
+      "prix": 2,
+      "prix_detail": [
+        [
+          "Entrée",
+          "2 €"
+        ],
+        [
+          "Plus de 65 ans, étudiants",
+          "1 €"
+        ],
+        [
+          "Dimanche et jours fériés",
+          "gratuit"
+        ],
+        [
+          "Moins de 16 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2,
+        "enfants": [
+          [
+            15,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "au guichet",
+      "duree": "45 min",
+      "moment": "Du mardi au samedi de 10 h à 19 h, le dimanche de 10 h à 14 h ; fermé le lundi. Les Fallas ont lieu du 15 au 19 mars",
+      "enfants": true,
+      "texte": "Chaque 19 mars, Valence brûle des centaines de statues géantes en carton-pâte. Une seule par an est sauvée des flammes par le vote du public : le « ninot indultat ». Le musée les garde toutes depuis 1934, drôles, satiriques et étonnamment détaillées. Parfait si vous ne venez pas en mars.",
+      "site_officiel": "https://www.valencia.es/cas/cultura/museos-y-monumentos",
+      "note": "À 10 minutes à pied de la Cité des arts et des sciences.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Rafa Esteve",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Fallas2017_19_Museo_Fallero_Ninot_Indultat_Infantil_2007.jpg",
+        "src": "img/activites/VLC/museo-fallero.jpg"
+      }
+    },
+    {
+      "id": "serranos",
+      "nom": "Tours de Serranos",
+      "emoji": "🏰",
+      "type": "vue",
+      "quartier": "El Carme",
+      "lat": 39.47928,
+      "lng": -0.37617,
+      "prix": 2,
+      "prix_detail": [
+        [
+          "Entrée",
+          "2 €"
+        ],
+        [
+          "Plus de 65 ans, étudiants",
+          "1 €"
+        ],
+        [
+          "Dimanche et jours fériés",
+          "gratuit"
+        ],
+        [
+          "Moins de 16 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2,
+        "enfants": [
+          [
+            15,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "au pied des tours",
+      "duree": "30 min",
+      "moment": "Du mardi au samedi de 10 h à 19 h, le dimanche de 10 h à 14 h ; fermées le lundi. Au coucher du soleil, la vue sur le jardin du Turia est superbe",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La grande porte gothique de la ville, plantée en 1392 face au lit de l'ancien fleuve. Grimpez sur les créneaux : d'un côté les toits du quartier del Carmen et les coupoles, de l'autre le jardin du Turia. C'est d'ici que la fallera mayor lance les Fallas fin février.",
+      "site_officiel": "https://www.valencia.es/cas/cultura/museos-y-monumentos",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "MCAE Consulting",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Torres_de_Serranos_in_Ciutat_Vella,_Valencia,_Spain.jpg",
+        "src": "img/activites/VLC/serranos.jpg"
+      }
+    },
+    {
+      "id": "almoina",
+      "nom": "L'Almoina, Valence romaine sous verre",
+      "emoji": "🏺",
+      "type": "culture",
+      "quartier": "Ciutat Vella",
+      "lat": 39.47596,
+      "lng": -0.37452,
+      "prix": 2,
+      "prix_detail": [
+        [
+          "Entrée",
+          "2 €"
+        ],
+        [
+          "Plus de 65 ans, étudiants",
+          "1 €"
+        ],
+        [
+          "Dimanche et jours fériés",
+          "gratuit"
+        ],
+        [
+          "Moins de 16 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2,
+        "enfants": [
+          [
+            15,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "au guichet",
+      "duree": "45 min",
+      "moment": "Du mardi au samedi de 10 h à 19 h, le dimanche de 10 h à 14 h ; fermé le lundi",
+      "enfants": true,
+      "texte": "Sous une dalle de verre recouverte d'eau, derrière la cathédrale, 2 000 ans d'histoire empilés : le forum de la Valentia romaine, ses thermes et ses rues pavées, puis un palais musulman et un baptistère wisigoth. On marche littéralement sous la place, à la lumière filtrée par le bassin.",
+      "site_officiel": "https://www.valencia.es/cas/cultura/museos-y-monumentos",
+      "a_verifier": false
+    },
+    {
+      "id": "centre-carme",
+      "nom": "Centre del Carme (couvent et expositions)",
+      "emoji": "🌿",
+      "type": "culture",
+      "quartier": "El Carme",
+      "lat": 39.47991,
+      "lng": -0.37875,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "entrée libre",
+      "duree": "45 min",
+      "moment": "Du mardi au dimanche de 11 h à 21 h ; fermé le lundi",
+      "enfants": true,
+      "texte": "Un couvent du XIIIe siècle et ses deux cloîtres, gothique et Renaissance, transformés en centre d'art contemporain gratuit. Entre deux expositions, asseyez-vous à l'ombre des arcades : l'une des pauses les plus paisibles du quartier del Carmen.",
+      "site_officiel": "https://www.consorcimuseus.gva.es/centro-del-carmen/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Zarateman",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Valencia_-_Reial_Monestir_de_Nostra_Senyora_del_Carme_(Centre_del_Carme)_20.jpg",
+        "src": "img/activites/VLC/centre-carme.jpg"
+      }
+    },
+    {
+      "id": "ciutat-arts",
+      "nom": "Cité des arts et des sciences",
+      "emoji": "🐳",
+      "type": "vue",
+      "quartier": "Ciutat de les Arts",
+      "lat": 39.45668,
+      "lng": -0.35388,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade autour des bâtiments",
+          "gratuit"
+        ],
+        [
+          "Une entrée (musée ou Hemisfèric)",
+          "8,90 €"
+        ],
+        [
+          "Toute la Cité (musée, Hemisfèric, Oceanogràfic)",
+          "47,75 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "accès libre aux bassins et aux promenades",
+      "duree": "1 h 30",
+      "moment": "Toute la journée ; le soir, quand les bâtiments s'allument et se reflètent dans les bassins",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La carte postale du Valence moderne : les squelettes blancs de Santiago Calatrava posés sur des bassins turquoise, comme un décor de science-fiction (on y a tourné Tomorrowland). L'œil géant de l'Hemisfèric, l'opéra en forme de casque, le jardin suspendu de l'Umbracle : la promenade seule vaut le déplacement.",
+      "site_officiel": "https://cac.es/tarifas/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Diego Delso",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Museo_Pr%C3%ADncipe_Felipe,_Ciudad_de_las_Artes_y_las_Ciencias,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_59.JPG",
+        "src": "img/activites/VLC/ciutat-arts.jpg"
+      }
+    },
+    {
+      "id": "oceanografic",
+      "nom": "Oceanogràfic, le plus grand aquarium d'Europe",
+      "emoji": "🦈",
+      "type": "sortir",
+      "quartier": "Ciutat de les Arts",
+      "lat": 39.45305,
+      "lng": -0.34718,
+      "prix": 39,
+      "prix_detail": [
+        [
+          "Adulte, en ligne selon la date",
+          "37 à 43 €"
+        ],
+        [
+          "De 4 à 12 ans",
+          "≈ 27 à 32 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 39,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            29
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne quelques jours avant (moins cher qu'au guichet)",
+      "duree": "4 h",
+      "moment": "Tous les jours à partir de 10 h ; la fermeture varie de 16 h à 22 h selon la saison",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "45 000 animaux de tous les océans, des bélugas de l'Arctique aux requins qui nagent au-dessus de votre tête dans un tunnel de verre de 70 m. Les toits en forme de nénuphar sont signés Félix Candela. Prévoyez une demi-journée, et le spectacle des dauphins.",
+      "site_officiel": "https://www.oceanografic.org/planifica-tu-visita/tarifas-y-horarios/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Esniom",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rhizostoma_pulmo_in_Oceanogr%C3%A0fic_Valencia.jpg",
+        "src": "img/activites/VLC/oceanografic.jpg"
+      }
+    },
+    {
+      "id": "museu-ciencies",
+      "nom": "Musée des sciences Príncipe Felipe",
+      "emoji": "🔬",
+      "type": "culture",
+      "quartier": "Ciutat de les Arts",
+      "lat": 39.45564,
+      "lng": -0.3513,
+      "prix": 9,
+      "prix_detail": [
+        [
+          "Entrée",
+          "8,90 €"
+        ],
+        [
+          "De 4 à 12 ans, plus de 65 ans",
+          "6,90 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ],
+        [
+          "Musée + Hemisfèric (cinéma)",
+          "combiné possible"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 9,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            7
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "au guichet ou en ligne",
+      "duree": "2 h",
+      "moment": "Tous les jours à partir de 10 h",
+      "enfants": true,
+      "texte": "Une baleine de verre et d'acier de 220 m de long, où il est interdit de ne pas toucher : expériences, simulateur spatial, chromosomes géants et pendule de Foucault. Les enfants adorent ; les adultes viennent aussi pour l'architecture vue de l'intérieur.",
+      "site_officiel": "https://cac.es/tarifas/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Alberto-g-rovi",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Museo_principe_felipe-valencia-2009_(5).JPG",
+        "src": "img/activites/VLC/museu-ciencies.jpg"
+      }
+    },
+    {
+      "id": "turia",
+      "nom": "Jardin du Turia à vélo",
+      "emoji": "🚲",
+      "type": "balade",
+      "quartier": "Tout le centre",
+      "lat": 39.47167,
+      "lng": -0.36686,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ],
+        [
+          "Location de vélo",
+          "≈ 10 à 15 € la journée"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "accès libre ; vélos à louer partout en ville",
+      "duree": "2 h à vélo",
+      "moment": "Le matin ou en fin de journée, quand les Valenciens courent et pique-niquent",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Après la crue de 1957, Valence a détourné son fleuve et transformé l'ancien lit en un jardin de 9 km qui traverse toute la ville, sous 18 ponts : orangers, pins, fontaines, terrains de sport. À vélo, il mène tout droit de la vieille ville à la Cité des arts, en passant par le Gulliver, géant couché où les enfants grimpent.",
+      "site_officiel": "https://www.visitvalencia.com/",
+      "a_verifier": false
+    },
+    {
+      "id": "carmen",
+      "nom": "Barrio del Carmen et ses murs peints",
+      "emoji": "🎨",
+      "type": "balade",
+      "quartier": "El Carme",
+      "lat": 39.4762,
+      "lng": -0.38018,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "accès libre",
+      "duree": "2 h",
+      "moment": "En fin d'après-midi, puis le soir pour les terrasses de la place du Tossal",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le cœur bohème de la vieille ville : ruelles médiévales, murs couverts de fresques géantes (cherchez celles de Julieta XLF, et les petites filles de Disneylexya), placettes à terrasses et un bout de muraille arabe. Le soir, c'est ici que Valence sort boire un verre.",
+      "site_officiel": "https://www.visitvalencia.com/",
+      "a_verifier": false
+    },
+    {
+      "id": "ruzafa",
+      "nom": "Ruzafa, le quartier à la mode",
+      "emoji": "🍸",
+      "type": "sortir",
+      "quartier": "Russafa",
+      "lat": 39.46204,
+      "lng": -0.37139,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "accès libre",
+      "duree": "2 h",
+      "moment": "Le jeudi, vendredi ou samedi soir pour les bars ; le samedi matin pour le marché",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le « Soho » de Valence, à dix minutes de la gare du Nord : immeubles 1900, marché coloré, friperies, cafés de spécialité, galeries et la plus grosse concentration de bars et de restaurants branchés de la ville. La meilleure adresse pour dîner et sortir.",
+      "site_officiel": "https://www.visitvalencia.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "19Tarrestnom65",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Interior_mercado_de_Ruzafa,_Valencia.jpg",
+        "src": "img/activites/VLC/ruzafa.jpg"
+      }
+    },
+    {
+      "id": "cabanyal",
+      "nom": "Le Cabanyal, quartier de pêcheurs",
+      "emoji": "🏠",
+      "type": "balade",
+      "quartier": "Cabanyal",
+      "lat": 39.46843,
+      "lng": -0.33244,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "accès libre",
+      "duree": "1 h 30",
+      "moment": "Avant d'aller à la plage, ou le dimanche midi pour un vermouth",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Des rues parallèles à la mer bordées de maisons basses aux façades de carreaux de faïence, vertes, bleues ou jaunes : l'ancien village des pêcheurs, longtemps menacé de démolition, est devenu l'un des quartiers les plus photogéniques et les plus vivants de Valence, avec ses vieilles tavernes et son marché.",
+      "site_officiel": "https://www.visitvalencia.com/",
+      "a_verifier": false
+    },
+    {
+      "id": "malvarrosa",
+      "nom": "Plages de la Malvarrosa et des Arenas",
+      "emoji": "🏖️",
+      "type": "plage",
+      "quartier": "Malvarrosa",
+      "lat": 39.47939,
+      "lng": -0.32372,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Plage",
+          "gratuit"
+        ],
+        [
+          "Transat et parasol (été)",
+          "≈ 10 à 15 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "accès libre ; tram ou métro depuis le centre (20 min)",
+      "duree": "Une demi-journée",
+      "moment": "De mai à octobre pour la baignade ; toute l'année pour la promenade et une paella face à la mer",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Une plage de sable fin de 4 km au bout du tram, avec sa longue promenade de palmiers, ses paellas en terrasse et l'eau à 25 °C l'été. Sorolla y a peint ses plus belles toiles ; l'écrivain Blasco Ibáñez y avait sa maison, que l'on visite toujours.",
+      "site_officiel": "https://www.visitvalencia.com/",
+      "a_verifier": false
+    },
+    {
+      "id": "saler",
+      "nom": "Le Saler et la Devesa, plage sauvage",
+      "emoji": "🌲",
+      "type": "plage",
+      "quartier": "El Saler",
+      "lat": 39.38266,
+      "lng": -0.32371,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Plage",
+          "gratuit"
+        ],
+        [
+          "Bus depuis le centre",
+          "≈ 1,50 à 2 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "accès libre ; bus 24 ou 25 depuis le centre",
+      "duree": "Une demi-journée",
+      "moment": "De mai à octobre ; à combiner avec la balade en barque sur l'Albufera",
+      "enfants": true,
+      "texte": "À 20 minutes de bus, la plage change de visage : dunes, pinède de la Devesa et sable presque désert, à l'intérieur du parc naturel de l'Albufera. Pas d'immeubles, pas de bar à chaque pas : la Méditerranée telle qu'elle était avant le béton.",
+      "site_officiel": "https://www.visitvalencia.com/",
+      "a_verifier": false
+    },
+    {
+      "id": "albufera",
+      "nom": "Albufera : barque au coucher du soleil et El Palmar",
+      "emoji": "🌅",
+      "type": "nature",
+      "quartier": "El Palmar",
+      "lat": 39.3116,
+      "lng": -0.31768,
+      "prix": 6,
+      "prix_detail": [
+        [
+          "Tour en barque (30 à 45 min)",
+          "≈ 5 à 8 €"
+        ],
+        [
+          "Bus depuis le centre (lignes 24 et 25)",
+          "≈ 2 €"
+        ],
+        [
+          "Excursion avec transport et guide",
+          "≈ 25 à 50 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6,
+        "enfants": [
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "les barques partent du port d'El Palmar, paiement en espèces sur place",
+      "duree": "3 h avec le trajet",
+      "moment": "En fin d'après-midi pour le coucher du soleil sur la lagune ; le midi pour une paella à El Palmar",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La lagune où est née la paella, entourée de rizières qui deviennent des miroirs en hiver. Un batelier vous promène en barque plate entre les roseaux, les hérons et les cabanes de pêcheurs, jusqu'au coucher du soleil sur l'eau, l'un des plus beaux de Méditerranée. Restez dîner d'une paella au village d'El Palmar.",
+      "site_officiel": "https://www.visitvalencia.com/",
+      "a_verifier": false
+    },
+    {
+      "id": "bioparc",
+      "nom": "Bioparc, zoo sans barreaux",
+      "emoji": "🦒",
+      "type": "nature",
+      "quartier": "Campanar",
+      "lat": 39.47833,
+      "lng": -0.41122,
+      "prix": 30,
+      "prix_detail": [
+        [
+          "Adulte, en ligne selon la date",
+          "dès 29,50 €"
+        ],
+        [
+          "De 4 à 12 ans, plus de 65 ans",
+          "dès 23,50 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 30,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne (1 € moins cher et accès prioritaire)",
+      "duree": "3 h",
+      "moment": "Tous les jours à partir de 10 h ; le matin, quand les animaux sont actifs",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Ici pas de cages : fossés et rivières cachés séparent les visiteurs des girafes, des éléphants, des gorilles et des lémuriens qui vous frôlent dans la forêt de Madagascar. Une plongée dans la savane et la jungle africaines au bout du jardin du Turia, parmi les zoos les mieux faits d'Europe.",
+      "site_officiel": "https://www.bioparcvalencia.es/entradas/",
+      "note": "Du 1er décembre 2026 au 6 janvier 2027 : l'entrée enfant est à 1 € (offre de Noël).",
+      "a_verifier": false
+    },
+    {
+      "id": "mestalla",
+      "nom": "Match du Valencia CF à Mestalla",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Mestalla",
+      "lat": 39.47457,
+      "lng": -0.35828,
+      "prix": 45,
+      "prix_detail": [
+        [
+          "Billet de championnat",
+          "≈ 30 à 80 €"
+        ],
+        [
+          "Grands matchs (Real, Barça)",
+          "bien plus cher"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 45,
+        "enfants": []
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "sur le site du club, dès l'ouverture de la vente (une à deux semaines avant)",
+      "duree": "3 h",
+      "moment": "Les soirs de match",
+      "enfants": true,
+      "club": "Valencia CF",
+      "texte": "Le plus vieux stade de la Liga (1923), aux tribunes si raides qu'on a l'impression de surplomber la pelouse. Mestalla vit ses dernières saisons avant le déménagement au nouveau stade : une ambiance de chaudron que les supporters regretteront longtemps.",
+      "site_officiel": "https://www.valenciacf.com/",
+      "note": "Achetez uniquement sur le site du club : les revendeurs pratiquent des prix énormes.",
+      "a_verifier": false
+    },
+    {
+      "id": "basket",
+      "nom": "Match du Valencia Basket au Roig Arena",
+      "emoji": "🏀",
+      "type": "sport",
+      "quartier": "Ciutat de les Arts",
+      "lat": 39.4491,
+      "lng": -0.36435,
+      "prix": 30,
+      "prix_detail": [
+        [
+          "Billet de championnat ou d'Euroligue",
+          "≈ 20 à 60 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 30,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "sur la billetterie du club, quelques jours avant",
+      "duree": "2 h 30",
+      "moment": "Les soirs de match (Liga ACB et Euroligue)",
+      "enfants": true,
+      "club": "Valencia Basket",
+      "texte": "Le Roig Arena, ouvert en 2025 à côté de la Cité des arts, est l'une des plus belles salles d'Europe : 15 600 places, un écran géant suspendu et un public bruyant pour l'un des meilleurs clubs d'Espagne, engagé en Euroligue.",
+      "site_officiel": "https://www.valenciabasket.com/",
+      "a_verifier": false
+    },
+    {
+      "id": "sagunto",
+      "nom": "Sagonte : château et théâtre romain",
+      "emoji": "🏯",
+      "type": "nature",
+      "quartier": "Sagunt (30 min en train)",
+      "lat": 39.67633,
+      "lng": -0.28087,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Château et théâtre romain",
+          "gratuit"
+        ],
+        [
+          "Train de banlieue aller-retour",
+          "≈ 5 à 7 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "train C6 depuis la gare du Nord (30 min)",
+      "duree": "Une demi-journée",
+      "moment": "Du mardi au samedi de 10 h à 18 h (20 h en été), le dimanche de 10 h à 14 h ; fermé le lundi",
+      "enfants": true,
+      "texte": "Sur une colline à pic au-dessus des orangers, un château d'un kilomètre de long où Ibères, Romains, Maures et chevaliers ont laissé leurs murs, et un théâtre romain adossé à la pente. La ville qui défia Hannibal en 219 av. J.-C. se visite gratuitement, avec la mer à l'horizon.",
+      "site_officiel": "https://www.aytosagunto.es/",
+      "a_verifier": false
+    },
+    {
+      "id": "xativa",
+      "nom": "Xàtiva, le château sur deux sommets",
+      "emoji": "🏰",
+      "type": "nature",
+      "quartier": "Xàtiva (1 h en train)",
+      "lat": 38.98281,
+      "lng": -0.51857,
+      "prix": 6,
+      "prix_detail": [
+        [
+          "Château (et musées municipaux)",
+          "6 €"
+        ],
+        [
+          "Train de banlieue aller-retour",
+          "≈ 8 à 10 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6,
+        "enfants": [
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet en ligne ou à l'entrée ; train C2 depuis la gare du Nord (1 h)",
+      "duree": "Une journée",
+      "moment": "Du mardi au dimanche de 10 h à 18 h en hiver (19 h en été) ; fermé le lundi",
+      "enfants": true,
+      "texte": "Un château à cheval sur deux sommets, avec ses remparts qui ondulent sur la crête comme une petite muraille de Chine, au-dessus de la ville natale des papes Borgia. La vue sur la plaine des vergers est grandiose ; on monte à pied, en petit train ou en taxi.",
+      "site_officiel": "https://xativaturismo.com/",
+      "a_verifier": false
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "ciutat-vella",
+      "nom": "Ciutat Vella (vieille ville)",
+      "lat": 39.4745,
+      "lng": -0.377,
+      "texte": "Dormir entre la cathédrale, le marché central et le quartier del Carmen : tous les monuments à pied, des places animées et des hôtels de charme dans des palais rénovés. Le meilleur choix pour un premier séjour ; plus bruyant le week-end autour du Carmen."
+    },
+    {
+      "id": "ruzafa",
+      "nom": "Ruzafa",
+      "lat": 39.462,
+      "lng": -0.3715,
+      "texte": "Le quartier le plus vivant pour manger et sortir, à 10 minutes à pied de la vieille ville et de la gare du Nord : petits hôtels design, appartements, cafés et restaurants à chaque coin de rue. Idéal pour les couples et les amis ; animé tard le soir."
+    },
+    {
+      "id": "eixample",
+      "nom": "Eixample et marché de Colón",
+      "lat": 39.4675,
+      "lng": -0.368,
+      "texte": "Le quartier chic des immeubles 1900, entre la vieille ville et le jardin du Turia : grands hôtels confortables, boutiques et rues calmes, métro Colón pour la plage. Un bon compromis pour les familles, à pied de presque tout."
+    },
+    {
+      "id": "plage",
+      "nom": "Malvarrosa et Cabanyal (bord de mer)",
+      "lat": 39.472,
+      "lng": -0.327,
+      "texte": "Se réveiller face à la mer : hôtels sur la promenade de la plage des Arenas et de la Malvarrosa, tavernes du Cabanyal, paellas en terrasse. Le centre est à 20 minutes en tram ou en métro. Parfait de mai à octobre."
+    },
+    {
+      "id": "ciutat-arts",
+      "nom": "Cité des arts et des sciences",
+      "lat": 39.458,
+      "lng": -0.356,
+      "texte": "Des hôtels modernes, souvent plus grands et moins chers, au pied de l'Oceanogràfic et du Roig Arena : pratique avec des enfants ou pour un match. Le jardin du Turia mène à la vieille ville en 30 minutes à pied ou 10 à vélo."
+    }
+  ],
+  "hotel_petit_prix_max": 90,
+  "restaurants": [
+    {
+      "id": "daniel",
+      "nom": "Horchatería Daniel",
+      "emoji": "🥛",
+      "gamme": "petit",
+      "genre": "Horchata et fartons",
+      "quartier": "Eixample (marché de Colón)",
+      "adresse": "Mercado de Colón, Carrer de Jorge Juan, 19, 46004 València",
+      "lat": 39.469065,
+      "lng": -0.368018,
+      "prix": "3 à 8 €",
+      "prix_min": 3,
+      "badges": [
+        "institution"
+      ],
+      "texte": "La boisson de Valence, c'est l'horchata : un lait de souchet glacé, doux et rafraîchissant, où l'on trempe un « fartón », brioche allongée glacée au sucre. La famille Daniel la fabrique depuis 1949 à Alboraya, au milieu des champs de souchet ; sa boutique du marché de Colón, chef-d'œuvre Art nouveau, est la plus belle pour la goûter.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; comptoir et terrasse sous la verrière"
+    },
+    {
+      "id": "central-bar",
+      "nom": "Central Bar by Ricard Camarena",
+      "emoji": "🥖",
+      "gamme": "petit",
+      "genre": "Comptoir du marché central",
+      "quartier": "Ciutat Vella (Mercat)",
+      "adresse": "Mercat Central, Plaça de la Ciutat de Bruges, s/n, 46002 València",
+      "lat": 39.473083,
+      "lng": -0.379056,
+      "prix": "12 à 25 €",
+      "prix_min": 12,
+      "badges": [],
+      "texte": "Au milieu des étals de l'immense marché central Art nouveau, sous la coupole et les vitraux, le chef doublement étoilé Ricard Camarena tient un comptoir de tapas et de sandwichs (« esmorzaret » valencien, bocadillo de calamars, tomates du jour). On mange perché sur un tabouret, au cœur de l'agitation des marchands.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; le marché ferme à 15 h et le dimanche"
+    },
+    {
+      "id": "ricardo",
+      "nom": "Bar Ricardo",
+      "emoji": "🥪",
+      "gamme": "petit",
+      "genre": "Almuerzo valencien (casse-croûte de 10 h)",
+      "quartier": "Extramurs",
+      "adresse": "C/ del Doctor Zamenhof, 16, 46008 València",
+      "lat": 39.476094,
+      "lng": -0.391505,
+      "prix": "8 à 15 €",
+      "prix_min": 8,
+      "badges": [
+        "institution"
+      ],
+      "texte": "À Valence, le vrai repas sacré se prend vers 10 h : l'« almuerzo », un bocadillo géant (boudin, œufs, poivrons, pommes de terre…), des cacahuètes, une bière ou un vin, et le « cremaet », café flambé au rhum. Bar Ricardo est l'un des temples de ce rituel, avec son comptoir de bocadillos à composer soi-même.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; venir avant 10 h 30 en semaine"
+    },
+    {
+      "id": "ostras-pedrin",
+      "nom": "Ostras Pedrín",
+      "emoji": "🦪",
+      "gamme": "petit",
+      "genre": "Huîtres et vin blanc au comptoir",
+      "quartier": "Ciutat Vella (Sant Francesc)",
+      "adresse": "C/ de Bonaire, 23, 46003 València",
+      "lat": 39.47188,
+      "lng": -0.371678,
+      "prix": "12 à 25 €",
+      "prix_min": 12,
+      "badges": [],
+      "texte": "Un petit bar qui ne fait presque qu'une chose : des huîtres ouvertes à la minute, à petit prix, avec un verre de cava ou de vin blanc, debout au comptoir ou sur la terrasse. Une halte joyeuse et typiquement valencienne entre deux visites du centre.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; un peu d'attente le samedi"
+    },
+    {
+      "id": "mestizo",
+      "nom": "Mestizo",
+      "emoji": "☕",
+      "gamme": "petit",
+      "genre": "Café de spécialité et brunch",
+      "quartier": "El Carme",
+      "adresse": "C/ del Portal de Valldigna, 9, 46003 València",
+      "lat": 39.477398,
+      "lng": -0.378348,
+      "prix": "10 à 18 €",
+      "prix_min": 10,
+      "badges": [],
+      "texte": "L'adresse brunch préférée du quartier del Carmen : œufs, tartines sur pain au levain, avocat, pancakes et café de torréfacteur, dans une ruelle tranquille près d'une ancienne porte de la muraille arabe. Parfait pour un petit déjeuner tardif avant d'arpenter les murs peints.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; file le week-end vers 11 h"
+    },
+    {
+      "id": "masusa",
+      "nom": "Masusa Paella Bar",
+      "emoji": "🥘",
+      "gamme": "petit",
+      "genre": "Paella à petit prix",
+      "quartier": "Russafa",
+      "adresse": "Carrer del Literat Azorín, 17, 46006 València",
+      "lat": 39.460184,
+      "lng": -0.374445,
+      "prix": "15 à 25 €",
+      "prix_min": 15,
+      "badges": [],
+      "texte": "Une vraie paella valencienne (poulet, lapin, haricots plats) sans passer par une réservation pour deux minimum : ce bar de Ruzafa la sert aussi à la portion, à côté de riz noirs à l'encre de seiche et de riz aux légumes, dans une salle simple et animée.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner du week-end"
+    },
+    {
+      "id": "casa-carmela",
+      "nom": "Casa Carmela",
+      "emoji": "🥘",
+      "gamme": "moyen",
+      "genre": "Paella au feu de bois",
+      "quartier": "Malvarrosa",
+      "adresse": "C/ d'Isabel de Villena, 155, 46011 València",
+      "lat": 39.482222,
+      "lng": -0.325833,
+      "prix": "35 à 50 €",
+      "prix_min": 35,
+      "badges": [
+        "institution",
+        "tendance"
+      ],
+      "texte": "Depuis 1922, face à la plage de la Malvarrosa, on y cuit les paellas sur des feux de bois d'oranger, dans une maison de carreaux bleus et blancs. Riz fin et croustillant au fond (le « socarrat »), paella valencienne, au homard ou aux fruits de mer : beaucoup de Valenciens la jugent la meilleure de la ville. Le midi seulement.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs jours avant, plus d'une semaine pour le week-end ; ouvert seulement le midi"
+    },
+    {
+      "id": "casa-montana",
+      "nom": "Bodega Casa Montaña",
+      "emoji": "🍷",
+      "gamme": "moyen",
+      "genre": "Taverne de 1836, anchois et vins",
+      "quartier": "Cabanyal",
+      "adresse": "C/ de Josep Benlliure, 69, 46011 València",
+      "lat": 39.465568,
+      "lng": -0.330889,
+      "prix": "30 à 45 €",
+      "prix_min": 30,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Une taverne de 1836 au cœur du Cabanyal, tonneaux de bois, carreaux anciens et jambons au plafond : on y vient pour les anchois de Cantabrie, les tomates de la huerta, les clóchinas (moules de Valence) et une cave de plus de 1 000 vins. L'endroit rêvé pour comprendre l'âme du quartier des pêcheurs.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 3 jours avant, surtout le week-end"
+    },
+    {
+      "id": "voltereta",
+      "nom": "Voltereta Bali",
+      "emoji": "🌴",
+      "gamme": "moyen",
+      "genre": "Décor de voyage et cuisine fusion",
+      "quartier": "Eixample",
+      "adresse": "Gran Via del Marqués del Túria, 59, 46005 València",
+      "lat": 39.467851,
+      "lng": -0.367598,
+      "prix": "30 à 40 €",
+      "prix_min": 30,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le restaurant le plus photographié de Valence : on passe la porte d'une rue chic de l'Eixample et l'on se retrouve à Bali, sous les palmiers, les lanternes et les balançoires. Cuisine fusion à partager (tataki, baos, currys), cocktails exotiques : un dîner-voyage qui plaît beaucoup aux groupes d'amis.",
+      "reservation": "indispensable",
+      "reservation_delai": "en ligne plusieurs jours avant, deux semaines pour le vendredi ou le samedi soir"
+    },
+    {
+      "id": "dos-estaciones",
+      "nom": "2 Estaciones",
+      "emoji": "🍽️",
+      "gamme": "moyen",
+      "genre": "Bistrot de saison, Bib Gourmand",
+      "quartier": "Russafa",
+      "adresse": "C/ del Pintor Salvador Abril, 28, 46005 València",
+      "lat": 39.462685,
+      "lng": -0.370232,
+      "prix": "40 à 55 €",
+      "prix_min": 40,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Bib Gourmand du guide Michelin",
+      "texte": "Un jeune couple de chefs passés par les grandes maisons propose, dans une petite salle de Ruzafa, un menu dégustation de saison à prix tendre (autour de 48 €) : produits du marché, poissons de la côte et légumes de la huerta, avec une jolie précision. L'une des meilleures affaires de la ville selon le guide Michelin.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs jours avant (petite salle)"
+    },
+    {
+      "id": "canalla",
+      "nom": "Canalla Bistro",
+      "emoji": "🌶️",
+      "gamme": "moyen",
+      "genre": "Street food du monde, par un chef étoilé",
+      "quartier": "Eixample",
+      "adresse": "Carrer del Mestre Josep Serrano, 5, 46005 València",
+      "lat": 39.463714,
+      "lng": -0.369992,
+      "prix": "30 à 45 €",
+      "prix_min": 30,
+      "badges": [],
+      "texte": "Le bistrot décontracté de Ricard Camarena, dans un ancien entrepôt au décor de caisses en bois : des petites assiettes à partager inspirées des cuisines du monde (bao de poitrine de porc, tacos, dim sum, riz au wok), fines et pleines de goût. Le moyen le plus abordable de goûter la cuisine du chef.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 3 jours avant"
+    },
+    {
+      "id": "copenhagen",
+      "nom": "Copenhagen",
+      "emoji": "🥗",
+      "gamme": "moyen",
+      "genre": "Végétarien gourmand",
+      "quartier": "Russafa",
+      "adresse": "Carrer del Literat Azorín, 8, 46006 València",
+      "lat": 39.460749,
+      "lng": -0.373562,
+      "prix": "20 à 30 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Le pionnier du végétarien à Ruzafa, toujours plein : salle lumineuse façon nordique, burgers de légumes, pâtes fraîches, bols et desserts maison, généreux et colorés. Même les carnivores convaincus y reviennent.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner"
+    },
+    {
+      "id": "ricard-camarena",
+      "nom": "Ricard Camarena",
+      "emoji": "⭐",
+      "gamme": "haut",
+      "genre": "Grande table, 2 étoiles",
+      "quartier": "La Saïdia (Bombas Gens)",
+      "adresse": "Av. de Burjassot, 54, 46009 València",
+      "lat": 39.485391,
+      "lng": -0.385095,
+      "prix": "220 à 250 € (menu)",
+      "prix_min": 220,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "2 étoiles au guide Michelin",
+      "texte": "Le grand chef de Valence a installé sa table dans une ancienne usine de pompes Art déco (Bombas Gens), devenue centre d'art. Son obsession : les légumes de la huerta, sublimés par des bouillons, des sauces et des fermentations d'une grande finesse. Un menu dégustation qui raconte la région.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs semaines avant, en ligne ; fermé dimanche et lundi"
+    },
+    {
+      "id": "la-salita",
+      "nom": "La Salita de Begoña Rodrigo",
+      "emoji": "🌱",
+      "gamme": "haut",
+      "genre": "Menus créatifs autour du potager",
+      "quartier": "Russafa",
+      "adresse": "C/ de Pere III el Gran, 11, 46005 València",
+      "lat": 39.462536,
+      "lng": -0.369486,
+      "prix": "130 à 190 € (menu)",
+      "prix_min": 130,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Gagnante du premier Top Chef espagnol, Begoña Rodrigo reçoit dans une maison de maître de Ruzafa avec jardin. Ses menus jouent avec le potager valencien (dont un menu entièrement végétarien), des cuissons au feu et beaucoup d'humour dans l'assiette.",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 3 semaines avant ; fermé dimanche et lundi"
+    },
+    {
+      "id": "kaido",
+      "nom": "Kaido Sushi Bar",
+      "emoji": "🍣",
+      "gamme": "haut",
+      "genre": "Comptoir à sushis omakase",
+      "quartier": "Pla del Real",
+      "adresse": "Carrer de Xile, 3, 46021 València",
+      "lat": 39.470536,
+      "lng": -0.357536,
+      "prix": "≈ 140 € (menu)",
+      "prix_min": 140,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Dix places au comptoir, face au chef qui façonne chaque sushi à la main, à la manière d'Edo : riz tiède, poissons de la criée de la côte valencienne maturés quelques jours, wasabi râpé à la minute. Une expérience intime et rare, récompensée d'une étoile.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs semaines avant (10 places seulement)"
+    },
+    {
+      "id": "fierro",
+      "nom": "Fierro",
+      "emoji": "🔥",
+      "gamme": "haut",
+      "genre": "Cuisine de feu, comptoir de 12 places",
+      "quartier": "Russafa",
+      "adresse": "C/ del Doctor Serrano, 4, 46006 València",
+      "lat": 39.462599,
+      "lng": -0.372754,
+      "prix": "135 à 175 € (menu)",
+      "prix_min": 135,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Un couple de chefs argentins, Germán Carrizo et Carito Lourenço, cuisine devant vous pour une douzaine de convives : produits valenciens, braises et souvenirs d'Amérique du Sud dans un long menu dégustation chaleureux, comme un dîner chez des amis très doués.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs semaines avant"
+    },
+    {
+      "id": "civera",
+      "nom": "Marisquería Civera",
+      "emoji": "🦞",
+      "gamme": "haut",
+      "genre": "Fruits de mer et poissons",
+      "quartier": "Ciutat Vella (Sant Francesc)",
+      "adresse": "Carrer de Mossèn Femades, 10, 46002 València",
+      "lat": 39.468794,
+      "lng": -0.374403,
+      "prix": "50 à 80 €",
+      "prix_min": 50,
+      "badges": [
+        "institution"
+      ],
+      "texte": "La grande marisquería du centre depuis plus de quarante ans : vitrine de crustacés vivants, gambas rouges de Dénia, langoustines, homards et poissons grillés, servis par des serveurs en veste blanche. On peut aussi grignoter au bar, plus simplement et moins cher.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 jours avant"
+    },
+    {
+      "id": "askua",
+      "nom": "Askua",
+      "emoji": "🥩",
+      "gamme": "haut",
+      "genre": "Viandes maturées et produit de luxe",
+      "quartier": "Pla del Real",
+      "adresse": "Carrer de Felip Maria Garín, 4, 46021 València",
+      "lat": 39.468663,
+      "lng": -0.359113,
+      "prix": "60 à 90 €",
+      "prix_min": 60,
+      "badges": [],
+      "texte": "La table chic des Valenciens qui aiment le produit pur : côte de bœuf maturée cuite au charbon, tartare, poissons de la criée, artichauts et tomates de la huerta en saison, dans une salle sobre et élégante près du jardin du Real. Ici, pas de chichis : la qualité des ingrédients parle.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant ; fermé le dimanche"
+    }
+  ]
+}

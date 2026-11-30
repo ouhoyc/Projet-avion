@@ -315,3 +315,11 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   cuevasdeldrach.com/horarios-y-tarifas.php, trendesoller.com (fermetures d'hiver en page d'accueil), castelldebellver.palma.es, patrimonionacional.es (Almudaina).
   Tiqets Palma : `activites-attractions-palma-de-majorque-c65915` (`"priceEur"` par `curl`). Commons : l'API a vite répondu « 429 » ; recherche HTML (`ns6=1`), pages de
   catégories et page `File:` (auteur, licence) ont pris le relais. Attention : mon script de planches réutilisait les vignettes d'une recherche précédente au même nom.
+- Valence (nov. 2026) : Wanderlog géo 9657 (départ `geoCategory/74251/restaurants`, attention 74348 = Volgograd), listes finissant par « -in-valencia » : 91 listes,
+  ~1 500 lieux, 822 restaurants notés (C = 4,381). Michelin : la page de la ville n'existe pas (404 en `valencia` et `valncia`) ; passer par la page régionale filtrée
+  `guide.michelin.com/es/es/comunidad-valenciana/restaurantes/1-estrella-michelin/2-estrellas-michelin/3-estrellas-michelin` (et `/bib-gourmand`) via `r.jina.ai`, garder
+  les fiches « València ». valencia.es bloque `curl` (jina passe) ; tarifs des musées municipaux : 2 €, gratuits le dimanche et avant 16 ans. Lisibles par `curl` :
+  bioparcvalencia.es/entradas, oceanografic.org (`/planifica-tu-visita/tarifas-y-horarios/`), catedraldevalencia.es (`/visita-cultural/horarios-y-tarifas/`), cahh.es/visita,
+  sannicolasvalencia.com/compra-tu-entrada ; cac.es via jina (`cac.es/tarifas/`). Tiqets Valence : `activites-attractions-valence-c65847`. Commons : l'API a vite répondu « 429 »,
+  la recherche HTML (`ns6=1`, `filetype:bitmap`) + `thumb.php` a pris le relais.
+

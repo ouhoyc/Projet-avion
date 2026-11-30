@@ -119,6 +119,10 @@ const PARTNER_LINKS = {
     'aquarium': tiqets('activites-attractions-palma-de-majorque-c65915/billets-pour-palma-aquarium-billet-coupe-file-cinema-3d-aquadome-en-option-p977088'),
     'miro': tiqets('activites-attractions-palma-de-majorque-c65915/billets-pour-fondation-joan-miro-a-palma-de-majorque-billet-d-entree-p1002327'),
   },
+  VLC: {
+    'oceanografic': tiqets('activites-attractions-valence-c65847/billets-pour-oceanografic-de-valencia-billet-d-entree-p976058'),
+    'bioparc': tiqets('activites-attractions-valence-c65847/billets-pour-bioparc-valencia-billet-avec-acces-rapide-p987443'),
+  },
 };
 const partnerLink = (a) => PARTNER_LINKS[guide.city_code]?.[a.id];
 
