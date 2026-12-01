@@ -1,0 +1,1691 @@
+{
+ "city_code": "LXR",
+ "ville": "Louxor",
+ "statut": "préparé en autonomie, prix relevés le 01/12/2026 (1 € ≈ 62 livres égyptiennes, 1 € ≈ 1,11 $)",
+ "verifie_le": "2026-12-01",
+ "prix_match": 5,
+ "transport": "un taxi",
+ "transport_loin": "un chauffeur pour la journée ou un taxi",
+ "avant_de_partir": "Passeport ou carte d'identité valable au moins 6 mois après la date de retour ; avec la carte d'identité, prenez deux photos d'identité. Visa touristique à acheter à l'arrivée à l'aéroport : 30 $ en espèces (dollars ou euros). Avec la carte d'identité, vérifiez que le formulaire de visa remis à l'arrivée porte bien votre nom et le numéro complet de la carte.",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "hotel_petit_prix_max": 50,
+ "activites": [
+  {
+   "id": "karnak",
+   "nom": "Temples de Karnak",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Karnak (rive est)",
+   "lat": 25.7188,
+   "lng": 32.6573,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée (grand temple d'Amon et musée en plein air)",
+     "600 livres ≈ 10 €"
+    ],
+    [
+     "Temple de Mout (enceinte voisine, en plus)",
+     "200 livres ≈ 3 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets aux guichets, paiement par carte bancaire",
+   "duree": "2 à 3 h",
+   "moment": "Tous les jours de 6 h à 17 h ; arrivez dès l'ouverture pour la salle hypostyle sans la foule",
+   "enfants": true,
+   "texte": "Le plus grand sanctuaire jamais bâti : deux mille ans de pharaons qui ont agrandi, chacun à son tour, la maison du dieu Amon. Perdez-vous dans la salle hypostyle, une forêt de 134 colonnes de vingt mètres couvertes de hiéroglyphes, puis rejoignez les obélisques et le lac sacré. On se sent minuscule, et c'est voulu.",
+   "site_officiel": "https://egymonuments.gov.eg/en/archaeological-sites/karnak/",
+   "note": "Prévoyez au moins deux heures : le site couvre plus de 30 hectares. Les guides improvisés à l'entrée demandent ensuite un pourboire élevé ; mettez-vous d'accord sur le prix avant.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_148.jpg",
+    "src": "img/activites/LXR/karnak.jpg"
+   }
+  },
+  {
+   "id": "temple-louxor",
+   "nom": "Temple de Louxor (de nuit)",
+   "emoji": "🌙",
+   "type": "culture",
+   "quartier": "Centre-ville (rive est)",
+   "lat": 25.6995,
+   "lng": 32.6391,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Entrée",
+     "500 livres ≈ 8 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      4
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets aux guichets, paiement par carte bancaire",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 7 h à 20 h ; venez au coucher du soleil et restez quand les projecteurs s'allument",
+   "enfants": true,
+   "texte": "En plein cœur de la ville, le temple que Ramsès II a orné de colosses et d'un obélisque (son jumeau est place de la Concorde, à Paris). À la tombée de la nuit, les éclairages dorés font surgir les statues et la colonnade d'Amenhotep III : le moment le plus magique de Louxor, à deux pas de votre hôtel.",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor_Temple_at_night,_Luxor,_Egypt.jpg",
+    "src": "img/activites/LXR/temple-louxor.jpg"
+   }
+  },
+  {
+   "id": "allee-sphinx",
+   "nom": "Allée des Sphinx",
+   "emoji": "🦁",
+   "type": "balade",
+   "quartier": "Entre Louxor et Karnak",
+   "lat": 25.7095,
+   "lng": 32.6448,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade le long de l'allée",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min à 1 h (2,7 km)",
+   "moment": "Tôt le matin ou en fin d'après-midi, à faire à pied entre les deux temples",
+   "enfants": true,
+   "texte": "La voie processionnelle de 2,7 km qui reliait les temples de Louxor et de Karnak, bordée de centaines de sphinx et de béliers, rendue aux promeneurs en 2021 après des décennies de fouilles. La suivre à pied, c'est marcher dans les pas des processions des pharaons, d'un temple à l'autre.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/avenue-of-sphinxes-luxor-temple/",
+   "note": "L'allée est en contrebas de la ville : on y descend par plusieurs escaliers. Emportez de l'eau, il y a peu d'ombre.",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "ianpudsey",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avenue_of_Sphinxes_-_Karnak_Temple_-_Luxor_-_panoramio.jpg",
+    "src": "img/activites/LXR/allee-sphinx.jpg"
+   }
+  },
+  {
+   "id": "musee-louxor",
+   "nom": "Musée de Louxor",
+   "emoji": "🏺",
+   "type": "culture",
+   "quartier": "Corniche (rive est)",
+   "lat": 25.7077,
+   "lng": 32.644,
+   "prix": 7,
+   "prix_detail": [
+    [
+     "Entrée",
+     "400 livres ≈ 7 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 7,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      3
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "1 h 30",
+   "moment": "En hiver de 9 h à 13 h et de 17 h à 20 h (horaires réduits l'été et pendant le ramadan) ; idéal en soirée",
+   "enfants": true,
+   "texte": "Un petit musée lumineux et élégant, loin de la cohue du Caire : statues sorties de la cachette du temple de Louxor, trésors de Toutânkhamon, momies royales d'Ahmôsis et de Ramsès Ier. Chaque pièce est mise en valeur comme un bijou ; le meilleur complément aux temples.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/luxor-museum-is-a-spectacular-museum-that-includes-a-variety-of-rare-artifacts-discovered-in-luxor/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marsupium",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Double_statue_of_Sobek_and_Amenhotep_III_-_Luxor_Museum_02.jpg",
+    "src": "img/activites/LXR/musee-louxor.jpg"
+   }
+  },
+  {
+   "id": "momification",
+   "nom": "Musée de la Momification",
+   "emoji": "⚱️",
+   "type": "culture",
+   "quartier": "Corniche (rive est)",
+   "lat": 25.7022,
+   "lng": 32.6398,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Entrée",
+     "220 livres ≈ 4 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "45 min",
+   "moment": "Tous les jours de 9 h à 14 h et de 17 h à 21 h",
+   "enfants": true,
+   "texte": "Comment les Égyptiens préparaient-ils leurs morts pour l'éternité ? Outils des embaumeurs, vases canopes, momies d'animaux sacrés (crocodile, chat, bélier) et la momie d'un grand prêtre : un petit musée sur la corniche, passionnant pour les enfants et parfait aux heures chaudes.",
+   "site_officiel": "https://egymonuments.gov.eg/en/museums/mummification-museum/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Musée_Momification_-_Louxor_(EG)_-_2025-12-10_-_10.jpg",
+    "src": "img/activites/LXR/momification.jpg"
+   }
+  },
+  {
+   "id": "vallee-rois",
+   "nom": "Vallée des Rois et tombeau de Toutânkhamon",
+   "emoji": "👑",
+   "type": "culture",
+   "quartier": "Rive ouest",
+   "lat": 25.7402,
+   "lng": 32.6014,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Entrée (3 tombeaux au choix parmi ceux ouverts)",
+     "750 livres ≈ 12 €"
+    ],
+    [
+     "Tombeau de Toutânkhamon (en plus)",
+     "700 livres ≈ 11 €"
+    ],
+    [
+     "Tombeau de Ramsès V et VI (en plus)",
+     "220 livres ≈ 4 €"
+    ],
+    [
+     "Tombeau de Séthi Ier, le plus beau (en plus)",
+     "2 000 livres ≈ 32 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix (sauf Séthi Ier) ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets au centre d'accueil, paiement par carte bancaire",
+   "duree": "3 h",
+   "moment": "Tous les jours de 6 h à 17 h ; arrivez à l'ouverture, avant la chaleur et les cars",
+   "enfants": true,
+   "texte": "Dans un vallon de roche brûlante, les pharaons ont creusé leurs tombeaux à l'abri des pillards. Derrière des portes anodines, des couloirs entiers couverts de peintures aux couleurs intactes après 3 000 ans, et le tombeau de Toutânkhamon, où repose encore sa momie. On en ressort ébloui.",
+   "site_officiel": "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/",
+   "note": "Un petit train électrique relie le centre d'accueil aux tombeaux (quelques livres). Les photos sont autorisées sans flash. Les tombeaux ouverts changent régulièrement : le billet de base en inclut trois.",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Ramsés_V_y_de_Ramsés_VI,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_48.jpg",
+    "src": "img/activites/LXR/vallee-rois.jpg"
+   }
+  },
+  {
+   "id": "hatchepsout",
+   "nom": "Temple d'Hatchepsout",
+   "emoji": "🏜️",
+   "type": "culture",
+   "quartier": "Deir el-Bahari (rive ouest)",
+   "lat": 25.738,
+   "lng": 32.6065,
+   "prix": 7,
+   "prix_detail": [
+    [
+     "Entrée",
+     "440 livres ≈ 7 €"
+    ],
+    [
+     "Petit train jusqu'au temple",
+     "20 livres"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 7,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      4
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 6 h à 17 h (16 h en hiver) ; le matin, la falaise est dans la lumière",
+   "enfants": true,
+   "texte": "La femme pharaon s'est offert le temple le plus spectaculaire d'Égypte : trois terrasses géantes posées au pied d'une falaise dorée, d'une modernité folle pour 3 500 ans. À l'intérieur, les reliefs racontent l'expédition vers le pays de Pount, avec ses arbres à encens et ses poissons.",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/hatshepsut-temple/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_118.jpg",
+    "src": "img/activites/LXR/hatchepsout.jpg"
+   }
+  },
+  {
+   "id": "memnon",
+   "nom": "Colosses de Memnon",
+   "emoji": "🗿",
+   "type": "culture",
+   "quartier": "Rive ouest",
+   "lat": 25.7205,
+   "lng": 32.6104,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit, ouvert à toute heure"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "20 min",
+   "moment": "Au lever du soleil, ou en passant sur la route des tombeaux",
+   "enfants": true,
+   "texte": "Deux géants de pierre de 18 mètres assis au milieu des champs depuis 3 400 ans : ils gardaient l'entrée du temple disparu d'Amenhotep III. Les Grecs juraient que l'un d'eux chantait à l'aube. Un arrêt de quelques minutes, inoubliable, sur la route de la Vallée des Rois.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/new-archaeological-discoveries-in-the-project-to-restore-the-colossi-of-memnon-and-the-temple-of-king-amenhotep-iii/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosos_de_Memnón,_Luxor,_Egipto,_2022-04-03,_DD_131.jpg",
+    "src": "img/activites/LXR/memnon.jpg"
+   }
+  },
+  {
+   "id": "medinet-habu",
+   "nom": "Temple de Médinet Habou",
+   "emoji": "🎨",
+   "type": "culture",
+   "quartier": "Rive ouest",
+   "lat": 25.7195,
+   "lng": 32.6006,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Entrée",
+     "230 livres ≈ 4 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 6 h à 17 h ; en fin d'après-midi, souvent presque désert",
+   "enfants": true,
+   "texte": "Le secret le mieux gardé de Louxor : le temple de Ramsès III, aussi grandiose que Karnak, mais où l'on se promène presque seul. Ici, les plafonds et les colonnes ont gardé leurs bleus, leurs rouges et leurs jaunes d'origine, et les murs racontent les batailles contre les « Peuples de la mer ».",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Dcraigtaylor",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Habu_Temple_ceiling.JPG",
+    "src": "img/activites/LXR/medinet-habu.jpg"
+   }
+  },
+  {
+   "id": "ramesseum",
+   "nom": "Ramesséum",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Rive ouest",
+   "lat": 25.7279,
+   "lng": 32.6107,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Entrée",
+     "220 livres ≈ 4 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "1 h",
+   "moment": "Tous les jours de 6 h à 17 h",
+   "enfants": true,
+   "texte": "Le temple funéraire de Ramsès II, avec ses piliers à l'effigie du roi en Osiris et les morceaux d'un colosse tombé de mille tonnes, celui qui a inspiré au poète Shelley son « Ozymandias ». Un lieu romantique et paisible, à l'écart des groupes.",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marc Ryckaert",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor_Ramesseum_R02.jpg",
+    "src": "img/activites/LXR/ramesseum.jpg"
+   }
+  },
+  {
+   "id": "vallee-reines",
+   "nom": "Vallée des Reines",
+   "emoji": "👸",
+   "type": "culture",
+   "quartier": "Rive ouest",
+   "lat": 25.728,
+   "lng": 32.593,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Entrée (tombeaux ouverts des princes et reines)",
+     "220 livres ≈ 4 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "1 h",
+   "moment": "Tous les jours de 6 h à 17 h",
+   "enfants": true,
+   "texte": "Le cimetière des reines et des jeunes princes, plus intime que celui des rois. Les tombeaux des fils de Ramsès III, Amonherkhepeshef et Khâemouaset, éclatent de couleurs vives : le petit prince guidé par son père auprès des dieux, sur fond jaune or. Peu de monde, beaucoup d'émotion.",
+   "site_officiel": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis/",
+   "note": "Le tombeau de Néfertari, le plus célèbre, est fermé au public depuis mars 2024 ; sa réouverture a été annoncée sans date.",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Rodolfo Valverde",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prince_Khaemwaset_behind_Ramesses_III_in_Tomb_QV44.jpg",
+    "src": "img/activites/LXR/vallee-reines.jpg"
+   }
+  },
+  {
+   "id": "deir-medina",
+   "nom": "Deir el-Médineh, le village des artisans",
+   "emoji": "🔨",
+   "type": "culture",
+   "quartier": "Rive ouest",
+   "lat": 25.7286,
+   "lng": 32.6012,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Entrée (village, temple et tombeaux)",
+     "220 livres ≈ 4 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "1 h",
+   "moment": "Tous les jours de 6 h à 17 h",
+   "enfants": true,
+   "texte": "Le village où vivaient les ouvriers qui creusaient les tombeaux des rois. Ils se sont réservé de minuscules tombeaux peints aussi beaux que ceux des pharaons, comme celui de Sennedjem, ses champs du paradis et son chat. On voit encore les murs des maisons : la vie quotidienne il y a 3 000 ans.",
+   "site_officiel": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Gerd Eichmann",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deir_el-Medina-20-Grab_1-Sennedjem-Pflueger-Saeerin-1982-gje.jpg",
+    "src": "img/activites/LXR/deir-medina.jpg"
+   }
+  },
+  {
+   "id": "nobles",
+   "nom": "Tombeaux des Nobles",
+   "emoji": "🖌️",
+   "type": "culture",
+   "quartier": "Cheikh Abd el-Gournah (rive ouest)",
+   "lat": 25.733,
+   "lng": 32.608,
+   "prix": 3,
+   "prix_detail": [
+    [
+     "Tombeaux de Nakht et Menna, ou de Ramose",
+     "200 livres ≈ 3 € chacun"
+    ],
+    [
+     "Tombeaux de Rekhmirê et Sennefer",
+     "120 livres ≈ 2 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets par groupe de tombeaux, paiement par carte uniquement",
+   "duree": "1 h à 1 h 30",
+   "moment": "Tous les jours de 6 h à 17 h",
+   "enfants": true,
+   "texte": "Loin des pharaons, les hauts fonctionnaires se sont fait peindre en pleine vie : banquets, musiciennes, vendanges, chasse dans les marais. Les tombeaux de Nakht et de Menna, au pied de la colline, ont des couleurs d'une fraîcheur incroyable, et vous les aurez souvent pour vous seul.",
+   "site_officiel": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Abdel Ghaffar Shedid, Matthias Seidel",
+    "licence": "Domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Nakht_(12).jpg",
+    "src": "img/activites/LXR/nobles.jpg"
+   }
+  },
+  {
+   "id": "carter",
+   "nom": "Maison d'Howard Carter",
+   "emoji": "🔦",
+   "type": "culture",
+   "quartier": "Rive ouest",
+   "lat": 25.7466,
+   "lng": 32.6262,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Entrée",
+     "220 livres ≈ 4 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "45 min",
+   "moment": "Tous les jours de 6 h à 17 h ; sur la route de la Vallée des Rois",
+   "enfants": true,
+   "texte": "La maison au dôme où vivait l'archéologue qui a découvert le tombeau de Toutânkhamon en 1922 : son bureau, sa chambre noire de photographe, son gramophone, et une copie grandeur nature de la chambre funéraire. On y comprend l'aventure de la découverte, juste avant d'aller voir le vrai tombeau.",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/haward-carter-and-his-house-at-thebes/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "RBETZ",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maison_Carter.jpg",
+    "src": "img/activites/LXR/carter.jpg"
+   }
+  },
+  {
+   "id": "seti-gourna",
+   "nom": "Temple de Séthi Ier à Gourna",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Gourna (rive ouest)",
+   "lat": 25.7333,
+   "lng": 32.6276,
+   "prix": 3,
+   "prix_detail": [
+    [
+     "Entrée",
+     "200 livres ≈ 3 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billets sur place",
+   "duree": "45 min",
+   "moment": "Tous les jours de 6 h à 17 h",
+   "enfants": true,
+   "texte": "Le premier temple sur la route des tombeaux, et presque toujours désert : une rangée de colonnes papyriformes face aux palmiers, et des reliefs d'une finesse rare, signés des sculpteurs de Séthi Ier, le père de Ramsès II. Un quart d'heure de calme absolu avant la foule de la Vallée des Rois.",
+   "site_officiel": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Forever Egypt",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Sethi_I_01,_egypt_forever.jpg",
+    "src": "img/activites/LXR/seti-gourna.jpg"
+   }
+  },
+  {
+   "id": "montgolfiere",
+   "nom": "Vol en montgolfière au lever du soleil",
+   "emoji": "🎈",
+   "type": "nature",
+   "quartier": "Rive ouest",
+   "lat": 25.725,
+   "lng": 32.615,
+   "prix": 70,
+   "prix_detail": [
+    [
+     "Vol partagé d'environ 45 min, navette depuis l'hôtel",
+     "≈ 55 à 100 €"
+    ],
+    [
+     "Panier privé",
+     "≈ 2 à 3 fois plus"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 70,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      11,
+      50
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "1 à 3 jours avant (souvent complet en hiver)",
+   "duree": "3 à 4 h (dont 45 min de vol)",
+   "moment": "Départ de l'hôtel vers 4 h 30, envol au lever du soleil ; d'octobre à avril",
+   "enfants": true,
+   "texte": "Le réveil sonne avant l'aube, et quelques instants plus tard vous flottez en silence au-dessus des champs de canne à sucre, des villages et des temples, pendant que des dizaines de ballons colorés s'élèvent autour de vous et que le soleil se lève sur le Nil. Le souvenir le plus fort d'un séjour à Louxor.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/tourist-activities-in-luxor/",
+   "note": "Choisissez un opérateur reconnu (Hod Hod Soliman, Sinbad, Magic Horizon) plutôt que le moins cher. Les vols sont annulés en cas de vent ; enfants acceptés à partir de 6 ans environ selon les compagnies.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Wouter Hagens",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor_hot_air_balloon_E.jpg",
+    "src": "img/activites/LXR/montgolfiere.jpg"
+   }
+  },
+  {
+   "id": "felouque",
+   "nom": "Felouque sur le Nil au coucher du soleil",
+   "emoji": "⛵",
+   "type": "nature",
+   "quartier": "Corniche (rive est)",
+   "lat": 25.701,
+   "lng": 32.6385,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Felouque privée, 1 h (prix pour le bateau, à négocier)",
+     "≈ 300 à 500 livres ≈ 5 à 8 €"
+    ],
+    [
+     "Sortie réservée avec boisson ou dîner",
+     "≈ 20 à 40 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "sur la corniche, prix fixé avant de monter",
+   "duree": "1 à 2 h",
+   "moment": "En fin d'après-midi, environ une heure avant le coucher du soleil",
+   "enfants": true,
+   "texte": "Aucun moteur, seulement le vent dans la grande voile blanche : à bord d'une felouque, le Nil se traverse au rythme des pêcheurs, face à la montagne thébaine qui vire au rose. Le coucher de soleil sur le fleuve est un rituel à ne pas manquer.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/tourist-activities-in-luxor/",
+   "note": "Le prix est pour le bateau entier, pas par personne : mettez-vous d'accord sur la durée et le prix avant de partir, et payez à l'arrivée.",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "ianpudsey",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Felucca_at_sunset_on_the_River_Nile_-_panoramio.jpg",
+    "src": "img/activites/LXR/felouque.jpg"
+   }
+  },
+  {
+   "id": "ile-bananes",
+   "nom": "Île aux Bananes en felouque",
+   "emoji": "🍌",
+   "type": "nature",
+   "quartier": "Sud de Louxor",
+   "lat": 25.68,
+   "lng": 32.62,
+   "prix": 15,
+   "prix_detail": [
+    [
+     "Felouque aller-retour, 2 à 3 h (prix pour le bateau)",
+     "≈ 600 à 1 000 livres ≈ 10 à 16 €"
+    ],
+    [
+     "Entrée de l'île (bananes offertes)",
+     "≈ 50 livres"
+    ],
+    [
+     "Sortie réservée avec déjeuner",
+     "≈ 30 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 15,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "sur la corniche ou par votre hôtel",
+   "duree": "2 à 3 h",
+   "moment": "L'après-midi, retour au coucher du soleil",
+   "enfants": true,
+   "texte": "Une remontée tranquille du Nil jusqu'à une île couverte de bananiers, où un fermier vous fait goûter ses petites bananes sucrées à l'ombre des palmiers. Une parenthèse verte et paisible entre deux temples, parfaite avec des enfants.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/tourist-activities-in-luxor/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marc Ryckaert",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor_Nile_R09.jpg",
+    "src": "img/activites/LXR/ile-bananes.jpg"
+   }
+  },
+  {
+   "id": "son-lumiere",
+   "nom": "Spectacle son et lumière de Karnak",
+   "emoji": "✨",
+   "type": "sortir",
+   "quartier": "Karnak (rive est)",
+   "lat": 25.719,
+   "lng": 32.658,
+   "prix": 18,
+   "prix_detail": [
+    [
+     "Adulte",
+     "20 $ ≈ 18 €"
+    ],
+    [
+     "Enfant de 6 à 12 ans",
+     "11 $ ≈ 10 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 18,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      12,
+      10
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "en ligne sur le site officiel ou sur place le soir même",
+   "duree": "1 h 30",
+   "moment": "Chaque soir, plusieurs séances dans différentes langues (dont le français) ; vérifiez l'horaire de la séance en français",
+   "enfants": true,
+   "texte": "Karnak la nuit, c'est un autre monde : on suit à pied les projecteurs à travers les pylônes et la salle hypostyle, pendant qu'une voix raconte l'histoire de Thèbes, puis on s'assoit face au lac sacré pour le final. Un peu kitsch, mais l'émotion d'être là dans le noir est bien réelle.",
+   "site_officiel": "https://www.soundandlight.show/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Ghada abd Elmohsen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sound_and_light_show.jpg",
+    "src": "img/activites/LXR/son-lumiere.jpg"
+   }
+  },
+  {
+   "id": "dendera-abydos",
+   "nom": "Excursion à Dendérah et Abydos",
+   "emoji": "🌌",
+   "type": "nature",
+   "quartier": "Dendérah et Abydos (1 h et 3 h de route)",
+   "lat": 26.1418,
+   "lng": 32.6699,
+   "prix": 75,
+   "prix_detail": [
+    [
+     "Journée avec chauffeur et guide (prix par personne à 2)",
+     "≈ 70 à 120 €"
+    ],
+    [
+     "Entrées : Dendérah 300 livres, Abydos ≈ 260 livres",
+     "≈ 9 € en tout"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 75,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      11,
+      50
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "la veille au plus tard (agence ou hôtel)",
+   "duree": "La journée (10 à 12 h)",
+   "moment": "Départ vers 7 h ; d'octobre à avril de préférence",
+   "enfants": false,
+   "texte": "Les deux temples les mieux conservés d'Égypte, loin des foules. À Dendérah, le temple d'Hathor dévoile des plafonds bleu nuit fraîchement nettoyés, couverts de déesses du ciel et de signes du zodiaque. À Abydos, ville sacrée d'Osiris, le temple de Séthi Ier offre les reliefs les plus délicats du pays.",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/temple-of-dendera/",
+   "note": "Seuls 60 km séparent Louxor de Dendérah : on peut ne faire que Dendérah en une demi-journée (≈ 40 € en voiture privée). France Diplomatie déconseille de rouler de nuit : rentrez avant la tombée du jour.",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Panegyrics of Granovetter",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:26905-_Dendera_ceiling_reliefs,_freshly_cleaned.jpg",
+    "src": "img/activites/LXR/dendera-abydos.jpg"
+   }
+  },
+  {
+   "id": "esna",
+   "nom": "Temple d'Esna, les couleurs retrouvées",
+   "emoji": "🌈",
+   "type": "culture",
+   "quartier": "Esna (1 h de route au sud)",
+   "lat": 25.293,
+   "lng": 32.556,
+   "prix": 30,
+   "prix_detail": [
+    [
+     "Demi-journée en voiture privée (aller-retour)",
+     "≈ 25 à 40 €"
+    ],
+    [
+     "Entrée du temple",
+     "200 livres ≈ 3 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 30,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      20
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille (chauffeur ou agence)",
+   "duree": "Une demi-journée",
+   "moment": "Tous les jours de 7 h à 16 h ; ou en escale de croisière",
+   "enfants": true,
+   "texte": "Pendant deux mille ans, la suie avait caché les plafonds du temple de Khnoum. Une restauration récente a révélé des couleurs éclatantes : un ciel d'étoiles, de signes du zodiaque et de créatures fantastiques sur 24 colonnes géantes. Le temple, en contrebas de la ville, est devenu l'une des grandes surprises d'Égypte.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple/",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Leon petrosyan",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Khnum_tempel_in_Esna_4.jpg",
+    "src": "img/activites/LXR/esna.jpg"
+   }
+  },
+  {
+   "id": "croisiere",
+   "nom": "Croisière sur le Nil jusqu'à Assouan",
+   "emoji": "🚢",
+   "type": "nature",
+   "quartier": "Départ de Louxor",
+   "lat": 25.695,
+   "lng": 32.6365,
+   "prix": 350,
+   "prix_detail": [
+    [
+     "Bateau 5 étoiles, 4 nuits en pension complète (prix par personne en cabine double)",
+     "≈ 250 à 600 €"
+    ],
+    [
+     "Dahabieh (voilier de 8 à 10 cabines), 4 à 5 nuits",
+     "≈ 800 à 1 500 €"
+    ],
+    [
+     "Visites guidées des temples (Edfou, Kom Ombo, Assouan)",
+     "souvent en option, ≈ 100 à 150 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 350,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      11,
+      250
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs semaines avant en hiver",
+   "duree": "4 à 5 jours",
+   "moment": "Départs plusieurs fois par semaine ; d'octobre à avril",
+   "enfants": true,
+   "texte": "Le voyage mythique : quatre jours à glisser sur le Nil entre Louxor et Assouan, de la piscine du pont supérieur au spectacle des rives, avec des escales aux temples d'Esna, d'Edfou (le mieux conservé d'Égypte) et de Kom Ombo, dédié au dieu crocodile. Le retour vers Louxor se fait en train, en voiture ou en avion.",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/temple-of-edfu/",
+   "note": "Comparez ce qui est inclus (visites, boissons, pourboires). Pour une croisière plus intime, les dahabiehs à voile s'arrêtent aussi dans des villages et sur des îles.",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Votpuske",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dahabeah_boat_18.jpg",
+    "src": "img/activites/LXR/croisiere.jpg"
+   }
+  },
+  {
+   "id": "velo",
+   "nom": "La rive ouest à vélo",
+   "emoji": "🚲",
+   "type": "balade",
+   "quartier": "Rive ouest",
+   "lat": 25.7065,
+   "lng": 32.629,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Location d'un vélo pour la journée",
+     "≈ 100 à 200 livres ≈ 2 à 3 €"
+    ],
+    [
+     "Bac public pour traverser le Nil",
+     "quelques livres"
+    ],
+    [
+     "Sortie guidée à vélo",
+     "≈ 20 à 35 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      17,
+      3
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "loueurs au débarcadère du bac, à Gezira",
+   "duree": "Une demi-journée",
+   "moment": "Tôt le matin, avant la chaleur",
+   "enfants": false,
+   "texte": "Traversez le Nil en bac avec les habitants, puis pédalez entre les champs de canne à sucre, les canaux, les ânes et les maisons de terre peintes jusqu'aux Colosses de Memnon. La campagne égyptienne comme elle est depuis toujours, à votre rythme.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/tourist-activities-in-luxor/",
+   "note": "Les sites de la Vallée des Rois et d'Hatchepsout sont en côte et loin : gardez-les pour un autre jour, en voiture.",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Myousry6666",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor_Streets.jpg",
+    "src": "img/activites/LXR/velo.jpg"
+   }
+  },
+  {
+   "id": "randonnee",
+   "nom": "Randonnée sur la montagne thébaine",
+   "emoji": "🥾",
+   "type": "vue",
+   "quartier": "Rive ouest",
+   "lat": 25.7365,
+   "lng": 32.604,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Sentier entre Deir el-Médineh, Hatchepsout et la Vallée des Rois",
+     "gratuit (billets des sites en plus)"
+    ],
+    [
+     "Avec un guide local",
+     "≈ 15 à 25 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30 à 2 h",
+   "moment": "Au lever du soleil, jamais aux heures chaudes ; emportez beaucoup d'eau",
+   "enfants": false,
+   "texte": "Le chemin des ouvriers des tombeaux grimpe sur la crête qui domine la plaine : d'un côté le temple d'Hatchepsout vu d'en haut, puis le Nil, les champs verts et Louxor au loin, de l'autre la Vallée des Rois. La plus belle vue de la région, à faire à pied.",
+   "site_officiel": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis/",
+   "note": "Des policiers du tourisme surveillent le sentier et demandent parfois un pourboire pour « escorter » : ce n'est pas obligatoire. Chaussures fermées indispensables.",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Badics",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_Views_of_Luxor_No_18..JPG",
+    "src": "img/activites/LXR/randonnee.jpg"
+   }
+  },
+  {
+   "id": "souk",
+   "nom": "Souk de Louxor",
+   "emoji": "🛍️",
+   "type": "balade",
+   "quartier": "Centre-ville (rive est)",
+   "lat": 25.699,
+   "lng": 32.642,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "En soirée, quand la ville sort après la chaleur",
+   "enfants": true,
+   "texte": "Derrière le temple de Louxor, la rue du souk touristique déroule ses étals d'épices en pyramides, de foulards, de lanternes et de statuettes d'albâtre, avant de laisser place au marché des habitants, fruits, légumes et odeurs de pain chaud. Négociez en souriant, c'est le jeu.",
+   "site_officiel": "https://egymonuments.gov.eg/en/news/tourist-activities-in-luxor/",
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marc Ryckaert",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor_Souq_R01.jpg",
+    "src": "img/activites/LXR/souk.jpg"
+   }
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "thebes",
+   "nom": "Thebes (Tebaa)",
+   "emoji": "🍲",
+   "gamme": "petit",
+   "genre": "Cuisine de village, rive ouest",
+   "quartier": "Rive ouest (El-Bairat)",
+   "adresse": "Près du débarcadère du bac, El-Bairat, rive ouest",
+   "lat": 25.7019,
+   "lng": 32.6329,
+   "prix": "4 à 8 €",
+   "prix_min": 4,
+   "badges": [],
+   "texte": "Une petite adresse familiale à deux pas du débarcadère, où l'on mange comme à la maison : soupe de lentilles, tajines mijotés en pot de terre, poulet grillé, riz aux vermicelles et salades fraîches, servis avec un sourire. Les voyageurs ne tarissent pas d'éloges sur l'accueil. L'étape idéale après une matinée de tombeaux.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Fred Cherrygarden",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koshary_in_Khan_el_Khalili.jpg",
+    "src": "img/restos/LXR/thebes.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "nubian-house",
+   "nom": "Nubian House",
+   "emoji": "🏡",
+   "gamme": "petit",
+   "genre": "Cuisine nubienne",
+   "quartier": "Rive ouest (El-Bairat)",
+   "adresse": "El-Bairat, rive ouest, au bord du Nil",
+   "lat": 25.6983,
+   "lng": 32.6306,
+   "prix": "4 à 8 €",
+   "prix_min": 4,
+   "badges": [],
+   "texte": "Une maison aux couleurs de la Nubie, sur la rive ouest, à quelques pas du Nil. Au menu, la cuisine du pays nubien, tajines de bœuf ou de légumes, poulet aux épices, pain cuit sur place et thé à la menthe, à prix doux.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Myousry6666",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colorful_Nubian_Houses_(3).jpg",
+    "src": "img/restos/LXR/nubian-house.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "snobs",
+   "nom": "Snobs",
+   "emoji": "🍢",
+   "gamme": "petit",
+   "genre": "Grillades et plats égyptiens",
+   "quartier": "Rue Khaled Ibn el-Walid (sud)",
+   "adresse": "Rue Al-Rawda al-Sharifa, El-Awameya",
+   "lat": 25.6873,
+   "lng": 32.6334,
+   "prix": "3 à 7 €",
+   "prix_min": 3,
+   "badges": [],
+   "texte": "Malgré son nom, rien de snob : une salle simple où les plats égyptiens arrivent copieux et parfumés, kofta et brochettes grillées, molokheya, mezzés, à quelques minutes des grands hôtels du sud. L'une des adresses les mieux notées de Louxor, pour le prix d'un sandwich en France.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Mona Abo-Abda",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_Kofta.jpg",
+    "src": "img/restos/LXR/snobs.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "pizza-roma",
+   "nom": "Pizza Roma.it",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Pizzeria italienne",
+   "quartier": "Rue Khaled Ibn el-Walid (sud)",
+   "adresse": "Rue Saint-Joseph, El-Awameya",
+   "lat": 25.6885,
+   "lng": 32.6346,
+   "prix": "5 à 10 €",
+   "prix_min": 5,
+   "badges": [],
+   "texte": "Quand l'envie d'une vraie pizza se fait sentir entre deux temples : pâte fine, four bien chaud, pâtes et salades généreuses, dans une salle sans prétention adorée des voyageurs comme des habitants. Parfait aussi avec des enfants.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Fabryx98",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizza-napoletana.jpg",
+    "src": "img/restos/LXR/pizza-roma.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "golden-mug",
+   "nom": "Golden Mug",
+   "emoji": "☕",
+   "gamme": "petit",
+   "genre": "Café, gâteaux et petit-déjeuner",
+   "quartier": "Centre-ville (rive est)",
+   "adresse": "8 rue Mohamed Farid, près du souk",
+   "lat": 25.6972,
+   "lng": 32.6408,
+   "prix": "3 à 6 €",
+   "prix_min": 3,
+   "badges": [],
+   "texte": "Un petit café moderne au cœur de la ville, pour une pause au frais entre le souk et le temple : bon café, jus frais, gâteaux maison et petit-déjeuner servi toute la matinée. L'adresse que les voyageurs se recommandent pour souffler après la chaleur.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Garrett Ziegler",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkish_Coffee_with_Crema.jpg",
+    "src": "img/restos/LXR/golden-mug.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "kam-thai",
+   "nom": "Kam Thai",
+   "emoji": "🍛",
+   "gamme": "petit",
+   "genre": "Cuisine thaïlandaise",
+   "quartier": "Rue Khaled Ibn el-Walid (sud)",
+   "adresse": "Rue El-Madina el-Monawwara, El-Awameya",
+   "lat": 25.6868,
+   "lng": 32.6349,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "badges": [],
+   "texte": "Un détour inattendu par la Thaïlande au bord du Nil : curry vert, pad thaï, soupes parfumées à la citronnelle, préparés minute dans une petite salle chaleureuse. Une parenthèse épicée quand vous aurez envie de changer des tajines.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Kenamparo",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thai_Green_Curry_with_Rice.jpg",
+    "src": "img/restos/LXR/kam-thai.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "sofra",
+   "nom": "Sofra",
+   "emoji": "🕌",
+   "gamme": "moyen",
+   "genre": "Cuisine égyptienne de maison",
+   "quartier": "Centre-ville (rive est)",
+   "adresse": "90 rue Mohamed Farid",
+   "lat": 25.6949,
+   "lng": 32.6424,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une maison des années 1930 transformée en restaurant, meubles anciens, lanternes et toit-terrasse : l'adresse la plus réputée de Louxor pour la cuisine égyptienne d'autrefois. Pigeon farci au blé, molokheya, tajines cuits en pot de terre et mezzés délicats, comme chez une grand-mère du Saïd.",
+   "reservation": "conseille",
+   "reservation_delai": "le soir même ou la veille pour le toit-terrasse ; espèces de préférence, pas d'alcool",
+   "photo": {
+    "auteur": "Yosi I",
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Molokheya_hi_res.JPG",
+    "src": "img/restos/LXR/sofra.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "al-sahaby",
+   "nom": "Al Sahaby Lane",
+   "emoji": "🌙",
+   "gamme": "moyen",
+   "genre": "Tajines sur un toit-terrasse",
+   "quartier": "Centre-ville (rive est)",
+   "adresse": "Ruelle Al-Sahaby, entre le souk et le temple de Louxor",
+   "lat": 25.7016,
+   "lng": 32.6422,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Dans une ruelle à deux pas du temple, des tables dans la venelle et un toit-terrasse d'où l'on aperçoit le temple illuminé. On y vient pour les tajines de viande ou de légumes, les mezzés et les jus frais, dans une ambiance animée. Le restaurant le plus cité par les voyageurs à Louxor.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; arrivez tôt pour une table sur le toit",
+   "photo": {
+    "auteur": "Mohamed Kamal 84",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pylon_of_Luxor_Temple_at_night.jpg",
+    "src": "img/restos/LXR/al-sahaby.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "kababgy",
+   "nom": "El-Kababgy",
+   "emoji": "🔥",
+   "gamme": "moyen",
+   "genre": "Grillades au bord du Nil",
+   "quartier": "Corniche (rive est)",
+   "adresse": "Corniche du Nil, en contrebas du temple de Louxor",
+   "lat": 25.6968,
+   "lng": 32.6362,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "badges": [],
+   "texte": "Une grande terrasse posée sur la promenade du Nil, face à la rive ouest : kebab, kofta et poulet grillés au feu de bois, accompagnés de mezzés, de riz et de pain chaud. Au coucher du soleil, les felouques passent devant votre table.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Marie Thérèse Hébert & Jean Robert Thibault from Québec, Canada",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Égypte,_Louxor,_le_Nil_et_la_rive_Ouest_vus_de_l'Hôtel_Sonesta_St-Georges_(49992179413).jpg",
+    "src": "img/restos/LXR/kababgy.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "tout-ankh-amoun",
+   "nom": "Tout Ankh Amoun",
+   "emoji": "🦆",
+   "gamme": "moyen",
+   "genre": "Cuisine du chef, rive ouest",
+   "quartier": "Rive ouest (El-Bairat)",
+   "adresse": "Au bord du Nil, près du débarcadère du bac, rive ouest",
+   "lat": 25.7027,
+   "lng": 32.6337,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une institution de la rive ouest, au bord de l'eau face au temple de Louxor : une cuisine égyptienne familiale soignée, canard rôti, fattah, tajines et soupes, servie en terrasse. Parmi les adresses les mieux notées de toute la ville.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Oh127",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_Fattah.jpg",
+    "src": "img/restos/LXR/tout-ankh-amoun.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "hana",
+   "nom": "Hana Roof Top",
+   "emoji": "🥢",
+   "gamme": "moyen",
+   "genre": "Cuisine coréenne sur un toit",
+   "quartier": "Centre-ville (rive est)",
+   "adresse": "Face au temple de Louxor",
+   "lat": 25.7013,
+   "lng": 32.6423,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "badges": [],
+   "texte": "Un toit-terrasse face au temple de Louxor et une carte qui surprend : bibimbap, poulet frit coréen, ramen et kimchi. La vue sur les colonnes illuminées, le soir, vaut à elle seule la montée.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Cjkennedy15",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_with_egg.jpg",
+    "src": "img/restos/LXR/hana.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "lantern-room",
+   "nom": "The Lantern Room",
+   "emoji": "🏮",
+   "gamme": "moyen",
+   "genre": "Cuisine égyptienne et anglaise",
+   "quartier": "Rue Khaled Ibn el-Walid (sud)",
+   "adresse": "Rue Al-Rawda al-Sharifa, El-Awameya",
+   "lat": 25.6875,
+   "lng": 32.6328,
+   "prix": "10 à 18 €",
+   "prix_min": 10,
+   "badges": [],
+   "texte": "Une salle douillette éclairée de lanternes, adorée des Britanniques installés à Louxor : on y vient pour les grands classiques égyptiens bien faits comme pour une cuisine anglaise réconfortante, et l'om ali, ce gratin chaud de pâte feuilletée au lait et aux noix. L'accueil, attentif, fait le reste.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou le jour même, la salle est petite",
+   "photo": {
+    "auteur": "Reem Al-Kashif",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Om_Ali_Dessert.jpg",
+    "src": "img/restos/LXR/lantern-room.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "al-moudira",
+   "nom": "Al Moudira",
+   "emoji": "🏰",
+   "gamme": "haut",
+   "genre": "Cuisine orientale d'un palais",
+   "quartier": "Rive ouest (Dabaïya)",
+   "adresse": "Hôtel Al Moudira, Dabaïya, rive ouest",
+   "lat": 25.6844,
+   "lng": 32.5528,
+   "prix": "35 à 60 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Table d'un hôtel Relais & Châteaux",
+   "texte": "Un palais oriental sorti de nulle part, au bord du désert : coupoles, cours fleuries, mosaïques et lanternes. Le dîner aux chandelles dans le patio, cuisine orientale et méditerranéenne raffinée, est la soirée la plus élégante de la rive ouest.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille (réservation demandée aux personnes extérieures à l'hôtel)",
+   "photo": {
+    "auteur": "Tatakdh",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nourriture_terreste_dans_un_restaurant_libanais,_quartie_des_Grottes_à_Genêve_(cropped).jpg",
+    "src": "img/restos/LXR/al-moudira.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "steigenberger-thai",
+   "nom": "Steigenberger Thai",
+   "emoji": "🌶️",
+   "gamme": "haut",
+   "genre": "Thaïlandais au bord du Nil",
+   "quartier": "Rue Khaled Ibn el-Walid (sud)",
+   "adresse": "Hôtel Steigenberger Nile Palace, rue Khaled Ibn el-Walid",
+   "lat": 25.6878,
+   "lng": 32.6309,
+   "prix": "20 à 35 €",
+   "prix_min": 20,
+   "badges": [],
+   "texte": "La table thaïlandaise du Steigenberger Nile Palace, l'une des plus appréciées de Louxor : currys, soupes à la citronnelle et woks dans un décor feutré, avec le Nil en toile de fond.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Takeaway",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg",
+    "src": "img/restos/LXR/steigenberger-thai.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "miyako",
+   "nom": "Miyako",
+   "emoji": "🍣",
+   "gamme": "haut",
+   "genre": "Japonais et teppanyaki",
+   "quartier": "Rue Khaled Ibn el-Walid (sud)",
+   "adresse": "Hôtel Sonesta St. George, rue Khaled Ibn el-Walid",
+   "lat": 25.6888,
+   "lng": 32.6314,
+   "prix": "25 à 45 €",
+   "prix_min": 25,
+   "badges": [],
+   "texte": "Le japonais du Sonesta St. George : sushis, et surtout le spectacle du teppanyaki, où le chef fait virevolter couteaux et flammes sur la plaque, juste devant vous. Une soirée amusante, en famille ou à deux.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour une place au teppanyaki",
+   "photo": {
+    "auteur": "Dustin M. Ramsey",
+    "licence": "Attribution (licence libre)",
+    "page": "https://commons.wikimedia.org/wiki/File:Teppanyaki_chef_cooking_at_a_hibachi_in_a_Japanese_Steakhouse.jpg",
+    "src": "img/restos/LXR/miyako.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "casa-di-napoli",
+   "nom": "Casa di Napoli",
+   "emoji": "🍝",
+   "gamme": "haut",
+   "genre": "Italien",
+   "quartier": "Rue Khaled Ibn el-Walid (sud)",
+   "adresse": "Hôtel Steigenberger Nile Palace, rue Khaled Ibn el-Walid",
+   "lat": 25.6875,
+   "lng": 32.631,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "badges": [],
+   "texte": "Pâtes fraîches, risottos, pizzas au four et desserts italiens, servis dans une salle élégante ou sur la terrasse : l'une des tables italiennes les mieux notées de Louxor, avec le service soigné d'un grand hôtel.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Toniher",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Linguine-alle-vongole.jpg",
+    "src": "img/restos/LXR/casa-di-napoli.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "el-tarboush",
+   "nom": "El Tarboush",
+   "emoji": "🥙",
+   "gamme": "haut",
+   "genre": "Libanais",
+   "quartier": "Rue Khaled Ibn el-Walid (sud)",
+   "adresse": "Hôtel Steigenberger Nile Palace, rue Khaled Ibn el-Walid",
+   "lat": 25.6877,
+   "lng": 32.6311,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "badges": [],
+   "texte": "Un festin libanais à partager : houmous, taboulé, moutabal, falafels, puis grillades et chawarma, dans un décor oriental. Une belle table pour un dîner en groupe, avant une promenade sur la corniche.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Orenrosenfeld",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hummus_plate.jpg",
+    "src": "img/restos/LXR/el-tarboush.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "marsam",
+   "nom": "Marsam",
+   "emoji": "🌿",
+   "gamme": "haut",
+   "genre": "Dîner au jardin, rive ouest",
+   "quartier": "Rive ouest (Gourna)",
+   "adresse": "Hôtel Marsam, face aux Colosses de Memnon, rive ouest",
+   "lat": 25.7242,
+   "lng": 32.6065,
+   "prix": "12 à 25 €",
+   "prix_min": 12,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une maison de terre crue bâtie dans les années 1920 pour loger les archéologues de l'université de Chicago, devenue le plus ancien hôtel de la rive ouest au pied de la montagne thébaine. On dîne dans le jardin, sous les arbres, d'une cuisine égyptienne faite avec les légumes de la ferme voisine. Le charme intact de la rive ouest d'autrefois.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le dîner",
+   "photo": {
+    "auteur": "Leslie Seaton from Seattle, WA, USA",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_Entree_%286139521904%29.jpg",
+    "src": "img/restos/LXR/marsam.jpg",
+    "illustration": true
+   }
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "centre",
+   "nom": "Centre-ville et corniche",
+   "lat": 25.699,
+   "lng": 32.6405,
+   "texte": "Autour du temple de Louxor et du souk, le long de la corniche du Nil : des hôtels de toutes catégories, des adresses à petit prix dans les rues voisines, les restaurants et la vie du soir. Tout se fait à pied, et les felouques partent juste en face."
+  },
+  {
+   "id": "awameya",
+   "nom": "Rue Khaled Ibn el-Walid (sud)",
+   "lat": 25.688,
+   "lng": 32.631,
+   "texte": "La longue rue des grands hôtels au bord du Nil, au sud du centre : piscines et jardins face à la rive ouest, restaurants internationaux et bars. Plus calme que le centre, à 10 minutes de taxi des temples."
+  },
+  {
+   "id": "karnak",
+   "nom": "Karnak (nord)",
+   "lat": 25.727,
+   "lng": 32.656,
+   "texte": "Au nord de la ville, près des temples de Karnak : quelques hôtels-jardins au bord de l'eau, très au calme, pour une visite de Karnak à l'aube. Le centre est à 10 minutes de taxi."
+  },
+  {
+   "id": "gezira",
+   "nom": "Rive ouest : Gezira et El-Bairat",
+   "lat": 25.7045,
+   "lng": 32.6285,
+   "texte": "Juste en face du temple de Louxor, de l'autre côté du Nil : petits hôtels et maisons d'hôtes à l'ambiance de village, terrasses sur le fleuve et la montagne thébaine. Le bac public ou une barque vous ramène au centre en 5 minutes."
+  },
+  {
+   "id": "gourna",
+   "nom": "Rive ouest : au pied de la montagne",
+   "lat": 25.723,
+   "lng": 32.602,
+   "texte": "Entre les champs et la falaise, à quelques minutes des tombeaux et de Médinet Habou : hôtels de charme en terre crue et grandes demeures au calme absolu. Idéal pour visiter la rive ouest à l'aube ; prévoyez un taxi pour les soirées en ville."
+  }
+ ]
+}

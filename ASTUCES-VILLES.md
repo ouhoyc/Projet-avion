@@ -332,3 +332,8 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   des sites lisibles par `curl` sur `egymonuments.gov.eg/en/<museums|archaeological-sites|monuments>/<nom>` (ex. `giza-plateau`, `saqqara`, `cairo-citadel`, `the-coptic-museum`,
   `manial-palace-museum`) ; GEM : 1 830 livres depuis le 01/11/2026 (Egyptian Streets), billetterie `tickets.gem.eg` (prix non lisibles d'ici). Google Maps : Sequoia (Zamalek)
   « Définitivement fermé ». Commons : l'API sature (« 429 ») avec 2 recherches en parallèle ; télécharger la vignette `960px-` directement depuis l'adresse `thumburl` de la recherche.
+- Louxor (déc. 2026) : ville sans vol en ce moment (champ `ville`). Wanderlog mince (géo 79316, départ `geoCategory/75339`, 13 listes, ~150 lieux) ; Google Maps
+  en affichage limité (39 points, rive est et rive ouest, ~330 lieux) donne la note **sans le nombre d'avis** : nombres pris dans Wanderlog quand ils existent.
+  Prix officiels par `curl` sur `egymonuments.gov.eg/en/...` (adresses dans `/en/sitemap.aspx`) ; grille complète (tombeaux en option, tombeaux des Nobles par groupe,
+  Esna) sur `exploreluxor.org/luxor-entrance-fees`. Son et lumière : 20 $ (soundandlight.show). **Fermés** : Sofitel Winter Palace et son restaurant 1886 (travaux
+  mai 2026 → fin 2027), tombeau de Néfertari (depuis mars 2024). Peu de vrais restaurants haut de gamme : tables des grands hôtels (Steigenberger, Sonesta), Al Moudira.
