@@ -287,6 +287,24 @@ visibles via ?da=… (barre d'essai seulement dans ce cas) ; à supprimer une fo
 
 ## Fait
 
+- ✅ (01/12/2026) **Page guide du Caire** (`guides/CAI.json`, champ `ville` = Le Caire : pas de vol en ce moment), préparée en autonomie : 26 activités
+  (pyramides de Gizeh et Sphinx 700 livres ≈ 11 € (intérieur de Khéops 1 500 livres en plus) ; Grand Musée égyptien 1 830 livres ≈ 30 € depuis le 01/11/2026,
+  920 pour les enfants, créneau à réserver sur tickets.gem.eg ; musée de Tahrir 550 ; musée de la Civilisation (momies royales) 550 ; Saqqarah 600 ; Dahchour 200 ;
+  citadelle 550 ; sultan Hassan et Al-Rifaï 220 ; Ibn Touloun (gratuit) et Gayer-Anderson 100 ; Khan el-Khalili ; rue Al-Muizz ; Caire copte (musée 280) ;
+  musée d'Art islamique 340 ; parc Al-Azhar ; felouque ; tour du Caire 350 ; derviches de la Wekalet El-Ghouri 90 ; Zamalek ; centre-ville khédivial ; église
+  troglodyte du Mokattam ; palais du baron Empain 220 ; palais Manial 220 ; dromadaire face aux pyramides ; match d'Al Ahly (`club` = Al Ahly FC, `prix_match` 5 €,
+  Fan ID sur Tazkarti) ; Alexandrie ; Fayoum et Wadi el-Hitan (France Diplomatie : pas plus loin dans le désert)), tarifs officiels sur egymonuments.gov.eg
+  (taux : 1 € ≈ 62 livres). 18 restaurants (note pondérée, C = 4,289, 732 restaurants lus via 139 listes Wanderlog ; pas de Michelin en Égypte : MENA's 50 Best 2026,
+  Khufu's 1er, Zööba 32e, Sachi 37e ; Kazoku (25e) et Reif Kushiyaki (20e) écartés, à New Cairo, à 25 km), 5 quartiers (centre-ville et Garden City, Zamalek, Gizeh,
+  Caire islamique, Héliopolis), `transport` = un taxi (Uber ou Careem), formalités comme Hurghada (visa 30 $ à l'arrivée). **Réseaux sociaux (Apify) lancés**
+  (un lancement, 0,48 $ ; Reddit vide) : tendance si 2 réseaux et au moins 4-5 citations (pyramides, GEM, musée de Tahrir, Saqqarah, citadelle, Khan el-Khalili,
+  Al-Muizz, Caire copte, parc Al-Azhar, felouque, tour du Caire, Zamalek, centre-ville, dromadaire ; Abou Tarek, Zööba, Khufu's, 9 Pyramids Lounge).
+  Écartés : Sequoia (Zamalek, **définitivement fermé** d'après Google Maps), Felfela (3,6), Abou El Sid (3,8), El Fishawy (3,8 ; cité dans le texte du souk),
+  Café Riche (4,0 ; cité dans le centre-ville), Kebabgy (3,9), Taboula (doublon libanais/syrien avec Abou al Zouz). Prix estimés : parc Al-Azhar, felouque,
+  tour du Caire, derviches, dromadaire, match, excursions et tous les restaurants (cartes non publiées). 16 photos de restaurants d'illustration (vraies : la façade d'Abou Tarek,
+  la Grand Nile Tower du Revolving Restaurant). Correction au passage dans `ville.js` (`cityIn`) : « Que faire au Caire ? », « Photo du Caire »,
+  « dans tout le Caire » au lieu de « à Le Caire ».
+
 - ✅ (10/11/2026) **Prix vérifié en direct reporté partout** : après « Vérifier le prix en direct », la fiche de la liste
   (« Prix vérifié en direct »), le point de la carte et le lien vers le circuit prennent le prix vérifié (gardé 30 min) au lieu de
   l'ancien prix repéré. Test du propriétaire : Valence 18 déc. → 3 janv., 284 € repérés, 390 € vérifiés (vacances de Noël, prix

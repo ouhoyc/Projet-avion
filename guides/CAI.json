@@ -1,0 +1,1731 @@
+{
+ "city_code": "CAI",
+ "ville": "Le Caire",
+ "statut": "préparé en autonomie, prix relevés le 01/12/2026 (1 € ≈ 62 livres égyptiennes, 1 € ≈ 1,11 $)",
+ "verifie_le": "2026-12-01",
+ "prix_match": 5,
+ "transport": "un taxi (Uber ou Careem)",
+ "transport_loin": "un chauffeur ou un taxi (Uber ou Careem)",
+ "avant_de_partir": "Passeport ou carte d'identité valable au moins 6 mois après la date de retour ; avec la carte d'identité, prenez deux photos d'identité. Visa touristique à acheter à l'arrivée à l'aéroport : 30 $ en espèces (dollars ou euros). Avec la carte d'identité, vérifiez que le formulaire de visa remis à l'arrivée porte bien votre nom et le numéro complet de la carte.",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "hotel_petit_prix_max": 50,
+ "activites": [
+  {
+   "id": "pyramides",
+   "nom": "Pyramides de Gizeh et Sphinx",
+   "emoji": "🔺",
+   "type": "culture",
+   "quartier": "Gizeh (plateau des pyramides)",
+   "lat": 29.9773,
+   "lng": 31.1325,
+   "prix": 11,
+   "prix_detail": [
+    [
+     "Entrée du plateau (pyramides de l'extérieur, Sphinx, temple de la vallée)",
+     "700 livres ≈ 11 €"
+    ],
+    [
+     "Intérieur de la grande pyramide de Khéops",
+     "1 500 livres ≈ 24 € en plus"
+    ],
+    [
+     "Intérieur de Khéphren ou Mykérinos (ouvertes à tour de rôle)",
+     "≈ 2 à 5 € en plus"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "moitié prix ; gratuit avant 6 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 11,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      6
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "billets en ligne (site officiel) ou aux bornes du nouveau centre d'accueil, paiement par carte",
+   "duree": "3 à 4 h",
+   "moment": "Tous les jours de 7 h à 17 h ; arrivez à l'ouverture, avant la chaleur et les groupes",
+   "enfants": true,
+   "texte": "La seule des Sept Merveilles du monde antique encore debout, à vingt minutes du centre. Se tenir au pied de Khéops, 4 500 ans et 2,3 millions de blocs, puis croiser le regard du Sphinx : un frisson que les photos ne préparent pas. Depuis le belvédère du désert, les trois pyramides s'alignent comme sur les cartes postales.",
+   "site_officiel": "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau",
+   "note": "On entre désormais par le centre d'accueil côté Grand Musée, avec des navettes électriques sur le plateau. Refusez fermement les « guides » et chameliers qui vous abordent en disant que l'entrée est fermée ou gratuite : c'est l'arnaque la plus courante du Caire.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "kallerna",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sphinx_and_Pyramid_of_Khafre.jpg",
+    "src": "img/activites/CAI/pyramides.jpg"
+   }
+  },
+  {
+   "id": "gem",
+   "nom": "Grand Musée égyptien (GEM)",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Gizeh (à 2 km des pyramides)",
+   "lat": 29.9945,
+   "lng": 31.1197,
+   "prix": 30,
+   "prix_detail": [
+    [
+     "Entrée adulte (Arabes et étrangers, depuis le 1er novembre 2026)",
+     "1 830 livres ≈ 30 €"
+    ],
+    [
+     "Étudiants et enfants",
+     "920 livres ≈ 15 € ; gratuit avant 6 ans"
+    ],
+    [
+     "Expérience immersive (en option)",
+     "en supplément"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 30,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      15
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "sur tickets.gem.eg, avec un créneau d'entrée : quelques jours avant (complet certains jours)",
+   "duree": "3 à 4 h (une journée pour tout voir)",
+   "moment": "Galeries de 9 h à 18 h, jusqu'à 21 h le mercredi et le samedi",
+   "enfants": true,
+   "texte": "Le plus grand musée du monde consacré à une seule civilisation, ouvert en entier fin 2025 face aux pyramides. On grimpe le Grand Escalier bordé de pharaons géants jusqu'à la baie vitrée qui cadre Khéops, puis on découvre, réuni pour la première fois, tout le trésor de Toutânkhamon : son masque d'or, ses chars, son trône.",
+   "site_officiel": "https://visit-gem.com/",
+   "note": "Seul le site officiel tickets.gem.eg vend les billets au prix normal. Les photos sont permises (sans flash), sauf dans certaines salles de Toutânkhamon.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Slyronit",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Grand_Staircase.jpg",
+    "src": "img/activites/CAI/gem.jpg"
+   }
+  },
+  {
+   "id": "musee-egyptien",
+   "nom": "Musée égyptien de la place Tahrir",
+   "emoji": "🏺",
+   "type": "culture",
+   "quartier": "Centre-ville (place Tahrir)",
+   "lat": 30.0478,
+   "lng": 31.2336,
+   "prix": 9,
+   "prix_detail": [
+    [
+     "Entrée adulte",
+     "550 livres ≈ 9 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "275 livres ≈ 4,50 €"
+    ],
+    [
+     "Audioguide",
+     "75 livres ≈ 1,20 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 9,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      4.5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au guichet (fermeture des caisses à 16 h)",
+   "duree": "2 à 3 h",
+   "moment": "Tous les jours de 8 h à 17 h ; plus calme l'après-midi",
+   "enfants": true,
+   "texte": "Le vieux palais rose de 1902, caverne d'Ali Baba de l'égyptologie : des milliers de statues, sarcophages et bijoux serrés dans des vitrines en bois d'époque. Toutânkhamon est parti au GEM, mais il reste le trésor de Tanis, les portraits du Fayoum et ce charme de musée à l'ancienne qu'on ne trouve nulle part ailleurs.",
+   "site_officiel": "https://egymonuments.gov.eg/en/museums/egyptian-museum",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Egyptian_Museum,_Tahrir_Square,_Cairo,_Egypt2.jpg",
+    "src": "img/activites/CAI/musee-egyptien.jpg"
+   }
+  },
+  {
+   "id": "nmec",
+   "nom": "Musée national de la Civilisation (momies royales)",
+   "emoji": "👑",
+   "type": "culture",
+   "quartier": "Fostat (Vieux Caire)",
+   "lat": 30.0084,
+   "lng": 31.2481,
+   "prix": 9,
+   "prix_detail": [
+    [
+     "Entrée adulte (salle des momies comprise)",
+     "550 livres ≈ 9 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "300 livres ≈ 5 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 9,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au guichet (fermeture des caisses à 16 h)",
+   "duree": "2 h",
+   "moment": "Tous les jours de 9 h à 17 h",
+   "enfants": true,
+   "texte": "Le face-à-face le plus saisissant du Caire : dans une salle plongée dans la pénombre reposent vingt momies royales, dont Ramsès II et la reine Hatchepsout, arrivées ici en 2021 lors d'une parade dorée retransmise dans le monde entier. Le reste du musée raconte 7 000 ans d'histoire égyptienne, des pharaons à nos jours.",
+   "site_officiel": "https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec",
+   "note": "Photos interdites dans la salle des momies.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Roland Unger",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NMEC-MainEntrance.jpg",
+    "src": "img/activites/CAI/nmec.jpg"
+   }
+  },
+  {
+   "id": "saqqarah",
+   "nom": "Saqqarah, la pyramide à degrés",
+   "emoji": "🏜️",
+   "type": "culture",
+   "quartier": "Saqqarah (30 km au sud)",
+   "lat": 29.8713,
+   "lng": 31.2165,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée du site",
+     "600 livres ≈ 10 €"
+    ],
+    [
+     "Intérieur de la pyramide de Djéser",
+     "280 livres ≈ 4,50 €"
+    ],
+    [
+     "Sérapéum",
+     "340 livres ≈ 5,50 €"
+    ],
+    [
+     "Excursion Saqqarah, Memphis et Dahchour avec chauffeur",
+     "≈ 40 à 60 € par personne"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      5
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le chauffeur ; billets sur place",
+   "duree": "Demi-journée",
+   "moment": "Tous les jours de 8 h à 17 h ; le matin, avant la chaleur",
+   "enfants": true,
+   "texte": "La toute première pyramide de l'histoire, celle de Djéser, élevée vers 2650 avant notre ère, au milieu d'un désert presque vide de touristes. On descend dans des tombeaux aux couleurs intactes, on parcourt les galeries géantes du Sérapéum, et l'on comprend d'où viennent les pyramides de Gizeh.",
+   "site_officiel": "https://egymonuments.gov.eg/en/archaeological-sites/saqqara",
+   "note": "Les sites sont éloignés les uns des autres : prenez un chauffeur pour la demi-journée, en y ajoutant Dahchour.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saqqara,_Pyramid_of_Djoser,_Ancient_Egypt.jpg",
+    "src": "img/activites/CAI/saqqarah.jpg"
+   }
+  },
+  {
+   "id": "dahchour",
+   "nom": "Dahchour, pyramides rhomboïdale et rouge",
+   "emoji": "🔻",
+   "type": "culture",
+   "quartier": "Dahchour (40 km au sud)",
+   "lat": 29.8086,
+   "lng": 31.2061,
+   "prix": 3,
+   "prix_detail": [
+    [
+     "Entrée du site",
+     "200 livres ≈ 3 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "100 livres ≈ 1,60 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      1.6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au guichet",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 8 h à 16 h ; à combiner avec Saqqarah",
+   "enfants": true,
+   "texte": "Les deux pyramides de Snéfrou, le père de Khéops, presque pour soi tout seul : la rhomboïdale, à la pente cassée en plein chantier, et la rouge, première vraie pyramide lisse, où l'on descend par un long couloir jusqu'à des chambres funéraires voûtées. Le Gizeh d'avant les foules.",
+   "site_officiel": "https://egymonuments.gov.eg/en/archaeological-sites/dahshur",
+   "note": "La descente dans la pyramide rouge (60 m de couloir bas) est déconseillée aux claustrophobes.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Jorge Láscar from Melbourne, Australia",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_featuring_the_original_polished_limestone_outer_casing_that_the_pyramids_used_to_have_(14616487960).jpg",
+    "src": "img/activites/CAI/dahchour.jpg"
+   }
+  },
+  {
+   "id": "citadelle",
+   "nom": "Citadelle de Saladin et mosquée Méhémet-Ali",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Citadelle",
+   "lat": 30.0287,
+   "lng": 31.2599,
+   "prix": 9,
+   "prix_detail": [
+    [
+     "Entrée de la citadelle (mosquées et musées compris)",
+     "550 livres ≈ 9 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "275 livres ≈ 4,50 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 9,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      4.5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au guichet, carte bancaire",
+   "duree": "2 h",
+   "moment": "Tous les jours de 8 h à 17 h ; par temps clair, on voit les pyramides",
+   "enfants": true,
+   "texte": "Perchée sur sa colline depuis le XIIe siècle, la forteresse de Saladin domine toute la ville. Sa mosquée d'albâtre aux minarets crayon, bâtie par Méhémet-Ali, est la silhouette la plus célèbre du Caire ; depuis ses terrasses, un océan de minarets s'étend jusqu'aux pyramides, posées à l'horizon.",
+   "site_officiel": "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel",
+   "note": "Tenue couvrante dans les mosquées (épaules et genoux ; foulard prêté aux femmes).",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "kallerna",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_Mosque_1.jpg",
+    "src": "img/activites/CAI/citadelle.jpg"
+   }
+  },
+  {
+   "id": "sultan-hassan",
+   "nom": "Mosquées du sultan Hassan et Al-Rifaï",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Citadelle (place Salah-el-Din)",
+   "lat": 30.0322,
+   "lng": 31.2564,
+   "prix": 3.5,
+   "prix_detail": [
+    [
+     "Billet commun pour les deux mosquées",
+     "220 livres ≈ 3,50 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "110 livres ≈ 1,80 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3.5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      1.8
+     ]
+    ]
+   },
+   "reservation": "libre",
+   "reservation_delai": "au guichet, au pied des mosquées",
+   "duree": "1 h",
+   "moment": "Tous les jours de 8 h à 17 h, sauf pendant la prière du vendredi midi",
+   "enfants": true,
+   "texte": "Deux géantes face à face, au pied de la citadelle. La madrasa du sultan Hassan (1363), chef-d'œuvre de l'art mamelouk, impressionne par sa cour gigantesque et ses voûtes de 30 mètres ; en face, Al-Rifaï abrite les tombeaux du dernier chah d'Iran et des rois d'Égypte.",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan",
+   "note": "Tenue couvrante ; on se déchausse à l'entrée.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kairo_Sultan_Hassan_Moschee_BW_1.jpg",
+    "src": "img/activites/CAI/sultan-hassan.jpg"
+   }
+  },
+  {
+   "id": "ibn-touloun",
+   "nom": "Mosquée Ibn Touloun et maison Gayer-Anderson",
+   "emoji": "🌀",
+   "type": "culture",
+   "quartier": "Sayeda Zeinab",
+   "lat": 30.0287,
+   "lng": 31.2494,
+   "prix": 1.6,
+   "prix_detail": [
+    [
+     "Mosquée Ibn Touloun",
+     "gratuit"
+    ],
+    [
+     "Musée Gayer-Anderson (maison ottomane voisine)",
+     "100 livres ≈ 1,60 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 1.6,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      0.8
+     ]
+    ]
+   },
+   "reservation": "libre",
+   "reservation_delai": "accès libre ; musée au guichet",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 9 h à 16 h ; la lumière de fin d'après-midi dans la cour est magique",
+   "enfants": true,
+   "texte": "La plus vieille mosquée du Caire encore intacte (879), immense cour carrée d'une sérénité absolue, et son minaret à escalier extérieur en spirale, qu'on grimpe pour une vue à 360°. Juste à côté, la maison Gayer-Anderson, palais ottoman plein de moucharabiehs, a servi de décor à « L'Espion qui m'aimait ».",
+   "site_officiel": "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "ولاء",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo26.jpg",
+    "src": "img/activites/CAI/ibn-touloun.jpg"
+   }
+  },
+  {
+   "id": "khan-el-khalili",
+   "nom": "Souk de Khan el-Khalili",
+   "emoji": "🏮",
+   "type": "balade",
+   "quartier": "Le Caire islamique (Al-Hussein)",
+   "lat": 30.0477,
+   "lng": 31.2623,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade dans le souk",
+     "gratuit"
+    ],
+    [
+     "Thé à la menthe au café El Fishawy",
+     "≈ 2 à 3 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "accès libre",
+   "duree": "2 h",
+   "moment": "Tous les jours ; le soir, quand les lanternes s'allument et que la place Al-Hussein s'anime",
+   "enfants": true,
+   "texte": "Le grand bazar du Caire depuis 1382 : un dédale de ruelles couvertes où s'empilent lanternes ciselées, épices, parfums, cuivres et tissus. On marchande en riant, on se perd sous les arcades mameloukes, puis on s'assoit au café El Fishawy, ouvert depuis plus de deux siècles, entre miroirs et fumée de chicha.",
+   "note": "Marchandez : le premier prix est souvent trois fois trop haut. Méfiez-vous des rabatteurs qui vous emmènent dans une boutique « de leur cousin ».",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "V Manninen from Funland",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Khan_el-Khalili_market_in_Cairo,_Egypt_(2743501345).jpg",
+    "src": "img/activites/CAI/khan-el-khalili.jpg"
+   }
+  },
+  {
+   "id": "al-muizz",
+   "nom": "Rue Al-Muizz et Bab Zuweila",
+   "emoji": "🕌",
+   "type": "balade",
+   "quartier": "Le Caire islamique (Gamaliya)",
+   "lat": 30.0513,
+   "lng": 31.2614,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade dans la rue",
+     "gratuit"
+    ],
+    [
+     "Billet commun des monuments (Qalawun, Barquq, Beit El-Suhaymi…)",
+     "≈ 4 à 6 €"
+    ],
+    [
+     "Montée aux minarets de Bab Zuweila",
+     "≈ 2 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "accès libre ; billets des monuments sur place",
+   "duree": "2 à 3 h",
+   "moment": "En fin d'après-midi et le soir, quand les façades sont éclairées ; rue piétonne le soir",
+   "enfants": true,
+   "texte": "Un kilomètre de Moyen Âge à ciel ouvert, la plus forte concentration de monuments islamiques au monde : mosquées, madrasas, fontaines et palais mamelouks alignés de la porte Bab el-Futuh à Bab Zuweila. Du haut des minarets de la porte, la vue plonge sur les toits et les coupoles de la vieille ville.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Radosław Botev",
+    "licence": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrasa_of_al-Nasir_Muhammad_-_Muizz_Street_Cairo_(2).jpg",
+    "src": "img/activites/CAI/al-muizz.jpg"
+   }
+  },
+  {
+   "id": "caire-copte",
+   "nom": "Le Caire copte et l'église suspendue",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Vieux Caire (Mar Girgis)",
+   "lat": 30.0053,
+   "lng": 31.2302,
+   "prix": 4.5,
+   "prix_detail": [
+    [
+     "Églises (suspendue, Saint-Serge) et synagogue Ben Ezra",
+     "gratuit"
+    ],
+    [
+     "Musée copte",
+     "280 livres ≈ 4,50 €"
+    ],
+    [
+     "Étudiants et enfants (musée)",
+     "140 livres ≈ 2,30 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4.5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2.3
+     ]
+    ]
+   },
+   "reservation": "libre",
+   "reservation_delai": "accès libre ; musée au guichet",
+   "duree": "2 h",
+   "moment": "Tous les jours ; églises fermées pendant les messes du dimanche matin",
+   "enfants": true,
+   "texte": "Dans l'enceinte de la forteresse romaine de Babylone, un village de ruelles pavées où se serrent les plus vieilles églises d'Égypte : l'église « suspendue » au-dessus d'une porte romaine, Saint-Serge bâtie là où la Sainte Famille se serait réfugiée, et la synagogue Ben Ezra. Le musée copte expose icônes et tissus d'une finesse rare.",
+   "site_officiel": "https://egymonuments.gov.eg/en/museums/the-coptic-museum",
+   "note": "Métro ligne 1, station Mar Girgis, juste devant.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Ovedc",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Hanging_Church_(Cairo)_-_01.jpg",
+    "src": "img/activites/CAI/caire-copte.jpg"
+   }
+  },
+  {
+   "id": "art-islamique",
+   "nom": "Musée d'Art islamique",
+   "emoji": "🪔",
+   "type": "culture",
+   "quartier": "Bab el-Khalq",
+   "lat": 30.0444,
+   "lng": 31.2523,
+   "prix": 5.5,
+   "prix_detail": [
+    [
+     "Entrée adulte",
+     "340 livres ≈ 5,50 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "170 livres ≈ 2,80 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5.5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      2.8
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au guichet",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 9 h à 17 h",
+   "enfants": true,
+   "texte": "L'une des plus belles collections d'art islamique au monde, dans un palais néo-mamelouk : lampes de mosquée en verre émaillé, boiseries ciselées, céramiques d'Iznik, tapis persans et astrolabes. Un musée calme et lumineux, parfait pour souffler entre deux visites.",
+   "site_officiel": "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "richardavis",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Islamic_Art,_Cairo.jpg",
+    "src": "img/activites/CAI/art-islamique.jpg"
+   }
+  },
+  {
+   "id": "parc-al-azhar",
+   "nom": "Parc Al-Azhar au coucher du soleil",
+   "emoji": "🌇",
+   "type": "vue",
+   "quartier": "Darb el-Ahmar",
+   "lat": 30.0408,
+   "lng": 31.265,
+   "prix": 1,
+   "prix_detail": [
+    [
+     "Entrée du parc",
+     "≈ 1 à 2 € (plus cher le soir et le week-end)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 1,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      0.5
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "libre",
+   "reservation_delai": "au guichet de la rue Salah-Salem",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 9 h à 22 h ; une heure avant le coucher du soleil",
+   "enfants": true,
+   "texte": "Un jardin de 30 hectares créé sur une ancienne décharge, devenu le balcon le plus romantique du Caire. Pelouses, fontaines et allées de palmiers face à la ville islamique : au coucher du soleil, les mille minarets se découpent en ombres chinoises et l'appel à la prière monte de partout à la fois.",
+   "site_officiel": "https://akdn.org/project/al-azhar-park",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Waynemowery",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Azhar_Sunset.jpg",
+    "src": "img/activites/CAI/parc-al-azhar.jpg"
+   }
+  },
+  {
+   "id": "felouque",
+   "nom": "Felouque sur le Nil",
+   "emoji": "⛵",
+   "type": "balade",
+   "quartier": "Corniche (Garden City, Zamalek)",
+   "lat": 30.0398,
+   "lng": 31.2289,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Felouque privée, 1 h (prix pour le bateau, à partager)",
+     "≈ 400 à 700 livres ≈ 7 à 12 €"
+    ],
+    [
+     "Par personne pour un petit groupe",
+     "≈ 3 à 8 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      5,
+      0
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "sur les embarcadères de la corniche, prix fixé avant d'embarquer",
+   "duree": "1 h",
+   "moment": "Une heure avant le coucher du soleil",
+   "enfants": true,
+   "texte": "Le moment le plus doux d'un séjour au Caire : glisser en silence sur le Nil à bord d'une felouque à voile latine, tandis que le soleil rougit les tours de la corniche et que le vacarme de la ville s'éteint. On peut apporter de quoi grignoter ; le marin met parfois de la musique.",
+   "note": "Fixez le prix et la durée avant d'embarquer, pour le bateau entier.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Myousry6666",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FELUCCA_NILE_TRIP_(2).jpg",
+    "src": "img/activites/CAI/felouque.jpg"
+   }
+  },
+  {
+   "id": "tour-du-caire",
+   "nom": "Tour du Caire",
+   "emoji": "🗼",
+   "type": "vue",
+   "quartier": "Zamalek (île de Gezira)",
+   "lat": 30.0459,
+   "lng": 31.2243,
+   "prix": 6,
+   "prix_detail": [
+    [
+     "Montée à la plateforme (187 m)",
+     "350 livres ≈ 6 €"
+    ],
+    [
+     "Billet coupe-file avec bon pour le café ou le restaurant",
+     "≈ 4 à 8 € de plus"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 6,
+    "enfants": [
+     [
+      5,
+      0
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au guichet ; attente le soir",
+   "duree": "1 h",
+   "moment": "Tous les jours de 9 h à 1 h ; au coucher du soleil ou de nuit",
+   "enfants": true,
+   "texte": "La tour en forme de fleur de lotus (1961), plus haute que la grande pyramide, offre la plus belle vue d'ensemble sur le Caire : le Nil et ses îles, la citadelle, la marée des toits et, par temps clair, les pyramides au loin. Spectaculaire au coucher du soleil, quand la ville s'illumine.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Mohammed khaleefa",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo_tower_night_view_from_above.jpg",
+    "src": "img/activites/CAI/tour-du-caire.jpg"
+   }
+  },
+  {
+   "id": "tanoura",
+   "nom": "Derviches tourneurs à la Wekalet El-Ghouri",
+   "emoji": "💫",
+   "type": "sortir",
+   "quartier": "Le Caire islamique (Al-Azhar)",
+   "lat": 30.0458,
+   "lng": 31.2588,
+   "prix": 1.5,
+   "prix_detail": [
+    [
+     "Spectacle de la troupe Al-Tannoura",
+     "90 livres ≈ 1,50 €"
+    ],
+    [
+     "Soirée avec transfert et dîner par une agence",
+     "≈ 40 à 60 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 1.5,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "arrivez une heure avant : premiers arrivés, premiers placés",
+   "duree": "1 h 30",
+   "moment": "Plusieurs soirs par semaine (souvent samedi, lundi et mercredi), vers 19 h ou 20 h",
+   "enfants": true,
+   "texte": "Dans le caravansérail du XVIe siècle d'El-Ghouri, les danseurs de tannoura tournent sans fin dans leurs jupes multicolores qui s'ouvrent comme des corolles, portés par les flûtes et les tambours soufis. Envoûtant, très peu cher, et l'un des plus beaux spectacles du Caire.",
+   "note": "Les jours et l'heure changent selon la saison : vérifiez sur place ou auprès de votre hôtel.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Adel abd Elaal",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanoura_magic2.jpg",
+    "src": "img/activites/CAI/tanoura.jpg"
+   }
+  },
+  {
+   "id": "zamalek",
+   "nom": "Zamalek, l'île chic",
+   "emoji": "🌳",
+   "type": "balade",
+   "quartier": "Zamalek",
+   "lat": 30.0626,
+   "lng": 31.2197,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "accès libre",
+   "duree": "2 h",
+   "moment": "En fin de journée et le soir",
+   "enfants": true,
+   "texte": "L'île verte du Nil, refuge des ambassades et des villas Belle Époque : rues ombragées de banians, galeries d'art, librairies, boutiques de créateurs et cafés où se retrouve la jeunesse branchée du Caire. Le bon endroit pour respirer et finir la soirée sur un toit-terrasse.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Slyronit",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nile_waterfront_in_Zamalek_03.jpg",
+    "src": "img/activites/CAI/zamalek.jpg"
+   }
+  },
+  {
+   "id": "centre-ville",
+   "nom": "Centre-ville khédivial (Wust el-Balad)",
+   "emoji": "🏙️",
+   "type": "balade",
+   "quartier": "Centre-ville",
+   "lat": 30.048,
+   "lng": 31.24,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "accès libre",
+   "duree": "2 h",
+   "moment": "Le soir, quand les vitrines s'allument et que les trottoirs débordent",
+   "enfants": true,
+   "texte": "Le « Paris du Nil » voulu par le khédive Ismaïl au XIXe siècle : immeubles haussmanniens et Art déco, passages, vieux cafés littéraires comme le Café Riche, cinémas et pâtisseries d'époque, autour des places Talaat-Harb et Tahrir. Un décor de film un peu décati, qui ne dort jamais.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Heba otefy",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Talaat_Harb_square.jpg",
+    "src": "img/activites/CAI/centre-ville.jpg"
+   }
+  },
+  {
+   "id": "eglise-rupestre",
+   "nom": "Monastère Saint-Simon, l'église troglodyte",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Mokattam (Manshiyat Nasser)",
+   "lat": 30.0329,
+   "lng": 31.278,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuit (don apprécié)"
+    ],
+    [
+     "Taxi aller-retour depuis le centre",
+     "≈ 5 à 8 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "accès libre",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 8 h à 17 h, sauf pendant les messes",
+   "enfants": true,
+   "texte": "Une cathédrale de 20 000 places creusée dans la falaise du Mokattam, au-dessus du quartier des chiffonniers coptes : gradins taillés dans le roc, reliefs sculptés à même la montagne. On traverse un quartier hors du temps avant de découvrir ce lieu stupéfiant, inconnu de la plupart des visiteurs.",
+   "note": "Venez en taxi jusqu'au monastère : la traversée du quartier des chiffonniers à pied est longue et déroutante.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Sherif Louis Kamel",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC01535-1-4_EE_2_-Deer_Samaan_El_kharaz_-_Mokattam_-_Sherif_Louis.jpg",
+    "src": "img/activites/CAI/eglise-rupestre.jpg"
+   }
+  },
+  {
+   "id": "palais-baron",
+   "nom": "Palais du baron Empain",
+   "emoji": "🏯",
+   "type": "culture",
+   "quartier": "Héliopolis",
+   "lat": 30.0868,
+   "lng": 31.3302,
+   "prix": 3.5,
+   "prix_detail": [
+    [
+     "Entrée",
+     "220 livres ≈ 3,50 €"
+    ],
+    [
+     "Accès au toit-terrasse",
+     "120 livres ≈ 2 € en plus"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "110 livres ≈ 1,80 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3.5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      1.8
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au guichet",
+   "duree": "1 h",
+   "moment": "Tous les jours de 9 h à 17 h",
+   "enfants": true,
+   "texte": "Un palais hindou surgi en plein Caire : le baron belge Édouard Empain, fondateur d'Héliopolis, se fit construire en 1911 cette folie inspirée d'Angkor, hérissée de bouddhas, d'éléphants et de dragons. Restauré en 2020, c'est l'un des décors les plus photographiés de la ville.",
+   "site_officiel": "https://egymonuments.gov.eg/en/monuments/baron-empain-palace",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Senni555",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baron_Empain_Palace_in_Heliopolis.jpg",
+    "src": "img/activites/CAI/palais-baron.jpg"
+   }
+  },
+  {
+   "id": "palais-manial",
+   "nom": "Palais Manial du prince Mohamed-Ali",
+   "emoji": "🌴",
+   "type": "culture",
+   "quartier": "Île de Roda (Manial)",
+   "lat": 30.027,
+   "lng": 31.2296,
+   "prix": 3.5,
+   "prix_detail": [
+    [
+     "Entrée",
+     "220 livres ≈ 3,50 €"
+    ],
+    [
+     "Étudiants et enfants dès 6 ans",
+     "110 livres ≈ 1,80 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3.5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      1.8
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au guichet (fermeture des caisses à 16 h)",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 9 h à 17 h",
+   "enfants": true,
+   "texte": "Le palais d'un prince esthète des années 1900, au bord du Nil : salons ottomans, persans, andalous et mamelouks, plafonds dorés, faïences et une salle du trône somptueuse, dans un jardin tropical de banians géants. Un joyau méconnu, souvent presque désert.",
+   "site_officiel": "https://egymonuments.gov.eg/en/museums/manial-palace-museum",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Summering2018",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prince_Muhammad_Ali_Palace_Manial_Cairo.jpg",
+    "src": "img/activites/CAI/palais-manial.jpg"
+   }
+  },
+  {
+   "id": "dromadaire",
+   "nom": "Dromadaire ou cheval face aux pyramides",
+   "emoji": "🐪",
+   "type": "nature",
+   "quartier": "Gizeh (désert des pyramides)",
+   "lat": 29.9748,
+   "lng": 31.126,
+   "prix": 20,
+   "prix_detail": [
+    [
+     "Balade d'une heure à dromadaire ou à cheval, avec photo au panorama",
+     "≈ 15 à 30 €"
+    ],
+    [
+     "Au coucher du soleil, avec une écurie de Nazlet el-Semman",
+     "≈ 25 à 40 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 20,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille, auprès de votre hôtel ou d'une écurie connue",
+   "duree": "1 à 2 h",
+   "moment": "Au lever ou au coucher du soleil",
+   "enfants": true,
+   "texte": "La photo de rêve : longer le désert à dos de dromadaire, les trois pyramides alignées sur l'horizon doré. Partir d'une écurie du village de Nazlet el-Semman permet de s'éloigner des foules, jusqu'aux dunes d'où la vue sur le plateau est la plus belle.",
+   "note": "Ne montez pas avec les chameliers qui racolent sur le plateau (prix qui triplent à l'arrivée) ; choisissez une écurie dont les animaux sont bien nourris et soignés.",
+   "badges": [
+    "tendance"
+   ],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Ludovic Delot",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_Pyramids_Egypt_Camels_Desert_Landscape_Photo_by_Ludovic_Delot_Bravo.jpg",
+    "src": "img/activites/CAI/dromadaire.jpg"
+   }
+  },
+  {
+   "id": "al-ahly",
+   "nom": "Match d'Al Ahly au stade international du Caire",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Nasr City",
+   "lat": 30.0691,
+   "lng": 31.3122,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Billet de championnat (Tazkarti)",
+     "≈ 3 à 10 €"
+    ],
+    [
+     "Grands matchs (derby contre le Zamalek, Ligue des champions africaine)",
+     "plus cher, et vite complet"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "sur Tazkarti, quelques jours avant, avec une carte de supporter (Fan ID) demandée en ligne avec votre passeport",
+   "duree": "3 h",
+   "moment": "Les soirs de match",
+   "enfants": true,
+   "club": "Al Ahly FC",
+   "texte": "Le club le plus titré d'Afrique, véritable religion au Caire : quand le « Club du siècle » joue au stade international, 70 000 voix chantent en rouge. Une ambiance électrique, au cœur de la passion égyptienne pour le football.",
+   "site_officiel": "https://www.tazkarti.com/",
+   "note": "Billets nominatifs uniquement sur Tazkarti (Fan ID obligatoire, à demander quelques jours avant) ; jauges parfois réduites par les autorités.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Crosskimo",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo_stadium_Egypt_vs_Senegal.jpg",
+    "src": "img/activites/CAI/al-ahly.jpg"
+   }
+  },
+  {
+   "id": "alexandrie",
+   "nom": "Alexandrie en une journée",
+   "emoji": "🌊",
+   "type": "balade",
+   "quartier": "Alexandrie (2 h 30 de route ou de train)",
+   "lat": 31.214,
+   "lng": 29.8856,
+   "prix": 80,
+   "prix_detail": [
+    [
+     "Journée avec chauffeur et guide (citadelle de Qaitbay, catacombes, colonne de Pompée, bibliothèque)",
+     "≈ 60 à 100 € par personne"
+    ],
+    [
+     "En train express (2 h 30) et sur place en taxi",
+     "≈ 15 à 25 € plus les entrées"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 80,
+    "enfants": [
+     [
+      11,
+      60
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "duree": "Journée (7 h - 20 h)",
+   "moment": "Toute l'année ; plus doux qu'au Caire en été",
+   "enfants": true,
+   "texte": "La perle de la Méditerranée fondée par Alexandre le Grand : la citadelle de Qaitbay posée là où se dressait le Phare, les catacombes de Kom el-Chouqafa, la nouvelle Bibliothèque d'Alexandrie et la grande corniche en arc de cercle, avec un poisson grillé face à la mer.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "لا روسا",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_014.JPG",
+    "src": "img/activites/CAI/alexandrie.jpg"
+   }
+  },
+  {
+   "id": "fayoum",
+   "nom": "Fayoum et la vallée des Baleines",
+   "emoji": "🐋",
+   "type": "nature",
+   "quartier": "Fayoum (2 h au sud-ouest)",
+   "lat": 29.2706,
+   "lng": 30.0436,
+   "prix": 90,
+   "prix_detail": [
+    [
+     "Journée en 4x4 avec guide : Wadi el-Hitan, cascades de Wadi el-Rayan, lac Qaroun",
+     "≈ 70 à 110 € par personne"
+    ],
+    [
+     "Entrée de Wadi el-Hitan (Unesco)",
+     "≈ 5 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 90,
+    "enfants": [
+     [
+      11,
+      70
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "deux ou trois jours avant (agence reconnue)",
+   "duree": "Journée (7 h - 19 h)",
+   "moment": "D'octobre à avril ; trop chaud en été",
+   "enfants": true,
+   "texte": "Une journée de désert à deux heures du Caire : à Wadi el-Hitan, classé à l'Unesco, des squelettes de baleines de 40 millions d'années gisent dans le sable, au milieu de rochers sculptés par le vent. On finit par les cascades de Wadi el-Rayan et le coucher du soleil sur les dunes.",
+   "note": "France Diplomatie autorise la visite de la vallée des Baleines mais déconseille d'aller plus loin dans le désert : passez par une agence reconnue, de jour.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Clr202 (Christoph Rohner) at de.wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorudon_atrox_fossil_at_Wadi_El-Hitan,_Egypt,_March_2008.jpg",
+    "src": "img/activites/CAI/fayoum.jpg"
+   }
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "abou-tarek",
+   "nom": "Koshary Abou Tarek",
+   "emoji": "🍲",
+   "gamme": "petit",
+   "genre": "Koshari, le plat national",
+   "quartier": "Centre-ville",
+   "adresse": "16 rue Champollion (angle rue Marouf), centre-ville",
+   "lat": 30.050087,
+   "lng": 31.2379293,
+   "prix": "2 à 4 €",
+   "prix_min": 2,
+   "badges": [
+    "institution",
+    "tendance"
+   ],
+   "texte": "Le temple du koshari depuis 1950 : quatre étages de salles bondées pour un seul plat, ce mélange réconfortant de riz, lentilles, pâtes et pois chiches, nappé de sauce tomate épicée, d'ail au vinaigre et d'oignons frits. Servi en quelques secondes, pour presque rien. Un passage obligé.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation, service non-stop",
+   "photo": {
+    "auteur": "Francesco Gasparetti from Senigallia, Italy",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg",
+    "src": "img/restos/CAI/abou-tarek.jpg"
+   }
+  },
+  {
+   "id": "zooba",
+   "nom": "Zööba",
+   "emoji": "🥙",
+   "gamme": "petit",
+   "genre": "Street food égyptienne revisitée",
+   "quartier": "Zamalek",
+   "adresse": "16 rue du 26-Juillet, Zamalek",
+   "lat": 30.0610723,
+   "lng": 31.2193064,
+   "prix": "5 à 10 €",
+   "prix_min": 5,
+   "badges": [
+    "recompense",
+    "tendance"
+   ],
+   "recompense": "32e des 50 meilleurs restaurants du Moyen-Orient et d'Afrique du Nord (2026)",
+   "texte": "La cuisine de rue du Caire en version pop et colorée : ta'ameya (falafel égyptien aux fèves) verte d'herbes, hawawshi croustillant, koshari, foul, jus de canne et desserts de quartier, dans une petite salle aux néons. Classé parmi les 50 meilleurs restaurants de la région, pour le prix d'un sandwich.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Hosary",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg",
+    "src": "img/restos/CAI/zooba.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "fasahet-somaya",
+   "nom": "Fasahet Somaya",
+   "emoji": "🥘",
+   "gamme": "petit",
+   "genre": "Cuisine maison égyptienne",
+   "quartier": "Centre-ville (Bab el-Louq)",
+   "adresse": "59 rue El-Falaki, Bab el-Louq",
+   "lat": 30.0456905,
+   "lng": 31.2402581,
+   "prix": "5 à 10 €",
+   "prix_min": 5,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une minuscule salle de quelques tables où Somaya cuisine comme une mère égyptienne : molokheya, mahshi (légumes farcis), lapin, pigeon farci, ragoûts du jour écrits au tableau. Arrivez tôt, les plats partent vite. L'adresse que les Cairotes donnent à leurs amis.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; venez dès l'ouverture (vers 13 h)",
+   "photo": {
+    "auteur": "Habib M'henni",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Molokheya_Egypt,_2012.JPG",
+    "src": "img/restos/CAI/fasahet-somaya.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "sobhy-kaber",
+   "nom": "Sobhy Kaber",
+   "emoji": "🍖",
+   "gamme": "petit",
+   "genre": "Grillades et kofta, géant populaire",
+   "quartier": "Rod el-Farag (Choubra)",
+   "adresse": "151 rue Ebeid, Rod el-Farag",
+   "lat": 30.0837916,
+   "lng": 31.2344225,
+   "prix": "10 à 15 €",
+   "prix_min": 10,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Le roi des grillades du Caire : des salles immenses, des serveurs qui courent et des plateaux de kofta, côtelettes d'agneau, pigeon farci et fatta qui défilent sans arrêt. Une institution populaire où toute la ville vient faire la fête en famille. Copieux et inoubliable.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; attente possible le soir",
+   "photo": {
+    "auteur": "Mona Abo-Abda",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_Kofta.jpg",
+    "src": "img/restos/CAI/sobhy-kaber.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "el-abd",
+   "nom": "El Abd",
+   "emoji": "🧁",
+   "gamme": "petit",
+   "genre": "Pâtisserie orientale historique",
+   "quartier": "Centre-ville (rue Talaat-Harb)",
+   "adresse": "25 rue Talaat-Harb, centre-ville",
+   "lat": 30.0495747,
+   "lng": 31.2399952,
+   "prix": "2 à 5 €",
+   "prix_min": 2,
+   "badges": [
+    "institution"
+   ],
+   "texte": "La pâtisserie la plus célèbre du Caire depuis 1974, prise d'assaut à toute heure : basboussa, konafa, baklava au pistache, ghorayeba fondantes et glaces maison, à emporter au comptoir dans un joyeux chaos. On en ressort toujours avec une boîte de plus que prévu.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Dan from Brussels, Europe",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baklava,_Istanbul_(2251578144).jpg",
+    "src": "img/restos/CAI/el-abd.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "naguib-mahfouz",
+   "nom": "Café Naguib Mahfouz",
+   "emoji": "☕",
+   "gamme": "petit",
+   "genre": "Café-restaurant oriental du souk",
+   "quartier": "Khan el-Khalili",
+   "adresse": "5 ruelle El-Badestan, Khan el-Khalili",
+   "lat": 30.0480626,
+   "lng": 31.2616185,
+   "prix": "10 à 15 €",
+   "prix_min": 10,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une halte de conte oriental au cœur du souk : boiseries sculptées, moucharabiehs, lanternes et musiciens de oud, dans le café qui porte le nom du Prix Nobel de littérature, enfant du quartier. Mezzés, tagines et pigeon farci, ou simplement un thé à la menthe et une pâtisserie.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le dîner (musique le soir)",
+   "photo": {
+    "auteur": "Fred Cherrygarden",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koshary_in_Khan_el_Khalili.jpg",
+    "src": "img/restos/CAI/naguib-mahfouz.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "9-pyramids",
+   "nom": "9 Pyramids Lounge",
+   "emoji": "🔺",
+   "gamme": "moyen",
+   "genre": "Terrasse face aux neuf pyramides",
+   "quartier": "Plateau de Gizeh",
+   "adresse": "Belvédère du plateau des pyramides, Gizeh",
+   "lat": 29.9677783,
+   "lng": 31.1319209,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La seule terrasse posée sur le plateau même : à table, les neuf pyramides de Gizeh s'alignent devant vous, du plus près qu'on puisse rêver. Petit déjeuner égyptien, grillades et mezzés, à savourer pendant une pause de la visite. La vue fait le spectacle.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour une table au bord de la terrasse (entrée du plateau à payer en plus)",
+   "photo": {
+    "auteur": "Benjamin Inbar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_Pyramids_Panorama.jpg",
+    "src": "img/restos/CAI/9-pyramids.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "abou-al-zouz",
+   "nom": "Abou al Zouz",
+   "emoji": "🫓",
+   "gamme": "moyen",
+   "genre": "Cuisine syrienne et grillades",
+   "quartier": "Zamalek",
+   "adresse": "33 rue Abou-el-Feda, Zamalek",
+   "lat": 30.0703218,
+   "lng": 31.2189064,
+   "prix": "12 à 25 €",
+   "prix_min": 12,
+   "texte": "Une adresse syrienne adorée des Cairotes, au bord du Nil à Zamalek : chawarma de poulet fondant, kebbé, fattouch, houmous fumant et grillades au charbon, servis généreusement dans une ambiance chaleureuse. L'une des tables les mieux notées de la ville.",
+   "reservation": "conseille",
+   "reservation_delai": "le jour même pour le dîner",
+   "photo": {
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shawarma-Kebab_stand_in_central_Aleppo,_Syria.jpg",
+    "src": "img/restos/CAI/abou-al-zouz.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "garden-promenade",
+   "nom": "Garden Promenade Café",
+   "emoji": "🌿",
+   "gamme": "moyen",
+   "genre": "Jardin du palais khédivial",
+   "quartier": "Zamalek (hôtel Marriott)",
+   "adresse": "Hôtel Marriott, 16 rue Saray el-Gezira, Zamalek",
+   "lat": 30.057089,
+   "lng": 31.224414,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Prendre un verre ou dîner dans les jardins du palais Gezira, bâti en 1869 pour les invités de l'inauguration du canal de Suez, dont l'impératrice Eugénie. Sous les palmiers et les guirlandes, mezzés, grillades et chichas : la grande terrasse rendez-vous du Caire depuis des décennies.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation, sauf le week-end soir",
+   "photo": {
+    "auteur": "Jean-Pierre Dalbéra from Paris, France",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_hall_d%27entr%C3%A9e_de_l%27ancien_palais_Al_Gezirah_(H%C3%B4tel_Marriott,_Le_Caire,_%C3%89gypte)_(43840226101).jpg",
+    "src": "img/restos/CAI/garden-promenade.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "le-pacha-1901",
+   "nom": "Le Pacha 1901",
+   "emoji": "🛳️",
+   "gamme": "moyen",
+   "genre": "Bateau-restaurant sur le Nil",
+   "quartier": "Zamalek (amarré)",
+   "adresse": "Rue Saray el-Gezira, Zamalek (bateau amarré)",
+   "lat": 30.0517255,
+   "lng": 31.2274817,
+   "prix": "20 à 40 €",
+   "prix_min": 20,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Un grand bateau à quai sur le Nil qui abrite une dizaine de restaurants (oriental, italien, poissons, grill) et des terrasses sur l'eau. On y dîne au fil des lumières de la corniche, dans un décor rétro de vapeur d'époque. Une sortie classique et festive.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour une table près de l'eau",
+   "photo": {
+    "auteur": "Jorge Láscar from Melbourne, Australia",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zamalek_island_and_The_Nile_City_Boat_restaurant_as_seen_from_the_6th_of_October_Bridge_(14800836534).jpg",
+    "src": "img/restos/CAI/le-pacha-1901.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "granita",
+   "nom": "Granita (parc Al-Azhar)",
+   "emoji": "🌅",
+   "gamme": "moyen",
+   "genre": "Terrasse face aux minarets",
+   "quartier": "Parc Al-Azhar",
+   "adresse": "Parc Al-Azhar, rue Salah-Salem",
+   "lat": 30.0385077,
+   "lng": 31.2631735,
+   "prix": "10 à 20 €",
+   "prix_min": 10,
+   "texte": "Au bord du lac du parc Al-Azhar, une terrasse ombragée avec vue sur la ville islamique et la citadelle. Salades, pâtes, grillades et jus frais à l'heure dorée, quand les minarets rosissent. Le parfait prolongement d'une balade au coucher du soleil.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation (entrée du parc à payer)",
+   "photo": {
+    "auteur": "Radosław Botev",
+    "licence": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Azhar_Park_Cairo_(3).jpg",
+    "src": "img/restos/CAI/granita.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "zitouni",
+   "nom": "Zitouni",
+   "emoji": "🍽️",
+   "gamme": "moyen",
+   "genre": "Grande cuisine égyptienne de palace",
+   "quartier": "Garden City (Four Seasons)",
+   "adresse": "Hôtel Four Seasons Nile Plaza, 1089 corniche du Nil",
+   "lat": 30.036103,
+   "lng": 31.2294581,
+   "prix": "25 à 45 €",
+   "prix_min": 25,
+   "texte": "Les grands classiques égyptiens servis avec le raffinement d'un palace : fatta, molokheya au lapin, pigeon farci, tagines d'okra et om ali en dessert, dans une salle élégante face au Nil. Idéal pour découvrir la cuisine du pays dans les meilleures conditions.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Oh127",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_Fattah.jpg",
+    "src": "img/restos/CAI/zitouni.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "khufus",
+   "nom": "Khufu's",
+   "emoji": "🏆",
+   "gamme": "haut",
+   "genre": "Cuisine égyptienne d'auteur, face aux pyramides",
+   "quartier": "Plateau de Gizeh",
+   "adresse": "Plateau des pyramides, Nazlet el-Semman, Gizeh",
+   "lat": 29.9783323,
+   "lng": 31.1242706,
+   "prix": "40 à 70 €",
+   "prix_min": 40,
+   "badges": [
+    "recompense",
+    "tendance"
+   ],
+   "recompense": "Meilleur restaurant du Moyen-Orient et d'Afrique du Nord (MENA's 50 Best, 2026)",
+   "texte": "Élu meilleur restaurant du Moyen-Orient et d'Afrique du Nord en 2026 : sur une terrasse au pied de Khéops, le chef Mostafa Seif réinvente la cuisine des villages égyptiens (fatta, molokheya, pain cuit au four à bois, pigeon) avec des produits de saison. Un déjeuner historique, au sens propre.",
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs semaines avant (surtout d'octobre à avril) ; entrée du plateau à payer en plus",
+   "photo": {
+    "auteur": "Slyronit",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_%26_The_Pyramid_of_Khafre_with_the_Great_Sphinx_in_the_foreground.jpg",
+    "src": "img/restos/CAI/khufus.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "sachi",
+   "nom": "Sachi Heliopolis",
+   "emoji": "🍣",
+   "gamme": "haut",
+   "genre": "Cuisine japonaise et méditerranéenne",
+   "quartier": "Héliopolis",
+   "adresse": "3 rue Cléopâtre, Héliopolis",
+   "lat": 30.0880663,
+   "lng": 31.3248948,
+   "prix": "35 à 60 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "37e des 50 meilleurs restaurants du Moyen-Orient et d'Afrique du Nord (2026)",
+   "texte": "La table branchée du groupe Baky, classée parmi les 50 meilleurs restaurants de la région : sushis et plats japonais créatifs, grillades au robata et cuisine méditerranéenne, dans un décor élégant et une ambiance animée. À combiner avec le palais du baron Empain, tout proche.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant pour le dîner",
+   "photo": {
+    "auteur": "Alpha from Melbourne, Australia",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sushi_Sashimi_Medium_Platter_-_Yama-ya_(2570349350).jpg",
+    "src": "img/restos/CAI/sachi.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "the-grill",
+   "nom": "The Grill",
+   "emoji": "🥩",
+   "gamme": "haut",
+   "genre": "Grande table française",
+   "quartier": "Centre-ville (InterContinental Semiramis)",
+   "adresse": "Hôtel InterContinental Semiramis, corniche du Nil",
+   "lat": 30.0431423,
+   "lng": 31.2318248,
+   "prix": "45 à 80 €",
+   "prix_min": 45,
+   "texte": "L'une des tables les plus réputées du Caire depuis des décennies : viandes grillées, foie gras, homard et service à la française, dans une salle feutrée aux baies ouvertes sur le Nil. Pour une soirée chic et classique, avec l'un des meilleurs services de la ville.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Avjoska",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_over_Nile_and_Cairo.JPG",
+    "src": "img/restos/CAI/the-grill.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "pier88",
+   "nom": "Pier88",
+   "emoji": "🍝",
+   "gamme": "haut",
+   "genre": "Italien sur un ponton du Nil",
+   "quartier": "Zamalek",
+   "adresse": "19 rue Saray el-Gezira, Zamalek (sur le Nil)",
+   "lat": 30.0528982,
+   "lng": 31.2273871,
+   "prix": "35 à 60 €",
+   "prix_min": 35,
+   "texte": "Un ponton chic posé sur le Nil, face aux tours de la corniche illuminées : pâtes fraîches, poissons crus, viandes et cocktails, dans une ambiance de soirée qui monte au fil de la nuit. L'un des endroits les plus courus de la jeunesse dorée du Caire.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant, surtout du jeudi au samedi",
+   "photo": {
+    "auteur": "Mo7amedsalim",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Felucca_on_the_Nile_in_Cairo_2008-08-14.jpg",
+    "src": "img/restos/CAI/pier88.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "revolving",
+   "nom": "Revolving Restaurant",
+   "emoji": "🌃",
+   "gamme": "haut",
+   "genre": "Restaurant panoramique tournant",
+   "quartier": "Garden City (Grand Nile Tower)",
+   "adresse": "Grand Nile Tower, corniche du Nil",
+   "lat": 30.0347112,
+   "lng": 31.2268347,
+   "prix": "40 à 70 €",
+   "prix_min": 40,
+   "texte": "Au 41e étage d'une tour au bord du Nil, la salle fait un tour complet en une heure environ : le temps d'un dîner de cuisine française et internationale, la citadelle, les minarets, le fleuve et, par temps clair, les pyramides défilent derrière la vitre.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour une table au coucher du soleil",
+   "photo": {
+    "auteur": "David Stanley from Nanaimo, Canada",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Nile_Tower_Hotel_(8590204805).jpg",
+    "src": "img/restos/CAI/revolving.jpg"
+   }
+  },
+  {
+   "id": "crimson",
+   "nom": "Crimson",
+   "emoji": "🍸",
+   "gamme": "haut",
+   "genre": "Toit-terrasse et grill sur le Nil",
+   "quartier": "Zamalek",
+   "adresse": "16 rue Kamal el-Tawil, Zamalek",
+   "lat": 30.0707225,
+   "lng": 31.2223429,
+   "prix": "35 à 60 €",
+   "prix_min": 35,
+   "texte": "Un toit-terrasse au-dessus du Nil, à la pointe de Zamalek : grillades, plats à partager et cocktails face au fleuve, dans une ambiance de soirée qui s'anime après le coucher du soleil. Le rendez-vous chic pour un dernier verre au Caire.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, surtout le week-end (jeudi et vendredi soir)",
+   "photo": {
+    "auteur": "Dennis G. Jarvis",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egypt-2B-004_-_Cairo_at_Night_(2216557315).jpg",
+    "src": "img/restos/CAI/crimson.jpg",
+    "illustration": true
+   }
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "centre-ville",
+   "nom": "Centre-ville et Garden City",
+   "lat": 30.044,
+   "lng": 31.234,
+   "texte": "Entre la place Tahrir, le Musée égyptien et la corniche du Nil : les grands hôtels avec vue sur le fleuve à Garden City, des adresses moins chères dans les immeubles khédiviaux du centre. Métro sur place, tout le Caire à portée de taxi ; animé et bruyant jusque tard."
+  },
+  {
+   "id": "zamalek",
+   "nom": "Zamalek",
+   "lat": 30.0626,
+   "lng": 31.2197,
+   "texte": "L'île verte et calme du Nil, quartier des ambassades : rues arborées, cafés, restaurants et toits-terrasses, hôtels de charme et palaces au bord de l'eau. Le plus agréable pour un premier séjour, à 10 minutes de taxi du centre et des souks."
+  },
+  {
+   "id": "pyramides",
+   "nom": "Gizeh, au pied des pyramides",
+   "lat": 29.979,
+   "lng": 31.138,
+   "texte": "Dormir à Nazlet el-Semman ou près du Grand Musée, avec les pyramides à la fenêtre et le son et lumière depuis le toit. Idéal pour visiter le plateau à l'ouverture ; mais loin du centre (45 min à 1 h 30 de taxi selon la circulation) et peu de choses à faire le soir."
+  },
+  {
+   "id": "caire-islamique",
+   "nom": "Le Caire islamique (Al-Hussein)",
+   "lat": 30.047,
+   "lng": 31.262,
+   "texte": "Au cœur de la vieille ville, à deux pas de Khan el-Khalili et de la rue Al-Muizz : de petits hôtels et maisons d'hôtes traditionnelles, dans une ambiance de souk à toute heure. Dépaysant et parfait pour flâner le soir ; ruelles bruyantes, confort plus simple."
+  },
+  {
+   "id": "heliopolis",
+   "nom": "Héliopolis",
+   "lat": 30.09,
+   "lng": 31.325,
+   "texte": "La cité-jardin Belle Époque du baron Empain, près de l'aéroport : avenues à arcades, palais hindou, bonnes tables et hôtels modernes. Pratique pour une arrivée tardive ou un départ matinal ; à 30 à 45 minutes de taxi du centre."
+  }
+ ]
+}

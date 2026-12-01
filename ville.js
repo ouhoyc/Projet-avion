@@ -190,6 +190,15 @@ const RESTO_KEY = `restos-${code}`;
 let guide = null;
 let ville = {};
 let cityName = code;
+// Article du nom de ville dans une phrase : « au Caire », « du Caire », « pour le Caire » (et pas « à Le Caire »).
+function cityIn(prep) {
+  const m = /^(Le|La|Les) (.+)$/.exec(cityName);
+  if (!m) return prep === 'de' ? (/^[aeiouyéèêâîôh]/i.test(cityName) ? `d'${cityName}` : `de ${cityName}`) : `${prep} ${cityName}`;
+  const [, art, rest] = m;
+  if (prep === 'à') return { Le: 'au', La: 'à la', Les: 'aux' }[art] + ' ' + rest;
+  if (prep === 'de') return { Le: 'du', La: 'de la', Les: 'des' }[art] + ' ' + rest;
+  return `${prep} ${art.toLowerCase()} ${rest}`;
+}
 let filter = 'all';
 let selected = new Set(loadSelection());
 let restos = new Set(loadRestos());
@@ -225,7 +234,7 @@ async function init() {
   cityName = flights[0]?.city || guide.ville || code;
 
   if (data?.origin) origin = data.origin;
-  document.title = `Mon voyage à ${cityName} · Vols directs depuis ${origin.city}`;
+  document.title = `Mon voyage ${cityIn('à')} · Vols directs depuis ${origin.city}`;
   $('v-city').textContent = cityName;
   $('v-country').textContent = flights[0]?.country || '';
   if (ville.pitch) $('v-pitch').textContent = ville.pitch;
@@ -235,7 +244,7 @@ async function init() {
     $('v-info').hidden = false;
   }
   if (ville.photo?.src) $('v-hero').style.backgroundImage = `url("${ville.photo.src}")`;
-  $('t-acts').firstChild.textContent = `Que faire à ${cityName} ? `;
+  $('t-acts').firstChild.textContent = `Que faire ${cityIn('à')} ? `;
 
   $('v-foot').textContent = `Prix des activités vérifiés le ${new Date(guide.verifie_le).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}`;
   $('open-credits').addEventListener('click', openCredits);
@@ -553,7 +562,7 @@ function openCredits() {
       <h2 id="c-title">Crédits et mentions</h2>
       <div class="c-item"><b>Photos</b>
         Photos libres de droits venant de Wikimedia Commons, sous licence Creative Commons ou domaine public.
-        ${p ? `<p class="c-line">Photo ${/^[aeiouyéèêâîôh]/i.test(cityName) ? 'd\'' : 'de '}${esc(cityName)} : ${esc(p.author)}, ${esc(p.license)}${p.page ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">source</a>` : ''}</p>` : ''}
+        ${p ? `<p class="c-line">Photo ${esc(cityIn('de'))} : ${esc(p.author)}, ${esc(p.license)}${p.page ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">source</a>` : ''}</p>` : ''}
         <details class="c-more">
           <summary>Photos des activités (${guide.activites.filter((a) => a.photo).length})</summary>
           <ul>${guide.activites.filter((a) => a.photo).map((a) => `
@@ -808,7 +817,7 @@ function renderHotels(q) {
   }
   if (hotelsOn) return loadHotels(q, inD, outD, pax, g);
   $('h-hotels').innerHTML = `
-    <button type="button" class="btn btn-main" id="h-search">Voir les hôtels et leurs prix ${guide.ile ? `autour de ${esc(q.nom)}` : `dans tout ${esc(cityName)}`}</button>
+    <button type="button" class="btn btn-main" id="h-search">Voir les hôtels et leurs prix ${guide.ile ? `autour de ${esc(q.nom)}` : `${esc(cityIn('dans tout'))}`}</button>
     <p class="h-hint">${n} nuit${n > 1 ? 's' : ''} · ${esc(paxLabel(pax))} · ${esc(g.nom)}. Les hôtels apparaissent sur la carte avec leur prix pour vos dates.</p>`;
   $('h-search').onclick = () => { hotelsOn = true; renderHotels(q); };
 }
@@ -875,7 +884,7 @@ async function loadHotels(q, inD, outD, pax, g) {
   const p = new URLSearchParams({ c: code, lat: area.lat.toFixed(4), lng: area.lng.toFixed(4), r: area.r, in: inD, out: outD, adults: pax.adults, children: pax.children.join(','), gamme: g.id });
   const key = p.toString();
   if (hotelResults?.key === key) return showHotels();
-  $('h-hotels').innerHTML = `<p class="h-loading">Recherche des hôtels ${guide.ile ? `autour de ${esc(q.nom)}` : `dans tout ${esc(cityName)}`} pour vos dates…</p>`;
+  $('h-hotels').innerHTML = `<p class="h-loading">Recherche des hôtels ${guide.ile ? `autour de ${esc(q.nom)}` : `${esc(cityIn('dans tout'))}`} pour vos dates…</p>`;
   let data = null;
   try {
     const cached = JSON.parse(sessionStorage.getItem(`h:${key}`) || 'null');
@@ -1160,7 +1169,7 @@ function renderFlight(flights) {
   const pax = paxGet();
   $('s1-pax').innerHTML = `👥 ${esc(paxLabel(pax))}${pax.children.length ? ` (${pax.children.map((a) => (a === 0 ? '< 1 an' : `${a} an${a > 1 ? 's' : ''}`)).join(', ')})` : ''} <span>Modifier</span>`;
   if (!trip) {
-    $('t-s1').textContent = `Votre vol pour ${cityName}`;
+    $('t-s1').textContent = `Votre vol ${cityIn('pour')}`;
     const best = flightsCache.length ? flightsCache.reduce((a, b) => (b.price < a.price ? b : a)) : null;
     $('s1-flight').innerHTML = `
       <div class="f-card f-empty">
@@ -1169,7 +1178,7 @@ function renderFlight(flights) {
       </div>`;
     return;
   }
-  $('t-s1').textContent = `Votre vol pour ${cityName}`;
+  $('t-s1').textContent = `Votre vol ${cityIn('pour')}`;
   const dur = trip.dur ? `${Math.floor(trip.dur / 60)} h ${String(trip.dur % 60).padStart(2, '0')}` : '';
   const day = (d) => fmtDay.format(new Date(`${d}T12:00`));
   const n = paxSeats(pax);

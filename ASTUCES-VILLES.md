@@ -326,3 +326,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   ~440 lieux, ~200 restaurants notés (C = 4,354). Michelin et Gault&Millau via `r.jina.ai` (`guide.michelin.com/fr/fr/nouvelle-aquitaine/biarritz/restaurants`, page Gault&Millau
   de la ville avec les budgets). **tourisme64.com** (par `curl`, recherche `?s=<nom>`) donne tarifs 2026, horaires, position GPS et site de chaque lieu du 64 (activités et restaurants).
   Commons : recherche HTML (`ns6=1`) sans « 429 » ; la Cité de l'Océan n'a que `Category:Cité_de_l'Océan` (2 photos, bâtiment récent : illustration).
+- Le Caire (déc. 2026) : Wanderlog géo 79302 (`api/geo/autocomplete/cairo`), départ `geoCategory/75329` (+ 78899, 105757, 105771 pour Gizeh), listes dont l'adresse
+  contient « cairo » ou « giza » : 139 listes, 1 440 lieux, 732 restaurants notés (C = 4,289). Attention : une adresse `geoCategory/ID/` avec une barre finale renvoie une page vide.
+  Pas de Michelin en Égypte : palmarès MENA's 50 Best 2026 (Khufu's 1er, Reif Kushiyaki 20e mais à New Cairo, Kazoku 25e à New Cairo, Zööba 32e, Sachi 37e). Prix officiels
+  des sites lisibles par `curl` sur `egymonuments.gov.eg/en/<museums|archaeological-sites|monuments>/<nom>` (ex. `giza-plateau`, `saqqara`, `cairo-citadel`, `the-coptic-museum`,
+  `manial-palace-museum`) ; GEM : 1 830 livres depuis le 01/11/2026 (Egyptian Streets), billetterie `tickets.gem.eg` (prix non lisibles d'ici). Google Maps : Sequoia (Zamalek)
+  « Définitivement fermé ». Commons : l'API sature (« 429 ») avec 2 recherches en parallèle ; télécharger la vignette `960px-` directement depuis l'adresse `thumburl` de la recherche.
