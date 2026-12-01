@@ -360,6 +360,21 @@ visibles via ?da=… (barre d'essai seulement dans ce cas) ; à supprimer une fo
   de chef en cours, prix inconnus), Bar Espanya (doublon tapas avec La Rosa). Prix estimés : bains arabes, Sant Francesc, chartreuse, voilier, match, et les restaurants
   sans carte en ligne. 16 photos de restaurants d'illustration (vraies : Ca'n Joan de s'Aigo, marché de l'Olivar). Photo de Bellver sous licence GPL (libre).
 
+- ✅ (01/12/2026) **Page guide de Biarritz** (`guides/BIQ.json`), préparée en autonomie : 26 activités (Rocher de la Vierge, phare 5 € (3 € de 4 à 11 ans),
+  Grande Plage, Côte des Basques, Port des Pêcheurs, Port-Vieux et villa Belza, aquarium 17 € (billet commun avec la Cité de l'Océan 28 €), Cité de l'Océan 15 €
+  (fermée en janvier), cours de surf ≈ 50 €, Asiatica 10 €, musée historique 8 €, cesta punta au Jaï Alaï 17 € (surtout l'été), match du Biarritz Olympique
+  (`club`, Pro D2), Aviron Bayonnais (Top 14, sans `club` : ses matchs manquent dans `matchs/BIQ.json`, Jean-Dauger n'est pas couvert par la source de secours),
+  sentier du littoral Bidart–Guéthary, Anglet, Bayonne, musée basque 11 € (gratuit avant 26 ans), Saint-Jean-de-Luz, train de la Rhune 26 € (fermé du 2/11 au 27/03),
+  Espelette, Ainhoa, grottes de Sare 10 €, villa Arnaga 10 € (fermée l'hiver), Abbadia 11,50 €, Saint-Sébastien), 18 restaurants (note pondérée, C = 4,354,
+  ~200 restaurants lus via 48 listes Wanderlog ; Michelin 2026 : L'Impertinent et La Table d'Aurélien Largeau 1 étoile, Léonie et Ahpé Bib Gourmand ; Marius,
+  La Rotonde, Frenchie, Dialogues sélection), 6 quartiers (centre, Port-Vieux, Côte des Basques, Miramar, Anglet, Bayonne), `transport` = le bus, pas de formalités.
+  **Réseaux sociaux (Apify) lancés** (crédit renouvelé, un lancement, 0,53 $ ; Reddit vide) : tendance si 2 réseaux et au moins 3-4 citations (Rocher, phare,
+  Grande Plage, Côte des Basques, Port des Pêcheurs, aquarium, surf, Guéthary, Bayonne, Saint-Sébastien ; Etxola Bibi, Belloteka, Contrebandiers, Chéri Bibi,
+  Plancha d'Ilbarritz). Écartés : Bar Jean (3,9, pourtant très cité), Chez Albert (4,2), Le Surfing (4,1), Miremont (3,9), Les Rosiers (fermé début 2026),
+  Maison Pariès (boutique sans salle). Prix estimés : surf, cesta punta, matchs, et les restaurants sans carte en ligne. 16 photos de restaurants d'illustration
+  (vraies : Hôtel du Palais pour La Rotonde, hôtel Regina pour Frenchie) ; Cité de l'Océan en photo d'illustration (bâtiment de Steven Holl, 2011 : pas de liberté
+  de panorama en France).
+
 - ✅ (30/11/2026) **Page guide de Valence** (`guides/VLC.json`), préparée en autonomie : 27 activités (cathédrale 12 € (6 € de 8 à 17 ans) et tour du Micalet 2 € ;
   Lonja 2 €, Torres de Serranos 2 €, Almoina 2 €, musée des Fallas 2 € (musées municipaux : gratuits le dimanche et avant 16 ans) ; San Nicolás 16 € en ligne (18 € au
   guichet, fermée le lundi) ; palais de Dos Aguas 3 € ; centre d'art Hortensia Herrero 12 € (ouvert fin 2023) ; Beaux-Arts gratuit ; IVAM 5 € ; Centre del Carme gratuit ;

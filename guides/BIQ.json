@@ -1,0 +1,1667 @@
+{
+  "city_code": "BIQ",
+  "statut": "préparé en autonomie, prix relevés le 01/12/2026",
+  "verifie_le": "2026-12-01",
+  "transport": "le bus",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "activites": [
+    {
+      "id": "rocher-vierge",
+      "nom": "Rocher de la Vierge",
+      "emoji": "🌊",
+      "type": "vue",
+      "quartier": "Port-Vieux",
+      "lat": 43.48465,
+      "lng": -1.56435,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "Par gros temps, quand les vagues explosent sous la passerelle, ou au coucher du soleil",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le symbole de Biarritz : un rocher planté dans l'océan, relié à la terre par une passerelle métallique signée des ateliers Eiffel, avec sa Vierge blanche tournée vers le large. Les jours de houle, les vagues frappent la roche dans un fracas de geysers : un spectacle gratuit qui ne lasse jamais.",
+      "site_officiel": "https://www.biarritz-tourisme.com/",
+      "note": "La passerelle peut être fermée par très gros temps, pour votre sécurité.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Christian David",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocher_de_la_Vierge_depuis_l%27esplanade_(1).jpg",
+        "src": "img/activites/BIQ/rocher-vierge.jpg"
+      }
+    },
+    {
+      "id": "phare",
+      "nom": "Phare de Biarritz",
+      "emoji": "🗼",
+      "type": "vue",
+      "quartier": "Pointe Saint-Martin",
+      "lat": 43.4937,
+      "lng": -1.55388,
+      "prix": 5,
+      "prix_detail": [
+        [
+          "Adulte",
+          "5 €"
+        ],
+        [
+          "De 4 à 11 ans",
+          "3 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            11,
+            3
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "45 min",
+      "moment": "Les après-midi (de 14 h à 17 h le week-end et pendant les vacances scolaires, plus longtemps l'été) ; dernier accès 30 min avant la fermeture",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "248 marches en colimaçon, puis la récompense : une vue à 360° sur toute la côte basque, des plages des Landes jusqu'aux Pyrénées et à la côte espagnole. Au pied du phare, la pointe Saint-Martin et ses jardins d'hortensias offrent l'un des plus beaux couchers de soleil de la ville.",
+      "site_officiel": "https://www.biarritz-tourisme.com/",
+      "note": "Le phare ferme par vent fort, orage ou canicule. Billets sur place ou sur le site de l'office de tourisme.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Christian David",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Phare_de_Biarritz_depuis_Rocher_du_Basta.jpg",
+        "src": "img/activites/BIQ/phare.jpg"
+      }
+    },
+    {
+      "id": "grande-plage",
+      "nom": "Grande Plage et promenade de l'Impératrice",
+      "emoji": "🏖️",
+      "type": "plage",
+      "quartier": "Grande Plage",
+      "lat": 43.484,
+      "lng": -1.5587,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h à une demi-journée",
+      "moment": "Toute l'année : baignade surveillée l'été, balade face aux rouleaux l'hiver",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La plage des têtes couronnées : un grand croissant de sable doré entre le casino Art déco et l'Hôtel du Palais, l'ancienne villa de l'impératrice Eugénie. On s'y baigne entre deux séries de vagues, on y regarde les surfeurs, puis on remonte la promenade jusqu'au phare, cabines rayées et hortensias en prime.",
+      "site_officiel": "https://www.biarritz.fr/cadre-de-vie-bizi-ingurunea/plages/grande-plage",
+      "note": "Baignade uniquement entre les drapeaux : les courants (« baïnes ») sont forts sur toute la côte.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "W. Bulach",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:00_1767_Grande_Plage%2C_Biarritz.jpg",
+        "src": "img/activites/BIQ/grande-plage.jpg"
+      }
+    },
+    {
+      "id": "cote-basques",
+      "nom": "Plage de la Côte des Basques",
+      "emoji": "🌅",
+      "type": "plage",
+      "quartier": "Côte des Basques",
+      "lat": 43.477,
+      "lng": -1.568,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 à 3 h",
+      "moment": "En fin de journée : surfeurs dans les rouleaux et soleil qui plonge derrière les montagnes espagnoles",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le berceau du surf en Europe : c'est ici qu'une planche a glissé pour la première fois sur une vague française, en 1957. Au pied des falaises, une longue plage où l'on regarde les surfeurs, puis l'apéritif au coucher du soleil face aux sommets basques espagnols. L'image que tout le monde rapporte de Biarritz.",
+      "site_officiel": "https://www.biarritz-tourisme.com/",
+      "note": "À marée haute, la mer recouvre presque toute la plage : regardez l'horaire des marées avant de vous installer.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Alexmar983",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:C%C3%B4te_des_Basques_Biarritz.jpg",
+        "src": "img/activites/BIQ/cote-basques.jpg"
+      }
+    },
+    {
+      "id": "port-pecheurs",
+      "nom": "Port des Pêcheurs et ses crampottes",
+      "emoji": "⚓",
+      "type": "balade",
+      "quartier": "Port des Pêcheurs",
+      "lat": 43.4833,
+      "lng": -1.565,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "En fin de matinée au retour des bateaux, ou le soir quand les terrasses s'allument",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Un minuscule port blotti sous les falaises, avec ses « crampottes », ces cabanes de pêcheurs aux volets rouges, bleus et verts. On y descend par un escalier depuis l'esplanade, on flâne entre les barques, et l'on s'attable pour une assiette de poisson grillé face aux rochers.",
+      "site_officiel": "https://www.biarritz-tourisme.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Daniel VILLAFRUELA.",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Biarritz-Port_des_p%C3%AAcheurs-20150920.jpg",
+        "src": "img/activites/BIQ/port-pecheurs.jpg"
+      }
+    },
+    {
+      "id": "port-vieux",
+      "nom": "Plage du Port-Vieux et villa Belza",
+      "emoji": "🏝️",
+      "type": "plage",
+      "quartier": "Port-Vieux",
+      "lat": 43.4811,
+      "lng": -1.5636,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Le matin pour une baignade au calme, ou au coucher du soleil face à la villa Belza",
+      "enfants": true,
+      "texte": "Une petite crique abritée entre deux avancées rocheuses, où l'eau reste calme quand l'océan s'agite ailleurs : la plage des familles et des nageurs du matin. Juste au-dessus, sur son rocher, la villa Belza, château néogothique de 1895 battu par les vagues, compose la carte postale la plus romantique de la ville.",
+      "site_officiel": "https://www.biarritz-tourisme.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Alberto-g-rovi",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Port_Vieux_(2).jpg",
+        "src": "img/activites/BIQ/port-vieux.jpg"
+      }
+    },
+    {
+      "id": "aquarium",
+      "nom": "Aquarium de Biarritz",
+      "emoji": "🦈",
+      "type": "culture",
+      "quartier": "Rocher de la Vierge",
+      "lat": 43.4818,
+      "lng": -1.5662,
+      "prix": 17,
+      "prix_detail": [
+        [
+          "Adulte",
+          "17 €"
+        ],
+        [
+          "De 13 à 17 ans, étudiants",
+          "15 €"
+        ],
+        [
+          "De 4 à 12 ans",
+          "12 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ],
+        [
+          "Billet commun avec la Cité de l'Océan",
+          "28 € (20 € de 6 à 12 ans)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 17,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            17,
+            15
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30 à 2 h",
+      "moment": "Tous les jours de 9 h 30 à 19 h (jusqu'à 22 h du 11 juillet au 23 août) ; le repas des phoques à 10 h 30 et 17 h",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Dans un bâtiment Art déco face au Rocher de la Vierge, un voyage de la côte basque aux mers tropicales : requins, raies, tortues, et la grande fosse aux phoques, qu'on regarde aussi sous l'eau. Le repas des phoques, deux fois par jour, fait la joie des enfants.",
+      "site_officiel": "https://www.aquariumbiarritz.com/",
+      "note": "Évitez les après-midi pluvieux de l'été : tout Biarritz a la même idée.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Vorlod",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Aquarium_de_Biarritz_-_Aquarium_of_Biarritz.jpg",
+        "src": "img/activites/BIQ/aquarium.jpg"
+      }
+    },
+    {
+      "id": "cite-ocean",
+      "nom": "Cité de l'Océan",
+      "emoji": "🌐",
+      "type": "culture",
+      "quartier": "Milady",
+      "lat": 43.4624,
+      "lng": -1.57202,
+      "prix": 15,
+      "prix_detail": [
+        [
+          "Adulte",
+          "15 €"
+        ],
+        [
+          "De 13 à 17 ans, étudiants",
+          "13 €"
+        ],
+        [
+          "De 6 à 12 ans",
+          "11 €"
+        ],
+        [
+          "Moins de 6 ans",
+          "gratuit"
+        ],
+        [
+          "Billet commun avec l'aquarium",
+          "28 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 15,
+        "enfants": [
+          [
+            5,
+            0
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            17,
+            13
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "D'avril à octobre de 10 h à 19 h ; en novembre, l'après-midi seulement ; fermée en janvier",
+      "enfants": true,
+      "texte": "Sous une étonnante architecture en forme de vague, signée Steven Holl, un musée ludique pour comprendre l'océan : comment naissent les vagues, comment on les surfe, et ce qui se cache dans les abysses. Bon plan pour un jour de pluie, à faire en duo avec l'aquarium (billet commun).",
+      "site_officiel": "https://www.citedelocean.com/fr/",
+      "note": "Le simulateur Seaborg coûte 3 € de plus.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Christian David",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vagues_de_la_plage_de_la_Chambre_d%27Amour.jpg",
+        "src": "img/activites/BIQ/cite-ocean.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "surf",
+      "nom": "Cours de surf découverte",
+      "emoji": "🏄",
+      "type": "sport",
+      "quartier": "Côte des Basques",
+      "lat": 43.4765,
+      "lng": -1.5676,
+      "prix": 50,
+      "prix_detail": [
+        [
+          "Cours collectif de 2 h (planche et combinaison)",
+          "45 € hors saison, 50 € l'été"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 50,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille en été (en ligne ou par téléphone)",
+      "duree": "2 h",
+      "moment": "D'avril à octobre (eau à 20 °C l'été) ; à marée montante, selon les vagues du jour",
+      "enfants": false,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Impossible de venir à Biarritz sans essayer : les écoles de la Côte des Basques et de la Grande Plage fournissent planche et combinaison, et un moniteur vous fait tenir debout sur la mousse dès la première séance. Les vagues douces de l'été sont parfaites pour débuter.",
+      "site_officiel": "http://www.biarritzecosurfschool.com/",
+      "note": "Prix moyen des écoles de la ville. Dès 8 ans environ, il faut savoir nager.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jamin",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Biarritz_052_Surf.jpg",
+        "src": "img/activites/BIQ/surf.jpg"
+      }
+    },
+    {
+      "id": "asiatica",
+      "nom": "Musée d'art oriental Asiatica",
+      "emoji": "🐉",
+      "type": "culture",
+      "quartier": "Saint-Charles",
+      "lat": 43.4783,
+      "lng": -1.55527,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "Adulte",
+          "10 €"
+        ],
+        [
+          "De 13 à 25 ans",
+          "8 €"
+        ],
+        [
+          "De 8 à 12 ans",
+          "2 €"
+        ],
+        [
+          "Moins de 8 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [
+          [
+            7,
+            0
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            17,
+            8
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Du lundi au samedi de 10 h à 17 h ; fermé le dimanche",
+      "enfants": true,
+      "texte": "Une surprise au cœur d'une station balnéaire : l'une des plus belles collections d'art asiatique d'Europe, avec plus de mille pièces venues d'Inde, du Népal, du Tibet et de Chine, bouddhas dorés et bronzes millénaires. Idéal quand l'océan est trop agité.",
+      "site_officiel": "http://www.musee-asiatica.com",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Asiatica",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vue_ext%C3%A9rieure_du_Mus%C3%A9e_Asiatica.JPG",
+        "src": "img/activites/BIQ/asiatica.jpg"
+      }
+    },
+    {
+      "id": "musee-historique",
+      "nom": "Musée historique de Biarritz",
+      "emoji": "🏛️",
+      "type": "culture",
+      "quartier": "Centre",
+      "lat": 43.4816,
+      "lng": -1.56219,
+      "prix": 8,
+      "prix_detail": [
+        [
+          "Adulte",
+          "8 €"
+        ],
+        [
+          "Étudiants",
+          "5 €"
+        ],
+        [
+          "Audioguide",
+          "2 €"
+        ],
+        [
+          "Jusqu'à 12 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 8,
+        "enfants": [
+          [
+            12,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h",
+      "moment": "Du mardi au samedi, de 10 h à 12 h 30 et de 14 h à 18 h 30",
+      "enfants": true,
+      "texte": "Installé dans une ancienne église anglicane, le musée raconte comment un village de chasseurs de baleines est devenu, grâce à l'impératrice Eugénie, la plage des rois, des stars et des surfeurs. Affiches, maillots de bain d'époque et souvenirs mondains : le Biarritz de la Belle Époque en une heure.",
+      "site_officiel": "https://www.biarritz-tourisme.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Peter Potrowl",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Biarritz_-_Ancienne_%C3%A9glise_anglicane_Saint-Andrew_-_5.jpg",
+        "src": "img/activites/BIQ/musee-historique.jpg"
+      }
+    },
+    {
+      "id": "pelote",
+      "nom": "Partie de cesta punta au Jaï Alaï",
+      "emoji": "🥎",
+      "type": "sport",
+      "quartier": "Aguilera",
+      "lat": 43.4846,
+      "lng": -1.5379,
+      "prix": 17,
+      "prix_detail": [
+        [
+          "Entrée (places libres)",
+          "17 €"
+        ],
+        [
+          "Moins de 16 ans",
+          "souvent gratuit (selon le tournoi)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 17,
+        "enfants": [
+          [
+            15,
+            0
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour les finales",
+      "duree": "2 h",
+      "moment": "En soirée, surtout en juillet et août (tournoi du Gant d'Or) et en novembre",
+      "enfants": true,
+      "texte": "La pelote basque dans sa version la plus spectaculaire : la balle, plus dure qu'une balle de golf, file à plus de 250 km/h et les joueurs la rattrapent au vol dans un long panier d'osier. Dans le fronton couvert du Jaï Alaï, l'ambiance est électrique et les points s'enchaînent à une vitesse folle.",
+      "site_officiel": "https://www.biarritz-tourisme.com/",
+      "note": "Parties surtout l'été : regardez le programme de l'office de tourisme avant de venir.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Gobierno CDMX",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jai_alai_M%C3%A9xico_-i---i-_(32607855773).jpg",
+        "src": "img/activites/BIQ/pelote.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "bo-rugby",
+      "nom": "Match du Biarritz Olympique",
+      "emoji": "🏉",
+      "type": "sport",
+      "quartier": "Aguilera",
+      "lat": 43.48312,
+      "lng": -1.53699,
+      "prix": 20,
+      "prix_detail": [
+        [
+          "Billet (selon le match et la place)",
+          "environ 20 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 20,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant",
+      "duree": "2 h",
+      "moment": "Le vendredi ou le samedi soir, de septembre à mai",
+      "enfants": true,
+      "club": "Biarritz Olympique",
+      "texte": "Le club historique de la ville, cinq fois champion de France, joue en Pro D2 au parc des sports d'Aguilera. Chants basques, bérets rouges et blancs, troisième mi-temps à la buvette : le rugby se vit ici comme une fête de village.",
+      "site_officiel": "https://www.bo-pb.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Daxipedia",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Biarritz_olympique-US_Dax_2017-08-10.jpg",
+        "src": "img/activites/BIQ/bo-rugby.jpg"
+      }
+    },
+    {
+      "id": "aviron",
+      "nom": "Match de l'Aviron Bayonnais (Top 14)",
+      "emoji": "🏉",
+      "type": "sport",
+      "quartier": "Bayonne",
+      "lat": 43.48523,
+      "lng": -1.47961,
+      "prix": 35,
+      "prix_detail": [
+        [
+          "Billet (selon le match et la place)",
+          "environ 30 à 70 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 35,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "dès la mise en vente (souvent complet)",
+      "duree": "2 h",
+      "moment": "Un samedi ou un dimanche, de septembre à juin (calendrier du Top 14)",
+      "enfants": true,
+      "texte": "Le stade Jean-Dauger, à Bayonne, est l'un des chaudrons du rugby français : tribunes en bleu et blanc, fanfare, et la Peña Baiona entonnée par 14 000 supporters. Voir un match de première division ici, c'est vivre le Pays basque de l'intérieur.",
+      "site_officiel": "https://www.abrugby.fr/",
+      "note": "Prix estimé : les grands matchs se jouent souvent à guichets fermés, prenez vos places dès la mise en vente. À 20 min de Biarritz en bus.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Daniel VILLAFRUELA.",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bayonne-Tribune_d%27honneur-20130813.jpg",
+        "src": "img/activites/BIQ/aviron.jpg"
+      }
+    },
+    {
+      "id": "sentier-littoral",
+      "nom": "Sentier du littoral, de Bidart à Guéthary",
+      "emoji": "🥾",
+      "type": "nature",
+      "quartier": "Bidart et Guéthary",
+      "lat": 43.4245,
+      "lng": -1.6105,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 à 3 h (aller)",
+      "moment": "Par beau temps, le matin ; retour en train ou en bus",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le plus beau bout du sentier côtier basque : falaises couvertes de landes, criques sauvages, et l'arrivée à Guéthary, ancien port baleinier devenu le village de surf le plus chic de la côte, avec son petit port, sa vague mythique et ses villas blanches à volets rouges.",
+      "site_officiel": "https://www.en-pays-basque.fr/",
+      "note": "Le sentier continue jusqu'à Saint-Jean-de-Luz (environ 4 h de plus).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Basotxerri",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9thary_-_Flysch_-BT-_02.jpg",
+        "src": "img/activites/BIQ/sentier-littoral.jpg"
+      }
+    },
+    {
+      "id": "anglet",
+      "nom": "Plages d'Anglet et Chambre d'Amour",
+      "emoji": "🏄‍♂️",
+      "type": "plage",
+      "quartier": "Anglet",
+      "lat": 43.4965,
+      "lng": -1.542,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "En été pour les grandes plages, toute l'année pour la promenade",
+      "enfants": true,
+      "texte": "Juste après le phare, 4,5 km de plages de sable fin ouvertes sur l'océan, plus sauvages et moins chics que Biarritz : la Chambre d'Amour et sa grotte légendaire, les Cavaliers, les Sables d'Or. On y surfe, on y fait du vélo le long de la promenade et l'on y trouve de la place même en août.",
+      "site_officiel": "https://www.anglet-tourisme.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Dlyons493",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Anglet_plage_01.jpg",
+        "src": "img/activites/BIQ/anglet.jpg"
+      }
+    },
+    {
+      "id": "bayonne",
+      "nom": "Le Petit et le Grand Bayonne",
+      "emoji": "🏘️",
+      "type": "balade",
+      "quartier": "Bayonne",
+      "lat": 43.4905,
+      "lng": -1.4755,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "Le matin (marché les samedis), puis déjeuner sur les quais de la Nive",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "À 20 minutes en bus, la capitale du Pays basque : maisons à colombages rouges, vertes et bleues alignées sur les quais de la Nive, cathédrale gothique classée au patrimoine mondial, ruelles des chocolatiers (Bayonne a été la première ville de France à fabriquer du chocolat) et boutiques de jambon. Le contraste parfait avec la plage.",
+      "site_officiel": "https://www.visitbayonne.com/",
+      "note": "Début août, les Fêtes de Bayonne attirent un million de personnes en blanc et rouge : réservez tout très tôt.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Harrieta171",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bayonne_Reflets_dans_la_Nive.JPG",
+        "src": "img/activites/BIQ/bayonne.jpg"
+      }
+    },
+    {
+      "id": "musee-basque",
+      "nom": "Musée basque et de l'histoire de Bayonne",
+      "emoji": "🪆",
+      "type": "culture",
+      "quartier": "Bayonne",
+      "lat": 43.4911,
+      "lng": -1.47387,
+      "prix": 11,
+      "prix_detail": [
+        [
+          "Adulte",
+          "11 €"
+        ],
+        [
+          "Tarif réduit",
+          "8 €"
+        ],
+        [
+          "Moins de 26 ans",
+          "gratuit"
+        ],
+        [
+          "1er dimanche du mois",
+          "gratuit pour tous"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 11,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Du mardi au dimanche de 10 h à 18 h (le jeudi de 13 h à 20 h) ; fermé le lundi",
+      "enfants": true,
+      "texte": "Le meilleur endroit pour comprendre le Pays basque : pelote, fêtes, mer, bergers, maisons et langue mystérieuse, racontés dans une belle demeure du XVIIe siècle au bord de la Nive. Gratuit avant 26 ans, ce qui en fait une visite idéale en famille.",
+      "site_officiel": "http://www.musee-basque.com",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jvillafruela",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bayonne_-_Mus%C3%A9e_Basque_-_2016-08-24.jpg",
+        "src": "img/activites/BIQ/musee-basque.jpg"
+      }
+    },
+    {
+      "id": "saint-jean-de-luz",
+      "nom": "Saint-Jean-de-Luz",
+      "emoji": "⛵",
+      "type": "balade",
+      "quartier": "Saint-Jean-de-Luz",
+      "lat": 43.3885,
+      "lng": -1.663,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Visite de la ville",
+          "gratuit"
+        ],
+        [
+          "Maison Louis XIV (avril à novembre)",
+          "8 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "Toute l'année ; marché couvert le matin, plage l'après-midi",
+      "enfants": true,
+      "texte": "À 15 minutes en train, le port le plus charmant de la côte : maisons d'armateurs, rue piétonne pleine de pâtisseries, et une baie protégée par des digues où l'on se baigne au calme. C'est ici que Louis XIV a épousé l'infante d'Espagne en 1660, dans l'église Saint-Jean-Baptiste, la plus belle église basque.",
+      "site_officiel": "https://www.saint-jean-de-luz.com/",
+      "note": "La Maison Louis XIV se visite d'avril à début novembre, en visite guidée (8 €, gratuit avant 10 ans).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Calips",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:France_Aquitaine_Pyrenees_Atlantiques_Saint-Jean-de-Luz_Port_01.JPG",
+        "src": "img/activites/BIQ/saint-jean-de-luz.jpg"
+      }
+    },
+    {
+      "id": "rhune",
+      "nom": "Train de la Rhune",
+      "emoji": "🚂",
+      "type": "nature",
+      "quartier": "Sare",
+      "lat": 43.325,
+      "lng": -1.60068,
+      "prix": 26,
+      "prix_detail": [
+        [
+          "Aller-retour adulte",
+          "26 €"
+        ],
+        [
+          "De 4 à 12 ans",
+          "18 €"
+        ],
+        [
+          "Famille (2 adultes et 2 enfants)",
+          "82 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 26,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            18
+          ]
+        ]
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "en ligne plusieurs jours avant l'été et les week-ends",
+      "duree": "Une demi-journée",
+      "moment": "Du 28 mars au 1er novembre ; partez par temps clair, le matin",
+      "enfants": true,
+      "texte": "Un petit train à crémaillère en bois de 1924 grimpe en 35 minutes jusqu'au sommet de la Rhune, la montagne sacrée des Basques, à 905 m. Là-haut, la vue embrasse tout l'océan, de Biarritz à Saint-Sébastien, et les pottoks, ces petits chevaux sauvages, broutent autour de vous.",
+      "site_officiel": "http://www.rhune.com",
+      "note": "Fermé de début novembre à fin mars. Billets en ligne conseillés, non remboursables. À 30 min de Biarritz en voiture (pas de bus pratique).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Marianne Casamance",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Train_de_la_Rhune_-_gare_sommet.JPG",
+        "src": "img/activites/BIQ/rhune.jpg"
+      }
+    },
+    {
+      "id": "espelette",
+      "nom": "Espelette, le village du piment",
+      "emoji": "🌶️",
+      "type": "nature",
+      "quartier": "Espelette",
+      "lat": 43.3405,
+      "lng": -1.447,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "Toute l'année ; en automne, les façades sont couvertes de piments qui sèchent",
+      "enfants": true,
+      "texte": "Le village le plus photographié du Pays basque : maisons blanches aux volets rouge sang, dont les façades se couvrent à l'automne de guirlandes de piments mis à sécher. On y flâne entre les boutiques de piment, de jambon et de gâteau basque, avec la montagne en toile de fond.",
+      "site_officiel": "https://www.en-pays-basque.fr/territoires-et-destinations/vallee-de-la-nivelle/espelette/",
+      "note": "La fête du Piment a lieu le dernier week-end d'octobre. À 30 min de Biarritz en voiture.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Marianne Casamance",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Espelette_-_Piments_fen%C3%AAtres.JPG",
+        "src": "img/activites/BIQ/espelette.jpg"
+      }
+    },
+    {
+      "id": "ainhoa",
+      "nom": "Ainhoa, l'un des plus beaux villages de France",
+      "emoji": "🏡",
+      "type": "nature",
+      "quartier": "Ainhoa",
+      "lat": 43.306,
+      "lng": -1.4985,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "À combiner avec Espelette et les grottes de Sare dans la même journée",
+      "enfants": true,
+      "texte": "Une seule rue bordée de grandes maisons du XVIIe siècle, blanches à colombages rouges et verts, avec leurs linteaux gravés : Ainhoa est le village basque parfait, à deux pas de la frontière. Le calme absolu après l'agitation de la côte.",
+      "site_officiel": "https://www.ainhoa.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "A1AA1A",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:A%C3%AFnhoa.jpg",
+        "src": "img/activites/BIQ/ainhoa.jpg"
+      }
+    },
+    {
+      "id": "grottes-sare",
+      "nom": "Grottes de Sare",
+      "emoji": "🦇",
+      "type": "nature",
+      "quartier": "Sare",
+      "lat": 43.2687,
+      "lng": -1.57134,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "Adulte",
+          "10 €"
+        ],
+        [
+          "De 14 à 17 ans, étudiants",
+          "8,50 €"
+        ],
+        [
+          "De 5 à 13 ans",
+          "6 €"
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            17,
+            8.5
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Visite guidée toute l'année sauf en janvier (horaires réduits l'hiver)",
+      "enfants": true,
+      "texte": "La plus grande grotte du Pays basque, habitée par l'homme depuis 50 000 ans : un parcours son et lumière d'une heure entre salles gigantesques et légendes basques (sorcières, Basajaun, le seigneur de la forêt), suivi d'un petit parc préhistorique. Une sortie qui plaît beaucoup aux enfants.",
+      "site_officiel": "https://www.grottesdesare.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Harrieta171",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sare_-_30.JPG",
+        "src": "img/activites/BIQ/grottes-sare.jpg"
+      }
+    },
+    {
+      "id": "arnaga",
+      "nom": "Villa Arnaga, la maison d'Edmond Rostand",
+      "emoji": "🌷",
+      "type": "culture",
+      "quartier": "Cambo-les-Bains",
+      "lat": 43.3669,
+      "lng": -1.41605,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "Adulte (villa et jardins)",
+          "10 €"
+        ],
+        [
+          "Visite guidée",
+          "11 €"
+        ],
+        [
+          "De 12 à 18 ans",
+          "4 €"
+        ],
+        [
+          "De 7 à 11 ans",
+          "2,50 €"
+        ],
+        [
+          "Moins de 7 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [
+          [
+            6,
+            0
+          ],
+          [
+            11,
+            2.5
+          ],
+          [
+            18,
+            4
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "D'avril à début novembre, du mardi au dimanche ; fermée l'hiver",
+      "enfants": true,
+      "texte": "La demeure que l'auteur de Cyrano de Bergerac s'est fait construire dans les collines basques : une immense villa néo-basque aux salons décorés comme des théâtres, et surtout des jardins à la française spectaculaires, bassins et parterres de fleurs face aux montagnes.",
+      "site_officiel": "http://www.arnaga.com",
+      "note": "Fermée de mi-novembre à fin mars. À 30 min de Biarritz en voiture.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Gentil Hibou",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Villa_Arnaga_(Pyr%C3%A9n%C3%A9es_Atlantiques).jpg",
+        "src": "img/activites/BIQ/arnaga.jpg"
+      }
+    },
+    {
+      "id": "abbadia",
+      "nom": "Château d'Abbadia",
+      "emoji": "🔭",
+      "type": "culture",
+      "quartier": "Hendaye",
+      "lat": 43.3774,
+      "lng": -1.74935,
+      "prix": 11.5,
+      "prix_detail": [
+        [
+          "Visite libre adulte",
+          "11,50 €"
+        ],
+        [
+          "Visite guidée adulte",
+          "12,90 €"
+        ],
+        [
+          "De 14 à 18 ans",
+          "7,90 €"
+        ],
+        [
+          "De 6 à 13 ans",
+          "5,30 €"
+        ],
+        [
+          "Moins de 6 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 11.5,
+        "enfants": [
+          [
+            5,
+            0
+          ],
+          [
+            13,
+            5.3
+          ],
+          [
+            18,
+            7.9
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne pour les visites guidées l'été",
+      "duree": "1 h 30",
+      "moment": "Toute l'année (fermé en janvier) ; puis balade sur le domaine, au-dessus des falaises",
+      "enfants": true,
+      "texte": "Un château néogothique digne d'un roman de Jules Verne, construit par Viollet-le-Duc pour un savant explorateur : observatoire astronomique, salons orientaux, crocodiles sculptés et inscriptions en éthiopien. Autour, les falaises sauvages de la corniche basque plongent dans l'océan.",
+      "site_officiel": "http://www.chateau-abbadia.fr",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "A1AA1A",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Abbadia_-_Nord.jpg",
+        "src": "img/activites/BIQ/abbadia.jpg"
+      }
+    },
+    {
+      "id": "san-sebastian",
+      "nom": "Saint-Sébastien (Donostia), en Espagne",
+      "emoji": "🇪🇸",
+      "type": "nature",
+      "quartier": "Espagne",
+      "lat": 43.3183,
+      "lng": -1.9812,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Visite de la ville",
+          "gratuit"
+        ],
+        [
+          "Bus depuis Biarritz",
+          "environ 7 à 10 € l'aller"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une journée",
+      "moment": "Toute l'année ; restez jusqu'au soir pour la tournée des bars à pintxos de la vieille ville",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "À une heure de bus, l'une des plus belles villes d'Espagne : la baie de La Concha, plage urbaine en forme de coquillage, le mont Igueldo et son vieux funiculaire, et une vieille ville où chaque bar aligne sur son comptoir des pintxos dignes de grands chefs. L'excursion préférée des visiteurs de Biarritz.",
+      "site_officiel": "https://www.sansebastianturismo.com/fr/",
+      "note": "Pensez à votre carte d'identité. Bus depuis la gare routière de Biarritz (environ 1 h).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Ermell",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Kontxa_beach_1190650.jpg",
+        "src": "img/activites/BIQ/san-sebastian.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "grande-plage",
+      "nom": "Grande Plage et centre",
+      "lat": 43.4833,
+      "lng": -1.5585,
+      "texte": "Le cœur de Biarritz, tout à pied : la plage, le casino, les Halles, les boutiques et les restaurants. Le meilleur choix pour un premier séjour, mais aussi le plus cher."
+    },
+    {
+      "id": "port-vieux",
+      "nom": "Port-Vieux et Rocher de la Vierge",
+      "lat": 43.481,
+      "lng": -1.5625,
+      "texte": "Entre la petite plage abritée, le Port des Pêcheurs et le Rocher de la Vierge : vue sur l'océan, ruelles animées le soir, et les Halles à cinq minutes."
+    },
+    {
+      "id": "cote-basques",
+      "nom": "Côte des Basques et Saint-Charles",
+      "lat": 43.4775,
+      "lng": -1.56,
+      "texte": "Le quartier des surfeurs : rues résidentielles et calmes au-dessus de la plage de la Côte des Basques, couchers de soleil, et le centre à dix minutes à pied."
+    },
+    {
+      "id": "miramar",
+      "nom": "Miramar et le phare",
+      "lat": 43.4885,
+      "lng": -1.553,
+      "texte": "Le Biarritz chic des grandes villas et des palaces, entre l'Hôtel du Palais et le phare : calme, vue sur l'océan, à quinze minutes à pied du centre."
+    },
+    {
+      "id": "anglet",
+      "nom": "Anglet, Chambre d'Amour",
+      "lat": 43.496,
+      "lng": -1.54,
+      "texte": "Juste après le phare, les grandes plages de surf d'Anglet : hôtels un peu moins chers et ambiance décontractée ; le centre de Biarritz est à 10 min en bus."
+    },
+    {
+      "id": "bayonne",
+      "nom": "Bayonne, centre historique",
+      "lat": 43.491,
+      "lng": -1.475,
+      "texte": "Pour un séjour moins cher et plus authentique : la vieille ville sur la Nive, la gare (trains pour Saint-Jean-de-Luz et l'Espagne) et Biarritz à 20 min en bus."
+    }
+  ],
+  "hotel_petit_prix_max": 100,
+  "restaurants": [
+    {
+      "id": "saline",
+      "nom": "Saline Ceviche Bar",
+      "emoji": "🐟",
+      "gamme": "petit",
+      "genre": "Ceviche et cuisine de la mer",
+      "quartier": "Les Halles",
+      "adresse": "62 rue Gambetta, 64200 Biarritz",
+      "lat": 43.47953,
+      "lng": -1.56421,
+      "prix": "15 à 25 €",
+      "prix_min": 15,
+      "texte": "Le petit bar à ceviche qui fait parler de lui près des Halles : poisson frais mariné minute au citron vert, assiettes de la mer à partager, plats de 5 à 20 €. Frais, vif et pas cher, parfait pour un déjeuner après la plage.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation : venez avant 12 h 30 l'été",
+      "photo": {
+        "auteur": "Jorge G. Mori",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Ceviche_de_pescado_(La_Punta%2C_Callao).jpg",
+        "src": "img/restos/BIQ/saline.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "etxola-bibi",
+      "nom": "Etxola Bibi",
+      "emoji": "🌅",
+      "gamme": "petit",
+      "genre": "Cabane de plage au coucher du soleil",
+      "quartier": "Côte des Basques",
+      "adresse": "Square Jean-Baptiste Lassalle, avenue Édouard-VII, 64200 Biarritz",
+      "lat": 43.4755,
+      "lng": -1.56638,
+      "prix": "10 à 20 €",
+      "prix_min": 10,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La cabane en bois perchée au-dessus de la Côte des Basques, où tout Biarritz se donne rendez-vous pour regarder le soleil plonger derrière les montagnes espagnoles. Tables de pique-nique en bois, salades, bowls et cocktails, et une foule de surfeurs qui sortent de l'eau.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation : arrivez une heure avant le coucher du soleil pour avoir une table",
+      "photo": {
+        "auteur": "Grand Parc - Bordeaux, France from France",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sunset_on_Ocean_-_Coucher_de_soleil_sur_l%27oc%C3%A9an_(11355833124).jpg",
+        "src": "img/restos/BIQ/etxola-bibi.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "bouillon-hortense",
+      "nom": "Bouillon Hortense",
+      "emoji": "🍲",
+      "gamme": "petit",
+      "genre": "Bouillon à la française",
+      "quartier": "Centre",
+      "adresse": "11 rue Gardères, 64200 Biarritz",
+      "lat": 43.48283,
+      "lng": -1.55952,
+      "prix": "10 à 20 €",
+      "prix_min": 10,
+      "texte": "Les bouillons du début du XXe siècle remis au goût du jour, avec l'accent basque : une cuisine française simple et généreuse, à des prix d'une autre époque (plats de 3 à 15 €), dans une salle animée près des Halles. Le bon plan du centre-ville pour manger bien sans se ruiner.",
+      "reservation": "sur_place",
+      "reservation_delai": "réservation possible en ligne, conseillée le soir en été",
+      "photo": {
+        "auteur": "Cullen328",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Oeuf_mayonnaise_on_lettuce.jpg",
+        "src": "img/restos/BIQ/bouillon-hortense.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "contrebandiers",
+      "nom": "Les Contrebandiers",
+      "emoji": "🍷",
+      "gamme": "petit",
+      "genre": "Pintxos et bar à vins",
+      "quartier": "Les Halles",
+      "adresse": "20 avenue Victor-Hugo, 64200 Biarritz",
+      "lat": 43.48063,
+      "lng": -1.56167,
+      "prix": "20 à 30 €",
+      "prix_min": 20,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Bar à vins, cave et repaire à pintxos à deux pas des Halles : jambon, fromages de brebis, croquetas, poivrons farcis et le fameux « pollo loco », à partager en terrasse avec un verre de txakoli. L'esprit des bars de Saint-Sébastien, sans passer la frontière.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour une table le soir ; au comptoir sans réservation",
+      "photo": {
+        "auteur": "Elemaki",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:TapasenBarcelona.JPG",
+        "src": "img/restos/BIQ/contrebandiers.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "casa-juan-pedro",
+      "nom": "Casa Juan Pedro",
+      "emoji": "🐠",
+      "gamme": "petit",
+      "genre": "Poisson grillé du port",
+      "quartier": "Port des Pêcheurs",
+      "adresse": "Port des Pêcheurs, 64200 Biarritz",
+      "lat": 43.4833,
+      "lng": -1.56488,
+      "prix": "15 à 25 €",
+      "prix_min": 15,
+      "texte": "Une crampotte de pêcheurs transformée en cantine depuis des décennies : sardines, chipirons et ttoro grillés à la plancha, servis sur des tables en bois au ras de l'eau, face aux barques. Simple, bon et pas cher, une institution du Port des Pêcheurs.",
+      "reservation": "sur_place",
+      "reservation_delai": "venez tôt : la terrasse au bord de l'eau se remplit vite",
+      "photo": {
+        "auteur": "Gordito1869",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Biarritz_Port_Vieux_2014.JPG",
+        "src": "img/restos/BIQ/casa-juan-pedro.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "le-cab",
+      "nom": "Le CAB, le comptoir à burger",
+      "emoji": "🍔",
+      "gamme": "petit",
+      "genre": "Burgers maison",
+      "quartier": "Les Halles",
+      "adresse": "62 rue Gambetta, 64200 Biarritz",
+      "lat": 43.47953,
+      "lng": -1.56421,
+      "prix": "15 à 20 €",
+      "prix_min": 15,
+      "texte": "Le burger le mieux noté de Biarritz : viande et produits des fermes de la région, recettes maison (dont une version basque et une au fromage de chèvre), frites et mayonnaise faites sur place, dans un décor de briques et de métal. Efficace après une journée de surf.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation : arrivez tôt, la salle est vite pleine (on peut aussi emporter)",
+      "photo": {
+        "auteur": "Benoît Prieur",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hamburger_et_frites_au_Ninkasi_OL_Vall%C3%A9e_(d%C3%A9cembre_2023).JPG",
+        "src": "img/restos/BIQ/le-cab.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "belloteka",
+      "nom": "La Belloteka",
+      "emoji": "🔥",
+      "gamme": "moyen",
+      "genre": "Grillades au feu de bois et cuisine galicienne",
+      "quartier": "Les Halles",
+      "adresse": "8 rue du Centre, 64200 Biarritz",
+      "lat": 43.48066,
+      "lng": -1.56248,
+      "prix": "30 à 50 €",
+      "prix_min": 30,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Murs de pierre, fresques abstraites et grill au charbon de bois : la Belloteka sert les viandes maturées, les poulpes à la galicienne et les jambons ibériques qui ont fait sa réputation, à deux pas des Halles. Une adresse animée, qui plaît beaucoup aux groupes d'amis.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour le week-end",
+      "photo": {
+        "auteur": "Gerda Arendt",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pulpo_a_la_Gallega%2C_Madrid.jpg",
+        "src": "img/restos/BIQ/belloteka.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "cheri-bibi",
+      "nom": "Chéri Bibi",
+      "emoji": "🍸",
+      "gamme": "moyen",
+      "genre": "Petites assiettes et cocktails",
+      "quartier": "Saint-Charles",
+      "adresse": "50 rue d'Espagne, 64200 Biarritz",
+      "lat": 43.47457,
+      "lng": -1.56387,
+      "prix": "30 à 45 €",
+      "prix_min": 30,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le bistrot à la mode du quartier de la Côte des Basques : petites assiettes inventives à partager (œufs mimosa au miso, poisson cru, légumes rôtis), cocktails soignés et vins nature, dans une salle rétro où l'on se presse le soir. Ouvert uniquement le soir, fermé le mardi et le mercredi.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs jours avant, une semaine l'été",
+      "photo": {
+        "auteur": "Syreni Śpiew Koneser",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Syreni_%C5%9Apiew_Koneser_Cocktail_Bar_4.jpg",
+        "src": "img/restos/BIQ/cheri-bibi.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "leonie",
+      "nom": "Léonie",
+      "emoji": "🦆",
+      "gamme": "moyen",
+      "genre": "Bistrot de saison",
+      "quartier": "Saint-Martin",
+      "adresse": "7 avenue Larochefoucauld, 64200 Biarritz",
+      "lat": 43.48285,
+      "lng": -1.54417,
+      "prix": "25 à 45 €",
+      "prix_min": 25,
+      "recompense": "Bib Gourmand du guide Michelin",
+      "texte": "Un petit bistrot de quartier ouvert à la fin des années 1940, repris par un jeune couple qui y cuisine les produits basques avec talent : palombe rôtie en saison, poissons de la côte, desserts de grand-mère revisités. Bib Gourmand du guide Michelin, pour l'un des meilleurs rapports qualité-prix de la ville.",
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant (petite salle) ; fermé le mardi et le mercredi",
+      "photo": {
+        "auteur": "Shixart1985",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Grilled_chicken_served_with_creamy_mashed_potatoes_and_fresh_vegetables_undefined.jpg",
+        "src": "img/restos/BIQ/leonie.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "ahpe",
+      "nom": "Ahpé",
+      "emoji": "🫙",
+      "gamme": "moyen",
+      "genre": "Cuisine du marché, à la flamme et à la plancha",
+      "quartier": "La Négresse",
+      "adresse": "34 avenue du Président-J.-F.-Kennedy, 64200 Biarritz",
+      "lat": 43.47227,
+      "lng": -1.55585,
+      "prix": "25 à 60 €",
+      "prix_min": 25,
+      "recompense": "Bib Gourmand du guide Michelin",
+      "texte": "Un peu à l'écart du centre, un bistrot coloré et hyper animé que le guide Michelin compte parmi ses coups de cœur du Pays basque : cuisine du marché à la flamme, fermentations maison, truite au lait d'amande, cochon aux algues. Formule à petit prix le midi.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs jours avant ; fermé le dimanche et le lundi",
+      "photo": {
+        "auteur": "Meriemou",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ready_Grilled_vegetables.jpg",
+        "src": "img/restos/BIQ/ahpe.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "marius",
+      "nom": "Marius",
+      "emoji": "🏔️",
+      "gamme": "moyen",
+      "genre": "Cuisine familiale à partager",
+      "quartier": "Hauteurs de Biarritz",
+      "adresse": "52 rue Alan-Seeger, 64200 Biarritz",
+      "lat": 43.4573,
+      "lng": -1.5448,
+      "prix": "35 à 60 €",
+      "prix_min": 35,
+      "recompense": "Sélectionné par le guide Michelin",
+      "texte": "Sur les hauteurs de la ville, une grande terrasse face à la Rhune et une cuisine généreuse à partager, imaginée par le chef Sébastien Sanjou : pot-au-feu de foie gras, truitelles aux amandes, soufflé au chocolat. L'adresse idéale pour un long déjeuner en famille ou entre amis.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant ; fermé le mardi et le mercredi",
+      "photo": {
+        "auteur": "Marianne Casamance",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Altanga_vue_du_Train_de_la_Rhune_1.JPG",
+        "src": "img/restos/BIQ/marius.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "plancha-ilbarritz",
+      "nom": "La Plancha d'Ilbarritz",
+      "emoji": "🏖️",
+      "gamme": "moyen",
+      "genre": "Poisson à la plancha sur la plage",
+      "quartier": "Ilbarritz (Bidart)",
+      "adresse": "2 avenue du Lac, 64210 Bidart",
+      "lat": 43.45855,
+      "lng": -1.5738,
+      "prix": "30 à 45 €",
+      "prix_min": 30,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Une paillote posée sur le sable de la plage d'Ilbarritz, face aux vagues et au château qui domine la falaise : poisson entier grillé à la plancha, chipirons, pommes de terre fondantes, et l'océan à quelques mètres. Le déjeuner de vacances par excellence.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation : arrivez avant midi en été",
+      "photo": {
+        "auteur": "Jörg Braukmann",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocher_sur_la_plage_d%27Ilbarritz.jpg",
+        "src": "img/restos/BIQ/plancha-ilbarritz.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "impertinent",
+      "nom": "L'Impertinent",
+      "emoji": "🎸",
+      "gamme": "haut",
+      "genre": "Cuisine créative",
+      "quartier": "Saint-Charles",
+      "adresse": "5 rue d'Alsace, 64200 Biarritz",
+      "lat": 43.48644,
+      "lng": -1.55044,
+      "prix": "110 à 130 €",
+      "prix_min": 110,
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Une étoile Michelin et un esprit rock'n'roll : le chef allemand Fabian Feldmann casse les codes avec une cuisine débordante d'originalité, construite sur les beaux produits basques, dans une salle rétro avec cuisine ouverte sur la place Saint-Charles.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant ; dîner du mardi au samedi",
+      "photo": {
+        "auteur": "Hotel de la Paix Genève",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Haute_Cuisine.jpg",
+        "src": "img/restos/BIQ/impertinent.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "aurelien-largeau",
+      "nom": "La Table d'Aurélien Largeau",
+      "emoji": "🦪",
+      "gamme": "haut",
+      "genre": "Menu marin en plusieurs actes",
+      "quartier": "Centre",
+      "adresse": "4 rue Jean-Bart, 64200 Biarritz",
+      "lat": 43.48101,
+      "lng": -1.55833,
+      "prix": "150 à 180 €",
+      "prix_min": 150,
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Une étoile Michelin pour un menu unique tout en bleu : le chef, enfant de La Rochelle, y célèbre la pêche locale de l'Atlantique en une promenade iodée, jusqu'au dessert. Une petite salle intime à deux pas de l'océan, pour un dîner d'exception.",
+      "reservation": "indispensable",
+      "reservation_delai": "deux à trois semaines avant ; fermé le dimanche et le lundi",
+      "photo": {
+        "auteur": "Jean-Pierre Bazard Jpbazard",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Les_Hu%C3%AEtres_de_Trousse_Chemise_(17).JPG",
+        "src": "img/restos/BIQ/aurelien-largeau.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "rotonde",
+      "nom": "La Rotonde, à l'Hôtel du Palais",
+      "emoji": "👑",
+      "gamme": "haut",
+      "genre": "Grande table de palace",
+      "quartier": "Grande Plage",
+      "adresse": "Hôtel du Palais, 1 avenue de l'Impératrice, 64200 Biarritz",
+      "lat": 43.4857,
+      "lng": -1.5547,
+      "prix": "environ 145 €",
+      "prix_min": 145,
+      "recompense": "Sélectionné par le guide Michelin",
+      "texte": "Dîner dans l'ancienne villa de l'impératrice Eugénie : sous les dorures et les lustres de la rotonde, de grandes baies vitrées ouvertes sur la Grande Plage et l'océan. Cuisine de palace autour de l'iode et des produits aquitains, service à l'ancienne : le grand soir biarrot.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant",
+      "photo": {
+        "auteur": "Andrew Stobart",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_du_Palais_Biarritz_Napol%C3%A9on_III.jpg",
+        "src": "img/restos/BIQ/rotonde.jpg"
+      }
+    },
+    {
+      "id": "apres-demain",
+      "nom": "Après-Demain",
+      "emoji": "🎁",
+      "gamme": "haut",
+      "genre": "Menu surprise",
+      "quartier": "Centre",
+      "adresse": "12 rue Louis-Barthou, 64200 Biarritz",
+      "lat": 43.48248,
+      "lng": -1.55787,
+      "prix": "75 à 110 €",
+      "prix_min": 75,
+      "texte": "Pas de carte : on s'assoit, et le chef Matthias Leuliette déroule un menu surprise de saison en plusieurs plats, à deux pas de la Grande Plage. Une table jeune et inventive, plébiscitée par ses clients, qui fait parler d'elle dans toute la côte.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant ; dîner seulement, fermé le lundi",
+      "photo": {
+        "auteur": "Ji-Elle",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Menu_d%C3%A9gustation_%C3%A0_S%C3%A3o_Tom%C3%A9_(15).jpg",
+        "src": "img/restos/BIQ/apres-demain.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "frenchie",
+      "nom": "Frenchie Biarritz",
+      "emoji": "🌊",
+      "gamme": "haut",
+      "genre": "Brasserie chic face à l'océan",
+      "quartier": "Miramar",
+      "adresse": "Hôtel Regina, 52 avenue de l'Impératrice, 64200 Biarritz",
+      "lat": 43.4912,
+      "lng": -1.55166,
+      "prix": "60 à 110 €",
+      "prix_min": 60,
+      "recompense": "Sélectionné par le guide Michelin",
+      "texte": "Le chef parisien Grégory Marchand (Frenchie, à Paris) s'est installé dans l'hôtel Regina, entre le phare et la Grande Plage : une salle années 1920 et une terrasse bercée par les vagues, pour une cuisine de brasserie chic aux accents basques. Belle carte de vins au verre.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant, plus l'été",
+      "photo": {
+        "auteur": "Arno8892",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Regina_de_Biarritz.jpg",
+        "src": "img/restos/BIQ/frenchie.jpg"
+      }
+    },
+    {
+      "id": "dialogues",
+      "nom": "Dialogues",
+      "emoji": "🌱",
+      "gamme": "haut",
+      "genre": "Cuisine végétale",
+      "quartier": "Centre",
+      "adresse": "11 rue du Helder, 64200 Biarritz",
+      "lat": 43.48138,
+      "lng": -1.55785,
+      "prix": "75 à 90 €",
+      "prix_min": 75,
+      "recompense": "Sélectionné par le guide Michelin",
+      "texte": "La nouvelle table d'Adrien Zedda, venu de Lyon : un menu dégustation où les légumes de la région, les algues et les herbes deviennent les vedettes, dans une petite salle intime près de l'océan. La preuve qu'un grand repas peut se passer de viande.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant (petite salle)",
+      "photo": {
+        "auteur": "ilovebutter from Houston, TX, USA",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Grilled_Vegetables%2C_Polenta_and_Fresh_Mozzarella.jpg",
+        "src": "img/restos/BIQ/dialogues.jpg",
+        "illustration": true
+      }
+    }
+  ]
+}

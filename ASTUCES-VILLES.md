@@ -322,4 +322,7 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   bioparcvalencia.es/entradas, oceanografic.org (`/planifica-tu-visita/tarifas-y-horarios/`), catedraldevalencia.es (`/visita-cultural/horarios-y-tarifas/`), cahh.es/visita,
   sannicolasvalencia.com/compra-tu-entrada ; cac.es via jina (`cac.es/tarifas/`). Tiqets Valence : `activites-attractions-valence-c65847`. Commons : l'API a vite répondu « 429 »,
   la recherche HTML (`ns6=1`, `filetype:bitmap`) + `thumb.php` a pris le relais.
-
+- Biarritz (déc. 2026) : Wanderlog géo 10158 (`api/geo/autocomplete/biarritz`), départ `geoCategory/1809303` + 47826, listes dont l'adresse contient « biarritz » : 48 listes,
+  ~440 lieux, ~200 restaurants notés (C = 4,354). Michelin et Gault&Millau via `r.jina.ai` (`guide.michelin.com/fr/fr/nouvelle-aquitaine/biarritz/restaurants`, page Gault&Millau
+  de la ville avec les budgets). **tourisme64.com** (par `curl`, recherche `?s=<nom>`) donne tarifs 2026, horaires, position GPS et site de chaque lieu du 64 (activités et restaurants).
+  Commons : recherche HTML (`ns6=1`) sans « 429 » ; la Cité de l'Océan n'a que `Category:Cité_de_l'Océan` (2 photos, bâtiment récent : illustration).
