@@ -1,0 +1,1755 @@
+{
+ "city_code": "CFU",
+ "ville": "Corfou",
+ "statut": "préparé en autonomie, prix relevés le 02/12/2026",
+ "verifie_le": "2026-12-02",
+ "ile": true,
+ "prix_match": 15,
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "hotel_petit_prix_max": 80,
+ "activites": [
+  {
+   "id": "vieille-ville",
+   "nom": "Flâner dans la vieille ville vénitienne",
+   "emoji": "🏘️",
+   "type": "balade",
+   "quartier": "Vieille ville (Campiello)",
+   "lat": 39.6256,
+   "lng": 19.9215,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "2 à 3 h",
+   "moment": "Le matin avant 10 h ou en fin d'après-midi, quand les ruelles sont à l'ombre et le linge sèche aux fenêtres",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Classée au patrimoine mondial de l'Unesco, la vieille ville de Corfou est la seule ville grecque que les Turcs n'ont jamais prise : quatre siècles de Venise ont laissé un dédale de ruelles pavées (les « kantounia »), de façades ocre et rose, de petites places à puits et d'escaliers où sèche le linge. Perdez-vous dans le Campiello, le quartier le plus ancien, entre le Vieux Fort et le port.",
+   "site_officiel": "https://whc.unesco.org/fr/list/978",
+   "note": "Les rues Nikiforou Theotoki et Agiou Spyridonos concentrent les boutiques (kumquat, huile d'olive, objets en bois d'olivier). Le Campiello, plus calme, est derrière la cathédrale orthodoxe.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Radosław Botev",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfu_Town_street_2.jpg",
+    "src": "img/activites/CFU/vieille-ville.jpg"
+   }
+  },
+  {
+   "id": "vieux-fort",
+   "nom": "Vieux Fort (Palaio Frourio)",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Vieille ville (face à l'Esplanade)",
+   "lat": 39.62348,
+   "lng": 19.9275,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée",
+     "10 €"
+    ],
+    [
+     "Moins de 18 ans (toutes nationalités, avec pièce d'identité)",
+     "gratuit"
+    ],
+    [
+     "18-25 ans de l'Union européenne",
+     "gratuit"
+    ],
+    [
+     "Plus de 65 ans de l'Union européenne",
+     "demi-tarif"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "billet à heure fixe sur la billetterie officielle, la veille en été (on peut aussi l'acheter sur place)",
+   "duree": "1 h 30 à 2 h",
+   "moment": "De 8 h à 20 h d'avril à août (fermeture plus tôt en septembre-octobre, 8 h 30-15 h 30 de novembre à mars). Montez au phare en fin de journée pour la lumière sur la ville",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Posé sur un promontoire rocheux coupé de la ville par un fossé vénitien rempli d'eau, le Vieux Fort a repoussé les sièges ottomans. Grimpez jusqu'au phare, au sommet : toute la vieille ville, la baie de Garitsa et les montagnes d'Albanie s'étalent à vos pieds. En bas, une église en forme de temple grec, l'ancienne église Saint-Georges des Britanniques.",
+   "site_officiel": "https://tickets.hh.gr/en/venues/old-fortress-of-corfu",
+   "note": "Gratuit pour tous le 1er et le 3e dimanche du mois de novembre à mars. Chaussures plates conseillées : la montée au phare est raide.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marc Ryckaert (MJJR)",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfu_Old_Fortress_R02.jpg",
+    "src": "img/activites/CFU/vieux-fort.jpg"
+   }
+  },
+  {
+   "id": "nouveau-fort",
+   "nom": "Nouveau Fort (Neo Frourio)",
+   "emoji": "🧱",
+   "type": "vue",
+   "quartier": "Vieille ville (près du vieux port)",
+   "lat": 39.62444,
+   "lng": 19.91766,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Entrée",
+     "5 €"
+    ],
+    [
+     "Moins de 18 ans (toutes nationalités, avec pièce d'identité)",
+     "gratuit"
+    ],
+    [
+     "18-25 ans de l'Union européenne",
+     "gratuit"
+    ],
+    [
+     "Plus de 65 ans de l'Union européenne",
+     "demi-tarif"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet sur place ou en ligne",
+   "duree": "1 h",
+   "moment": "D'avril à octobre, de 8 h à 16 h ; fermé de novembre à mars. Le matin, pour la lumière sur les toits",
+   "enfants": true,
+   "badges": [],
+   "texte": "Construit par les Vénitiens à la fin du XVIe siècle, ce fort aux murailles colossales domine le vieux port. Galeries voûtées, lion de Saint-Marc sculpté et, au sommet, la plus belle vue sur les toits de tuiles de la vieille ville et le Vieux Fort en face. Beaucoup moins de monde que dans son grand frère.",
+   "site_officiel": "https://tickets.hh.gr/en/venues/new-fortress-of-corfu-tickets",
+   "note": "L'entrée est côté vieux port (place Solomou), au bout de l'escalier.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Mariordo (Mario Roberto Durán Ortiz)",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Venetian_Fortress_Corfu_06_2017_3254.jpg",
+    "src": "img/activites/CFU/nouveau-fort.jpg"
+   }
+  },
+  {
+   "id": "liston",
+   "nom": "Le Liston et l'Esplanade",
+   "emoji": "☕",
+   "type": "balade",
+   "quartier": "Vieille ville (Spianada)",
+   "lat": 39.62387,
+   "lng": 19.92372,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade libre",
+     "gratuit"
+    ],
+    [
+     "Matchs de cricket sur l'Esplanade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "1 h",
+   "moment": "À l'heure du café ou de l'apéritif, au coucher du soleil, quand toute la ville s'y promène",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une rangée d'arcades dessinée sous Napoléon sur le modèle de la rue de Rivoli, face à l'Esplanade, la plus grande place des Balkans. Sous les lanternes, les cafés servent le ginger beer local (héritage britannique) et, sur la pelouse, on joue encore au cricket le week-end : une scène unique en Grèce.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Le café y est plus cher qu'ailleurs : c'est le prix du décor. Matchs de cricket surtout au printemps et le week-end, de mai à octobre.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Radosław Botev",
+    "licence": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Liston_(Corfu).jpg",
+    "src": "img/activites/CFU/liston.jpg"
+   }
+  },
+  {
+   "id": "saint-spyridon",
+   "nom": "Église Saint-Spyridon",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Vieille ville (rue Agiou Spyridonos)",
+   "lat": 39.62511,
+   "lng": 19.92266,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuit (épaules et genoux couverts)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "20 min",
+   "moment": "De 7 h à 20 h environ ; évitez les heures de messe le dimanche matin",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Son clocher rouge et blanc, le plus haut de l'île, sert de repère dans toute la vieille ville. Dedans, sous un plafond doré, repose le corps de saint Spyridon, le protecteur de Corfou : quatre fois par an, il est promené dans les rues en procession. Il y a toujours quelqu'un pour allumer un cierge.",
+   "site_officiel": "https://www.imkerkyras.gr/",
+   "note": "À Pâques, Corfou est célèbre pour ses processions et le samedi saint, à 11 h, on jette des jarres d'argile des balcons (« botides ») : réservez très tôt si vous venez à cette période.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Hajotthu",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Spyridon_church_Korfu.jpg",
+    "src": "img/activites/CFU/saint-spyridon.jpg"
+   }
+  },
+  {
+   "id": "musee-asiatique",
+   "nom": "Musée d'art asiatique",
+   "emoji": "🏯",
+   "type": "culture",
+   "quartier": "Vieille ville (palais Saint-Michel-et-Saint-Georges)",
+   "lat": 39.62572,
+   "lng": 19.92471,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée",
+     "10 €"
+    ],
+    [
+     "Moins de 18 ans (toutes nationalités, avec pièce d'identité)",
+     "gratuit"
+    ],
+    [
+     "18-25 ans de l'Union européenne",
+     "gratuit"
+    ],
+    [
+     "Plus de 65 ans de l'Union européenne",
+     "demi-tarif"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet sur place ou en ligne",
+   "duree": "1 h à 1 h 30",
+   "moment": "Tous les jours de 8 h à 20 h l'été ; de 8 h 30 à 15 h 30 l'hiver (fermé le mardi)",
+   "enfants": true,
+   "badges": [],
+   "texte": "Le palais néoclassique construit pour le gouverneur britannique abrite une étonnante collection de porcelaines chinoises, d'estampes japonaises, de bronzes et de samouraïs en armure, rassemblée par des diplomates corfiotes. Les salles d'apparat, rouges et dorées, valent à elles seules la visite.",
+   "site_officiel": "https://tickets.hh.gr/en/venues/corfu-museum-of-asian-art-tickets",
+   "note": "Derrière le palais, le petit jardin du Peuple descend jusqu'à la mer : un coin de baignade discret prisé des Corfiotes.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Joanbanjo",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palaia_Anaktora_-_Museu_d%27art_asi%C3%A0tic,_Corf%C3%BA.JPG",
+    "src": "img/activites/CFU/musee-asiatique.jpg"
+   }
+  },
+  {
+   "id": "musee-archeologique",
+   "nom": "Musée archéologique et fronton de la Gorgone",
+   "emoji": "🏺",
+   "type": "culture",
+   "quartier": "Garitsa (sud de la vieille ville)",
+   "lat": 39.6189,
+   "lng": 19.92199,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée",
+     "10 €"
+    ],
+    [
+     "Moins de 18 ans (toutes nationalités, avec pièce d'identité)",
+     "gratuit"
+    ],
+    [
+     "18-25 ans de l'Union européenne",
+     "gratuit"
+    ],
+    [
+     "Plus de 65 ans de l'Union européenne",
+     "demi-tarif"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet sur place ou en ligne",
+   "duree": "1 h",
+   "moment": "De 8 h à 20 h l'été (fermé le mardi) ; de 8 h 30 à 15 h 30 l'hiver (fermé mardi et jeudi)",
+   "enfants": true,
+   "badges": [],
+   "texte": "Le musée garde le plus ancien fronton de pierre de Grèce : une Gorgone de trois mètres, langue tirée et serpents à la taille, sculptée vers 590 avant notre ère pour le temple d'Artémis de Corfou. Rénové, lumineux, il se visite en une heure, avec le lion de Menecrates et les trésors de l'ancienne Kerkyra.",
+   "site_officiel": "https://tickets.hh.gr/en/venues/archaeological-museum-of-corfu-tickets",
+   "note": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Dr.K.",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gorgon_at_the_Corfu_Archaelogical_Museum.jpg",
+    "src": "img/activites/CFU/musee-archeologique.jpg"
+   }
+  },
+  {
+   "id": "mon-repos",
+   "nom": "Parc et villa Mon Repos",
+   "emoji": "🌳",
+   "type": "balade",
+   "quartier": "Analipsi (2 km au sud de la vieille ville)",
+   "lat": 39.60633,
+   "lng": 19.92608,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Parc",
+     "gratuit"
+    ],
+    [
+     "Musée de Paléopolis (villa)",
+     "10 €"
+    ],
+    [
+     "Moins de 18 ans (toutes nationalités, avec pièce d'identité)",
+     "gratuit"
+    ],
+    [
+     "18-25 ans de l'Union européenne",
+     "gratuit"
+    ],
+    [
+     "Plus de 65 ans de l'Union européenne",
+     "demi-tarif"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "1 h 30",
+   "moment": "Le matin, avant la chaleur. Musée de 10 h à 18 h l'été, de 8 h 30 à 15 h 30 l'hiver (fermé le mardi)",
+   "enfants": true,
+   "badges": [],
+   "texte": "Un grand parc d'eucalyptus et de magnolias où le prince Philip, futur mari d'Elizabeth II, est né en 1921. Les allées ombragées mènent à des ruines de temples doriques, à une petite plage de rochers et à la villa néoclassique, devenue musée de l'antique Kerkyra.",
+   "site_officiel": "https://tickets.hh.gr/en/venues/museum-of-palaiopolis-mon-repos-tickets",
+   "note": "Le parc est gratuit ; seul le musée de la villa est payant. Juste en face de l'entrée, les ruines de l'église byzantine de Paléopolis.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marc Ryckaert (MJJR)",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfu_Mon_Repos_R01.jpg",
+    "src": "img/activites/CFU/mon-repos.jpg"
+   }
+  },
+  {
+   "id": "kanoni",
+   "nom": "Kanoni : monastère de Vlacherna et île de la Souris",
+   "emoji": "🏝️",
+   "type": "vue",
+   "quartier": "Kanoni (4 km au sud)",
+   "lat": 39.58999,
+   "lng": 19.91714,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Belvédère et monastère",
+     "gratuit"
+    ],
+    [
+     "Barque vers l'île de Pontikonisi",
+     "≈ 3 € aller-retour"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "1 à 2 h",
+   "moment": "Au coucher du soleil, ou à l'arrivée d'un avion : la piste de l'aéroport longe la lagune",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La carte postale de Corfou : un petit monastère blanc posé sur l'eau au bout d'une jetée, et derrière lui l'île de la Souris (Pontikonisi) couverte de cyprès, que la légende dit être le bateau d'Ulysse pétrifié. Les avions passent au ras de l'eau pour atterrir juste à côté : un spectacle qui fait le bonheur des enfants.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Bus n° 2 (bleu) depuis l'Esplanade. Du belvédère du café Kanoni, la vue plongeante est la plus belle ; descendez ensuite à pied jusqu'à la jetée.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Danel Solabarrieta",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Islet_of_Pontikonisi_and_Vlacherna_Monastery_-_Corfu_-_Ionian_Islands_-_Greece_-_27_May_2011.jpg",
+    "src": "img/activites/CFU/kanoni.jpg"
+   }
+  },
+  {
+   "id": "achilleion",
+   "nom": "Achilleion, le palais de Sissi",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Gastouri (10 km au sud)",
+   "lat": 39.5628,
+   "lng": 19.90429,
+   "prix": 7,
+   "prix_detail": [
+    [
+     "Entrée (jardins et terrasses)",
+     "7 €"
+    ],
+    [
+     "6-18 ans, étudiants, plus de 67 ans (au guichet)",
+     "5 €"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 7,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      18,
+      5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet en ligne ou au guichet ; arrivez tôt, les cars de croisière arrivent vers 10 h",
+   "duree": "1 h",
+   "moment": "Tous les jours de 8 h à 20 h d'avril à octobre (16 h l'hiver). À l'ouverture, avant les groupes",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'impératrice Élisabeth d'Autriche, Sissi, s'est fait construire ce palais en 1890 pour fuir la cour de Vienne. Ses jardins en terrasses, plantés de palmiers et peuplés de statues des Muses, dominent toute la côte ; au bout, un Achille géant de huit mètres regarde la mer. Le palais a ensuite appartenu au Kaiser Guillaume II.",
+   "site_officiel": "https://achillion-corfu.gr/",
+   "note": "L'intérieur du palais est fermé pour restauration (travaux lancés en 2026) : seuls les jardins et les terrasses se visitent, d'où le prix réduit. Bus n° 10 depuis la place San Rocco.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marc Ryckaert (MJJR)",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfu_Achilleion_R05.jpg",
+    "src": "img/activites/CFU/achilleion.jpg"
+   }
+  },
+  {
+   "id": "casa-parlante",
+   "nom": "Casa Parlante, la maison qui parle",
+   "emoji": "🕰️",
+   "type": "culture",
+   "quartier": "Vieille ville (rue Theotoki)",
+   "lat": 39.62429,
+   "lng": 19.92305,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Visite guidée",
+     "10 €"
+    ],
+    [
+     "5-14 ans",
+     "6 €"
+    ],
+    [
+     "Moins de 5 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      4,
+      0
+     ],
+     [
+      14,
+      6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "sur place, visite guidée comprise",
+   "duree": "45 min",
+   "moment": "De 10 h à 18 h environ, toute l'année",
+   "enfants": true,
+   "badges": [],
+   "texte": "Un appartement d'aristocrate corfiote du XIXe siècle remis dans son jus, où des personnages animés prennent vie : le comte lit son journal, la cuisinière s'affaire, les enfants jouent. Une visite courte et amusante, parfaite avec des enfants, qui raconte la vie de Corfou au temps des Britanniques.",
+   "site_officiel": "https://casaparlante.gr/?lang=en",
+   "note": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Magnus Manske",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfu_Living_History_Museum.jpg",
+    "src": "img/activites/CFU/casa-parlante.jpg"
+   }
+  },
+  {
+   "id": "paleokastritsa",
+   "nom": "Paleokastritsa et son monastère",
+   "emoji": "🌊",
+   "type": "balade",
+   "quartier": "Paleokastritsa (côte ouest, 25 km)",
+   "lat": 39.66951,
+   "lng": 19.70147,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Monastère",
+     "gratuit (don libre)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "Une demi-journée",
+   "moment": "Le matin pour le monastère (ouvert d'environ 7 h à 13 h et de 15 h à 20 h), l'après-midi pour les criques",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Six criques d'eau turquoise découpées entre des falaises couvertes de pins et d'oliviers : c'est ici, dit-on, qu'Ulysse a échoué chez les Phéaciens. Sur le promontoire, un monastère du XIIIe siècle aux murs blancs et aux bougainvilliers, avec sa cour fleurie et son panorama sur la mer, couronne le décor.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Épaules et genoux couverts au monastère (paréos prêtés). Le parking du port se remplit dès 10 h en été ; le bus vert part de la gare routière de Corfou-ville.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "AndyScott",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paleokastritsa_monastery,_view.jpg",
+    "src": "img/activites/CFU/paleokastritsa.jpg"
+   }
+  },
+  {
+   "id": "grottes",
+   "nom": "Grottes marines de Paleokastritsa en bateau",
+   "emoji": "🚤",
+   "type": "nature",
+   "quartier": "Paleokastritsa (port d'Alipa)",
+   "lat": 39.67325,
+   "lng": 19.71678,
+   "prix": 20,
+   "prix_detail": [
+    [
+     "Tour en bateau (environ 45 min)",
+     "≈ 15 à 25 €"
+    ],
+    [
+     "Bateau à moteur sans permis (journée)",
+     "≈ 80 à 120 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 20,
+    "enfants": [
+     [
+      3,
+      0
+     ],
+     [
+      12,
+      10
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "au kiosque du port, 15-20 min avant le départ ; départs toutes les 30 min environ de mai à octobre",
+   "duree": "45 min à 1 h",
+   "moment": "Le matin, quand la mer est calme et que le soleil entre dans les grottes",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "De petits bateaux partent du port pour longer les falaises et entrer dans les grottes marines, dont la grotte bleue de Nausicaa, où l'eau prend une couleur électrique. Certains bateaux ont un fond de verre ; d'autres s'arrêtent pour une baignade dans une crique inaccessible à pied.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Prix affichés au kiosque, à comparer entre les bateaux. Pour aller plus loin à votre rythme, louez un petit bateau à moteur sans permis au port.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Joe deSousa",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_sea_caves_of_Paleokastritsa,_Corfu_(36152035583).jpg",
+    "src": "img/activites/CFU/grottes.jpg"
+   }
+  },
+  {
+   "id": "la-grotta",
+   "nom": "Plonger à La Grotta",
+   "emoji": "🤿",
+   "type": "plage",
+   "quartier": "Paleokastritsa (côte ouest)",
+   "lat": 39.6738,
+   "lng": 19.7186,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès et baignade",
+     "gratuit (consommation au bar)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "2 à 3 h",
+   "moment": "En fin de matinée ou l'après-midi, de mai à octobre ; arrivez tôt pour une place sur les rochers",
+   "enfants": false,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un petit bar creusé dans la roche depuis les années 1960, au fond d'une crique d'eau cristalline : on y vient sauter du plongeoir ou des rochers, nager jusqu'à la grotte, puis sécher au soleil un cocktail à la main. L'endroit le plus partagé de l'île sur les réseaux.",
+   "site_officiel": "https://www.lagrottabar.com/",
+   "note": "Accès par un long escalier (pas de plage de sable). Prudence avec les enfants : les sauts se font dans une eau profonde.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Rob Hooft",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Paleokastritsa-panorama-from-BellaVista.jpg",
+    "src": "img/activites/CFU/la-grotta.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "angelokastro",
+   "nom": "Angelokastro, le château des anges",
+   "emoji": "🏯",
+   "type": "vue",
+   "quartier": "Krini (au-dessus de Paleokastritsa)",
+   "lat": 39.67821,
+   "lng": 19.68657,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée",
+     "10 €"
+    ],
+    [
+     "Moins de 18 ans (toutes nationalités, avec pièce d'identité)",
+     "gratuit"
+    ],
+    [
+     "18-25 ans de l'Union européenne",
+     "gratuit"
+    ],
+    [
+     "Plus de 65 ans de l'Union européenne",
+     "demi-tarif"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet sur place ou en ligne",
+   "duree": "1 h à 1 h 30",
+   "moment": "D'avril à octobre, de 10 h à 18 h (fermé le mardi et de novembre à mars). En fin d'après-midi pour la lumière",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une forteresse byzantine du XIIIe siècle perchée sur un piton à plus de 300 mètres au-dessus de la mer, qui n'a jamais été prise. Après 15 minutes de montée dans les pins, vous débouchez sur une petite chapelle taillée dans la roche et une vue vertigineuse sur toute la côte ouest et Paleokastritsa.",
+   "site_officiel": "https://tickets.hh.gr/en/venues/byzantine-castle-of-angelocastro-tickets",
+   "note": "Bonnes chaussures et eau : la montée depuis la billetterie est raide et sans ombre.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Dr.K.",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Angelokastro_(Corfu).jpg",
+    "src": "img/activites/CFU/angelokastro.jpg"
+   }
+  },
+  {
+   "id": "porto-timoni",
+   "nom": "Porto Timoni, la double plage",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "Afionas (côte nord-ouest, 40 km)",
+   "lat": 39.71525,
+   "lng": 19.65806,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit (30 min de marche)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "Une demi-journée",
+   "moment": "Le matin tôt (avant 10 h) pour avoir la plage presque à vous et marcher à la fraîche",
+   "enfants": false,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Deux criques jumelles dos à dos, séparées par une mince langue de terre : d'un côté l'eau turquoise, de l'autre l'eau émeraude. On y descend à pied par un sentier depuis le village perché d'Afionas, à travers les oliviers, avec la vue d'en haut en récompense. La plage la plus spectaculaire de Corfou.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Sentier caillouteux et raide (30 min à la descente, plus à la remontée) : baskets, eau et parasol, aucun commerce sur place.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Przemek Pietrak",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_Timoni_Beach.jpg",
+    "src": "img/activites/CFU/porto-timoni.jpg"
+   }
+  },
+  {
+   "id": "canal-amour",
+   "nom": "Canal d'Amour à Sidari",
+   "emoji": "💞",
+   "type": "plage",
+   "quartier": "Sidari (côte nord, 40 km)",
+   "lat": 39.79705,
+   "lng": 19.69804,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "2 h",
+   "moment": "Au coucher du soleil, quand les falaises deviennent dorées",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La mer a sculpté ici des falaises de grès en vagues ocre et blanches, creusant des chenaux étroits où l'eau est turquoise. La légende dit qu'un couple qui traverse le Canal d'Amour à la nage restera uni pour toujours. Un décor étonnant, à voir au coucher du soleil.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Sidari est une station animée, souvent bondée en journée. Le Cap Drastis, à 5 km, offre des falaises comparables avec beaucoup moins de monde.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Dr.K.",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canal_d%27amour_at_Sidari_in_Corfu.jpg",
+    "src": "img/activites/CFU/canal-amour.jpg"
+   }
+  },
+  {
+   "id": "kassiopi",
+   "nom": "Kassiopi, port de pêche et criques",
+   "emoji": "⚓",
+   "type": "balade",
+   "quartier": "Kassiopi (côte nord-est, 36 km)",
+   "lat": 39.79176,
+   "lng": 19.92063,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Village, château et criques",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "Une demi-journée",
+   "moment": "En fin d'après-midi, pour la baignade puis le dîner sur le port",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un ancien village de pêcheurs aux maisons pastel serrées autour d'un petit port, face aux montagnes d'Albanie. Un sentier fait le tour du promontoire et de son château byzantin en ruine, en passant par des criques de galets à l'eau limpide (Bataria, Kanoni). Le plus joli village de la côte nord-est.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "La plage de Bataria est la plus proche du port ; Avlaki, à 2 km, est plus calme et ventée (planche à voile).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korfu_(GR),_Kassiopi_--_2018_--_1046-55.jpg",
+    "src": "img/activites/CFU/kassiopi.jpg"
+   }
+  },
+  {
+   "id": "pelekas",
+   "nom": "Coucher de soleil au Trône du Kaiser",
+   "emoji": "🌅",
+   "type": "vue",
+   "quartier": "Pelekas (côte ouest, 13 km)",
+   "lat": 39.59477,
+   "lng": 19.82143,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Belvédère",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "1 h",
+   "moment": "Au coucher du soleil, 30 min avant pour avoir une place",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Au-dessus du village de Pelekas, ce rocher était le point de vue préféré du Kaiser Guillaume II, qui y montait admirer le soleil couchant. La vue embrasse les deux côtes de l'île à la fois : la mer Ionienne à l'ouest, la ville de Corfou et l'Albanie à l'est. Le plus beau coucher de soleil de Corfou.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Dînez ensuite dans une taverne du village de Pelekas, ou descendez à la plage de Glyfada, à 4 km.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Alinea",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pelekas_-_Kaiser%27s_Throne.jpg",
+    "src": "img/activites/CFU/pelekas.jpg"
+   }
+  },
+  {
+   "id": "glyfada",
+   "nom": "Plage de Glyfada",
+   "emoji": "🏝️",
+   "type": "plage",
+   "quartier": "Glyfada (côte ouest, 16 km)",
+   "lat": 39.5917,
+   "lng": 19.80847,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ],
+    [
+     "Deux transats et un parasol",
+     "≈ 15 à 25 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "Une demi-journée",
+   "moment": "L'après-midi, pour rester jusqu'au coucher du soleil sur la mer",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un long croissant de sable doré au pied de collines boisées, sur la côte ouest : l'une des rares grandes plages de sable de l'île, avec de belles vagues certains jours et le soleil qui se couche dans la mer. La plus pratique depuis Corfou-ville (bus direct).",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Bus vert (KTEL) depuis la gare routière de Corfou-ville. Au nord, la plage naturiste de Myrtiotissa, que Durrell trouvait la plus belle du monde, est accessible par un chemin raide.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "dronepicr",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Glyfada_Beach_on_the_island_of_Corfu,_Greece_(47818444242).jpg",
+    "src": "img/activites/CFU/glyfada.jpg"
+   }
+  },
+  {
+   "id": "pantokrator",
+   "nom": "Mont Pantokrator et vieille Perithia",
+   "emoji": "⛰️",
+   "type": "nature",
+   "quartier": "Nord-est de l'île (35 km)",
+   "lat": 39.76447,
+   "lng": 19.8758,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "Une demi-journée",
+   "moment": "Le matin par temps clair pour voir loin ; déjeuner ensuite dans une taverne de Perithia",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une route en lacets monte au sommet de l'île (906 m), où un monastère du XIVe siècle regarde l'Albanie et la Grèce continentale. Sur le flanc nord, la vieille Perithia, village vénitien abandonné au milieu du XXe siècle, renaît doucement : maisons de pierre, églises et tavernes au milieu des chênes. Un autre visage de Corfou.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Voiture indispensable ; la dernière partie de la route vers le sommet est étroite. Pantalon et épaules couvertes au monastère.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Kubajdaa22cz",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Albania_from_Mount_Pantokrator.jpg",
+    "src": "img/activites/CFU/pantokrator.jpg"
+   }
+  },
+  {
+   "id": "paxos",
+   "nom": "Excursion à Paxos et Antipaxos",
+   "emoji": "🛥️",
+   "type": "nature",
+   "quartier": "Départ du port de Corfou-ville",
+   "lat": 39.6265,
+   "lng": 19.908,
+   "prix": 45,
+   "prix_detail": [
+    [
+     "Croisière à la journée (13 ans et plus)",
+     "≈ 40 à 55 €"
+    ],
+    [
+     "4-12 ans",
+     "≈ 20 à 30 €"
+    ],
+    [
+     "Moins de 4 ans",
+     "gratuit ou ≈ 5 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 45,
+    "enfants": [
+     [
+      3,
+      0
+     ],
+     [
+      12,
+      25
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant en juillet-août ; d'avril à octobre, pas tous les jours",
+   "duree": "Journée (8 h 30-18 h 30)",
+   "moment": "Par mer calme ; départ vers 8 h 20 du port de Corfou",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une journée en bateau vers les petites îles du sud : les grottes bleues creusées dans les falaises blanches de Paxos, une baignade dans l'eau irréelle d'Antipaxos, que l'on compare aux Caraïbes, puis l'après-midi dans le port de Gaïos, avec ses maisons vénitiennes au bord de l'eau.",
+   "site_officiel": "https://sarriscruises.gr/corfu-daily-cruises/",
+   "note": "Plusieurs compagnies au port (Sarris, Ionian Cruises…), certaines avec guide en français certains jours. Prévoyez maillot, serviette et crème solaire.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Costas78",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Voutoumi_beach_at_Antipaxoi_from_the_hill.jpg",
+    "src": "img/activites/CFU/paxos.jpg"
+   }
+  },
+  {
+   "id": "albanie",
+   "nom": "Excursion en Albanie : Saranda et Butrint",
+   "emoji": "🇦🇱",
+   "type": "nature",
+   "quartier": "Départ du port de Corfou-ville",
+   "lat": 39.6268,
+   "lng": 19.9075,
+   "prix": 60,
+   "prix_detail": [
+    [
+     "Excursion organisée (ferry, site de Butrint, guide, déjeuner)",
+     "≈ 55 à 70 €"
+    ],
+    [
+     "Ferry seul, aller-retour dans la journée",
+     "≈ 35 à 45 €"
+    ],
+    [
+     "Entrée du site de Butrint",
+     "≈ 10 € (moins de 12 ans gratuit)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 60,
+    "enfants": [
+     [
+      11,
+      35
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou l'avant-veille en été (agences du port ou en ligne)",
+   "duree": "Journée (8 h 45-17 h 30)",
+   "moment": "D'avril à octobre ; le ferry met 30 min à 1 h 15",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'Albanie est à une demi-heure de bateau ! Depuis le port de Saranda, un car vous mène à Butrint, cité antique classée par l'Unesco, avec son théâtre grec, son baptistère aux mosaïques et ses remparts au bord d'une lagune. Un autre pays, une autre monnaie et un dépaysement total, le temps d'une journée.",
+   "site_officiel": "https://ionian-cruises.com/cruise/one-day-trip-to-saranda-city-butrint-national-park/",
+   "note": "Emportez votre carte d'identité ou votre passeport, valable encore 3 mois après le retour (l'Albanie ne reconnaît pas la prolongation de 5 ans des cartes françaises). Pas de visa. Un mineur doit être accompagné.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marc Morell",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butrint,_Albania.jpg",
+    "src": "img/activites/CFU/albanie.jpg"
+   }
+  },
+  {
+   "id": "bateau",
+   "nom": "Louer un bateau sans permis sur la côte nord-est",
+   "emoji": "⛵",
+   "type": "nature",
+   "quartier": "Agni et Kalami (côte nord-est, 25 km)",
+   "lat": 39.73675,
+   "lng": 19.92964,
+   "prix": 120,
+   "prix_detail": [
+    [
+     "Bateau 30 CV, 5-6 personnes, la journée",
+     "120 € par bateau (essence en plus)"
+    ],
+    [
+     "Modèle plus confortable, en juillet-août",
+     "≈ 190 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 120,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant en juillet-août, par téléphone ou e-mail",
+   "duree": "Journée",
+   "moment": "De mai à octobre ; partez le matin, quand la mer est d'huile",
+   "enfants": true,
+   "badges": [],
+   "texte": "Pas besoin de permis pour piloter un petit bateau de 30 chevaux : c'est la meilleure façon de découvrir la côte nord-est, la plus belle de l'île, avec ses criques de galets blancs inaccessibles en voiture, ses grottes et l'Albanie toute proche. Pique-nique à bord, puis déjeuner les pieds dans l'eau à Agni ou Kalami.",
+   "site_officiel": "https://www.agniboats.com/prices.html",
+   "note": "Prix par bateau, pas par personne : à partager à 5 ou 6, c'est l'excursion la moins chère de l'île. Les loueurs donnent une carte et un rapide cours avant le départ.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Panek",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_arsenios_caves_corfu.jpg",
+    "src": "img/activites/CFU/bateau.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "aqualand",
+   "nom": "Aqualand",
+   "emoji": "💦",
+   "type": "sortir",
+   "quartier": "Agios Ioannis (centre de l'île, 9 km)",
+   "lat": 39.61698,
+   "lng": 19.83743,
+   "prix": 39,
+   "prix_detail": [
+    [
+     "Journée, en ligne",
+     "39 € (45 € au guichet)"
+    ],
+    [
+     "4-11 ans, en ligne",
+     "30 € (35 € au guichet)"
+    ],
+    [
+     "Moins de 4 ans",
+     "gratuit"
+    ],
+    [
+     "L'après-midi, à partir de 14 h (au guichet)",
+     "28 € (enfant 22 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 39,
+    "enfants": [
+     [
+      3,
+      0
+     ],
+     [
+      11,
+      30
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "en ligne au moins 12 h avant (moins cher qu'au guichet)",
+   "duree": "Journée",
+   "moment": "De mi-mai à fin septembre, tous les jours de 10 h à 18 h",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'un des plus grands parcs aquatiques d'Europe, au milieu des oliviers : toboggans géants, rivière lente, piscine à vagues et un grand bateau pirate pour les petits. La journée idéale en famille quand la mer est agitée.",
+   "site_officiel": "https://aqualandcorfu.com/tickets-passes/",
+   "note": "Bus depuis Corfou-ville ; parking gratuit. Prévoyez la crème solaire, il y a peu d'ombre près des toboggans.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Mojmir Churavy",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crazy_River_Aqualand_Corfu.jpg",
+    "src": "img/activites/CFU/aqualand.jpg"
+   }
+  },
+  {
+   "id": "korission",
+   "nom": "Lagune de Korission et dunes d'Issos",
+   "emoji": "🦩",
+   "type": "nature",
+   "quartier": "Sud-ouest de l'île (30 km)",
+   "lat": 39.43171,
+   "lng": 19.93238,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "Une demi-journée",
+   "moment": "Au printemps pour les flamants roses, en fin d'après-midi l'été",
+   "enfants": true,
+   "badges": [],
+   "texte": "Une grande lagune sauvage séparée de la mer par des dunes de sable blanc et des genévriers : flamants roses au printemps, lys de mer en été et, côté mer, la plage d'Issos, immense et presque déserte. La nature la plus préservée de Corfou, loin des stations balnéaires.",
+   "site_officiel": "https://visit.corfu.gr/",
+   "note": "Zone protégée (Natura 2000) : restez sur les chemins dans les dunes. Le vent rend Issos très prisée des véliplanchistes.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Przemek Pietrak",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korision_Lagoon.jpg",
+    "src": "img/activites/CFU/korission.jpg"
+   }
+  },
+  {
+   "id": "donkey",
+   "nom": "Refuge des ânes (Corfu Donkey Rescue)",
+   "emoji": "🫏",
+   "type": "sortir",
+   "quartier": "Doukades (près de Paleokastritsa, 15 km)",
+   "lat": 39.69021,
+   "lng": 19.75729,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Visite",
+     "gratuit (dons bienvenus)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "reservation_delai": "",
+   "duree": "1 h",
+   "moment": "Tous les jours de 10 h à 16 h, toute l'année",
+   "enfants": true,
+   "badges": [],
+   "texte": "Un refuge associatif recueille les ânes de Corfou devenus trop vieux pour porter les olives : plus d'une centaine d'animaux à caresser et à brosser, au milieu des oliviers. Une halte touchante avec des enfants, sur la route de Paleokastritsa.",
+   "site_officiel": "https://www.corfu-donkeys.com/",
+   "note": "Pensez à prendre quelques carottes ou pommes ; les dons financent les soins.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Ziegler175",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KorfuEsel2.jpg",
+    "src": "img/activites/CFU/donkey.jpg",
+    "illustration": true
+   }
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "corfou-ville",
+   "nom": "Corfou-ville (vieille ville)",
+   "lat": 39.6245,
+   "lng": 19.9215,
+   "texte": "Le meilleur choix pour un court séjour sans voiture : vieille ville vénitienne, forts, musées, restaurants et cafés à pied, bus vers les plages de l'ouest et bateaux pour Paxos ou l'Albanie au port. L'aéroport est à 10 minutes. En revanche, pas de belle plage en ville."
+  },
+  {
+   "id": "gouvia-dassia",
+   "nom": "Gouvia et Dassia",
+   "lat": 39.679,
+   "lng": 19.843,
+   "texte": "Le bon compromis : des hôtels avec piscine et des plages de galets calmes à 8-12 km de la vieille ville (bus bleu fréquent), et la côte nord-est à portée de voiture. Pratique en famille, avec la marina de Gouvia et ses restaurants."
+  },
+  {
+   "id": "kassiopi",
+   "nom": "Kassiopi et la côte nord-est",
+   "lat": 39.79,
+   "lng": 19.919,
+   "texte": "La plus belle côte de l'île : criques de galets blancs à l'eau limpide, villages de pêcheurs (Kassiopi, Agni, Kalami) et l'Albanie en face. Idéal pour la baignade, les tavernes au bord de l'eau et la location de bateau, mais à 50 minutes de route de Corfou-ville."
+  },
+  {
+   "id": "paleokastritsa",
+   "nom": "Paleokastritsa",
+   "lat": 39.672,
+   "lng": 19.711,
+   "texte": "Le décor le plus spectaculaire : criques turquoise au pied des falaises, monastère, grottes marines et Angelokastro à deux pas. Hôtels souvent à flanc de colline, avec vue. Calme le soir ; à 40 minutes de Corfou-ville."
+  },
+  {
+   "id": "pelekas-glyfada",
+   "nom": "Pelekas et Glyfada",
+   "lat": 39.593,
+   "lng": 19.816,
+   "texte": "La côte ouest des couchers de soleil : la grande plage de sable de Glyfada et le village perché de Pelekas, avec ses tavernes et le Trône du Kaiser. À 25 minutes de Corfou-ville, avec un bus direct."
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "papagiorgis",
+   "nom": "Papagiorgis",
+   "emoji": "🍨",
+   "gamme": "petit",
+   "genre": "Glacier et pâtisserie depuis 1924",
+   "quartier": "Vieille ville (rue Theotoki)",
+   "adresse": "Nikiforou Theotoki 32, Corfou",
+   "lat": 39.62449,
+   "lng": 19.92245,
+   "prix": "≈ 4 à 8 €",
+   "prix_min": 4,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Trois générations de la même famille font ici les glaces de Corfou depuis 1924, avec le lait de l'île : goûtez le kumquat, le petit agrume confit devenu l'emblème de Corfou, et la fraise des bois. Le mille-feuille à la confiture de fraises des bois vaut à lui seul l'arrêt.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert tous les jours de 9 h à minuit",
+   "photo": {
+    "auteur": "Hassocks5489",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kumquat_Trees_(Corfu).JPG",
+    "src": "img/restos/CFU/papagiorgis.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "starenio",
+   "nom": "Starenio",
+   "emoji": "🥧",
+   "gamme": "petit",
+   "genre": "Boulangerie de tourtes grecques",
+   "quartier": "Vieille ville (rue Guilford)",
+   "adresse": "Gkilford 61, Corfou",
+   "lat": 39.62296,
+   "lng": 19.92283,
+   "prix": "≈ 5 à 12 €",
+   "prix_min": 5,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La boulangerie des Corfiotes depuis 1994 : tourtes de village pétries à la main (orties, poireaux, fromage, galatopita au lait), pains au levain et douceurs, à emporter sur les marches de la rue Guilford. Le petit déjeuner le plus local de la vieille ville.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; venez le matin, dès 8 h (fermé le dimanche après-midi)",
+   "photo": {
+    "auteur": "Alpha",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spanakopita.jpg",
+    "src": "img/restos/CFU/starenio.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "ninos",
+   "nom": "Ninos",
+   "emoji": "🥙",
+   "gamme": "petit",
+   "genre": "Gyros et souvlaki",
+   "quartier": "Vieille ville (rue Sevastianou)",
+   "adresse": "Sevastianou 44, Corfou",
+   "lat": 39.62425,
+   "lng": 19.92205,
+   "prix": "≈ 8 à 20 €",
+   "prix_min": 8,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le gyros que les Corfiotes et les vidéos de voyage désignent comme l'un des meilleurs de Grèce : viande tranchée à la broche, frites et sauce rouge maison dans une pita tiède, à quelques pas de la place de l'hôtel de ville. Pour les plus affamés, le sofrito et la pastitsada sont aussi à la carte.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; de 12 h 30 à 23 h 30, fermé le dimanche",
+   "photo": {
+    "auteur": "Antonio Fajardo i López",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pita_giros.JPG",
+    "src": "img/restos/CFU/ninos.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "favela",
+   "nom": "Favela Nº17",
+   "emoji": "🥞",
+   "gamme": "petit",
+   "genre": "Brunch",
+   "quartier": "Vieille ville (Kremasti)",
+   "adresse": "Prosforou 17, Corfou",
+   "lat": 39.62681,
+   "lng": 19.92199,
+   "prix": "≈ 10 à 15 €",
+   "prix_min": 10,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le brunch le plus partagé de l'île, dans une ruelle de la vieille ville : pancakes sucrés ou salés, granola au yaourt grec, golden latte et sandwiches à la mayonnaise à la truffe, servis sur de petites tables colorées. Parfait avant de partir à l'assaut du Vieux Fort.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert dès 8 h 30, venez avant 10 h l'été",
+   "photo": {
+    "auteur": "Nightcrafter",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pancakes_with_fruit.jpg",
+    "src": "img/restos/CFU/favela.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "rouvas",
+   "nom": "Rouvas",
+   "emoji": "🍲",
+   "gamme": "petit",
+   "genre": "Cuisine corfiote de midi",
+   "quartier": "Vieille ville (près du marché)",
+   "adresse": "Stamatiou Desila 13, Corfou",
+   "lat": 39.62268,
+   "lng": 19.91931,
+   "prix": "≈ 15 à 25 €",
+   "prix_min": 15,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une salle simple où les Corfiotes viennent déjeuner : on choisit dans les marmites du jour la pastitsada (bœuf ou coq mijoté à la cannelle sur des pâtes), le sofrito au vinaigre et à l'ail ou le bourdeto, le poisson pimenté. Le vrai goût de Corfou, à petit prix.",
+   "reservation": "sur_place",
+   "reservation_delai": "midi seulement : du lundi au samedi, de 11 h à 18 h ; arrivez avant 13 h",
+   "photo": {
+    "auteur": "Tsatsos",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Traditional_Corfiot_Pastitsada_with_Rigatoni_(Pastitsada_Kerkyraiki).jpg",
+    "src": "img/restos/CFU/rouvas.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "mikro-cafe",
+   "nom": "Mikro Café",
+   "emoji": "☕",
+   "gamme": "petit",
+   "genre": "Café en terrasses sur des marches",
+   "quartier": "Vieille ville (Agios Spyridon)",
+   "adresse": "Themistokleous Kotardou 42, Corfou",
+   "lat": 39.62474,
+   "lng": 19.92138,
+   "prix": "≈ 4 à 12 €",
+   "prix_min": 4,
+   "badges": [],
+   "texte": "Des tables posées en cascade sur un escalier de la vieille ville, sous une treille de bignones orange : le décor de carte postale de Corfou. Café grec le matin, jus frais et petits plats l'après-midi, cocktails le soir, au milieu des façades vénitiennes.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert de 9 h à 1 h du matin",
+   "photo": {
+    "auteur": "GinoOnassis",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:1_a_small_street_in_corfou_old_town_july_2025.jpg",
+    "src": "img/restos/CFU/mikro-cafe.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "rex",
+   "nom": "Rex",
+   "emoji": "🏛️",
+   "gamme": "moyen",
+   "genre": "Cuisine corfiote de tradition",
+   "quartier": "Vieille ville (derrière le Liston)",
+   "adresse": "Kapodistriou 66, Corfou",
+   "lat": 39.62441,
+   "lng": 19.92352,
+   "prix": "≈ 35 à 50 €",
+   "prix_min": 35,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Ouvert en 1932 par la famille Kasimis, juste derrière les arcades du Liston, le Rex sert les classiques de Corfou dans une salle ornée des tableaux du peintre corfiote Kentarchos : sofrito, pastitsada au coq et bourdeto de rascasse. Le restaurant où les Corfiotes emmènent leurs invités.",
+   "reservation": "conseille",
+   "reservation_delai": "1 à 2 jours avant pour un soir d'été (formulaire sur le site)",
+   "photo": {
+    "auteur": "Anagoria",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20240508_Sofrito_Restaurant_MeGusto_anagoria.jpg",
+    "src": "img/restos/CFU/rex.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "tsipouradiko",
+   "nom": "To Tsipouradiko",
+   "emoji": "🐙",
+   "gamme": "moyen",
+   "genre": "Mezzés et tsipouro",
+   "quartier": "Vieille ville (rue Prosalendou)",
+   "adresse": "Prosalendou, Corfou",
+   "lat": 39.6261,
+   "lng": 19.92067,
+   "prix": "≈ 20 à 30 €",
+   "prix_min": 20,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une taverne vivante cachée dans une ruelle, où l'on partage une dizaine de petites assiettes qui changent avec la pêche du jour (poulpe grillé, moules, beignets, salades de saison) autour d'une carafe de tsipouro, l'eau-de-vie de raisin. Deux à trois mezzés par personne suffisent.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; le soir, arrivez vers 19 h 30 pour éviter l'attente",
+   "photo": {
+    "auteur": "Iannis Karakatsanes",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_octopus2.jpg",
+    "src": "img/restos/CFU/tsipouradiko.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "fishalida",
+   "nom": "Fishalida",
+   "emoji": "🐟",
+   "gamme": "moyen",
+   "genre": "Poisson du jour",
+   "quartier": "Vieille ville (rue Vlaikou)",
+   "adresse": "Lochagou Spiridonos Vlaikou 11, Corfou",
+   "lat": 39.62294,
+   "lng": 19.919,
+   "prix": "≈ 25 à 40 €",
+   "prix_min": 25,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La famille tient la poissonnerie voisine depuis 2006 : vous choisissez le poisson à l'étal, la cuisine le grille ou le prépare en risotto, en pâtes ou à la corfiote, dans une cour fleurie. Fraîcheur garantie, à deux pas de la vieille ville. (Poisson au kilo : demandez le prix avant.)",
+   "reservation": "conseille",
+   "reservation_delai": "la veille l'été ; ouvert tous les jours de 11 h à 23 h",
+   "photo": {
+    "auteur": "T.Tseng",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_Japanese_sea_bream.jpg",
+    "src": "img/restos/CFU/fishalida.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "klimataria",
+   "nom": "Klimataria",
+   "emoji": "🍷",
+   "gamme": "moyen",
+   "genre": "Taverne de village au bord de l'eau",
+   "quartier": "Benitses (12 km au sud)",
+   "adresse": "Benitses, Corfou",
+   "lat": 39.5462,
+   "lng": 19.91318,
+   "prix": "≈ 30 à 45 €",
+   "prix_min": 30,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Prix de la cuisine grecque 2026",
+   "texte": "Onze tables seulement dans le petit port de pêche de Benitses, où Nikos et Lily Bellos cuisinent depuis 1997 les grands plats de l'île : bourdeto (poisson mijoté au paprika), bianco à l'ail et au citron, pastitsada de poulpe. Une adresse saluée par toute la critique grecque.",
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs jours avant en juillet-août (11 tables) ; ouvert de février à novembre, le soir (le dimanche à midi)",
+   "photo": {
+    "auteur": "Anagoria",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20240510_172147_Corfu_RestaurantMeGusto_Bourdeto_anagoria.jpg",
+    "src": "img/restos/CFU/klimataria.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "elizabeth",
+   "nom": "Taverna Elizabeth",
+   "emoji": "🫒",
+   "gamme": "moyen",
+   "genre": "Taverne de montagne",
+   "quartier": "Doukades (village, 15 km à l'ouest)",
+   "adresse": "Place de Doukades, Corfou",
+   "lat": 39.68947,
+   "lng": 19.74053,
+   "prix": "≈ 20 à 30 €",
+   "prix_min": 20,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "Sur la place d'un village de pierre au milieu des oliviers, la petite-fille d'Elizabeth perpétue depuis 1960 la cuisine de sa grand-mère : pastitsada, lapin stifado et sofrito, servis sous la treille. L'étape idéale sur la route de Paleokastritsa.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; tous les jours de mai à octobre (de 12 h à 23 h), plus court en hiver",
+   "photo": {
+    "auteur": "Marc Ryckaert (MJJR)",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfu_Doukades_R02.jpg",
+    "src": "img/restos/CFU/elizabeth.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "mikri-garitsa",
+   "nom": "Mikri Garitsa",
+   "emoji": "🌊",
+   "gamme": "moyen",
+   "genre": "Cuisine corfiote face à la baie",
+   "quartier": "Garitsa (baie au sud de la vieille ville)",
+   "adresse": "Alkiviadou Dari 17, Corfou",
+   "lat": 39.61061,
+   "lng": 19.92387,
+   "prix": "≈ 20 à 35 €",
+   "prix_min": 20,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une taverne familiale du quartier de Garitsa, face à la baie et au Vieux Fort : portions généreuses de pastitsada, de tsigarelli (verdures sauvages pimentées) et de portokalopita, le gâteau à l'orange corfiote. Idéale pour un dîner au coucher du soleil, loin de la foule.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour une table au bord de l'eau ; ouvert à partir de midi",
+   "photo": {
+    "auteur": "Dr.K.",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Garitsa.png",
+    "src": "img/restos/CFU/mikri-garitsa.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "etrusco",
+   "nom": "Etrusco",
+   "emoji": "✨",
+   "gamme": "haut",
+   "genre": "Table gastronomique de Grèce",
+   "quartier": "Kato Korakiana (12 km au nord)",
+   "adresse": "Kato Korakiana, Corfou",
+   "lat": 39.68914,
+   "lng": 19.8349,
+   "prix": "135 à 250 €",
+   "prix_min": 135,
+   "badges": [
+    "recompense",
+    "tendance"
+   ],
+   "recompense": "Deux toques d'or (17/20), meilleur restaurant de Grèce 2026",
+   "texte": "Dans une maison vénitienne au milieu des oliviers, la famille Botrini signe depuis plus de trente ans la plus grande table de Grèce, élue meilleur restaurant du pays pour la quatorzième année. Carpaccio d'espadon à l'orange amère, pastitsada de coq revisitée : la cuisine de Corfou, au sommet. Menu en 4 plats (135 €) ou dégustation (195 et 250 €).",
+   "reservation": "indispensable",
+   "reservation_delai": "2 à 4 semaines avant l'été (carte bancaire en garantie) ; ouvert de mai à octobre, du mardi au dimanche, le soir ; enfants à partir de 8 ans",
+   "photo": {
+    "auteur": "Bogdan Giuşcă",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfu_olive_grove_bgiu.jpg",
+    "src": "img/restos/CFU/etrusco.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "venetian-well",
+   "nom": "Venetian Well",
+   "emoji": "⛲",
+   "gamme": "haut",
+   "genre": "Cuisine corfiote d'auteur",
+   "quartier": "Vieille ville (place Kremasti)",
+   "adresse": "Place Kremasti (Lili Desylla 1), Corfou",
+   "lat": 39.62642,
+   "lng": 19.92184,
+   "prix": "≈ 55 à 80 €",
+   "prix_min": 55,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Toque d'or 2026 et Prix de la cuisine grecque 2026",
+   "texte": "Des tables autour d'un puits vénitien du XVIIe siècle, sur la plus jolie petite place de la vieille ville : tartare de rouget, raviolis de pastitsada, cabillaud et grande cave de vins grecs. Le dîner le plus romantique de Corfou-ville.",
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs jours avant l'été (acompte en ligne, table pour 2 h 15) ; du lundi au samedi, le soir, toute l'année",
+   "photo": {
+    "auteur": "Texniths",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Venetian_well_-_Corfu_Old_Town.jpg",
+    "src": "img/restos/CFU/venetian-well.jpg"
+   }
+  },
+  {
+   "id": "pomo-doro",
+   "nom": "Pomo d'Oro",
+   "emoji": "🍅",
+   "gamme": "haut",
+   "genre": "Cuisine de chef et cave à vins",
+   "quartier": "Vieille ville (place Skaramanga)",
+   "adresse": "Plateia Skaramanga 13, Corfou",
+   "lat": 39.62329,
+   "lng": 19.92141,
+   "prix": "≈ 45 à 65 €",
+   "prix_min": 45,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Prix de la cuisine grecque 2026",
+   "texte": "Formé à Bologne, le chef Aristotelis Megoulas cuisine depuis 2005 les produits de l'île avec un accent italien : raviolis à l'agneau, lotte, carpaccio d'espadon, sur une terrasse au calme d'une placette. Grande carte de vins grecs.",
+   "reservation": "conseille",
+   "reservation_delai": "2 à 3 jours avant en juillet-août ; demandez la terrasse",
+   "photo": {
+    "auteur": "photosiotas",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BB%CE%B9%CE%AC_%CE%A0%CF%8C%CE%BB%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CE%AD%CF%81%CE%BA%CF%85%CF%81%CE%B1%CF%82_(photosiotas)_(21).jpg",
+    "src": "img/restos/CFU/pomo-doro.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "toulas",
+   "nom": "Toula's Seaside",
+   "emoji": "🦐",
+   "gamme": "haut",
+   "genre": "Poisson les pieds dans l'eau",
+   "quartier": "Agni (côte nord-est, 25 km)",
+   "adresse": "Baie d'Agni, Corfou",
+   "lat": 39.73618,
+   "lng": 19.92929,
+   "prix": "≈ 50 à 75 €",
+   "prix_min": 50,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Depuis 1981, Toula cuisine au bord de la petite baie d'Agni, l'eau turquoise à vos pieds : ses fameuses crevettes « Toula », linguine aux crevettes pimentées, poisson du jour et légumes de son potager bio. On y arrive en voiture ou, plus chic, en bateau.",
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs jours avant l'été (réservation en ligne) ; ouvert de mai à octobre",
+   "photo": {
+    "auteur": "Panek",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Przyl%C4%85dek_agni.jpg",
+    "src": "img/restos/CFU/toulas.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "white-house",
+   "nom": "The White House",
+   "emoji": "📚",
+   "gamme": "haut",
+   "genre": "Dans la maison de Lawrence Durrell",
+   "quartier": "Kalami (côte nord-est, 25 km)",
+   "adresse": "Baie de Kalami, Corfou",
+   "lat": 39.74247,
+   "lng": 19.93316,
+   "prix": "≈ 55 à 80 €",
+   "prix_min": 55,
+   "badges": [
+    "institution"
+   ],
+   "texte": "L'écrivain Lawrence Durrell vivait dans cette maison blanche au bord de l'eau de 1936 à 1939 ; on dîne aujourd'hui sur sa terrasse, face à l'Albanie : carpaccio de poulpe, risotto aux écrevisses, poisson grillé. Un lieu de légende pour les lecteurs (et téléspectateurs) des « Durrell ».",
+   "reservation": "conseille",
+   "reservation_delai": "plusieurs jours avant en juillet-août ; ouvert de mai à octobre ; ponton pour arriver en bateau",
+   "photo": {
+    "auteur": "Klarqa",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:White_house_kalami.jpg",
+    "src": "img/restos/CFU/white-house.jpg"
+   }
+  },
+  {
+   "id": "makris",
+   "nom": "Makris",
+   "emoji": "🌿",
+   "gamme": "haut",
+   "genre": "Menu dégustation au bord de la mer",
+   "quartier": "Moraitika (20 km au sud)",
+   "adresse": "Domes Miramare, plage de Miramare, Moraitika",
+   "lat": 39.4897,
+   "lng": 19.92768,
+   "prix": "≈ 120 à 160 €",
+   "prix_min": 120,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Toque d'or 2026",
+   "texte": "La table du chef Petros Dimas (étoilé à Athènes) dans un grand hôtel au bord de l'eau : un menu dégustation d'une dizaine de plats grecs d'aujourd'hui, de la pastitsada de veau au risotto aux oursins. Ouvert aux clients extérieurs.",
+   "reservation": "indispensable",
+   "reservation_delai": "réservation en ligne quelques jours avant ; de fin avril à octobre, le soir (fermé mercredi et jeudi)",
+   "photo": {
+    "auteur": "Hombre",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strand%C3%BCbersicht_Moraitika.JPG",
+    "src": "img/restos/CFU/makris.jpg",
+    "illustration": true
+   }
+  }
+ ]
+}

@@ -287,6 +287,16 @@ visibles via ?da=… (barre d'essai seulement dans ce cas) ; à supprimer une fo
 
 ## Fait
 
+- ✅ (02/12/2026) **Page guide de Corfou** (`guides/CFU.json`, champ `ville` = Corfou : ligne d'été, pas de vol en ce moment), préparée en
+  autonomie : 27 activités (vieille ville vénitienne, Vieux Fort 10 €, Nouveau Fort 5 €, Liston, Saint-Spyridon, musées asiatique et
+  archéologique, Mon Repos, Kanoni, Achilleion (7 € : intérieur fermé pour restauration, jardins seulement), Casa Parlante, Paleokastritsa
+  et ses grottes en bateau, Angelokastro, Porto Timoni, Canal d'Amour, Kassiopi, Pelekas, Glyfada, Pantokrator et vieille Perithia,
+  Paxos et Antipaxos (45 €, lien Tiqets), Albanie (Saranda et Butrint, carte d'identité), bateau à louer, Aqualand, lagune de Korission,
+  balade à dos d'âne). Prix des sites d'État relevés sur tickets.hh.gr (gratuit pour les moins de 18 ans). 18 restaurants (note pondérée,
+  C = 4,49, ~680 lieux Wanderlog + Google Maps) ; pas de Michelin en Grèce hors Athènes : récompenses = Toques d'or Athinorama 2026
+  (Etrusco, meilleur restaurant de Grèce, Venetian Well, Makris) et Greek Cuisine Awards 2026. Apify lancé une fois (~0,5 $).
+  `ile: true` ; 5 lieux : Corfou-ville, Gouvia-Dassia, Kassiopi, Paleokastritsa, Pelekas-Glyfada. Beaucoup de restaurants fermés
+  l'hiver (Etrusco, Toula's…) : saison notée dans les textes. Photos des restaurants : d'illustration sauf White House et Venetian Well.
 - ✅ (01/12/2026) **Page guide du Caire** (`guides/CAI.json`, champ `ville` = Le Caire : pas de vol en ce moment), préparée en autonomie : 26 activités
   (pyramides de Gizeh et Sphinx 700 livres ≈ 11 € (intérieur de Khéops 1 500 livres en plus) ; Grand Musée égyptien 1 830 livres ≈ 30 € depuis le 01/11/2026,
   920 pour les enfants, créneau à réserver sur tickets.gem.eg ; musée de Tahrir 550 ; musée de la Civilisation (momies royales) 550 ; Saqqarah 600 ; Dahchour 200 ;

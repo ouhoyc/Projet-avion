@@ -123,6 +123,9 @@ const PARTNER_LINKS = {
     'oceanografic': tiqets('activites-attractions-valence-c65847/billets-pour-oceanografic-de-valencia-billet-d-entree-p976058'),
     'bioparc': tiqets('activites-attractions-valence-c65847/billets-pour-bioparc-valencia-billet-avec-acces-rapide-p987443'),
   },
+  CFU: {
+    'paxos': tiqets('activites-attractions-corfou-c543/billets-pour-croisiere-sur-les-grottes-bleues-de-paxos-et-antipaxos-village-de-gaios-au-depart-du-port-de-corfou-p1011896'),
+  },
 };
 const partnerLink = (a) => PARTNER_LINKS[guide.city_code]?.[a.id];
 

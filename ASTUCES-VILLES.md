@@ -337,3 +337,7 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   Prix officiels par `curl` sur `egymonuments.gov.eg/en/...` (adresses dans `/en/sitemap.aspx`) ; grille complète (tombeaux en option, tombeaux des Nobles par groupe,
   Esna) sur `exploreluxor.org/luxor-entrance-fees`. Son et lumière : 20 $ (soundandlight.show). **Fermés** : Sofitel Winter Palace et son restaurant 1886 (travaux
   mai 2026 → fin 2027), tombeau de Néfertari (depuis mars 2024). Peu de vrais restaurants haut de gamme : tables des grands hôtels (Steigenberger, Sonesta), Al Moudira.
+- Corfou (déc. 2026) : ligne d'été (champ `ville`). Wanderlog géo 9686, départ `geoCategory/198765` (~680 lieux). Prix des sites
+  d'État grecs sur `tickets.hh.gr` (liste paginée `/en/venues/search?page=N`) ; achillion-corfu.gr ne s'ouvre qu'en JavaScript (intérieur
+  fermé pour restauration en 2026). Commons : l'API répond 429 à Python mais marche par `curl` avec un User-Agent de navigateur.
+  Tiqets Corfou (`c543`) n'a que 4 offres (seule Paxos est utile). Pas de Michelin : Toques d'or Athinorama + Greek Cuisine Awards.
