@@ -1,0 +1,1492 @@
+{
+  "city_code": "EVN",
+  "ville": "Erevan",
+  "statut": "préparé en autonomie, prix relevés le 03/12/2026 (1 € ≈ 391 drams)",
+  "verifie_le": "2026-12-03",
+  "avant_de_partir": "Pas de visa pour les Français pour un séjour de moins de 6 mois, mais le passeport est obligatoire (la carte d'identité ne suffit pas), valable pendant tout le séjour. Prévoyez une assurance voyage : la carte européenne d'assurance maladie ne marche pas en Arménie. Le ministère des Affaires étrangères déconseille le sud du pays (province du Syunik, monastère de Tatev) et les zones frontalières de l'Azerbaïdjan ; Erevan et les excursions proposées ici sont en zone de « vigilance renforcée », comme le reste du pays.",
+  "transport": "un taxi (Yandex Go, 2 à 4 €) ou le métro",
+  "prix_match": 3,
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "hotel_petit_prix_max": 50,
+  "activites": [
+    {
+      "id": "cascade",
+      "nom": "La Cascade et ses sculptures",
+      "emoji": "🪜",
+      "type": "vue",
+      "quartier": "Kentron (Cascade)",
+      "lat": 40.19142,
+      "lng": 44.51556,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Escaliers, jardin de sculptures et escalators",
+          "gratuit"
+        ],
+        [
+          "Galeries du centre Cafesjian",
+          "gratuit (certaines expositions payantes)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h 30",
+      "moment": "En fin d'après-midi, puis au coucher du soleil en haut des marches, quand le mont Ararat rosit au loin par temps clair",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Un escalier monumental de 572 marches en pierre blanche, posé sur la colline au nord du centre : à chaque palier, fontaines et sculptures modernes (le gros chat de Botero, les « fumeuses »), et tout en haut, la plus belle vue sur Erevan et le mont Ararat. Les paresseux montent à l'intérieur par les escalators, bordés d'œuvres d'art contemporain du centre Cafesjian.",
+      "site_officiel": "https://cmf.am/en/visit-cca",
+      "note": "Escalators ouverts tous les jours de 8 h à 20 h ; galeries du vendredi au dimanche, de 10 h à 20 h. Le sommet de la Cascade n'a jamais été terminé : la vue se prend depuis la dernière terrasse.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Gerd Eichmann",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Yerevan-Cascade-02-2019-gje.jpg",
+        "src": "img/activites/EVN/cascade.jpg"
+      }
+    },
+    {
+      "id": "republique",
+      "nom": "Place de la République et fontaines chantantes",
+      "emoji": "⛲",
+      "type": "balade",
+      "quartier": "Kentron (place de la République)",
+      "lat": 40.17803,
+      "lng": 44.51288,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Place et spectacle des fontaines",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "Le soir à partir de 21 h, du printemps à l'automne, pour le spectacle des fontaines en musique ; de jour pour les façades",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le cœur d'Erevan : une place ovale bordée de palais en tuf rose et ocre (gouvernement, musée d'histoire, horloge), dessinée dans les années 1920 par Alexandre Tamanian. Les soirs d'été, tout Erevan s'y retrouve pour les fontaines chantantes, dont les jets dansent en couleur sur de la musique classique, arménienne ou pop.",
+      "site_officiel": "https://www.yerevan.am/en/",
+      "note": "Spectacle des fontaines d'avril à octobre environ, vers 21 h-23 h (arrêtées en hiver). La « ville rose » doit son surnom à ce tuf volcanique, surtout beau au coucher du soleil.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Vyacheslav Argenberg",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Yerevan,_Musical_fountains,_Republic_Square_at_night,_Yerevan,_Armenia.jpg",
+        "src": "img/activites/EVN/republique.jpg"
+      }
+    },
+    {
+      "id": "matenadaran",
+      "nom": "Le Matenadaran, musée des manuscrits",
+      "emoji": "📜",
+      "type": "culture",
+      "quartier": "Kentron (haut de l'avenue Machtots)",
+      "lat": 40.19246,
+      "lng": 44.52221,
+      "prix": 5.1,
+      "prix_detail": [
+        [
+          "Adulte",
+          "2 000 drams (≈ 5 €)"
+        ],
+        [
+          "6 à 18 ans",
+          "1 000 drams (≈ 2,60 €)"
+        ],
+        [
+          "Moins de 6 ans",
+          "gratuit"
+        ],
+        [
+          "Visite guidée en français (jusqu'à 10 personnes)",
+          "5 000 drams (≈ 13 €) pour le groupe"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5.1,
+        "enfants": [
+          [
+            5,
+            0
+          ],
+          [
+            18,
+            2.6
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "billet sur place ou en ligne ; réservez le guide francophone quelques jours avant par téléphone",
+      "duree": "1 h 30 à 2 h",
+      "moment": "En début d'après-midi, du mardi au samedi",
+      "enfants": true,
+      "texte": "Le trésor de l'Arménie : plus de 23 000 manuscrits enluminés, dont des évangiles du Moyen Âge aux couleurs intactes, gardés dans un bâtiment de basalte au sommet de l'avenue Machtots. On y découvre l'alphabet arménien, inventé en 405 par le moine Mesrop Machtots dont la statue veille devant l'entrée, et des livres géants ou minuscules qui ont traversé guerres et exils.",
+      "site_officiel": "https://matenadaran.am/",
+      "note": "Ouvert du mardi au samedi, de 10 h à 17 h 50 ; fermé dimanche et lundi. La visite guidée vaut vraiment le coup : sans elle, on passe à côté des histoires de chaque manuscrit.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Vyacheslav Argenberg",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Yerevan,_Matenadaran,_Armenia.jpg",
+        "src": "img/activites/EVN/matenadaran.jpg"
+      }
+    },
+    {
+      "id": "musee-histoire",
+      "nom": "Musée d'histoire de l'Arménie",
+      "emoji": "🏺",
+      "type": "culture",
+      "quartier": "Kentron (place de la République)",
+      "lat": 40.17851,
+      "lng": 44.51386,
+      "prix": 6.4,
+      "prix_detail": [
+        [
+          "Adulte",
+          "2 500 drams (≈ 6,40 €)"
+        ],
+        [
+          "Élèves de plus de 12 ans et étudiants",
+          "1 250 drams (≈ 3,20 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ],
+        [
+          "Visite guidée en français",
+          "5 000 drams (≈ 13 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6.4,
+        "enfants": [
+          [
+            11,
+            0
+          ],
+          [
+            17,
+            3.2
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet sur place ou en ligne",
+      "duree": "1 h 30",
+      "moment": "Le matin ou en début d'après-midi (fermé le lundi)",
+      "enfants": true,
+      "texte": "Sur la place de la République, le grand musée national raconte 3 000 ans d'histoire arménienne : la plus vieille chaussure en cuir du monde (5 500 ans, trouvée dans une grotte d'Arménie), des chars en bronze de l'âge du fer, le royaume d'Ourartou, puis les rois et marchands arméniens. Une bonne introduction avant de partir voir les monastères.",
+      "site_officiel": "https://historymuseum.am/en/hours-and-admission/",
+      "note": "Ouvert du mardi au samedi de 11 h à 18 h, le dimanche de 11 h à 17 h ; fermé le lundi. Le bâtiment abrite aussi la Galerie nationale (billet séparé).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "EvgenyGenkin",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Armenia_Museum_of_Art_and_History.jpg",
+        "src": "img/activites/EVN/musee-histoire.jpg"
+      }
+    },
+    {
+      "id": "genocide",
+      "nom": "Mémorial et musée du génocide (Tsitsernakaberd)",
+      "emoji": "🕯️",
+      "type": "culture",
+      "quartier": "Colline de Tsitsernakaberd",
+      "lat": 40.1855,
+      "lng": 44.48854,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Mémorial et musée",
+          "gratuit"
+        ],
+        [
+          "Visite guidée en français (1 à 10 personnes)",
+          "7 000 drams (≈ 18 €) pour le groupe"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "visite guidée à réserver par téléphone (jusqu'à 60 jours avant)",
+      "duree": "1 h 30 à 2 h",
+      "moment": "Le matin, du mardi au dimanche ; prévoyez un moment calme ensuite",
+      "enfants": false,
+      "texte": "Sur une colline face à l'Ararat, douze stèles de basalte penchées autour d'une flamme éternelle rendent hommage au million et demi d'Arméniens tués à partir de 1915. Le musée, creusé dans la colline, raconte cette histoire avec photos, témoignages et documents, dont ceux de diplomates étrangers. Un lieu essentiel pour comprendre l'Arménie d'aujourd'hui.",
+      "site_officiel": "https://www.genocide-museum.am/eng/plan_a_visit.php",
+      "note": "Fermé le lundi. Pas de visite guidée pour les moins de 13 ans. Rénovation en cours jusqu'à fin 2026, le mémorial reste ouvert. À 15-20 min à pied du centre, ou 2 € en taxi.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Aleksey Chalabyan",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Genocide_Memorial_complex_from_air_on_a_sunny_day,_September_2017.jpg",
+        "src": "img/activites/EVN/genocide.jpg"
+      }
+    },
+    {
+      "id": "vernissage",
+      "nom": "Le marché du Vernissage",
+      "emoji": "🧶",
+      "type": "balade",
+      "quartier": "Kentron (rue Buzand)",
+      "lat": 40.17598,
+      "lng": 44.51818,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h à 1 h 30",
+      "moment": "Le samedi ou le dimanche matin, quand tous les stands sont là",
+      "enfants": true,
+      "texte": "Le grand marché en plein air d'Erevan, à deux pas de la place de la République : tapis anciens, céramiques, pierres d'obsidienne, khatchkars (croix sculptées) en miniature, instruments comme le doudouk, objets soviétiques et tableaux. Le meilleur endroit pour rapporter un souvenir arménien, en marchandant gentiment.",
+      "site_officiel": "https://visityerevan.am/places/details/325/en",
+      "note": "Ouvert tous les jours vers 10 h-18 h, mais bien plus fourni le week-end. Attention : sortir un tapis ou un objet ancien d'Arménie demande un certificat (demandez-le au vendeur).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Deb Collins",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vernissage_market,_Yerevan.jpg",
+        "src": "img/activites/EVN/vernissage.jpg"
+      }
+    },
+    {
+      "id": "mosquee-bleue",
+      "nom": "La Mosquée bleue",
+      "emoji": "🕌",
+      "type": "culture",
+      "quartier": "Kentron (avenue Machtots)",
+      "lat": 40.17788,
+      "lng": 44.50556,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "30 min",
+      "moment": "En milieu de matinée ou d'après-midi (fermée parfois aux heures de prière)",
+      "enfants": true,
+      "texte": "La seule mosquée encore ouverte d'Erevan, bâtie au XVIIIe siècle quand la ville était persane : une coupole couverte de faïence turquoise, un minaret et une cour ombragée de vieux arbres, une oasis de calme au milieu de l'avenue Machtots. Elle est aujourd'hui entretenue par l'Iran voisin.",
+      "site_officiel": "https://hyurservice.com/en/attractions-activities-armenia/blue-mosque-yerevan",
+      "note": "Ouverte tous les jours de 10 h à 18 h environ. Épaules et genoux couverts ; les femmes couvrent leurs cheveux dans la salle de prière (foulards prêtés à l'entrée).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Petar Milošević",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dome_of_Blue_Mosque,_Yerevan,_Armenia.jpg",
+        "src": "img/activites/EVN/mosquee-bleue.jpg"
+      }
+    },
+    {
+      "id": "cathedrale",
+      "nom": "Cathédrale Saint-Grégoire-l'Illuminateur",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Kentron (rue Tigran-Mets)",
+      "lat": 40.17207,
+      "lng": 44.51687,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "30 min",
+      "moment": "Le dimanche matin pour la messe chantée, ou au coucher du soleil quand la pierre devient dorée",
+      "enfants": true,
+      "texte": "La plus grande église d'Arménie, consacrée en 2001 pour les 1 700 ans du christianisme arménien : l'Arménie fut le premier pays à l'adopter comme religion d'État, en 301. Ses volumes en tuf ocre reprennent l'architecture des monastères médiévaux, et elle garde des reliques de saint Grégoire, qui convertit le roi Tiridate.",
+      "site_officiel": "https://www.armenianchurch.org/",
+      "note": "Tenue correcte. Vous y entendrez peut-être les chants a cappella de la liturgie arménienne, superbes.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Petar Milošević",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Saint_Gregory_the_Illuminator_Cathedral,_Yerevan_(2026).jpg",
+        "src": "img/activites/EVN/cathedrale.jpg"
+      }
+    },
+    {
+      "id": "mere-armenie",
+      "nom": "Mère Arménie et le parc de la Victoire",
+      "emoji": "🗡️",
+      "type": "vue",
+      "quartier": "Parc de la Victoire",
+      "lat": 40.19516,
+      "lng": 44.52467,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Parc et vue",
+          "gratuit"
+        ],
+        [
+          "Musée militaire au pied de la statue",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "En fin de journée, pour la vue sur la ville et l'Ararat",
+      "enfants": true,
+      "texte": "En haut de la Cascade, une statue de 22 m, épée en main, veille sur la ville depuis 1967, à la place d'une statue de Staline déboulonnée. Au pied : chars et avions de la Seconde Guerre mondiale, un petit musée militaire, et le parc de la Victoire avec sa grande roue et ses manèges un peu rétro.",
+      "site_officiel": "https://military-museum.mus.am/en/",
+      "note": "Musée ouvert du mardi au dimanche (fermé le lundi). Depuis le haut de la Cascade, comptez 10 min à pied.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Well-read MountainMan",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2024_05_%D0%9C%D0%B0%D1%82%D1%8C-%D0%90%D1%80%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F,_%D0%93%D1%8E%D0%BC%D1%80%D0%B8.jpg",
+        "src": "img/activites/EVN/mere-armenie.jpg"
+      }
+    },
+    {
+      "id": "cognac",
+      "nom": "Visite et dégustation de la maison de cognac ARARAT",
+      "emoji": "🥃",
+      "type": "sortir",
+      "quartier": "Pont de la Victoire (rive de la Hrazdan)",
+      "lat": 40.17667,
+      "lng": 44.49718,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Visite + dégustation de 2 cognacs (3 étoiles et 7 ans d'âge)",
+          "4 500 drams (≈ 12 €)"
+        ],
+        [
+          "Dégustation « saveurs » (abricot, café…)",
+          "7 500 drams (≈ 19 €)"
+        ],
+        [
+          "Dégustation prestige (10, 15 et 20 ans d'âge)",
+          "10 000 drams (≈ 26 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": []
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "par téléphone ou en ligne quelques jours avant (visites en français possibles)",
+      "duree": "1 h 30",
+      "moment": "En semaine, du lundi au vendredi",
+      "enfants": false,
+      "texte": "Le brandy arménien, que tout le monde ici appelle « cognac », était le préféré de Churchill, à qui Staline en envoyait des caisses. Dans cette usine historique perchée au-dessus de la rivière Hrazdan, on visite les chais où vieillissent les tonneaux (dont un « tonneau de la paix » qui ne sera ouvert qu'à la paix avec l'Azerbaïdjan) avant de déguster.",
+      "site_officiel": "https://araratbrandy.com/museum/",
+      "note": "Ouvert du lundi au vendredi, de 10 h à 18 h. Dégustation réservée aux plus de 18 ans.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Kevorkmail",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Yerevan_Brandy_Company_(2008).jpg",
+        "src": "img/activites/EVN/cognac.jpg"
+      }
+    },
+    {
+      "id": "parajanov",
+      "nom": "Musée Sergueï Paradjanov",
+      "emoji": "🎞️",
+      "type": "culture",
+      "quartier": "Dzoraguyugh (au-dessus des gorges de la Hrazdan)",
+      "lat": 40.1789,
+      "lng": 44.50007,
+      "prix": 3.8,
+      "prix_detail": [
+        [
+          "Adulte",
+          "1 500 drams (≈ 3,80 €)"
+        ],
+        [
+          "Enfants et étudiants",
+          "750 drams (≈ 1,90 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ],
+        [
+          "Audioguide en français",
+          "3 000 drams (≈ 7,70 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3.8,
+        "enfants": [
+          [
+            11,
+            0
+          ],
+          [
+            17,
+            1.9
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "À toute heure, tous les jours",
+      "enfants": true,
+      "texte": "Le musée le plus étonnant d'Erevan, consacré au cinéaste de « Sayat Nova » (la Couleur de la grenade) : collages faits de bouts de dentelle, de verre cassé et de photos, poupées, chapeaux extravagants et dessins réalisés en prison. Une maison caucasienne avec balcons de bois, au bord des gorges, aussi poétique que son créateur.",
+      "site_officiel": "https://parajanovmuseum.am/en/tickets/",
+      "note": "Ouvert tous les jours, de 10 h à 17 h 30. Petite boutique de cartes postales et de reproductions.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Tiia Monto",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sergei_Parajanov_Museum.jpg",
+        "src": "img/activites/EVN/parajanov.jpg"
+      }
+    },
+    {
+      "id": "erebuni",
+      "nom": "Forteresse et musée d'Erebuni",
+      "emoji": "🏰",
+      "type": "culture",
+      "quartier": "Colline d'Arin Berd (sud-est)",
+      "lat": 40.14108,
+      "lng": 44.53523,
+      "prix": 3.8,
+      "prix_detail": [
+        [
+          "Adulte",
+          "1 500 drams (≈ 3,80 €)"
+        ],
+        [
+          "Enfants",
+          "500 drams (≈ 1,30 €)"
+        ],
+        [
+          "Visite guidée en français (à réserver)",
+          "4 500 drams (≈ 12 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3.8,
+        "enfants": [
+          [
+            17,
+            1.3
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h 30",
+      "moment": "Le matin, avant la chaleur (fermé le lundi)",
+      "enfants": true,
+      "texte": "Erevan est plus vieille que Rome : la ville est née ici, en 782 avant J.-C., quand le roi d'Ourartou Argishti Ier bâtit cette citadelle, comme le dit une inscription en écriture cunéiforme exposée au musée. Sur la colline, murs de briques crues, fresques reconstituées et vue sur toute la ville jusqu'à l'Ararat.",
+      "site_officiel": "https://erebuni-museum.mus.am/en/",
+      "note": "Ouvert du mardi au dimanche, de 10 h 30 à 16 h 40. À 15 min en taxi du centre (≈ 3 €). Musée rénové en 2026.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2014_Erywa%C5%84,_Erebuni,_Ruiny_twierdzy_(13).jpg",
+        "src": "img/activites/EVN/erebuni.jpg"
+      }
+    },
+    {
+      "id": "opera",
+      "nom": "Une soirée à l'Opéra d'Erevan",
+      "emoji": "🎭",
+      "type": "sortir",
+      "quartier": "Kentron (place de la Liberté)",
+      "lat": 40.18575,
+      "lng": 44.51506,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "Ballet ou opéra",
+          "4 000 à 25 000 drams (≈ 10 à 64 €) selon la place"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne sur la billetterie officielle, une à deux semaines avant",
+      "duree": "2 h 30 à 3 h",
+      "moment": "En soirée ; en décembre, Casse-Noisette et l'opéra « Anouch »",
+      "enfants": true,
+      "texte": "Le théâtre rond dessiné par Tamanian est le cœur culturel de la ville : ballets (Gayaneh et sa « danse du sabre » de Khatchatourian), opéras arméniens et classiques, à des prix bien plus doux qu'en France. Autour, les cafés en terrasse et le « lac des Cygnes », un bassin où l'on patine l'hiver.",
+      "site_officiel": "https://opera.am/public/en",
+      "note": "Programme et billets sur ticket.opera.am. Tenue de ville appréciée.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Diego Delso",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%C3%93pera,_Erev%C3%A1n,_Armenia,_2016-10-03,_DD_13.jpg",
+        "src": "img/activites/EVN/opera.jpg"
+      }
+    },
+    {
+      "id": "kond",
+      "nom": "Le vieux quartier de Kond",
+      "emoji": "🏚️",
+      "type": "balade",
+      "quartier": "Kond",
+      "lat": 40.18313,
+      "lng": 44.50223,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Promenade libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "En fin d'après-midi, avec une pause dans un café-jardin du quartier",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le dernier morceau du vieil Erevan, à cinq minutes de l'avenue Machtots : un labyrinthe de ruelles en pente, de maisons de pierre aux balcons de bois, de treilles de vigne et de murs couverts de street art, où les habitants vous saluent. Un autre monde, loin des grandes avenues soviétiques.",
+      "site_officiel": "https://www.yerevan.am/en/",
+      "note": "Quartier habité : restez discret. La mairie prépare sa rénovation (projet présenté en juin 2026) ; aucune démolition annoncée pour l'instant.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Tiia Monto",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kond_in_Yerevan.jpg",
+        "src": "img/activites/EVN/kond.jpg"
+      }
+    },
+    {
+      "id": "saryan",
+      "nom": "Maison-musée de Martiros Saryan",
+      "emoji": "🎨",
+      "type": "culture",
+      "quartier": "Kentron (rue Saryan)",
+      "lat": 40.18687,
+      "lng": 44.50933,
+      "prix": 3.8,
+      "prix_detail": [
+        [
+          "Adulte",
+          "1 500 drams (≈ 3,80 €)"
+        ],
+        [
+          "Élèves et étudiants",
+          "750 drams (≈ 1,90 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3.8,
+        "enfants": [
+          [
+            11,
+            0
+          ],
+          [
+            17,
+            1.9
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "45 min",
+      "moment": "En fin de matinée ou d'après-midi",
+      "enfants": true,
+      "texte": "L'atelier du grand peintre arménien du XXe siècle, ami de Matisse, devenu musée : des toiles éclatantes de couleurs, montagnes violettes, fruits orangés et soleils brûlants, qui disent la lumière de l'Arménie mieux que n'importe quelle photo. Dans la rue des bars à vin qui porte son nom.",
+      "site_officiel": "https://www.sarian.am/",
+      "note": "Ouvert tous les jours de 11 h à 17 h (caisse jusqu'à 16 h 15).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Sophie Sarian",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:M._Sarian_House-Museum._Main_facade.jpg",
+        "src": "img/activites/EVN/saryan.jpg"
+      }
+    },
+    {
+      "id": "megerian",
+      "nom": "Atelier de tapis Megerian",
+      "emoji": "🪢",
+      "type": "culture",
+      "quartier": "Shengavit (sud-ouest)",
+      "lat": 40.15494,
+      "lng": 44.49381,
+      "prix": 7.7,
+      "prix_detail": [
+        [
+          "Visite guidée de l'atelier et du musée",
+          "3 000 drams (≈ 7,70 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7.7,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "visite guidée sur rendez-vous, en ligne ou par téléphone, la veille",
+      "duree": "1 h",
+      "moment": "En semaine, quand les tisserandes travaillent (fermé le dimanche)",
+      "enfants": true,
+      "texte": "Dans cette manufacture familiale, des tisserandes nouent les tapis à la main comme il y a des siècles, et des restauratrices réparent des tapis anciens venus du monde entier. La visite montre tout : laine teinte avec des plantes, métiers à tisser, et une collection de tapis anciens arméniens.",
+      "site_officiel": "https://megeriancarpet.am/book-an-appointment/",
+      "note": "Ouvert du lundi au samedi, de 9 h 30 à 17 h 30. À 15 min en taxi du centre.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Namastucci",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:One_of_the_restored_samples_of_the_Pazyryk_carpet_by_the_Armenian_Megerian_Carpet_company.jpg",
+        "src": "img/activites/EVN/megerian.jpg"
+      }
+    },
+    {
+      "id": "jazz",
+      "nom": "Concert au Malkhas Jazz Club",
+      "emoji": "🎷",
+      "type": "sortir",
+      "quartier": "Kentron (rue Pouchkine)",
+      "lat": 40.18436,
+      "lng": 44.51059,
+      "prix": 6.4,
+      "prix_detail": [
+        [
+          "Entrée (concert)",
+          "≈ 2 000 à 3 000 drams (≈ 5 à 8 €)"
+        ],
+        [
+          "Consommations",
+          "en plus"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6.4,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "table à réserver par téléphone, surtout le week-end",
+      "duree": "2 h à 3 h",
+      "moment": "Le soir à partir de 21 h, tous les jours",
+      "enfants": false,
+      "texte": "Erevan est une ville de jazz depuis l'époque soviétique, et ce club fondé par le pianiste Levon Malkhasyan en est l'institution : petite salle feutrée, musiciens arméniens de haut niveau tous les soirs, et un public d'habitués. Une belle façon de finir la soirée.",
+      "site_officiel": "https://visityerevan.am/",
+      "note": "Prix d'entrée indicatif, à confirmer à la réservation. Cuisine servie jusqu'à la fin des concerts.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Marcus Kwan",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Levon_Malkhasyan.jpg",
+        "src": "img/activites/EVN/jazz.jpg"
+      }
+    },
+    {
+      "id": "garni",
+      "nom": "Temple de Garni et monastère de Geghard (excursion)",
+      "emoji": "🏛️",
+      "type": "nature",
+      "quartier": "Garni (à 30 km)",
+      "lat": 40.11234,
+      "lng": 44.73022,
+      "prix": 28,
+      "prix_detail": [
+        [
+          "Excursion en groupe avec guide, entrées et cuisson du lavash (5 à 6 h)",
+          "10 900 drams (≈ 28 €)"
+        ],
+        [
+          "3 à 8 ans",
+          "moitié prix"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ],
+        [
+          "Sur place en taxi : temple de Garni",
+          "1 500 drams (≈ 3,80 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 28,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            8,
+            14
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservez la veille en ligne ; départ 10 h du centre",
+      "duree": "demi-journée (5 à 6 h)",
+      "moment": "Toute l'année ; en été, partez le matin",
+      "enfants": true,
+      "texte": "La sortie incontournable autour d'Erevan : un temple gréco-romain du Ier siècle, le seul de l'ex-URSS, perché au bord d'un canyon, puis en contrebas la « symphonie des pierres », des orgues de basalte géantes. Plus loin, le monastère de Geghard est en partie creusé dans la falaise : ses chapelles taillées dans la roche ont une acoustique incroyable. En route, cuisson du lavash dans un four creusé dans le sol.",
+      "site_officiel": "https://hyurservice.com/en/group-tours-armenia/group-tour-garni-geghard-lavash-baking",
+      "note": "Prix de l'agence Hyur Service (guide en anglais et en russe, prise en charge à l'hôtel). Geghard est gratuit. En hiver, la symphonie des pierres peut être remplacée par un atelier de soudjoukh.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Diego Delso",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Garni,_Armenia,_2016-10-02,_DD_03.jpg",
+        "src": "img/activites/EVN/garni.jpg"
+      }
+    },
+    {
+      "id": "khor-virap",
+      "nom": "Khor Virap, Areni et Noravank (excursion)",
+      "emoji": "⛰️",
+      "type": "nature",
+      "quartier": "Plaine de l'Ararat et Vayots Dzor",
+      "lat": 39.87839,
+      "lng": 44.57635,
+      "prix": 33,
+      "prix_detail": [
+        [
+          "Excursion en groupe avec guide, entrées et dégustation de vin (9 à 10 h)",
+          "12 900 drams (≈ 33 €)"
+        ],
+        [
+          "3 à 8 ans",
+          "moitié prix"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ],
+        [
+          "Déjeuner (non compris)",
+          "≈ 10 à 13 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 33,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            8,
+            16.5
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservez la veille en ligne ; départ 10 h du centre",
+      "duree": "journée (9 à 10 h)",
+      "moment": "Par temps clair, d'avril à octobre, pour voir l'Ararat dégagé",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La carte postale de l'Arménie : le monastère de Khor Virap, posé sur une butte au pied de l'Ararat enneigé, à quelques centaines de mètres de la frontière turque fermée. La route continue vers la grotte d'Areni, où l'on a trouvé la plus vieille cave à vin du monde (6 100 ans), une dégustation de vin d'Areni, puis le monastère de Noravank, dans un canyon de roches rouges.",
+      "site_officiel": "https://hyurservice.com/en/group-tours-armenia/group-tour-khor-virap-birds-cave-areni-wine-factory-noravank",
+      "note": "Prix de l'agence Hyur Service (guide en anglais et en russe). Khor Virap et Noravank sont gratuits. Ne pas pousser jusqu'au sud (Syunik, Tatev) : zone déconseillée par le ministère des Affaires étrangères.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Diego Delso",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_25.jpg",
+        "src": "img/activites/EVN/khor-virap.jpg"
+      }
+    },
+    {
+      "id": "sevan",
+      "nom": "Lac Sevan et Dilijan (excursion)",
+      "emoji": "🏞️",
+      "type": "nature",
+      "quartier": "Lac Sevan (à 65 km)",
+      "lat": 40.56398,
+      "lng": 45.01081,
+      "prix": 30,
+      "prix_detail": [
+        [
+          "Excursion en groupe avec guide (9 à 10 h)",
+          "11 900 drams (≈ 30 €)"
+        ],
+        [
+          "3 à 8 ans",
+          "moitié prix"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ],
+        [
+          "Déjeuner (non compris)",
+          "≈ 10 à 13 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 30,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            8,
+            15.2
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservez la veille en ligne ; départ 10 h du centre",
+      "duree": "journée (9 à 10 h)",
+      "moment": "De mai à octobre ; baignade possible en juillet-août",
+      "enfants": true,
+      "texte": "Un immense lac bleu turquoise à 1 900 m d'altitude, le « joyau » de l'Arménie : le petit monastère de Sevanavank, en pierre noire, domine l'eau depuis sa presqu'île. L'excursion continue dans les forêts de Dilijan, la « Suisse arménienne », avec les monastères de Haghartsin et Goshavank cachés dans les bois.",
+      "site_officiel": "https://hyurservice.com/en/group-tours-armenia/group-tour-lake-sevan-dilijan-haghartsin-goshavank",
+      "note": "Prix de l'agence Hyur Service (guide en anglais et en russe). Monastères gratuits. Il fait 8 à 10 °C de moins qu'à Erevan : prenez un pull.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Anastasiya Lvova",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sevanavank_on_1.09.23,_44.jpg",
+        "src": "img/activites/EVN/sevan.jpg"
+      }
+    },
+    {
+      "id": "etchmiadzin",
+      "nom": "Etchmiadzin et Zvartnots (excursion)",
+      "emoji": "✝️",
+      "type": "nature",
+      "quartier": "Vagharshapat (à 20 km)",
+      "lat": 40.16184,
+      "lng": 44.29112,
+      "prix": 23,
+      "prix_detail": [
+        [
+          "Excursion en groupe avec guide et entrées (4 à 5 h)",
+          "8 900 drams (≈ 23 €)"
+        ],
+        [
+          "3 à 8 ans",
+          "moitié prix"
+        ],
+        [
+          "Trésor de la cathédrale (en option)",
+          "2 000 drams (≈ 5 €)"
+        ],
+        [
+          "Ruines de Zvartnots seules",
+          "1 500 drams (≈ 3,80 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 23,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            8,
+            11.4
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservez la veille en ligne ; départ le matin",
+      "duree": "demi-journée (4 à 5 h)",
+      "moment": "Le dimanche matin pour la messe solennelle, ou en semaine pour plus de calme",
+      "enfants": true,
+      "texte": "Le Vatican des Arméniens : la cathédrale d'Etchmiadzin, fondée en 301, est la plus ancienne du monde encore en service, rouverte en 2024 après sa restauration. Autour, les églises Sainte-Hripsimé et Sainte-Gayané (classées à l'Unesco), et sur la route, les ruines de Zvartnots, une cathédrale ronde du VIIe siècle face à l'Ararat.",
+      "site_officiel": "https://hyurservice.com/en/group-tours-armenia/group-tour-etchmiadzin-liturgy-hripsime-gayane-zvartnots",
+      "note": "Prix de l'agence Hyur Service (guide en anglais et en russe). Cathédrale gratuite, ouverte tous les jours de 7 h à 20 h ; tenue correcte.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Armen888",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Etchmiadzin_cathedral_2024.jpg",
+        "src": "img/activites/EVN/etchmiadzin.jpg"
+      }
+    },
+    {
+      "id": "match-ararat",
+      "nom": "Un match de foot au stade Républicain",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Stade Vazgen-Sargsyan",
+      "lat": 40.17202,
+      "lng": 44.52555,
+      "prix": 3,
+      "prix_detail": [
+        [
+          "Match du championnat",
+          "≈ 500 à 2 000 drams (≈ 1 à 5 €)"
+        ],
+        [
+          "Coupe d'Europe",
+          "3 000 à 10 000 drams (≈ 8 à 26 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billets aux guichets du stade le jour du match (en ligne pour les coupes d'Europe)",
+      "duree": "2 h",
+      "moment": "Le week-end, d'août à mai (trêve en hiver)",
+      "enfants": true,
+      "club": "FC Ararat-Armenia",
+      "texte": "Le stade en tuf rose du centre-ville accueille l'équipe nationale et le FC Ararat-Armenia, l'un des meilleurs clubs du pays, qui a joué en coupe d'Europe. L'ambiance est familiale et les places ne coûtent presque rien : un bon moment de vie locale, à 10 minutes à pied de la place de la République.",
+      "site_officiel": "https://www.ffa.am/en",
+      "note": "Prix indicatif : vérifiez le calendrier (le Pyunik et l'Ararat jouent aussi à Erevan).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Beko",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vazgen_Sargsyan_Republican_Stadium_02.JPG",
+        "src": "img/activites/EVN/match-ararat.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "republique",
+      "nom": "Place de la République",
+      "lat": 40.179,
+      "lng": 44.514,
+      "texte": "Le centre du centre : place, musée d'histoire, Vernissage et restaurants à pied, métro Hanrapetutyan Hraparak. Le plus pratique pour un premier séjour, un peu plus bruyant et un peu plus cher."
+    },
+    {
+      "id": "opera-cascade",
+      "nom": "Opéra et Cascade",
+      "lat": 40.1875,
+      "lng": 44.515,
+      "texte": "Entre l'Opéra et la Cascade, le quartier le plus agréable le soir : terrasses, bars à vin de la rue Saryan, avenue du Nord piétonne, Matenadaran à 10 minutes. Idéal pour sortir à pied."
+    },
+    {
+      "id": "machtots",
+      "nom": "Avenue Machtots et Kond",
+      "lat": 40.1815,
+      "lng": 44.507,
+      "texte": "Le long de la grande avenue Machtots, près de la Mosquée bleue et du vieux quartier de Kond : central, plein de cafés et de petites adresses, souvent un peu moins cher que la place de la République."
+    },
+    {
+      "id": "ring-park",
+      "nom": "Parc circulaire et avenue Sayat-Nova",
+      "lat": 40.184,
+      "lng": 44.521,
+      "texte": "À l'est du centre, autour du parc circulaire qui entoure le vieux Erevan : rues calmes et arborées, Opéra et Cascade à 10 minutes à pied, bon choix pour les familles."
+    },
+    {
+      "id": "arabkir",
+      "nom": "Arabkir",
+      "lat": 40.203,
+      "lng": 44.505,
+      "texte": "Le quartier résidentiel au nord, plus calme et moins cher, avec quelques grands hôtels et appartements. Il faut prendre un taxi (2 à 3 €) pour rejoindre le centre et les restaurants."
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "gaidz",
+      "nom": "Lahmajun Gaidz",
+      "emoji": "🫓",
+      "gamme": "petit",
+      "genre": "Lahmajo d'Alep",
+      "quartier": "Kentron (rue Toumanian)",
+      "adresse": "9 rue Toumanian (au fond de la cour), Erevan",
+      "lat": 40.17989,
+      "lng": 44.51962,
+      "prix": "≈ 4 à 6 €",
+      "prix_min": 4,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Une minuscule salle cachée au fond d'une cour, tenue par une famille arménienne d'Alep : on y vient pour le lahmajo, une galette très fine et croustillante garnie de viande épicée, qu'on arrose de citron et qu'on roule avec du persil. Deux galettes et un tan (yaourt salé) suffisent pour un vrai repas.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; ouvert en journée seulement, de 11 h à 19 h environ",
+      "photo": {
+        "auteur": "Benoît Prieur",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Armenian_lahmacun_(1).JPG",
+        "src": "img/restos/EVN/gaidz.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "zhengyalov",
+      "nom": "Zhengyalov Hatz",
+      "emoji": "🌿",
+      "gamme": "petit",
+      "genre": "Galette aux herbes du Karabagh",
+      "quartier": "Kentron (rue Teryan)",
+      "adresse": "62 rue Teryan, Erevan",
+      "lat": 40.18678,
+      "lng": 44.51965,
+      "prix": "≈ 3 à 5 €",
+      "prix_min": 3,
+      "badges": [],
+      "texte": "Une seule spécialité ici : le jingalov hats, la galette du Haut-Karabagh farcie de dix à vingt herbes sauvages et cuite devant vous sur une plaque. Croustillant dehors, fondant et parfumé dedans, c'est un plat de fête là-bas et un en-cas parfait ici, végétarien et à petit prix.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; tous les jours de 10 h à 22 h",
+      "photo": {
+        "auteur": "Chaojoker",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jengyalov_hats1.jpg",
+        "src": "img/restos/EVN/zhengyalov.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "grand-candy",
+      "nom": "Ponchikanots Grand Candy",
+      "emoji": "🍩",
+      "gamme": "petit",
+      "genre": "Beignets à la crème depuis l'époque soviétique",
+      "quartier": "Kentron (avenue Machtots)",
+      "adresse": "54 avenue Machtots, Erevan",
+      "lat": 40.19027,
+      "lng": 44.5192,
+      "prix": "≈ 2 à 5 €",
+      "prix_min": 2,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Les Erevanais de tous âges ont des souvenirs d'enfance dans ce « ponchikanots » (maison du beignet) des années 1950, avec ses vitraux et son décor resté dans son jus : on y mange des ponchiks, beignets tièdes fourrés à la crème vanille, au chocolat ou au caramel, avec un thé. Près du Matenadaran.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; tous les jours de 10 h 30 à 20 h",
+      "photo": {
+        "auteur": "Armineaghayan",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gyumri_Ponchik.jpg",
+        "src": "img/restos/EVN/grand-candy.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "lumen",
+      "nom": "Lumen Coffee 1936",
+      "emoji": "☕",
+      "gamme": "petit",
+      "genre": "Café de spécialité dans une librairie de 1936",
+      "quartier": "Kentron (avenue Machtots)",
+      "adresse": "45 avenue Machtots, Erevan",
+      "lat": 40.1902,
+      "lng": 44.51846,
+      "prix": "≈ 6 à 10 €",
+      "prix_min": 6,
+      "badges": [],
+      "texte": "Une librairie ouverte en 1936, magnifiquement restaurée : les grandes bibliothèques en bois ont gardé leur place autour des tables. On y boit l'un des meilleurs cafés de la ville, avec un cheesecake réputé, au pied de la Cascade. Parfait pour un petit-déjeuner ou une pause.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; tous les jours de 8 h 30 à 22 h",
+      "photo": {
+        "auteur": "Laurynas M.",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:In_coffe-shop.jpg",
+        "src": "img/restos/EVN/lumen.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "kondi-hayat",
+      "nom": "Kondi Hayat",
+      "emoji": "🏡",
+      "gamme": "petit",
+      "genre": "Café-jardin de famille dans le vieux Kond",
+      "quartier": "Kond",
+      "adresse": "Quartier de Kond (253/1), Erevan",
+      "lat": 40.18105,
+      "lng": 44.50255,
+      "prix": "≈ 3 à 5 €",
+      "prix_min": 3,
+      "badges": [],
+      "texte": "Dans une vieille maison du quartier de Kond, une famille vous reçoit dans son jardin comme chez elle : gata (brioche arménienne) tout juste sortie du four, omelette au basturma, jus d'abricot et café arménien. L'étape idéale pendant la balade dans les ruelles.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas besoin de réserver (possible par WhatsApp au +374 94 881506) ; ouvert jusqu'à 21 h",
+      "photo": {
+        "auteur": "ASFINAG AT",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kond_Historical_District,_Yerevan.jpg",
+        "src": "img/restos/EVN/kondi-hayat.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "future-diner",
+      "nom": "Future Diner",
+      "emoji": "🍔",
+      "gamme": "petit",
+      "genre": "Burgers et snacks 100 % végétaux",
+      "quartier": "Kentron (avenue Machtots)",
+      "adresse": "25 avenue Machtots, Erevan",
+      "lat": 40.18367,
+      "lng": 44.51062,
+      "prix": "≈ 12 à 16 €",
+      "prix_min": 12,
+      "badges": [],
+      "texte": "Le premier resto-bar vegan d'Arménie, dans un pays où l'on mange beaucoup de viande grillée : burgers, chawarma, falafels, bols et pizzas 100 % végétaux, si gourmands que les non-végétariens s'y retrouvent aussi, avec bière locale et limonades maison.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; ouvert tous les jours à partir de 11 h",
+      "photo": {
+        "auteur": "Jennifer (Vancouver)",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vegan_Burger_(5841255378).jpg",
+        "src": "img/restos/EVN/future-diner.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "lavash",
+      "nom": "Lavash",
+      "emoji": "🫓",
+      "gamme": "moyen",
+      "genre": "Cuisine arménienne autour du four à pain",
+      "quartier": "Kentron (rue Toumanian)",
+      "adresse": "21 rue Toumanian, Erevan",
+      "lat": 40.18304,
+      "lng": 44.51628,
+      "prix": "≈ 18 à 26 €",
+      "prix_min": 18,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La table la plus recommandée d'Erevan pour découvrir la cuisine arménienne : derrière une vitre, des boulangères étirent et cuisent le lavash (classé à l'Unesco) dans le tonir, le four creusé dans le sol. Au menu, tolma, kufta, ghapama (citrouille farcie au riz et aux fruits secs) et un célèbre gâteau Napoléon, avec les produits des fermes du groupe.",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 5 jours avant pour un dîner ou le week-end (+374 10 608800), les clients sans réservation sont souvent refusés",
+      "photo": {
+        "auteur": "Benoît Prieur",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Lavash_Restaurant_in_Yerevan_(Armenia).JPG",
+        "src": "img/restos/EVN/lavash.jpg"
+      }
+    },
+    {
+      "id": "gata",
+      "nom": "Gata Tavern",
+      "emoji": "🥮",
+      "gamme": "moyen",
+      "genre": "Taverne arménienne et sa boulangerie de gata",
+      "quartier": "Kentron (rue Toumanian)",
+      "adresse": "22 rue Toumanian, Erevan",
+      "lat": 40.18159,
+      "lng": 44.51892,
+      "prix": "≈ 20 à 26 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Une taverne chaleureuse aux airs de maison de village, avec musique traditionnelle le soir : brochettes (khorovats), khashlama d'agneau, harissa, et surtout le gata, la brioche feuilletée arménienne, cuite sur place et offerte en fin de repas. Une de nos préférées pour l'ambiance.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner (+374 10 519909) ; ouvert tous les jours de 10 h à minuit",
+      "photo": {
+        "auteur": "Combrian",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gata_(p%C3%A2tisserie).jpg",
+        "src": "img/restos/EVN/gata.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "abovyan-12",
+      "nom": "Abovyan 12 (Dalan)",
+      "emoji": "🖼️",
+      "gamme": "moyen",
+      "genre": "Cour-jardin et galerie d'art",
+      "quartier": "Kentron (rue Abovyan)",
+      "adresse": "12 rue Abovyan, Erevan",
+      "lat": 40.18089,
+      "lng": 44.51611,
+      "prix": "≈ 18 à 25 €",
+      "prix_min": 18,
+      "badges": [],
+      "texte": "Passez la porte d'une maison du XIXe siècle de la rue Abovyan : derrière la galerie d'art et d'artisanat Dalan se cache une cour-jardin ombragée, l'une des plus jolies terrasses de la ville. Cuisine arménienne familiale (tolma, khorovats, salades d'herbes) et vins du pays, à deux pas de la place de la République.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour une table en terrasse le soir (+374 99 580658)",
+      "photo": {
+        "auteur": "Cozyboar2003",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Old_building_in_Abovyan_Street,_Yerevan.jpg",
+        "src": "img/restos/EVN/abovyan-12.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "derian",
+      "nom": "Derian",
+      "emoji": "🧆",
+      "gamme": "moyen",
+      "genre": "Cuisine arménienne d'Alep et du Levant",
+      "quartier": "Kentron (face au Vernissage)",
+      "adresse": "1/3 rue Pavstos-Buzand, Erevan",
+      "lat": 40.17594,
+      "lng": 44.51699,
+      "prix": "≈ 12 à 30 €",
+      "prix_min": 12,
+      "badges": [],
+      "texte": "« Notre chef, c'est notre mère » : depuis 2013, cette famille arménienne d'Alep cuisine les recettes de là-bas, face au marché du Vernissage. Muhammara (purée de poivron et noix), houmous à la viande, kebbé croustillants, mantı et kunefe ; 45 plats végétariens. Service de 12 % ajouté à l'addition.",
+      "reservation": "conseille",
+      "reservation_delai": "par WhatsApp (+374 95 750740) ou sur le site, la veille ; tous les jours de 12 h à 22 h",
+      "photo": {
+        "auteur": "Bazel",
+        "licence": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Muhammara.jpg",
+        "src": "img/restos/EVN/derian.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "in-vino",
+      "nom": "In Vino",
+      "emoji": "🍷",
+      "gamme": "moyen",
+      "genre": "Bar à vin pionnier",
+      "quartier": "Kentron (rue Saryan)",
+      "adresse": "6 rue Martiros-Saryan, Erevan",
+      "lat": 40.18704,
+      "lng": 44.50893,
+      "prix": "≈ 13 à 20 €",
+      "prix_min": 13,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le bar à vin qui a lancé la mode des vins arméniens à Erevan, dans la rue Saryan devenue depuis la rue des bars à vin : bouteilles jusqu'au plafond (avec l'échelle), plateaux de fromages et charcuteries, et des conseils précieux pour goûter l'areni noir, le cépage local. Tables dans la rue, chauffées l'hiver.",
+      "reservation": "conseille",
+      "reservation_delai": "petit et souvent plein : réservez la veille (WhatsApp +374 99 521931) ; ouvert tous les jours jusqu'à minuit",
+      "photo": {
+        "auteur": "Արարատ Թրվանց",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Armenian_wines.jpg",
+        "src": "img/restos/EVN/in-vino.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "yasaman",
+      "nom": "Yasaman",
+      "emoji": "🌸",
+      "gamme": "moyen",
+      "genre": "Salon fleuri et classiques arméniens",
+      "quartier": "Kentron (rue Yekmalyan)",
+      "adresse": "1/1 rue Yekmalyan, Erevan",
+      "lat": 40.18467,
+      "lng": 44.50785,
+      "prix": "≈ 15 à 22 €",
+      "prix_min": 15,
+      "badges": [],
+      "texte": "Yasaman veut dire « lilas » : la salle est décorée de fleurs, avec un piano le soir. La carte fait le tour des classiques arméniens, tolma de veau, brochettes, lahmajo, et le khash en hiver (le bouillon de pied de bœuf du petit matin), dans une ambiance élégante mais simple.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner ; ouvert tous les jours jusqu'à minuit",
+      "photo": {
+        "auteur": "Violettarmenia",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Barbecue_Armenian.jpg",
+        "src": "img/restos/EVN/yasaman.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "sherep",
+      "nom": "Sherep",
+      "emoji": "🍲",
+      "gamme": "haut",
+      "genre": "Cuisine arménienne moderne, cuisine ouverte",
+      "quartier": "Kentron (près de la place de la République)",
+      "adresse": "1 rue Amiryan (angle Pap-Tagavor), Erevan",
+      "lat": 40.17834,
+      "lng": 44.51101,
+      "prix": "≈ 25 à 40 €",
+      "prix_min": 25,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Une grande salle design autour d'une cuisine ouverte, où l'on voit les cuisiniers travailler : la cuisine arménienne revisitée avec soin, tolma, ghapama servie à table, carré d'agneau, et une boulangerie maison. L'adresse qui monte, à deux pas de la place de la République.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner (+374 10 600880 ou WhatsApp) ; tous les jours de 9 h 30 à minuit",
+      "photo": {
+        "auteur": "Vsatinet",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ghapama_in_Sherep_Restaurant,_Yerevan.jpg",
+        "src": "img/restos/EVN/sherep.jpg"
+      }
+    },
+    {
+      "id": "the-club",
+      "nom": "The Club",
+      "emoji": "🍇",
+      "gamme": "haut",
+      "genre": "Nouvelle cuisine arménienne et cave à vin",
+      "quartier": "Kentron (rue Toumanian)",
+      "adresse": "40 rue Toumanian, Erevan",
+      "lat": 40.18665,
+      "lng": 44.51175,
+      "prix": "≈ 22 à 35 €",
+      "prix_min": 22,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Depuis 2004, cette salle en demi-sous-sol aux murs de pierre est une des tables les plus raffinées d'Erevan : « nouvelle cuisine arménienne » de saison et zéro déchet (truite ishkhan du lac Sevan, agneau, herbes sauvages), vins de son propre vignoble, salon de thé et œuvres d'artistes locaux. Paulo Coelho dit y avoir « entendu l'âme de l'Arménie ».",
+      "reservation": "conseille",
+      "reservation_delai": "en ligne sur le site ou, le jour même, par téléphone (+374 10 531361) ; tous les jours de 13 h à 23 h 30",
+      "photo": {
+        "auteur": "Armineaghayan",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Armenian_wine_cellar_with_wooden_barrels.jpg",
+        "src": "img/restos/EVN/the-club.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "mayrig",
+      "nom": "Mayrig",
+      "emoji": "🥟",
+      "gamme": "haut",
+      "genre": "Cuisine arméno-libanaise née à Beyrouth",
+      "quartier": "Kentron (rue Pap-Tagavor)",
+      "adresse": "4/6 rue Pap-Tagavor, Erevan",
+      "lat": 40.18027,
+      "lng": 44.51105,
+      "prix": "≈ 25 à 35 €",
+      "prix_min": 25,
+      "badges": [],
+      "texte": "La célèbre maison de Beyrouth, ouverte par Aline Kamakian en hommage à sa famille, a sa table à Erevan : cuisine des Arméniens de l'Ouest et du Liban, mini-mantı au yaourt, kebab aux cerises aigres, sou beureg (feuilleté au fromage) et mezzés, avec musique le soir. Service ajouté à l'addition.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner (+374 41 760760) ; tous les jours de 10 h à minuit",
+      "photo": {
+        "auteur": "Ekaterina (nyam.ru), retouche Off-shell",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mantapur.jpg",
+        "src": "img/restos/EVN/mayrig.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "renommee",
+      "nom": "Renommée",
+      "emoji": "✨",
+      "gamme": "haut",
+      "genre": "Menu dégustation gastronomique",
+      "quartier": "Kentron (rue Pavstos-Buzand)",
+      "adresse": "91 rue Pavstos-Buzand, Erevan",
+      "lat": 40.18294,
+      "lng": 44.50718,
+      "prix": "≈ 115 €",
+      "prix_min": 115,
+      "badges": [],
+      "texte": "Le premier restaurant de haute gastronomie d'Erevan : un menu en huit services du chef Karen Khachatryan, inspiré des paysages arméniens (esturgeon et caviar, sterlet aux herbes sauvages, caille à la truffe de Dilijan). 45 000 drams le menu (≈ 115 €), 69 000 avec l'accord mets et vins (≈ 175 €) : une expérience rare, pour une grande occasion.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs jours avant (+374 99 544433) ; le soir seulement, de 18 h à minuit",
+      "photo": {
+        "auteur": "Fir0002",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Apricots.jpg",
+        "src": "img/restos/EVN/renommee.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "wine-republic",
+      "nom": "Wine Republic",
+      "emoji": "🦪",
+      "gamme": "haut",
+      "genre": "Bar à vin, fruits de mer et plats thaïs",
+      "quartier": "Kentron (rue Tamanian, pied de la Cascade)",
+      "adresse": "2 rue Tamanian, Erevan",
+      "lat": 40.18924,
+      "lng": 44.51606,
+      "prix": "≈ 22 à 35 €",
+      "prix_min": 22,
+      "badges": [],
+      "texte": "Au pied de la Cascade, une grande carte de vins arméniens (le rosé surtout) et une cuisine qui change de la viande grillée : huîtres, fritto misto, poulpe, pâtes à l'encre et plats thaïs. Une adresse animée pour un dîner avant ou après la montée de la Cascade ; les vins y sont chers.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner (WhatsApp +374 55 001100)",
+      "photo": {
+        "auteur": "Vyacheslav Argenberg",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Yerevan,_Cafe,_Tamanyan_Square,_Armenia.jpg",
+        "src": "img/restos/EVN/wine-republic.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "dolmama",
+      "nom": "Dolmama",
+      "emoji": "🍃",
+      "gamme": "haut",
+      "genre": "La première grande table arménienne",
+      "quartier": "Kentron (rue Pouchkine)",
+      "adresse": "10 rue Pouchkine, Erevan",
+      "lat": 40.18047,
+      "lng": 44.5159,
+      "prix": "≈ 30 à 45 €",
+      "prix_min": 30,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Ouverte dans les années 1990 dans une maison ancienne avec cour, la première table chic d'Erevan reste la plus connue, passée par l'émission d'Anthony Bourdain : la dolma (tolma) dans toutes ses versions, feuilles de vigne, chou, aubergine ou coing, agneau et vins arméniens, dans un décor de vieilles pierres et d'œuvres d'art.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, surtout du jeudi au samedi ; tous les jours de 11 h à minuit",
+      "photo": {
+        "auteur": "AndyHM",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Tolma_de_repollo_y_legumbres.jpg",
+        "src": "img/restos/EVN/dolmama.jpg",
+        "illustration": true
+      }
+    }
+  ]
+}

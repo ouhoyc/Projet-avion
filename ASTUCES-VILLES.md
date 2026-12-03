@@ -341,3 +341,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   d'État grecs sur `tickets.hh.gr` (liste paginée `/en/venues/search?page=N`) ; achillion-corfu.gr ne s'ouvre qu'en JavaScript (intérieur
   fermé pour restauration en 2026). Commons : l'API répond 429 à Python mais marche par `curl` avec un User-Agent de navigateur.
   Tiqets Corfou (`c543`) n'a que 4 offres (seule Paxos est utile). Pas de Michelin : Toques d'or Athinorama + Greek Cuisine Awards.
+- Erevan (déc. 2026) : Wanderlog géo 73 (`api/geo/autocomplete/yerevan`), départ `geoCategory/75808` + 72239, listes finissant par « -in-yerevan » : 91 listes, 837 lieux,
+  338 restaurants notés (C = 4,43) ; les pages de listes n'ont pas les positions (Google Maps Playwright, cookie `SOCS`, position `!3d…!4d…`). Pas de Michelin en Arménie.
+  Prix des musées sur **mus.am** (annuaire ICOM) et sites officiels (matenadaran.am, historymuseum.am, parajanovmuseum.am) ; excursions en groupe sur **hyurservice.com**
+  (prix en drams dans les attributs `data-price`). Prix des plats : Yandex Maps (`/maps/org/<nom>/<id>/menu/`) et 2GIS (« Միջին չեկ » = addition moyenne). armenia-spirit.com
+  peu fiable (contradictions, adresses fausses) : ne pas l'utiliser. Syunik (Tatev) en orange chez France Diplomatie : écarté. Commons : l'API a vite répondu « 429 »,
+  recherche HTML (`ns6=1`) + `thumb.php` sans souci. Pas d'Apify (destination moyenne).
