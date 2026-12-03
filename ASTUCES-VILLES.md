@@ -347,3 +347,6 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   (prix en drams dans les attributs `data-price`). Prix des plats : Yandex Maps (`/maps/org/<nom>/<id>/menu/`) et 2GIS (« Միջին չեկ » = addition moyenne). armenia-spirit.com
   peu fiable (contradictions, adresses fausses) : ne pas l'utiliser. Syunik (Tatev) en orange chez France Diplomatie : écarté. Commons : l'API a vite répondu « 429 »,
   recherche HTML (`ns6=1`) + `thumb.php` sans souci. Pas d'Apify (destination moyenne).
+- Brest (déc. 2026) : Wanderlog géo 10314, listes trouvées par recherche web (46112, 58607, 105099, 1822347) : 257 listes, ~209 restaurants notés (C = 4,241).
+  **brest-metropole-tourisme.fr** se lit par `curl` : sitemaps `activite-sitemap.xml` et `restaurant-sitemap.xml` (prix, horaires, GPS). Page Michelin Bretagne via r.jina.ai.
+  Penn Ar Bed (bateaux d'Ouessant) répond 403 : prix estimé. Commons : `upload.wikimedia.org` en 429, `thumb.php?f=…&w=960` marche. Nominatim : 3 s entre deux requêtes.

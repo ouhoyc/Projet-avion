@@ -287,6 +287,17 @@ visibles via ?da=… (barre d'essai seulement dans ce cas) ; à supprimer une fo
 
 ## Fait
 
+- ✅ (03/12/2026) **Page guide de Brest** (`guides/BES.json`), préparée en autonomie : 24 activités (Océanopolis 22,90 € en ligne, château et musée
+  national de la Marine 12 € (gratuit avant 26 ans, fermé le mardi d'octobre à mars et de début janvier à début février), Ateliers des Capucins, téléphérique
+  2,20 € aller-retour, musée du 70.8 9 €, tour Tanguy, rue Saint-Malo, cours Dajot, Conservatoire botanique (serres 6 € pendant les vacances), Petit Minou,
+  pointe Saint-Mathieu (phare 5 €), Ouessant (≈ 36 € l'aller-retour, estimation : site Penn Ar Bed refusé), presqu'île de Crozon (bateau Brestoa 36 €), tour de la
+  rade 22 €, goélette La Recouvrance 59 € (mai à septembre), phare de l'île Vierge 25 €, FHEL de Landerneau 10 € (Warhol jusqu'au 24/01/2027), abbaye de Daoulas
+  11 €, Plougastel, match du Stade Brestois (`club`), Vag sauna 25 €, Moulin Blanc, Le Conquet, Jeudis du Port), 18 restaurants (note pondérée, C = 4,241,
+  ~209 restaurants lus via les listes Wanderlog ; Michelin 2026 : L'Embrun, Hostellerie de la Pointe Saint-Mathieu et La Butte 1 étoile, Peck & Co Bib Gourmand ;
+  Le M, La Tentation des Mets et Château de Sable sélection ; institutions : Crêperie Moderne (1922), Le Tour du Monde, La Maison de l'Océan, Le Crabe Marteau),
+  5 quartiers (centre, port de commerce, Recouvrance, Saint-Martin, Moulin Blanc), `transport` = le tram, pas de formalités. Pas d'Apify (destination moyenne) :
+  badges tendance d'après une recherche web. Écarté : Hinoki (fermeture temporaire). 17 photos de restaurants d'illustration (vraie : Saint-Mathieu).
+
 - ✅ (02/12/2026) **Page guide de Corfou** (`guides/CFU.json`, champ `ville` = Corfou : ligne d'été, pas de vol en ce moment), préparée en
   autonomie : 27 activités (vieille ville vénitienne, Vieux Fort 10 €, Nouveau Fort 5 €, Liston, Saint-Spyridon, musées asiatique et
   archéologique, Mon Repos, Kanoni, Achilleion (7 € : intérieur fermé pour restauration, jardins seulement), Casa Parlante, Paleokastritsa

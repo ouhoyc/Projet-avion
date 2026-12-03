@@ -1,0 +1,1527 @@
+{
+  "city_code": "BES",
+  "statut": "préparé en autonomie, prix relevés le 03/12/2026",
+  "verifie_le": "2026-12-03",
+  "transport": "le tram",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "activites": [
+    {
+      "id": "oceanopolis",
+      "nom": "Océanopolis",
+      "emoji": "🐠",
+      "type": "culture",
+      "quartier": "Moulin Blanc",
+      "lat": 48.38992,
+      "lng": -4.43598,
+      "prix": 22.9,
+      "prix_detail": [
+        [
+          "Adulte (en ligne)",
+          "22,90 € (24,90 € sur place)"
+        ],
+        [
+          "14 à 17 ans",
+          "18,50 €"
+        ],
+        [
+          "3 à 13 ans",
+          "14,60 €"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 22.9,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            13,
+            14.6
+          ],
+          [
+            17,
+            18.5
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille en ligne (moins cher)",
+      "duree": "3 h à une demi-journée",
+      "moment": "Un jour de pluie, ou à l'ouverture pour voir les phoques et les manchots au calme",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Trois pavillons pour faire le tour des océans sans quitter Brest : les manchots et les phoques de l'Antarctique, les forêts d'algues et les poissons de nos côtes bretonnes, puis les requins et les coraux du Pavillon tropical, entièrement repensé. Le grand parc marin de Brest, idéal en famille et par mauvais temps.",
+      "site_officiel": "https://www.oceanopolis.com/",
+      "note": "Billets moins chers en ligne et accès garanti. Fermé le 25 décembre et le 1er janvier.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jean-Marie ZANONI",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:DSC_3682_Brest_-_Oc%C3%A9anopolis.jpg",
+        "src": "img/activites/BES/oceanopolis.jpg"
+      }
+    },
+    {
+      "id": "chateau",
+      "nom": "Château de Brest et musée national de la Marine",
+      "emoji": "🏰",
+      "type": "culture",
+      "quartier": "Centre",
+      "lat": 48.38175,
+      "lng": -4.49301,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Adulte",
+          "12 €"
+        ],
+        [
+          "Moins de 26 ans (Union européenne)",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            25,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30 à 2 h",
+      "moment": "En fin d'après-midi, quand la lumière dore la rade depuis les remparts",
+      "enfants": true,
+      "texte": "Dix-sept siècles d'histoire dans la forteresse qui garde l'entrée de la Penfeld : remparts remaniés par Vauban, figures de proue sculptées, maquettes de vaisseaux, sous-marins et trimarans de la course au large. Le chemin de ronde offre l'une des plus belles vues sur la rade et le port militaire, toujours en activité au pied des murailles.",
+      "site_officiel": "https://www.musee-marine.fr/brest",
+      "note": "Fermé le mardi d'octobre à mars, et chaque année de début janvier à début février (en 2026 : du 5 janvier au 6 février).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Zairon",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brest_Ch%C3%A2teau_de_Brest_Ext%C3%A9rieur_01.jpg",
+        "src": "img/activites/BES/chateau.jpg"
+      }
+    },
+    {
+      "id": "capucins",
+      "nom": "Ateliers des Capucins",
+      "emoji": "🏭",
+      "type": "culture",
+      "quartier": "Recouvrance",
+      "lat": 48.38932,
+      "lng": -4.49833,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "En arrivant par le téléphérique, puis au coucher du soleil depuis l'esplanade",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Une cathédrale industrielle de 1841 où l'on fabriquait les navires de la Marine, devenue la plus grande place publique couverte d'Europe : nefs immenses, machines géantes conservées, librairie, cinéma, mur d'escalade et le Canot de l'Empereur, la somptueuse embarcation dorée de Napoléon. Depuis l'esplanade, la vue sur la Penfeld et la rade est superbe.",
+      "site_officiel": "https://www.atelierdescapucins.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Fab5669",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brest_-_ateliers_des_Capucins_05.jpg",
+        "src": "img/activites/BES/capucins.jpg"
+      }
+    },
+    {
+      "id": "telepherique",
+      "nom": "Téléphérique au-dessus de la Penfeld",
+      "emoji": "🚡",
+      "type": "vue",
+      "quartier": "Centre - Recouvrance",
+      "lat": 48.3858,
+      "lng": -4.4924,
+      "prix": 2.2,
+      "prix_detail": [
+        [
+          "Aller-retour",
+          "2,20 €"
+        ],
+        [
+          "Ticket 1 jour Bibus (tram, bus, téléphérique)",
+          "4,50 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2.2,
+        "enfants": [
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "10 min",
+      "moment": "Par beau temps, en milieu de journée, pour la vue sur l'arsenal",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le premier téléphérique urbain de France relie le centre aux Ateliers des Capucins en survolant la Penfeld et le port militaire. Ses cabines vitrées se croisent au-dessus de l'eau : trois minutes de vol, une vue plongeante sur l'arsenal et la rade, pour le prix d'un ticket de bus.",
+      "site_officiel": "https://www.bibus.fr/",
+      "note": "Fonctionne avec les tickets Bibus ou la carte bancaire sans contact. Arrêt possible par grand vent.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "sorkin",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:T%C3%A9l%C3%A9ph%C3%A9rique_de_Brest_PXL_20230709_135121771.jpg",
+        "src": "img/activites/BES/telepherique.jpg"
+      }
+    },
+    {
+      "id": "musee-70-8",
+      "nom": "70.8, le musée de l'Océan",
+      "emoji": "🌊",
+      "type": "culture",
+      "quartier": "Recouvrance",
+      "lat": 48.3896,
+      "lng": -4.4987,
+      "prix": 9,
+      "prix_detail": [
+        [
+          "Adulte",
+          "9 €"
+        ],
+        [
+          "14 à 17 ans et étudiants",
+          "6 €"
+        ],
+        [
+          "3 à 13 ans",
+          "4 €"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 9,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            17,
+            6
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Avec les enfants, en combinant avec le Canot de l'Empereur juste à côté",
+      "enfants": true,
+      "texte": "Un musée scientifique ludique installé dans les Ateliers des Capucins, qui raconte l'océan par l'innovation : énergies marines, navigation, climat, robots sous-marins. On pilote, on teste, on manipule : une visite courte et vivante, parfaite pour compléter le téléphérique.",
+      "site_officiel": "https://www.70point8.com/",
+      "note": "Fermé le 25 décembre.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Cédric Cano",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Canot_de_l%27Empereur,_expos%C3%A9_dans_la_Salle_des_Machines_de_l%27H%C3%B4tel_des_Capucins_%C3%A0_Brest.jpg",
+        "src": "img/activites/BES/musee-70-8.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "tour-tanguy",
+      "nom": "Tour Tanguy",
+      "emoji": "🗼",
+      "type": "culture",
+      "quartier": "Recouvrance",
+      "lat": 48.38337,
+      "lng": -4.49712,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "En passant le pont de Recouvrance, avant la rue Saint-Malo",
+      "enfants": true,
+      "texte": "Une tour du XIVe siècle plantée au bord de la Penfeld, qui abrite les maquettes du peintre Jim Sévellec : le Brest d'avant-guerre reconstitué rue par rue, avec ses fêtes, ses marins et ses lavandières. Le meilleur moyen de comprendre la ville rasée en 1944 et reconstruite ensuite.",
+      "site_officiel": "https://www.brest.fr/",
+      "note": "Horaires réduits hors saison. Fermé le 25 décembre, le 1er janvier et le 1er mai.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Zairon",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brest_Tour_Tanguy_11.jpg",
+        "src": "img/activites/BES/tour-tanguy.jpg"
+      }
+    },
+    {
+      "id": "rue-saint-malo",
+      "nom": "Rue Saint-Malo",
+      "emoji": "🏘️",
+      "type": "balade",
+      "quartier": "Recouvrance",
+      "lat": 48.38898,
+      "lng": -4.50046,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "L'été, quand l'association « Vivre la rue » y organise concerts et spectacles",
+      "enfants": true,
+      "texte": "La plus vieille rue de Brest, l'une des rares rescapées des bombardements : pavés, maisons de granit, jardins fleuris et lavoir. Un petit décor de carte postale caché à deux pas des Capucins, qui raconte le Brest populaire des marins et des ouvriers de l'arsenal.",
+      "site_officiel": "https://www.brest-metropole-tourisme.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jérémy Kergourlay",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rue_Saint-Malo_Brest_2017_03.jpg",
+        "src": "img/activites/BES/rue-saint-malo.jpg"
+      }
+    },
+    {
+      "id": "cours-dajot",
+      "nom": "Cours Dajot",
+      "emoji": "🌅",
+      "type": "vue",
+      "quartier": "Centre",
+      "lat": 48.3839,
+      "lng": -4.4886,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "Au coucher du soleil, avec la rade et le goulet en face",
+      "enfants": true,
+      "texte": "La promenade-belvédère des Brestois depuis deux siècles : une longue allée arborée posée sur les remparts, avec une vue panoramique sur le port de commerce, la rade, la presqu'île de Plougastel et le goulet. On y voit passer cargos, voiliers et navires de guerre.",
+      "site_officiel": "https://www.brest-metropole-tourisme.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Gary Houston",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Cours-Dajot-Brest-20060523-055.jpg",
+        "src": "img/activites/BES/cours-dajot.jpg"
+      }
+    },
+    {
+      "id": "conservatoire-botanique",
+      "nom": "Jardin du Conservatoire botanique",
+      "emoji": "🌿",
+      "type": "nature",
+      "quartier": "Stang-Alar",
+      "lat": 48.40289,
+      "lng": -4.44814,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Jardin",
+          "gratuit"
+        ],
+        [
+          "Serres tropicales (vacances scolaires)",
+          "6 € en visite libre, 8 € guidée ; 8-16 ans 4 € ; moins de 8 ans gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Au printemps, quand les rhododendrons fleurissent, ou l'été à l'ombre du vallon",
+      "enfants": true,
+      "texte": "Trente hectares de verdure dans un vallon qui descend vers la mer : cascades, étangs, plantes venues des quatre coins du monde et la plus grande collection au monde d'espèces végétales menacées. Une promenade gratuite et dépaysante, à 10 minutes d'Océanopolis.",
+      "site_officiel": "https://www.cbnbrest.fr/",
+      "note": "Les serres tropicales ne se visitent que pendant les vacances scolaires (février, Pâques, été, Toussaint).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Gary Houston",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Stang-Alar-Brest-20060526-004.jpg",
+        "src": "img/activites/BES/conservatoire-botanique.jpg"
+      }
+    },
+    {
+      "id": "petit-minou",
+      "nom": "Phare du Petit Minou",
+      "emoji": "💡",
+      "type": "vue",
+      "quartier": "Plouzané (15 min)",
+      "lat": 48.33664,
+      "lng": -4.61422,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Au coucher du soleil, quand le phare s'allume face au goulet",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le phare le plus photographié de la région : une tour blanche au bout d'une passerelle de pierre, plantée sur les rochers face à l'entrée du goulet de Brest. Le sentier côtier vers le fort du Mengant et la plage du Minou, rendez-vous des surfeurs, complète la balade.",
+      "site_officiel": "https://www.brest-metropole-tourisme.fr/",
+      "note": "Le phare ne se visite pas à l'intérieur (sauf journées spéciales) ; le site et la passerelle sont en accès libre.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Yann Caradec from Paris, France",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Phare_du_Minou_-_Lighthouse_(14650574060).jpg",
+        "src": "img/activites/BES/petit-minou.jpg"
+      }
+    },
+    {
+      "id": "saint-mathieu",
+      "nom": "Pointe Saint-Mathieu",
+      "emoji": "⛪",
+      "type": "vue",
+      "quartier": "Plougonvelin (25 min)",
+      "lat": 48.32987,
+      "lng": -4.77089,
+      "prix": 5,
+      "prix_detail": [
+        [
+          "Montée au phare (adulte)",
+          "5 €"
+        ],
+        [
+          "5 à 12 ans",
+          "2,50 €"
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Site et abbaye",
+          "accès libre"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            12,
+            2.5
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Par beau temps, pour voir les îles d'Ouessant et de Molène depuis le sommet du phare",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Un phare rayé de rouge qui jaillit des ruines d'une abbaye du Moyen Âge, au bout d'une falaise battue par l'Atlantique : l'image la plus forte du Finistère. 163 marches pour un panorama sur la mer d'Iroise et ses îles, puis le sentier côtier vers Le Conquet ou le fort de Bertheaume.",
+      "site_officiel": "https://www.toutcommenceenfinistere.com/",
+      "note": "Le phare ouvre surtout pendant les vacances scolaires et l'été ; le reste de l'année, quelques jours seulement. Le site est accessible toute l'année.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "JackyM59",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pointe_Saint_Mathieu_-_Phare.jpg",
+        "src": "img/activites/BES/saint-mathieu.jpg"
+      }
+    },
+    {
+      "id": "ouessant",
+      "nom": "Île d'Ouessant",
+      "emoji": "🐑",
+      "type": "nature",
+      "quartier": "Mer d'Iroise (bateau)",
+      "lat": 48.45744,
+      "lng": -5.09626,
+      "prix": 36,
+      "prix_detail": [
+        [
+          "Bateau aller-retour depuis Le Conquet (adulte)",
+          "environ 36 à 40 € selon la saison"
+        ],
+        [
+          "Enfant",
+          "environ 20 à 26 €"
+        ],
+        [
+          "Navette ou vélo sur l'île",
+          "3,50 € le trajet, location de vélo en plus"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 36,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            12,
+            24
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant l'été",
+      "duree": "Une journée",
+      "moment": "D'avril à septembre, par mer calme ; l'été, partez par le premier bateau",
+      "enfants": true,
+      "texte": "L'île du bout du monde : landes rases où paissent de petits moutons noirs, côtes déchiquetées, phares mythiques comme le Créac'h et le Nividic, crêperies abritées du vent. À vélo, on fait le tour en une journée et l'on rentre avec l'impression d'avoir traversé un pays entier.",
+      "site_officiel": "https://www.ouessant.fr/",
+      "note": "Bateaux Penn Ar Bed et Finist'mer depuis Le Conquet (1 h 15 ; 2 h 30 depuis Brest). Réservez l'été et les week-ends.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Agnes DP",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ouessant_-_Phare_du_Creac%27h.jpg",
+        "src": "img/activites/BES/ouessant.jpg"
+      }
+    },
+    {
+      "id": "crozon",
+      "nom": "Presqu'île de Crozon et pointe de Pen-Hir",
+      "emoji": "🏞️",
+      "type": "nature",
+      "quartier": "Camaret (1 h)",
+      "lat": 48.25599,
+      "lng": -4.62174,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit en voiture"
+        ],
+        [
+          "Bateau Brest - Camaret avec escale (Brestoa, en saison)",
+          "36 € par adulte"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une journée",
+      "moment": "Par beau temps, pour les falaises et l'eau turquoise de l'anse de Dinan",
+      "enfants": true,
+      "texte": "Des falaises de 70 mètres face aux Tas de Pois, ces rochers alignés dans l'océan, des plages turquoise comme l'anse de Dinan, et le port coloré de Camaret avec sa tour Vauban : la presqu'île de Crozon est la plus spectaculaire excursion depuis Brest, en voiture ou par la mer.",
+      "site_officiel": "https://www.crozon-tourisme.bzh/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Auregann",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Tas_de_Pois,_Pen_Hir,_Finist%C3%A8re.jpg",
+        "src": "img/activites/BES/crozon.jpg"
+      }
+    },
+    {
+      "id": "rade-bateau",
+      "nom": "Balade commentée dans la rade",
+      "emoji": "⛴️",
+      "type": "balade",
+      "quartier": "Port de commerce",
+      "lat": 48.38287,
+      "lng": -4.48382,
+      "prix": 22,
+      "prix_detail": [
+        [
+          "Balade de 1 h 30 (adulte)",
+          "22 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 22,
+        "enfants": [
+          [
+            3,
+            0
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant en été",
+      "duree": "1 h 30",
+      "moment": "Par mer calme, au printemps ou en été",
+      "enfants": true,
+      "texte": "Une heure et demie sur l'eau pour voir Brest comme les marins : le port militaire et ses frégates, les cales de réparation navale, les îles et les presqu'îles d'une rade grande comme une petite mer. Le commentaire raconte l'histoire du port, des corsaires aux sous-marins.",
+      "site_officiel": "https://www.lebrestoa.com/",
+      "note": "Départs surtout du printemps à l'automne ; horaires et réservations sur le site du Brestoa.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Moreau.henri",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:005._Rade_de_Brest._Roscanvel_vu_du_bateau.JPG",
+        "src": "img/activites/BES/rade-bateau.jpg"
+      }
+    },
+    {
+      "id": "recouvrance-goelette",
+      "nom": "Sortie à bord de La Recouvrance",
+      "emoji": "⛵",
+      "type": "balade",
+      "quartier": "Marina du Château",
+      "lat": 48.37899,
+      "lng": -4.48934,
+      "prix": 59,
+      "prix_detail": [
+        [
+          "Demi-journée (adulte)",
+          "59 €"
+        ],
+        [
+          "Coucher de soleil avec apéritif",
+          "81 €"
+        ],
+        [
+          "Journée avec déjeuner",
+          "116 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 59,
+        "enfants": []
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs semaines avant (places limitées)",
+      "duree": "Une demi-journée",
+      "moment": "De mai à fin septembre, de préférence pour la sortie du soir",
+      "enfants": false,
+      "texte": "Embarquez sur la goélette emblème de Brest, réplique d'un aviso du début du XIXe siècle aux voiles immenses. L'équipage vous laisse hisser les voiles et tenir la barre dans la rade : une vraie sortie en vieux gréement, comme lors des grandes fêtes maritimes.",
+      "site_officiel": "https://www.larecouvrance.com/",
+      "note": "Sorties de mai à fin septembre seulement.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jean-Pierre Bazard Jpbazard",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:L%27aviso-go%C3%A9lette_La_Recouvrance_(2).JPG",
+        "src": "img/activites/BES/recouvrance-goelette.jpg"
+      }
+    },
+    {
+      "id": "ile-vierge",
+      "nom": "Phare de l'île Vierge",
+      "emoji": "🗼",
+      "type": "nature",
+      "quartier": "Plouguerneau (40 min)",
+      "lat": 48.63885,
+      "lng": -4.5675,
+      "prix": 25,
+      "prix_detail": [
+        [
+          "Bateau depuis l'Aber Wrac'h (adulte)",
+          "25 €"
+        ],
+        [
+          "Depuis Lilia (adulte)",
+          "15 €"
+        ],
+        [
+          "5 à 12 ans",
+          "10 à 15 €"
+        ],
+        [
+          "Montée au phare",
+          "selon les dates (renseignez-vous à la réservation)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 25,
+        "enfants": [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            12,
+            15
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant en été",
+      "duree": "2 h 30",
+      "moment": "D'avril à septembre, à marée haute",
+      "enfants": true,
+      "texte": "Le plus haut phare en pierre d'Europe : 82,5 mètres et 397 marches tapissées d'opaline bleue, sur un îlot au large de la côte des Abers. La traversée commentée longe les îles et les plages de sable blanc du pays des Abers, l'un des coins les plus sauvages du Finistère.",
+      "site_officiel": "https://www.vedettes-des-abers.com/",
+      "note": "Bateaux d'avril à septembre seulement.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Larvor",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Phare_IleVerge_PM.jpg",
+        "src": "img/activites/BES/ile-vierge.jpg"
+      }
+    },
+    {
+      "id": "landerneau-fhel",
+      "nom": "Fonds Leclerc et pont habité de Landerneau",
+      "emoji": "🎨",
+      "type": "culture",
+      "quartier": "Landerneau (25 min)",
+      "lat": 48.45302,
+      "lng": -4.25379,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "Exposition (adulte)",
+          "10 €"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne les week-ends",
+      "duree": "2 h",
+      "moment": "Un jour de pluie, avec un détour par le pont de Rohan",
+      "enfants": true,
+      "texte": "Dans un ancien couvent de Landerneau, le Fonds Hélène & Édouard Leclerc présente chaque année une exposition d'envergure internationale (Andy Warhol jusqu'au 24 janvier 2027). Juste à côté, le pont de Rohan, l'un des derniers ponts habités d'Europe, aligne ses maisons du XVIe siècle au-dessus de l'Élorn.",
+      "site_officiel": "https://www.fonds-culturel-leclerc.fr/",
+      "note": "Le Fonds ferme entre deux expositions (souvent de fin janvier au printemps) : vérifiez les dates avant de venir.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Zairon",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Landerneau_Pont_de_Rohan_Est_05.jpg",
+        "src": "img/activites/BES/landerneau-fhel.jpg"
+      }
+    },
+    {
+      "id": "daoulas",
+      "nom": "Abbaye de Daoulas",
+      "emoji": "🌸",
+      "type": "culture",
+      "quartier": "Daoulas (25 min)",
+      "lat": 48.36247,
+      "lng": -4.2658,
+      "prix": 11,
+      "prix_detail": [
+        [
+          "Adulte",
+          "11 €"
+        ],
+        [
+          "7 à 17 ans",
+          "5 €"
+        ],
+        [
+          "Moins de 7 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 11,
+        "enfants": [
+          [
+            6,
+            0
+          ],
+          [
+            17,
+            5
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Du printemps à l'automne, pour les jardins de plantes médicinales en fleurs",
+      "enfants": true,
+      "texte": "Un cloître roman du XIIe siècle, une fontaine sacrée et des jardins de plantes médicinales classés « jardin remarquable », dans un vallon paisible au fond de la rade. L'abbaye accueille aussi de grandes expositions sur les civilisations du monde.",
+      "site_officiel": "https://www.cdp29.fr/",
+      "note": "Ouvert pendant les expositions, en général d'avril à début janvier ; fermé par vent violent (vigilance orange).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "GO69",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Daoulas_(29)_Abbaye_Notre-Dame_Clo%C3%AEtre_13.JPG",
+        "src": "img/activites/BES/daoulas.jpg"
+      }
+    },
+    {
+      "id": "plougastel",
+      "nom": "Calvaire de Plougastel-Daoulas",
+      "emoji": "✝️",
+      "type": "culture",
+      "quartier": "Plougastel (15 min)",
+      "lat": 48.3727,
+      "lng": -4.37,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "En allant vers Daoulas ou la presqu'île de Plougastel",
+      "enfants": true,
+      "texte": "L'un des sept grands calvaires de Bretagne : 181 personnages de granit sculptés après la peste de 1598, qui racontent la vie du Christ comme une bande dessinée de pierre. Plougastel, pays de la fraise, offre aussi de jolies criques sur la rade.",
+      "site_officiel": "https://www.brest-metropole-tourisme.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Duch.seb",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Calvaire_Plougastel_face_ouest.jpg",
+        "src": "img/activites/BES/plougastel.jpg"
+      }
+    },
+    {
+      "id": "stade-brestois",
+      "nom": "Match du Stade Brestois",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Kerbernard",
+      "lat": 48.40304,
+      "lng": -4.46136,
+      "prix": 25,
+      "prix_detail": [
+        [
+          "Place en tribune (estimation)",
+          "à partir de 25 € environ, selon l'adversaire"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 25,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "dès la mise en vente pour les grandes affiches",
+      "duree": "2 h 30",
+      "moment": "Un soir de Ligue 1, contre un grand club",
+      "enfants": true,
+      "texte": "Le petit club qui a joué la Ligue des champions : au stade Francis-Le Blé, tout près de la mer, les tribunes chantent en breton et le drapeau Gwenn ha Du flotte partout. Une ambiance populaire et chaleureuse, loin des grands stades aseptisés.",
+      "site_officiel": "https://www.sb29.bzh/",
+      "note": "Billets sur la billetterie officielle du club ; les matchs contre Paris, Marseille ou Rennes partent vite.",
+      "a_verifier": false,
+      "club": "Stade Brestois 29",
+      "photo": {
+        "auteur": "Hypotypose1",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Francis_Le_Bl%C3%A9_2024_-_3.jpg",
+        "src": "img/activites/BES/stade-brestois.jpg"
+      }
+    },
+    {
+      "id": "vag-sauna",
+      "nom": "Bateau-sauna VÅG",
+      "emoji": "🧖",
+      "type": "bains",
+      "quartier": "Moulin Blanc",
+      "lat": 48.3956,
+      "lng": -4.43433,
+      "prix": 25,
+      "prix_detail": [
+        [
+          "Séance partagée d'1 h à quai",
+          "25 €"
+        ],
+        [
+          "Croisière sauna partagée (1 h 30)",
+          "49 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 25,
+        "enfants": []
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant en ligne",
+      "duree": "1 h",
+      "moment": "En fin de journée, avec un plongeon dans la rade entre deux séances",
+      "enfants": false,
+      "texte": "Le premier bateau-sauna de France, amarré au port du Moulin Blanc depuis 2026 : un sauna en bois chauffé, une vue sur la rade, et l'eau fraîche de l'Atlantique pour se rafraîchir. En croisière, le sauna part même naviguer : une expérience nordique inattendue en Bretagne.",
+      "site_officiel": "https://www.brest-metropole-tourisme.fr/activite/vag-le-bateau-sauna/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Romainbehar",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brest_-_Port_de_plaisance_du_Moulin_Blanc.jpeg",
+        "src": "img/activites/BES/vag-sauna.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "moulin-blanc",
+      "nom": "Plage du Moulin Blanc",
+      "emoji": "🏖️",
+      "type": "plage",
+      "quartier": "Moulin Blanc",
+      "lat": 48.39661,
+      "lng": -4.43318,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h à une demi-journée",
+      "moment": "L'été, à marée haute, après Océanopolis",
+      "enfants": true,
+      "texte": "La grande plage de sable de Brest, au fond de la rade, entre la marina et Océanopolis : eau calme, baignade surveillée l'été, kayak et paddle à louer. Le spot idéal pour souffler en famille sans quitter la ville.",
+      "site_officiel": "https://www.brest-metropole-tourisme.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Gaëlle Fily",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_blanc_brest.JPG",
+        "src": "img/activites/BES/moulin-blanc.jpg"
+      }
+    },
+    {
+      "id": "le-conquet",
+      "nom": "Le Conquet et les Blancs Sablons",
+      "emoji": "🏝️",
+      "type": "plage",
+      "quartier": "Le Conquet (30 min)",
+      "lat": 48.36117,
+      "lng": -4.77439,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "En combinant avec la pointe Saint-Mathieu, à 10 minutes",
+      "enfants": true,
+      "texte": "Un port de pêche aux maisons de granit, d'où partent les bateaux pour Ouessant, et juste en face, la presqu'île de Kermorvan et son phare, puis la plage des Blancs Sablons : deux kilomètres de sable blanc et d'eau turquoise que l'on croirait tropicale par beau temps.",
+      "site_officiel": "https://www.iroise-bretagne.bzh/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "El Funcionario",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Conquet,_Plage_des_Blancs-Sablons_01.jpg",
+        "src": "img/activites/BES/le-conquet.jpg"
+      }
+    },
+    {
+      "id": "jeudis-du-port",
+      "nom": "Les Jeudis du Port",
+      "emoji": "🎶",
+      "type": "sortir",
+      "quartier": "Port de commerce",
+      "lat": 48.38287,
+      "lng": -4.48382,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Concerts",
+          "gratuits"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une soirée",
+      "moment": "Le jeudi soir, de mi-juillet à fin août",
+      "enfants": true,
+      "texte": "Chaque jeudi d'été, le port de commerce se transforme en grande fête : concerts gratuits sur plusieurs scènes, spectacles de rue, food trucks et feu d'artifice certains soirs. Le meilleur moyen de vivre Brest comme les Brestois, les pieds au bord des quais.",
+      "site_officiel": "https://www.brest.fr/",
+      "note": "Seulement l'été (en général 5 jeudis de mi-juillet à fin août).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "neomusicstore",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Puppetmastaz_%40_Jeudis_du_port,_Astropolis_2009.jpg",
+        "src": "img/activites/BES/jeudis-du-port.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "centre",
+      "nom": "Centre et rue de Siam",
+      "lat": 48.388,
+      "lng": -4.4885,
+      "texte": "Le cœur de Brest, tout à pied ou en tram : la rue de Siam qui descend vers la rade, la place de la Liberté, les boutiques, les restaurants et le téléphérique. Le choix le plus pratique pour un premier séjour."
+    },
+    {
+      "id": "port",
+      "nom": "Port de commerce",
+      "lat": 48.383,
+      "lng": -4.4845,
+      "texte": "Les quais de la Douane, leurs terrasses et leurs restaurants de la mer, avec les bateaux juste devant. Le quartier le plus vivant le soir, surtout l'été avec les Jeudis du Port."
+    },
+    {
+      "id": "recouvrance",
+      "nom": "Recouvrance et les Capucins",
+      "lat": 48.3875,
+      "lng": -4.4985,
+      "texte": "L'autre rive de la Penfeld, la plus authentique : la rue Saint-Malo, la tour Tanguy et les Ateliers des Capucins, reliés au centre par le téléphérique et le tram. Plus calme et souvent moins cher."
+    },
+    {
+      "id": "saint-martin",
+      "nom": "Saint-Martin",
+      "lat": 48.3965,
+      "lng": -4.4815,
+      "texte": "Un quartier-village autour de ses halles et de sa place, avec des petits restaurants et des bars où vivent les Brestois. À 10 minutes à pied du centre, pour un séjour plus local."
+    },
+    {
+      "id": "moulin-blanc",
+      "nom": "Moulin Blanc et Océanopolis",
+      "lat": 48.3925,
+      "lng": -4.438,
+      "texte": "Au bord de la rade, entre la marina, la plage et Océanopolis : l'idéal en famille et pour les amoureux de la mer, avec le Conservatoire botanique tout près. Prévoyez le bus pour aller au centre (15 min)."
+    }
+  ],
+  "hotel_petit_prix_max": 90,
+  "restaurants": [
+    {
+      "id": "creperie-moderne",
+      "nom": "Crêperie Moderne",
+      "emoji": "🥞",
+      "gamme": "petit",
+      "genre": "Crêperie historique",
+      "quartier": "Centre",
+      "adresse": "34 rue d'Algésiras, 29200 Brest",
+      "lat": 48.39071,
+      "lng": -4.49052,
+      "prix": "12 à 20 €",
+      "prix_min": 12,
+      "badges": [
+        "institution"
+      ],
+      "texte": "La plus ancienne crêperie de Brest, ouverte en 1922 et tenue par la même famille depuis quatre générations. Les crêpes sont tournées et beurrées sous vos yeux, dans un décor resté dans son jus : la complète au sarrasin et la crêpe beurre-sucre comme on les fait ici depuis un siècle.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le samedi soir (fermé le dimanche)",
+      "photo": {
+        "auteur": "Arnaud 25",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Galette_de_sarrasin_compl%C3%A8te_bretonne.jpg",
+        "src": "img/restos/BES/creperie-moderne.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "tour-du-monde",
+      "nom": "Le Tour du Monde",
+      "emoji": "🍺",
+      "gamme": "petit",
+      "genre": "Pub de marins, moules-frites",
+      "quartier": "Moulin Blanc",
+      "adresse": "Port de plaisance du Moulin Blanc, 29200 Brest",
+      "lat": 48.3942,
+      "lng": -4.4352,
+      "prix": "18 à 28 €",
+      "prix_min": 18,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le repaire des marins fondé en 1993 par le navigateur Olivier de Kersauson et ses équipiers, en plein port du Moulin Blanc. Esprit pub anglais, service au comptoir, moules-frites et fish and chips, et une vue panoramique sur la marina et la rade : parfait après Océanopolis.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation : venez tôt le week-end",
+      "photo": {
+        "auteur": "dennis and aimee jonez",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Moules_Frites.jpg",
+        "src": "img/restos/BES/tour-du-monde.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "yokota-ramen",
+      "nom": "Yokota Ramen",
+      "emoji": "🍜",
+      "gamme": "petit",
+      "genre": "Ramen japonais",
+      "quartier": "Saint-Martin",
+      "adresse": "27 rue Danton, 29200 Brest",
+      "lat": 48.39721,
+      "lng": -4.48206,
+      "prix": "14 à 20 €",
+      "prix_min": 14,
+      "texte": "Un petit comptoir japonais du quartier Saint-Martin, adoré des Brestois : bouillons mijotés pendant des heures, nouilles fraîches et gyozas croustillants. Réconfortant après une journée de vent sur la côte.",
+      "reservation": "conseille",
+      "reservation_delai": "le jour même (petite salle)",
+      "photo": {
+        "auteur": "Joli Rumi",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_ramen_in_Osaka,_Japan.jpg",
+        "src": "img/restos/BES/yokota-ramen.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "les-gateuses",
+      "nom": "Les Gâteuses",
+      "emoji": "🍰",
+      "gamme": "petit",
+      "genre": "Salon de thé et gâteaux maison",
+      "quartier": "Centre",
+      "adresse": "33 rue Jean Macé, 29200 Brest",
+      "lat": 48.38738,
+      "lng": -4.48895,
+      "prix": "10 à 18 €",
+      "prix_min": 10,
+      "texte": "Un salon de thé chaleureux du centre-ville : déjeuner de saison fait maison, toujours avec une option végétarienne, puis une vitrine de gâteaux généreux pour le goûter. Le samedi, c'est « gâteaurie » : que du sucré.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation",
+      "photo": {
+        "auteur": "Andy Li",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Carrot_cake_slice_and_latte_-_Saltmarsh_Farmhouse_%26_Cafe_2024-12-19.jpg",
+        "src": "img/restos/BES/les-gateuses.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "les-maraichers",
+      "nom": "Les Maraîchers",
+      "emoji": "🥗",
+      "gamme": "petit",
+      "genre": "Cuisine végétarienne du marché",
+      "quartier": "Centre",
+      "adresse": "56 rue d'Aiguillon (la PAM), 29200 Brest",
+      "lat": 48.38739,
+      "lng": -4.49176,
+      "prix": "12 à 20 €",
+      "prix_min": 12,
+      "texte": "Une cuisine végétarienne de saison, colorée et généreuse, servie dans le cadre convivial de la PAM, en plein centre. Les légumes viennent des producteurs du coin : la preuve qu'on mange très bien sans poisson ni viande au bout du Finistère.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille le week-end",
+      "photo": {
+        "auteur": "Mojmir Churavy",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Horka_Litinova_Panev_Tofu_Zlaty_Klas_2025.jpg",
+        "src": "img/restos/BES/les-maraichers.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "signare",
+      "nom": "Signare",
+      "emoji": "🍲",
+      "gamme": "petit",
+      "genre": "Cuisine sénégalaise",
+      "quartier": "Saint-Martin",
+      "adresse": "1 rue Kerfautras, 29200 Brest",
+      "lat": 48.39711,
+      "lng": -4.4761,
+      "prix": "14 à 22 €",
+      "prix_min": 14,
+      "texte": "Le soleil de Dakar dans le quartier Saint-Martin : thiéboudienne, yassa au poulet, mafé et jus de bissap maison, servis avec le sourire. Une adresse familiale et généreuse, idéale pour changer des crêpes.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille le week-end",
+      "photo": {
+        "auteur": "Alweaver2",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ceebu_jen,_Senegalese_cuisine.JPG",
+        "src": "img/restos/BES/signare.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "crabe-marteau",
+      "nom": "Le Crabe Marteau",
+      "emoji": "🦀",
+      "gamme": "moyen",
+      "genre": "Crabe entier à casser au marteau",
+      "quartier": "Port de commerce",
+      "adresse": "8 quai de la Douane, 29200 Brest",
+      "lat": 48.38187,
+      "lng": -4.48754,
+      "prix": "25 à 40 €",
+      "prix_min": 23,
+      "badges": [
+        "tendance",
+        "institution"
+      ],
+      "texte": "Le concept qui a fait la réputation du port depuis 2004 : un tourteau entier d'environ un kilo, pêché sur nos côtes, à casser vous-même avec un petit marteau en bois, servi avec pommes de terre, pain et sauces. Ludique, frais et convivial, face aux quais.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 jours avant le week-end (fermé le dimanche)",
+      "photo": {
+        "auteur": "Wolfmann",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:TASKEKRABBE_r%C3%B8dkrabbe_(Cancer_pagurus)_Hele,_kokte_krabber_servert_som_mat_p%C3%A5_fat_(panne)_Vestfold_2021-09_Cooked_edible_brown_crab_Norway.jpg",
+        "src": "img/restos/BES/crabe-marteau.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "peck-co",
+      "nom": "Peck & Co",
+      "emoji": "🍽️",
+      "gamme": "moyen",
+      "genre": "Bistronomie du marché",
+      "quartier": "Centre",
+      "adresse": "23 rue Fautras, 29200 Brest",
+      "lat": 48.39063,
+      "lng": -4.49108,
+      "prix": "29 à 35 €",
+      "prix_min": 29,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Bib Gourmand du guide Michelin",
+      "texte": "Un ancien chef étoilé et sa compagne ont transformé leur table gastronomique en bistrot moderne à cuisine ouverte : menu du marché, beurre blanc parfait, poissons de la criée. L'un des meilleurs rapports qualité-prix de Brest, salué par le guide Michelin.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs jours avant (petite salle très demandée)",
+      "photo": {
+        "auteur": "Ralph Daily from Birmingham, United States",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Black_Grouper_(7623700860).jpg",
+        "src": "img/restos/BES/peck-co.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "tentation-des-mets",
+      "nom": "La Tentation des Mets",
+      "emoji": "🐟",
+      "gamme": "moyen",
+      "genre": "Bistrot traditionnel",
+      "quartier": "Centre",
+      "adresse": "2 rue de l'Observatoire, 29200 Brest",
+      "lat": 48.39283,
+      "lng": -4.49141,
+      "prix": "25 à 40 €",
+      "prix_min": 25,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin",
+      "texte": "Derrière une façade bleu océan, un bistrot contemporain tenu par un enfant du pays : assiettes lisibles, lieu jaune nacré, produits bien choisis. Formule simple le midi, menu plus ambitieux le soir.",
+      "reservation": "conseille",
+      "reservation_delai": "2 à 3 jours avant le week-end",
+      "photo": {
+        "auteur": "Christin568",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Grilled_Fish_with_Wild_Greens.jpg",
+        "src": "img/restos/BES/tentation-des-mets.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "jardin-hiver",
+      "nom": "Jardin d'Hiver",
+      "emoji": "🪴",
+      "gamme": "moyen",
+      "genre": "Cuisine bio dans un décor végétal",
+      "quartier": "Centre",
+      "adresse": "7 rue Amiral Linois, 29200 Brest",
+      "lat": 48.38374,
+      "lng": -4.49328,
+      "prix": "20 à 40 €",
+      "prix_min": 20,
+      "texte": "Une salle couverte de plantes, d'objets chinés et de canisses, comme un jardin à l'abri du vent : cuisine maison exclusivement bio, vins nature, formule du midi à petit prix. Une parenthèse douce et très photogénique, près du château.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, 2 à 3 jours avant le samedi",
+      "photo": {
+        "auteur": "Renjishino",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Lobby_Plants.JPG",
+        "src": "img/restos/BES/jardin-hiver.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "memes-tra",
+      "nom": "Memes Tra",
+      "emoji": "⚓",
+      "gamme": "moyen",
+      "genre": "Cuisine bretonne, terrasse sur le port",
+      "quartier": "Port de commerce",
+      "adresse": "40 quai de la Douane, 29200 Brest",
+      "lat": 48.3831,
+      "lng": -4.48356,
+      "prix": "25 à 40 €",
+      "prix_min": 25,
+      "texte": "Un bistrot breton du port de commerce, avec sa terrasse face aux quais : produits locaux et de saison, poisson de la criée voisine, ambiance décontractée. Le bon plan pour déjeuner au soleil en regardant les bateaux.",
+      "reservation": "conseille",
+      "reservation_delai": "2 à 3 jours avant le vendredi et le samedi soir",
+      "photo": {
+        "auteur": "Tony Emery",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:20150528_214157_quai_de_la_douane.jpg",
+        "src": "img/restos/BES/memes-tra.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "remorkeur",
+      "nom": "Le RemorKeur",
+      "emoji": "🍷",
+      "gamme": "moyen",
+      "genre": "Cave, café et cantine",
+      "quartier": "Port de commerce",
+      "adresse": "2 bis quai de la Douane, 29200 Brest",
+      "lat": 48.3818,
+      "lng": -4.4886,
+      "prix": "25 à 40 €",
+      "prix_min": 25,
+      "texte": "Cave à vin, café et cantine à la fois, face au célèbre remorqueur Abeille Bourbon : belle sélection de vins, planches à partager et plats de bistrot généreux, dans une ambiance festive jusqu'à tard. L'adresse des soirées sur le port.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le week-end",
+      "photo": {
+        "auteur": "Gzen92",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Remorqueur_Abeille_Bourbon_(2005)_(1).jpg",
+        "src": "img/restos/BES/remorkeur.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "embrun",
+      "nom": "L'Embrun",
+      "emoji": "⭐",
+      "gamme": "haut",
+      "genre": "Gastronomie bretonne",
+      "quartier": "Centre",
+      "adresse": "48 rue de Lyon, 29200 Brest",
+      "lat": 48.39008,
+      "lng": -4.49139,
+      "prix": "45 à 145 €",
+      "prix_min": 45,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "La table étoilée de Brest : Guillaume Pape, finaliste de Top Chef, y signe une cuisine de saison fidèle aux produits bretons, en cuisine ouverte. Lieu jaune de ligne, coquillages, et sa fameuse « Douceur de lait » en dessert. Menu du marché à 45 € le midi, menus dégustation le soir.",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 3 semaines avant pour le week-end",
+      "photo": {
+        "auteur": "Wiki.cullin",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pan_seared_scallops_with_grilled_asparagus_fine_dining_appetizer.jpg",
+        "src": "img/restos/BES/embrun.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "le-m",
+      "nom": "Le M",
+      "emoji": "🏡",
+      "gamme": "haut",
+      "genre": "Grande table dans une maison de maître",
+      "quartier": "Bellevue",
+      "adresse": "22 rue du Commandant Drogou, 29200 Brest",
+      "lat": 48.40411,
+      "lng": -4.49095,
+      "prix": "65 à 135 €",
+      "prix_min": 65,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin",
+      "texte": "Une belle demeure bourgeoise avec jardin, où le chef Philippe Le Bigot, étoilé dix ans durant, propose une cuisine inventive au fil des saisons : ormeau, Saint-Jacques de la rade, fromages bretons affinés. Menu à 65 € le midi en semaine, dégustation à 135 €.",
+      "reservation": "indispensable",
+      "reservation_delai": "1 à 2 semaines avant (fermé dimanche et lundi)",
+      "photo": {
+        "auteur": "Tim Evanson from Cleveland Heights, Ohio, USA",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Obama_china_service_-_luncheon_plate_for_Shinzo_Abe_(17322929431).jpg",
+        "src": "img/restos/BES/le-m.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "saint-mathieu",
+      "nom": "Hostellerie de la Pointe Saint-Mathieu",
+      "emoji": "🌊",
+      "gamme": "haut",
+      "genre": "Gastronomie face à l'océan",
+      "quartier": "Plougonvelin (25 min)",
+      "adresse": "Pointe Saint-Mathieu, 29217 Plougonvelin",
+      "lat": 48.33103,
+      "lng": -4.77036,
+      "prix": "78 à 127 €",
+      "prix_min": 78,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Au pied du phare et des ruines de l'abbaye, une table étoilée tournée vers la mer d'Iroise : huîtres des Abers, Saint-Jacques de la rade, pigeonneau des monts d'Arrée. Le dîner idéal après le coucher de soleil sur la pointe.",
+      "reservation": "indispensable",
+      "reservation_delai": "1 à 2 semaines avant",
+      "photo": {
+        "auteur": "Moreau.henri",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:390_Saint-Mathieu_Phare.jpg",
+        "src": "img/restos/BES/saint-mathieu.jpg"
+      }
+    },
+    {
+      "id": "la-butte",
+      "nom": "La Table de la Butte",
+      "emoji": "🌾",
+      "gamme": "haut",
+      "genre": "Cuisine créative du terroir",
+      "quartier": "Plouider (35 min)",
+      "adresse": "12 rue de la Mer, 29260 Plouider",
+      "lat": 48.61106,
+      "lng": -4.2983,
+      "prix": "98 à 180 €",
+      "prix_min": 98,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile au guide Michelin",
+      "texte": "Sur une butte qui domine la baie de Goulven, le chef Nicolas Conraux cuisine les richesses du Finistère en « escales » : poissons de ligne, algues, légumes du potager, et même un menu entièrement végétal. Étoile verte pour son engagement écologique.",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 3 semaines avant",
+      "photo": {
+        "auteur": "Gaëlle Fily",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Baie_de_goulven_(3).jpg",
+        "src": "img/restos/BES/la-butte.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "maison-ocean",
+      "nom": "La Maison de l'Océan",
+      "emoji": "🦞",
+      "gamme": "haut",
+      "genre": "Plateaux de fruits de mer",
+      "quartier": "Port de commerce",
+      "adresse": "2 quai de la Douane, 29200 Brest",
+      "lat": 48.38166,
+      "lng": -4.48794,
+      "prix": "50 à 75 €",
+      "prix_min": 48,
+      "badges": [
+        "institution"
+      ],
+      "texte": "L'institution des fruits de mer du port de commerce, ouverte tous les jours : plateaux montés sous vos yeux par l'écailler (de 48 à 60 €), huîtres de la région, homard et poissons grillés, face au remorqueur Abeille Bretagne. Le plateau royal comme on l'imagine en Bretagne.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le week-end",
+      "photo": {
+        "auteur": "Arnaud 25",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Plateau_de_fruits_de_mer_001.jpg",
+        "src": "img/restos/BES/maison-ocean.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "chateau-sable",
+      "nom": "Le Château de Sable",
+      "emoji": "🏖️",
+      "gamme": "haut",
+      "genre": "Poissons et fruits de mer face à la mer",
+      "quartier": "Porspoder (30 min)",
+      "adresse": "38 rue de l'Europe, 29840 Porspoder",
+      "lat": 48.51484,
+      "lng": -4.76418,
+      "prix": "35 à 90 €",
+      "prix_min": 35,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin",
+      "texte": "Une grande baie vitrée ouverte sur l'océan et les rochers de la côte d'Iroise : poisson de petite pêche, coquillages, cuisine moderne et saine. Menu du marché accessible le midi, menus plus ambitieux le soir et le week-end, face au coucher de soleil.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs jours avant, surtout l'été",
+      "photo": {
+        "auteur": "Céline Fontaine (Ifremer)",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Littoral_entre_Porspoder_et_Landunvez_(Ifremer_00779-89092).jpg",
+        "src": "img/restos/BES/chateau-sable.jpg",
+        "illustration": true
+      }
+    }
+  ]
+}
