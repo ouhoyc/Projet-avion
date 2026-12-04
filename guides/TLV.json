@@ -1,0 +1,1471 @@
+{
+  "city_code": "TLV",
+  "ville": "Tel Aviv",
+  "statut": "préparé en autonomie, prix relevés le 04/12/2026 (1 € ≈ 3,53 shekels)",
+  "verifie_le": "2026-12-04",
+  "avant_de_partir": "France Diplomatie déconseille les voyages en Israël, sauf raison impérative (mise à jour du 15/09/2026) : des tirs de missiles et de drones atteignent régulièrement la région de Tel Aviv. Le plateau du Golan, la frontière libanaise et les abords de Gaza sont formellement déconseillés. Si vous partez, inscrivez-vous sur Ariane et suivez les consignes d'abri des autorités. Passeport obligatoire, valable au moins 6 mois (la carte d'identité ne suffit pas). Pas de visa, mais une autorisation électronique de voyage (ETA-IL) à demander en ligne avant le départ, sur le site officiel de l'Autorité de la population et de l'immigration : 25 shekels (≈ 7 €) par personne, enfants compris, valable 2 ans. Les contrôles de sécurité de l'aéroport Ben Gourion peuvent être longs : arrivez 3 h avant le vol retour.",
+  "transport": "le tramway, le bus ou un taxi (Gett)",
+  "prix_match": 28,
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "hotel_petit_prix_max": 120,
+  "activites": [
+    {
+      "id": "vieux-jaffa",
+      "nom": "Le vieux Jaffa",
+      "emoji": "🏛️",
+      "type": "balade",
+      "quartier": "Jaffa",
+      "lat": 32.0547,
+      "lng": 34.7523,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Ruelles, place Kedumim, église Saint-Pierre",
+          "gratuit"
+        ],
+        [
+          "Visite guidée à pied (en anglais)",
+          "au pourboire, ≈ 50 ₪ (≈ 14 €) conseillés"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "En fin d'après-midi, pour finir au coucher du soleil sur la colline de Gan HaPisga, face à la mer et aux tours de Tel Aviv",
+      "texte": "Le port antique d'où serait parti Jonas : une colline de pierre blonde, des ruelles en escalier portant les signes du zodiaque, des ateliers d'artistes et l'église Saint-Pierre qui domine la mer. Du jardin de Gan HaPisga et du « pont des vœux », toute la baie de Tel Aviv s'étire devant vous. Le plus beau point de vue de la ville, et l'endroit où elle est née.",
+      "note": "Visite guidée gratuite (au pourboire) chaque jour à 11 h au pied de la tour de l'Horloge, avec Abraham Tours, s'il y a au moins 5 participants.",
+      "site_officiel": "https://www.abrahamtours.com/tours/free-walking-tour-jaffa/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Godot13",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AIsrael-2013-Jaffa_01.jpg",
+        "src": "img/activites/TLV/vieux-jaffa.jpg"
+      }
+    },
+    {
+      "id": "port-jaffa",
+      "nom": "Le port de Jaffa",
+      "emoji": "⚓",
+      "type": "balade",
+      "quartier": "Jaffa",
+      "lat": 32.05361,
+      "lng": 34.74917,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Quais, hangars et galeries",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Le soir, quand les bateaux de pêche rentrent et que les terrasses des hangars s'allument",
+      "texte": "L'un des plus vieux ports du monde, toujours en activité : chalutiers colorés, filets qui sèchent, anciens entrepôts reconvertis en galeries, boutiques de créateurs et bars à poissons. On longe ensuite la jetée jusqu'aux rochers d'Andromède pour regarder les vagues frapper la digue.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "ראובן אברמוביץ",
+        "licence": "CC BY 2.5",
+        "page": "https://commons.wikimedia.org/wiki/File%3APikiWiki_Israel_55492_pier_2_jaffa_port.jpg",
+        "src": "img/activites/TLV/port-jaffa.jpg"
+      }
+    },
+    {
+      "id": "puces-jaffa",
+      "nom": "Le marché aux puces de Jaffa",
+      "emoji": "🛍️",
+      "type": "balade",
+      "quartier": "Jaffa",
+      "lat": 32.05308,
+      "lng": 34.75677,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Promenade dans le marché",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Du dimanche au jeudi en matinée (10 h à 18 h environ) ; le vendredi jusqu'en début d'après-midi ; fermé le samedi",
+      "texte": "Un dédale de ruelles autour de la tour de l'Horloge où s'entassent lampes en cuivre, tapis, vieux postes de radio, céramiques et vêtements vintage. Le marchandage fait partie du jeu. Tout autour, les anciens ateliers sont devenus les cafés et les bars les plus vivants de Jaffa.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Yoram Shoval",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AJaffa_Flea_Market_078.jpg",
+        "src": "img/activites/TLV/puces-jaffa.jpg"
+      }
+    },
+    {
+      "id": "ilana-goor",
+      "nom": "Le musée Ilana Goor",
+      "emoji": "🎨",
+      "type": "culture",
+      "quartier": "Jaffa",
+      "lat": 32.05336,
+      "lng": 34.75147,
+      "prix": 13,
+      "prix_detail": [
+        [
+          "Adulte",
+          "45 ₪ (≈ 13 €)"
+        ],
+        [
+          "De 5 à 17 ans",
+          "20 ₪ (≈ 6 €)"
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ],
+        [
+          "Famille (2 adultes, 3 enfants)",
+          "100 ₪ (≈ 28 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 13,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            17,
+            6
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billets à l'entrée, sans réservation",
+      "duree": "1 h",
+      "moment": "Du dimanche au jeudi de 10 h à 16 h, le vendredi de 10 h à 14 h, le samedi de 10 h à 16 h",
+      "texte": "Une maison-musée dans une auberge de pèlerins du XVIIIe siècle, au sommet du vieux Jaffa : l'artiste Ilana Goor y a réuni ses sculptures, ses meubles et sa collection d'art du monde entier, dans un joyeux bric-à-brac. Le clou : la terrasse, avec sa vue sur la mer.",
+      "site_officiel": "https://www.ilanagoormuseum.org/en/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Britchi Mirela",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AISRAEL%2C_Tel-Aviv%2C_Jafo%2C_Ilana_Goor_Museum_%28detail%29_%281%29.JPG",
+        "src": "img/activites/TLV/ilana-goor.jpg"
+      }
+    },
+    {
+      "id": "ville-blanche",
+      "nom": "La Ville blanche et le boulevard Rothschild",
+      "emoji": "🏢",
+      "type": "balade",
+      "quartier": "Centre (Rothschild)",
+      "lat": 32.0658,
+      "lng": 34.77692,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade dans le quartier",
+          "gratuit"
+        ],
+        [
+          "Audioguide du Bauhaus Center (77 rue Dizengoff)",
+          "payant, sur place"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "Le matin ou en fin de journée, à l'ombre des ficus du boulevard",
+      "texte": "Plus de 4 000 immeubles blancs aux balcons arrondis, construits dans les années 1930 par des architectes formés au Bauhaus : la plus grande collection d'architecture moderne au monde, classée par l'Unesco. On la découvre en remontant le boulevard Rothschild, ses kiosques et ses pistes cyclables, jusqu'à la place Dizengoff et sa fontaine.",
+      "note": "Les visites guidées du Bauhaus Center sont suspendues pour raisons de sécurité ; l'audioguide reste proposé (appelez avant de venir : +972 3 522 0249).",
+      "site_officiel": "https://www.bauhaus-center.com/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Sambach",
+        "licence": "CC BY-SA 2.5",
+        "page": "https://commons.wikimedia.org/wiki/File%3AWhite_city_building_1.JPG",
+        "src": "img/activites/TLV/ville-blanche.jpg"
+      }
+    },
+    {
+      "id": "musee-art",
+      "nom": "Le musée d'Art de Tel Aviv",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Centre (Shaul HaMelech)",
+      "lat": 32.07719,
+      "lng": 34.78613,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Adulte",
+          "55 ₪ (≈ 16 €)"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billets en ligne ou à l'entrée",
+      "duree": "2 h",
+      "moment": "Fermé le dimanche ; ouvert jusqu'à 21 h le mardi et le jeudi, jusqu'à 14 h le vendredi",
+      "texte": "Le grand musée d'Israël pour l'art moderne : impressionnistes, Picasso, Chagall, Kandinsky et une belle collection d'art israélien, dans une aile contemporaine spectaculaire aux murs de béton tordus, éclairée par un puits de lumière en spirale.",
+      "site_officiel": "https://www.tamuseum.org.il/en/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "sunshinecity",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATel_Aviv-Yafo_%2812275871006%29.jpg",
+        "src": "img/activites/TLV/musee-art.jpg"
+      }
+    },
+    {
+      "id": "anu",
+      "nom": "ANU, le musée du Peuple juif",
+      "emoji": "🕍",
+      "type": "culture",
+      "quartier": "Ramat Aviv (université)",
+      "lat": 32.1138,
+      "lng": 34.80533,
+      "prix": 15,
+      "prix_detail": [
+        [
+          "Adulte et enfant dès 5 ans",
+          "54 ₪ (≈ 15 €)"
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 15,
+        "enfants": [
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billets en ligne ou à l'entrée",
+      "duree": "2 h 30",
+      "moment": "Tous les jours (jusqu'à 14 h le vendredi) ; nocturne le jeudi",
+      "texte": "Sur le campus de l'université, un musée moderne et très interactif qui raconte 3 000 ans d'histoire et de cultures juives à travers le monde, de Bagdad à Paris : maquettes de synagogues, costumes, musiques, écrans. Passionnant même sans rien connaître au sujet.",
+      "site_officiel": "https://www.anumuseum.org.il/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "D. Benjamin Miller",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AANU_-_Museum_of_the_Jewish_People%2C_February_15%2C_2026.jpg",
+        "src": "img/activites/TLV/anu.jpg"
+      }
+    },
+    {
+      "id": "muza",
+      "nom": "Le musée Eretz Israël (MUZA)",
+      "emoji": "🏺",
+      "type": "culture",
+      "quartier": "Ramat Aviv",
+      "lat": 32.10318,
+      "lng": 34.79619,
+      "prix": 16,
+      "prix_detail": [
+        [
+          "Adulte",
+          "58 ₪ (≈ 16 €)"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 16,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billets à l'entrée",
+      "duree": "2 h",
+      "moment": "Fermé le dimanche ; de 10 h à 16 h (20 h le jeudi, 14 h le vendredi)",
+      "texte": "Un musée en plein air dans un grand parc où se promènent des paons : pavillons de verre antique, de céramique et de monnaies, moulin à huile reconstitué et, au centre, les fouilles de Tel Qasile, une ville philistine de 3 000 ans.",
+      "note": "Le planétarium est fermé pour le moment.",
+      "site_officiel": "https://www.eretzmuseum.org.il/en/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Talmoryair",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEretz_Israel_Museum2.jpg",
+        "src": "img/activites/TLV/muza.jpg"
+      }
+    },
+    {
+      "id": "neve-tzedek",
+      "nom": "Neve Tzedek et la vieille gare HaTachana",
+      "emoji": "🏘️",
+      "type": "balade",
+      "quartier": "Neve Tzedek",
+      "lat": 32.06217,
+      "lng": 34.76481,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade, gare HaTachana, place Suzanne-Dellal",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "En fin de journée, puis dîner sur place",
+      "texte": "Le premier quartier construit hors des murs de Jaffa, en 1887 : maisons basses aux volets colorés, bougainvilliers, boutiques de créateurs et glaciers de la rue Shabazi. Au bout, la gare ottomane de HaTachana, joliment restaurée, et la place du centre de danse Suzanne-Dellal, la plus charmante de la ville.",
+      "site_officiel": "https://www.suzannedellal.org.il/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Dor Shabashewitz",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A19_Neve_Tzedek_St%2C_Tel_Aviv.jpg",
+        "src": "img/activites/TLV/neve-tzedek.jpg"
+      }
+    },
+    {
+      "id": "nahalat-binyamin",
+      "nom": "Le marché des artisans de Nahalat Binyamin",
+      "emoji": "🧵",
+      "type": "balade",
+      "quartier": "Carmel",
+      "lat": 32.0675,
+      "lng": 34.7699,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Promenade dans le marché",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Seulement le mardi et le vendredi, de 10 h à 16 h environ (annulé en cas de forte pluie)",
+      "texte": "Deux fois par semaine, la rue piétonne se couvre d'étals de créateurs qui vendent eux-mêmes leurs bijoux, céramiques et objets en bois, au son des musiciens de rue. Juste à côté, le marché du Carmel, bruyant et coloré, pour goûter les fruits et les épices.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Anatoli Axelrod",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMarket_on_Nahalat_Binyamin_st._-_panoramio.jpg",
+        "src": "img/activites/TLV/nahalat-binyamin.jpg"
+      }
+    },
+    {
+      "id": "plages",
+      "nom": "Les plages Gordon et Frishman",
+      "emoji": "🏖️",
+      "type": "plage",
+      "quartier": "Bord de mer",
+      "lat": 32.0827,
+      "lng": 34.76742,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Plage, douches et maîtres-nageurs",
+          "gratuit"
+        ],
+        [
+          "Transats et parasols",
+          "en location sur la plage"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "D'avril à novembre pour la baignade ; toute l'année pour le coucher du soleil",
+      "texte": "Treize kilomètres de sable fin en pleine ville : on y joue au matkot (les raquettes de plage locales) dans un claquement continu, on se baigne sous l'œil des maîtres-nageurs et on boit un verre les pieds dans le sable au coucher du soleil. Le cœur de la vie de Tel Aviv.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Yevgeniy Shpika",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATel_Aviv_promenade_from_a_hotel_window_%285887500948%29.jpg",
+        "src": "img/activites/TLV/plages.jpg"
+      }
+    },
+    {
+      "id": "promenade",
+      "nom": "La promenade du bord de mer à vélo",
+      "emoji": "🚲",
+      "type": "balade",
+      "quartier": "Bord de mer",
+      "lat": 32.07893,
+      "lng": 34.7668,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Promenade",
+          "gratuit"
+        ],
+        [
+          "Vélo en libre-service Metrofun",
+          "payant (application)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "En fin d'après-midi, du port au nord jusqu'à Jaffa au sud (environ 6 km)",
+      "texte": "La Tayelet longe toute la côte, du port de Tel Aviv jusqu'aux remparts de Jaffa : coureurs, surfeurs, joueurs d'échecs et familles s'y croisent. À vélo, on fait l'aller en une demi-heure, avec Jaffa qui grandit devant soi et le soleil qui se couche sur la mer.",
+      "site_officiel": "https://www.metrofun.co.il/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Radosław Botev",
+        "licence": "CC BY 3.0 PL",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATel_Aviv_promenade_%281%29.jpg",
+        "src": "img/activites/TLV/promenade.jpg"
+      }
+    },
+    {
+      "id": "port-tel-aviv",
+      "nom": "Le port de Tel Aviv (Namal)",
+      "emoji": "🌊",
+      "type": "sortir",
+      "quartier": "Vieux Nord",
+      "lat": 32.0973,
+      "lng": 34.77378,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Promenade sur la jetée en bois",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Au coucher du soleil, puis le soir pour les bars ; le samedi matin pour le marché des producteurs",
+      "texte": "Un ancien port reconverti, avec une grande promenade en bois ondulée face à la mer : boutiques, bars, restaurants et, dans un hangar, un marché couvert de producteurs. Les habitants viennent y courir, faire du roller ou regarder le soleil plonger dans la Méditerranée.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Beko",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADeck_chairs_and_umbrellas_at_Nemal_Tel_Aviv_Beach.jpg",
+        "src": "img/activites/TLV/port-tel-aviv.jpg"
+      }
+    },
+    {
+      "id": "yarkon",
+      "nom": "Le parc HaYarkon",
+      "emoji": "🌳",
+      "type": "nature",
+      "quartier": "Parc HaYarkon",
+      "lat": 32.10074,
+      "lng": 34.80703,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Parc",
+          "gratuit"
+        ],
+        [
+          "Pédalo, vélo, jardins thématiques",
+          "en supplément"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "Le samedi, quand toute la ville vient pique-niquer",
+      "texte": "Le « Central Park » de Tel Aviv : 3,5 km² de pelouses le long de la rivière Yarkon, avec pédalos, pistes cyclables, jardin de cactus, jardin tropical et terrains de jeux. L'endroit idéal pour souffler entre deux visites, surtout avec des enfants.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Anatoli Axelrod",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AYarkon_Park_-_Tel_Aviv_-_panoramio_%285%29.jpg",
+        "src": "img/activites/TLV/yarkon.jpg"
+      }
+    },
+    {
+      "id": "surf",
+      "nom": "Une initiation au surf",
+      "emoji": "🏄",
+      "type": "sport",
+      "quartier": "Bord de mer",
+      "lat": 32.088,
+      "lng": 34.7685,
+      "prix": 50,
+      "prix_detail": [
+        [
+          "Cours d'une heure, planche comprise",
+          "≈ 130 à 250 ₪ (≈ 40 à 70 €) selon la taille du groupe"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 50,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille, auprès d'une école de la plage Gordon ou Hilton",
+      "duree": "1 h",
+      "moment": "Toute l'année (combinaison en hiver) ; les vagues sont meilleures en hiver",
+      "texte": "Tel Aviv est une vraie ville de surf : les vagues de la Méditerranée sont douces et régulières, parfaites pour débuter. Les écoles de la plage Gordon et de la plage Hilton fournissent planche et combinaison ; en une séance, on tient souvent debout.",
+      "note": "À partir de 8 ans environ, en sachant nager.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "שלמה רודד",
+        "licence": "CC BY 2.5",
+        "page": "https://commons.wikimedia.org/wiki/File%3A115042_tel_aviv-gordon_beach_PikiWiki_Israel.jpg",
+        "src": "img/activites/TLV/surf.jpg"
+      }
+    },
+    {
+      "id": "florentin",
+      "nom": "Le street art de Florentin",
+      "emoji": "🎨",
+      "type": "balade",
+      "quartier": "Florentin",
+      "lat": 32.05712,
+      "lng": 34.76717,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade libre",
+          "gratuit"
+        ],
+        [
+          "Visite guidée (le samedi)",
+          "≈ 69 $ par groupe"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "En fin d'après-midi, avant l'apéritif dans les bars de la rue Florentin",
+      "texte": "L'ancien quartier d'ateliers du sud de la ville est devenu une galerie à ciel ouvert : fresques géantes, pochoirs et collages couvrent les murs de la rue Abarbanel, de la rue Florentin et des alentours du marché Levinsky. Le Tel Aviv bohème, jeune et un peu brut.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "LeRenartQuiPense",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AStreet_Graffiti_2_Florentin_Abarnabel_Tel_Aviv.jpg",
+        "src": "img/activites/TLV/florentin.jpg"
+      }
+    },
+    {
+      "id": "sarona",
+      "nom": "Sarona, la colonie templière",
+      "emoji": "🏡",
+      "type": "balade",
+      "quartier": "Sarona",
+      "lat": 32.07177,
+      "lng": 34.78481,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade dans le quartier",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "En fin de journée, quand les tours s'illuminent autour",
+      "texte": "Au pied des gratte-ciel, un village de maisons en pierre aux toits de tuiles rouges, bâti au XIXe siècle par des colons allemands et sauvé de la démolition pièce par pièce. Pelouses, boutiques et, juste à côté, le grand marché couvert de Sarona : un contraste saisissant.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Deror_avi",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFriday_Morning_in_Sarona%2C_Tel_Aviv_IMG_0906.JPG",
+        "src": "img/activites/TLV/sarona.jpg"
+      }
+    },
+    {
+      "id": "midron-yafo",
+      "nom": "Le coucher de soleil au parc Midron Yafo",
+      "emoji": "🌅",
+      "type": "vue",
+      "quartier": "Jaffa",
+      "lat": 32.04762,
+      "lng": 34.7466,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Parc",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Une demi-heure avant le coucher du soleil",
+      "texte": "Une longue pente gazonnée qui descend vers la mer, au sud du vieux Jaffa : les habitants s'y installent sur une couverture ou sur les grandes balançoires pour regarder le soleil disparaître derrière l'horizon. Simple, local et magnifique.",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "reservation_delai": "",
+      "photo": {
+        "auteur": "Pudelek",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AOld_Jaffa_in_the_evening.jpg",
+        "src": "img/activites/TLV/midron-yafo.jpg"
+      }
+    },
+    {
+      "id": "safari",
+      "nom": "Le Safari de Ramat Gan",
+      "emoji": "🦒",
+      "type": "nature",
+      "quartier": "Ramat Gan",
+      "lat": 32.04529,
+      "lng": 34.82255,
+      "prix": 34,
+      "prix_detail": [
+        [
+          "Billet en ligne (dès 2 ans)",
+          "119 ₪ (≈ 34 €)"
+        ],
+        [
+          "Billet au guichet",
+          "129 ₪ (≈ 37 €)"
+        ],
+        [
+          "Moins de 2 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 34,
+        "enfants": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne, moins cher qu'au guichet",
+      "duree": "Une demi-journée",
+      "moment": "Le matin, quand les animaux sont actifs ; à 20 minutes du centre en taxi",
+      "texte": "Un parc animalier de 100 hectares aux portes de Tel Aviv : on traverse d'abord la savane en voiture au milieu des girafes, zèbres, rhinocéros et autruches, puis on visite à pied le zoo, ses éléphants, ses lions et ses gorilles. Le grand plaisir des familles.",
+      "note": "La savane se traverse en voiture (ou en navette du parc) ; on ne descend pas du véhicule.",
+      "site_officiel": "https://www.safari.co.il/en/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Oren Rozen",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASafari_210616_Elephant_01.jpg",
+        "src": "img/activites/TLV/safari.jpg"
+      }
+    },
+    {
+      "id": "jerusalem",
+      "nom": "Excursion à Jérusalem",
+      "emoji": "🕌",
+      "type": "nature",
+      "quartier": "Jérusalem",
+      "lat": 31.7767,
+      "lng": 35.2345,
+      "prix": 76,
+      "prix_detail": [
+        [
+          "Excursion guidée en petit groupe (en anglais, transport compris)",
+          "270 ₪ (≈ 76 €)"
+        ],
+        [
+          "En train, seul",
+          "≈ 30 min jusqu'à la gare Yitzhak-Navon"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 76,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant",
+      "duree": "Une journée",
+      "moment": "En semaine ; évitez le vendredi après-midi et le samedi (shabbat : beaucoup de lieux fermés)",
+      "texte": "À une heure de route, la ville sainte des trois religions : le mur des Lamentations, le Saint-Sépulcre, l'esplanade des Mosquées vue depuis les toits, et les souks de la vieille ville, entre pierres dorées et odeurs d'épices. Une journée inoubliable.",
+      "note": "France Diplomatie déconseille Jérusalem sauf raison impérative, comme le reste d'Israël : dans la vieille ville, évitez les attroupements, surtout le jeudi, le vendredi et le samedi en fin de journée. Prévoyez une tenue couvrant épaules et genoux pour les lieux saints.",
+      "site_officiel": "https://www.abrahamtours.com/tours/jerusalem-day-tour/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Godot13",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AJerusalem-2013%282%29-View_of_the_Dome_of_the_Rock_%26_Temple_Mount_02.jpg",
+        "src": "img/activites/TLV/jerusalem.jpg"
+      }
+    },
+    {
+      "id": "massada",
+      "nom": "Massada et la mer Morte",
+      "emoji": "🏜️",
+      "type": "nature",
+      "quartier": "Mer Morte",
+      "lat": 31.3157,
+      "lng": 35.3536,
+      "prix": 99,
+      "prix_detail": [
+        [
+          "Excursion guidée en petit groupe (transport compris)",
+          "350 ₪ (≈ 99 €)"
+        ],
+        [
+          "Entrée de Massada (si vous y allez seul)",
+          "37 ₪ (≈ 10 €), téléphérique en plus"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 99,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant",
+      "duree": "Une journée",
+      "moment": "D'octobre à avril (en été, plus de 40 °C) ; départ très tôt le matin",
+      "texte": "La forteresse du roi Hérode, perchée sur un plateau au-dessus du désert, puis une baignade à flotter sans effort dans la mer Morte, le point le plus bas de la Terre, à 430 m sous le niveau de la mer. Un paysage lunaire unique au monde, souvent combiné avec l'oasis d'Ein Gedi.",
+      "note": "La route passe en partie le long de la Cisjordanie, que France Diplomatie déconseille sauf raison impérative : l'excursion organisée est plus simple qu'une voiture de location.",
+      "site_officiel": "https://www.abrahamtours.com/tours/masada-ein-gedi-dead-sea-tour-tel-aviv/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Godot13",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AISR-2013-Aerial-Masada-Northern_Palace_01.jpg",
+        "src": "img/activites/TLV/massada.jpg"
+      }
+    },
+    {
+      "id": "cesaree",
+      "nom": "Césarée, la cité romaine au bord de l'eau",
+      "emoji": "🏛️",
+      "type": "nature",
+      "quartier": "Césarée",
+      "lat": 32.5,
+      "lng": 34.8916,
+      "prix": 13,
+      "prix_detail": [
+        [
+          "Adulte",
+          "46 ₪ (≈ 13 €)"
+        ],
+        [
+          "Enfant",
+          "27 ₪ (≈ 8 €)"
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 13,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            17,
+            8
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billets à l'entrée (réservation conseillée le samedi)",
+      "duree": "Une journée",
+      "moment": "De 8 h à 16 h en hiver (17 h en été), jusqu'à 15 h le vendredi ; à 50 min au nord en voiture",
+      "texte": "Le port construit par Hérode en l'honneur de l'empereur Auguste : théâtre romain face à la mer, hippodrome, palais, remparts des croisés, puis, à quelques kilomètres, un aqueduc romain posé sur une plage de sable. L'excursion la plus facile depuis Tel Aviv.",
+      "site_officiel": "https://www.parks.org.il/en/reserve-park/caesarea-national-park/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Godot13",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AISR-2015-Caesarea-Caesarea_Maritima-Herodian_Amphitheater_01.jpg",
+        "src": "img/activites/TLV/cesaree.jpg"
+      }
+    },
+    {
+      "id": "haifa",
+      "nom": "Haïfa et les jardins bahaïs",
+      "emoji": "🌺",
+      "type": "vue",
+      "quartier": "Haïfa",
+      "lat": 32.8146,
+      "lng": 34.987,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Jardins (points de vue)",
+          "gratuit"
+        ],
+        [
+          "Visite guidée des terrasses (50 min)",
+          "gratuit, sur réservation"
+        ],
+        [
+          "Train depuis Tel Aviv",
+          "≈ 1 h"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservez la visite guidée en ligne quelques jours avant",
+      "duree": "Une journée",
+      "moment": "Points de vue ouverts tous les jours de 9 h à 17 h ; fermés les jours saints bahaïs",
+      "texte": "Dix-neuf terrasses de jardins parfaitement taillés dévalent le mont Carmel jusqu'au sanctuaire au dôme doré du Báb, avec toute la baie de Haïfa en contrebas. Un des panoramas les plus photographiés d'Israël, classé par l'Unesco, à une heure de train de Tel Aviv.",
+      "site_officiel": "https://www.ganbahai.org.il/visit-us-haifa/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "David Shankbone",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABah%C3%A1%27%C3%AD_gardens_by_David_Shankbone.jpg",
+        "src": "img/activites/TLV/haifa.jpg"
+      }
+    },
+    {
+      "id": "match-maccabi",
+      "nom": "Un match du Maccabi Tel Aviv à Bloomfield",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Jaffa (stade Bloomfield)",
+      "lat": 32.0526,
+      "lng": 34.7611,
+      "prix": 28,
+      "prix_detail": [
+        [
+          "Match du championnat",
+          "≈ 90 à 115 ₪ (≈ 25 à 33 €)"
+        ],
+        [
+          "Moins de 18 ans",
+          "≈ 45 à 55 ₪ (≈ 13 à 16 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 28,
+        "enfants": [
+          [
+            17,
+            14
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "billets en ligne sur le site du club, quelques jours avant",
+      "duree": "2 h 30",
+      "moment": "Le samedi soir ou en semaine, d'août à mai",
+      "club": "Maccabi Tel Aviv",
+      "texte": "Le Maccabi, club le plus titré d'Israël, joue dans le stade Bloomfield entièrement rénové, à la lisière de Jaffa. Tribunes jaunes et bleues, chants du début à la fin : une ambiance électrique, et le derby contre l'Hapoel est l'un des plus chauds de la région.",
+      "note": "Prix indicatif : il varie selon le match et la tribune.",
+      "site_officiel": "https://www.maccabi-tlv.co.il/en/",
+      "enfants": true,
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "מחסל האגדות",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABloomfield_Stadium_Maccabi_2019_1.jpg",
+        "src": "img/activites/TLV/match-maccabi.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "rothschild",
+      "nom": "Rothschild et la Ville blanche",
+      "lat": 32.064,
+      "lng": 34.7745,
+      "texte": "Le centre élégant : boulevard Rothschild, immeubles Bauhaus, bars et restaurants à pied, plage à 15 minutes. Le plus pratique pour un premier séjour, mais assez cher."
+    },
+    {
+      "id": "bord-de-mer",
+      "nom": "Bord de mer (Gordon – Frishman)",
+      "lat": 32.081,
+      "lng": 34.769,
+      "texte": "Les grands hôtels alignés face à la plage, rue HaYarkon : on se baigne en sortant de la chambre et la promenade mène à Jaffa ou au port. Idéal pour un séjour soleil."
+    },
+    {
+      "id": "jaffa",
+      "nom": "Jaffa",
+      "lat": 32.0535,
+      "lng": 34.757,
+      "texte": "Le vieux port, le marché aux puces et ses bars, des hôtels de charme dans des bâtisses anciennes. Plus calme le soir et plein de cachet, à 20-30 minutes du centre."
+    },
+    {
+      "id": "neve-tzedek",
+      "nom": "Neve Tzedek et Florentin",
+      "lat": 32.06,
+      "lng": 34.767,
+      "texte": "Ruelles de village, boutiques de créateurs et vie nocturne bohème à Florentin, entre Jaffa et le centre. Pour ceux qui veulent vivre comme les habitants."
+    },
+    {
+      "id": "vieux-nord",
+      "nom": "Vieux Nord (Dizengoff)",
+      "lat": 32.086,
+      "lng": 34.7765,
+      "texte": "Quartier résidentiel et tranquille autour de la rue Dizengoff et de la place Dizengoff : cafés, boulangeries, parc HaYarkon et port de Tel Aviv tout proches. Bien pour les familles."
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "abu-hassan",
+      "nom": "Abu Hassan",
+      "emoji": "🫘",
+      "gamme": "petit",
+      "genre": "Houmous",
+      "quartier": "Jaffa",
+      "adresse": "1 rue HaDolfin, Jaffa",
+      "lat": 32.05025,
+      "lng": 34.75087,
+      "prix": "≈ 8 à 12 €",
+      "prix_min": 8,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Depuis 1959, le temple du houmous : on partage une longue table avec les inconnus, l'assiette arrive en deux minutes, encore tiède, avec pois chiches entiers, fèves, œuf dur et pain pita. On mange avec le pain, sans couverts, et on est ressorti en un quart d'heure.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; ouvert dès le matin et jusqu'à épuisement du houmous (souvent en début d'après-midi), fermé le samedi",
+      "photo": {
+        "auteur": "Orenrosenfeld",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHummus_plate.jpg",
+        "src": "img/restos/TLV/abu-hassan.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "hakosem",
+      "nom": "HaKosem",
+      "emoji": "🧆",
+      "gamme": "petit",
+      "genre": "Falafels et chawarma",
+      "quartier": "Centre (Shlomo HaMelech)",
+      "adresse": "1 rue Shlomo HaMelech, Tel Aviv",
+      "lat": 32.07639,
+      "lng": 34.77668,
+      "prix": "≈ 7 à 15 €",
+      "prix_min": 7,
+      "texte": "« Le Magicien » sert sans doute la pita la plus célèbre de Tel Aviv : falafels croustillants, sabich à l'aubergine frite, chawarma, le tout noyé de tahiné et de pickles. Le patron offre souvent un falafel tout chaud pendant qu'on fait la queue.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; fermé du vendredi après-midi au samedi soir",
+      "badges": [],
+      "photo": {
+        "auteur": "Israel Photo Gallery",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFalafel_in_a_pita.jpg",
+        "src": "img/restos/TLV/hakosem.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "saluf",
+      "nom": "Saluf & Sons",
+      "emoji": "🫓",
+      "gamme": "petit",
+      "genre": "Cuisine yéménite",
+      "quartier": "Carmel (Nahalat Binyamin)",
+      "adresse": "80 rue Nahalat Binyamin, Tel Aviv",
+      "lat": 32.06006,
+      "lng": 34.77245,
+      "prix": "≈ 12 à 20 €",
+      "prix_min": 12,
+      "texte": "Une petite adresse familiale pour découvrir la cuisine des Juifs du Yémen : malawach (galette feuilletée frite), jachnun du samedi, soupe de bœuf parfumée au hawaij, servis avec tomate râpée et sauce zhug pimentée. Copieux, réconfortant et très bon marché.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation",
+      "badges": [],
+      "photo": {
+        "auteur": "Ayala Sender",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMalawach.jpg",
+        "src": "img/restos/TLV/saluf.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "hamalabiya",
+      "nom": "HaMalabiya",
+      "emoji": "🍮",
+      "gamme": "petit",
+      "genre": "Desserts (malabi)",
+      "quartier": "Kerem HaTeimanim",
+      "adresse": "28 rue Gedera, Tel Aviv",
+      "lat": 32.07008,
+      "lng": 34.7702,
+      "prix": "≈ 6 à 10 €",
+      "prix_min": 6,
+      "texte": "Une boutique minuscule à deux pas du marché du Carmel, entièrement consacrée au malabi : une crème de lait à l'eau de rose, nappée de sirop et parsemée de pistaches, de noix de coco ou de cacahuètes. Le dessert le plus aimé d'Israël, ici dans sa meilleure version.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation",
+      "badges": [],
+      "photo": {
+        "auteur": "Cabeza2000",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AIsraeli_malabi_dessert.jpg",
+        "src": "img/restos/TLV/hamalabiya.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "puaa",
+      "nom": "Café Puaa",
+      "emoji": "🛋️",
+      "gamme": "petit",
+      "genre": "Café-brocante",
+      "quartier": "Jaffa (marché aux puces)",
+      "adresse": "6 rue Rabbi Yohanan, Jaffa",
+      "lat": 32.05264,
+      "lng": 34.75614,
+      "prix": "≈ 15 à 25 €",
+      "prix_min": 15,
+      "texte": "En plein marché aux puces, un café où tout est à vendre, des fauteuils dépareillés aux lampes : on y prend le petit-déjeuner israélien ou une chakchouka toute la journée, dans une ambiance de salon de grand-mère. Le QG des habitants de Jaffa.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; un peu d'attente le week-end",
+      "badges": [],
+      "photo": {
+        "auteur": "Ariel Manor",
+        "licence": "CC BY 2.5",
+        "page": "https://commons.wikimedia.org/wiki/File%3APikiWiki_Israel_65584_jaffa_and_the_port.jpg",
+        "src": "img/restos/TLV/puaa.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "prozdor",
+      "nom": "Prozdor",
+      "emoji": "🍔",
+      "gamme": "petit",
+      "genre": "Burgers",
+      "quartier": "Vieux Nord (Mendele)",
+      "adresse": "6 rue Mendele Mokher Sfarim, Tel Aviv",
+      "lat": 32.07914,
+      "lng": 34.76857,
+      "prix": "≈ 20 à 28 €",
+      "prix_min": 20,
+      "texte": "Un étroit « couloir » (c'est le sens de son nom) à deux rues de la plage, réputé pour ses burgers de bœuf grillés et ses frites maison, servis tard le soir avec une bière locale. L'adresse préférée des Telaviviens pour un repas simple après la plage.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; ouvert tard",
+      "badges": [],
+      "photo": {
+        "auteur": "Horacio Cambeiro",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHomemade_Argentine_hamburger_with_fried_potatoes.jpg",
+        "src": "img/restos/TLV/prozdor.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "haachim",
+      "nom": "Haachim",
+      "emoji": "🥙",
+      "gamme": "moyen",
+      "genre": "Cuisine israélienne moderne",
+      "quartier": "Centre (Ibn Gabirol)",
+      "adresse": "26 rue Ibn Gabirol, Tel Aviv",
+      "lat": 32.07458,
+      "lng": 34.78213,
+      "prix": "≈ 35 à 50 €",
+      "prix_min": 35,
+      "texte": "« Les Frères » est l'adresse que les Telaviviens recommandent à leurs amis de passage : une grande terrasse animée et une carte de petites assiettes à partager, salade de chou-fleur rôti, kebab sur pain chaud, poisson du jour au tahiné. Le goût d'Israël aujourd'hui.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille ou le jour même pour le soir",
+      "badges": [],
+      "photo": {
+        "auteur": "Ted Eytan",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AIsraeli_spread.jpg",
+        "src": "img/restos/TLV/haachim.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "nam",
+      "nom": "Nam",
+      "emoji": "🍜",
+      "gamme": "moyen",
+      "genre": "Thaïlandais",
+      "quartier": "Vieux Nord (Dizengoff)",
+      "adresse": "275 rue Dizengoff, Tel Aviv",
+      "lat": 32.0954,
+      "lng": 34.77609,
+      "prix": "≈ 30 à 45 €",
+      "prix_min": 30,
+      "texte": "Au nord de la rue Dizengoff, un restaurant thaï bruyant et joyeux : curry vert, pad kra pao, salade de papaye bien relevée. L'un des restaurants les mieux notés de la ville, plein tous les soirs.",
+      "reservation": "conseille",
+      "reservation_delai": "un ou deux jours avant pour le soir",
+      "badges": [],
+      "photo": {
+        "auteur": "Iudexvivorum",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABasil_fried_crispy_pork_with_rice_-_Chiang_Mai_-_2017-07-11_%28002%29.jpg",
+        "src": "img/restos/TLV/nam.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "onza",
+      "nom": "Onza",
+      "emoji": "🔥",
+      "gamme": "moyen",
+      "genre": "Turc et ambiance festive",
+      "quartier": "Jaffa (marché aux puces)",
+      "adresse": "3 rue Rabbi Hanina, Jaffa",
+      "lat": 32.05308,
+      "lng": 34.75571,
+      "prix": "≈ 40 à 55 €",
+      "prix_min": 40,
+      "texte": "Au cœur du marché aux puces, une cuisine turque revisitée au feu de bois (kebab d'Adana, pide, aubergine fumée) et une ambiance qui monte au fil de la soirée, jusqu'à danser entre les tables. Une des soirées les plus vivantes de Jaffa.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour le jeudi et le vendredi soir",
+      "badges": [],
+      "photo": {
+        "auteur": "Garrett Ziegler",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAdana_Kebap.jpg",
+        "src": "img/restos/TLV/onza.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "ouzeria",
+      "nom": "Ouzeria",
+      "emoji": "🐙",
+      "gamme": "moyen",
+      "genre": "Grec",
+      "quartier": "Florentin",
+      "adresse": "44 rue Matalon, Tel Aviv",
+      "lat": 32.05872,
+      "lng": 34.7728,
+      "prix": "≈ 30 à 45 €",
+      "prix_min": 30,
+      "texte": "Une taverne grecque sur un coin de rue, tables sur le trottoir et ouzo qui coule à flots : poulpe grillé, feta au four, sardines, beignets de courgette. Pas de réservation, beaucoup d'habitués, et une ambiance de vacances à Athènes en plein Tel Aviv.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; venez tôt (avant 19 h) ou attendez un peu",
+      "badges": [],
+      "photo": {
+        "auteur": "Klearchos Kapoutsis",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A%CE%A7%CF%84%CE%B1%CF%80%CE%BF%CE%B4%CE%AC%CE%BA%CE%B9_%CF%83%CF%84%CE%B1_%CE%BA%CE%AC%CF%81%CE%B2%CE%BF%CF%85%CE%BD%CE%B1_%284462751743%29.jpg",
+        "src": "img/restos/TLV/ouzeria.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "montefiore",
+      "nom": "Hôtel Montefiore",
+      "emoji": "🥂",
+      "gamme": "moyen",
+      "genre": "Brasserie franco-vietnamienne",
+      "quartier": "Centre (Rothschild)",
+      "adresse": "36 rue Montefiore, Tel Aviv",
+      "lat": 32.06558,
+      "lng": 34.7735,
+      "prix": "≈ 45 à 60 €",
+      "prix_min": 45,
+      "texte": "Dans un hôtel particulier blanc des années 1920, une brasserie chic aux murs couverts de livres, à l'ambiance de Paris ou de Saïgon : rouleaux de printemps, tartare, poisson à la vietnamienne, bonne carte des vins. L'adresse élégante du centre, sans formalisme.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour le soir",
+      "badges": [],
+      "photo": {
+        "auteur": "Avishai Teicher",
+        "licence": "CC BY 2.5",
+        "page": "https://commons.wikimedia.org/wiki/File%3APikiWiki_Israel_51540_hotel_montefiore_in_tel_aviv.jpg",
+        "src": "img/restos/TLV/montefiore.jpg"
+      }
+    },
+    {
+      "id": "teder",
+      "nom": "Teder.fm",
+      "emoji": "🍕",
+      "gamme": "moyen",
+      "genre": "Pizzas et bar musical",
+      "quartier": "Florentin (immeuble Romano)",
+      "adresse": "9 route de Jaffa (immeuble Romano), Tel Aviv",
+      "lat": 32.06068,
+      "lng": 34.76945,
+      "prix": "≈ 20 à 35 €",
+      "prix_min": 20,
+      "texte": "Dans l'immeuble Romano, un ancien bâtiment industriel, une radio indépendante a ouvert un bar à pizzas : pâte fine sortie du four, DJ, tables communes et foule joyeuse jusque tard dans la nuit. Le lieu le plus « Tel Aviv » de la liste.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; ouvert le soir",
+      "badges": [],
+      "photo": {
+        "auteur": "Punch Pizza",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APunch_Neapolitan_Pizza_Margherita.jpg",
+        "src": "img/restos/TLV/teder.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "ocd",
+      "nom": "OCD",
+      "emoji": "⭐",
+      "gamme": "haut",
+      "genre": "Menu dégustation au comptoir",
+      "quartier": "Jaffa (Tirtsa)",
+      "adresse": "17 rue Tirtsa, Jaffa",
+      "lat": 32.05553,
+      "lng": 34.76049,
+      "prix": "≈ 200 à 250 €",
+      "prix_min": 200,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1er restaurant d'Israël au classement La Liste 2027 (87,5/100)",
+      "texte": "Une vingtaine de convives autour d'un comptoir, face au chef Raz Rahav et à sa brigade : un menu surprise d'une vingtaine de plats, inventif et très précis, construit autour des produits israéliens. L'expérience gastronomique la plus recherchée du pays. Menu unique à environ 730 ₪ (≈ 207 €), boissons en plus.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs semaines à l'avance, en ligne",
+      "photo": {
+        "auteur": "Askeja",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AThana_Fine_Dining_plate.jpg",
+        "src": "img/restos/TLV/ocd.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "mashya",
+      "nom": "Mashya",
+      "emoji": "🌿",
+      "gamme": "haut",
+      "genre": "Cuisine israélo-marocaine",
+      "quartier": "Vieux Nord (Mendele)",
+      "adresse": "5 rue Mendele Mokher Sfarim (hôtel Mendeli Street), Tel Aviv",
+      "lat": 32.07926,
+      "lng": 34.76871,
+      "prix": "≈ 70 à 100 €",
+      "prix_min": 70,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Classé par La Liste 2027 (80/100)",
+      "texte": "Le chef Yossi Shitrit revisite les recettes marocaines de sa famille avec les produits du marché : frena (pain berbère) cuit au four, poissons crus, agneau longuement cuit. Une salle élégante et vivante, à deux rues de la plage.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant pour le week-end",
+      "photo": {
+        "auteur": "الحمازي",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMoroccan_couscous_with_chicken_chickpeas_and_vegetables_in_a_large_dish.jpg",
+        "src": "img/restos/TLV/mashya.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "claro",
+      "nom": "Claro",
+      "emoji": "🪵",
+      "gamme": "haut",
+      "genre": "Méditerranéen au feu de bois",
+      "quartier": "Sarona",
+      "adresse": "23 rue HaArba'a, Tel Aviv",
+      "lat": 32.07055,
+      "lng": 34.78788,
+      "prix": "≈ 65 à 90 €",
+      "prix_min": 65,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Classé par La Liste 2027 (75/100)",
+      "texte": "Dans une maison templière en pierre de Sarona, le chef Ran Shmueli cuisine au four à bois les légumes, poissons et viandes de petits producteurs de Galilée. Grande cuisine ouverte, haut plafond, bar animé : l'une des plus belles salles de la ville.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant",
+      "photo": {
+        "auteur": "David Shankbone",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATemplar_buildings_in_the_Sharona_colony_on_Kaplan_Street_2.jpg",
+        "src": "img/restos/TLV/claro.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "pastel",
+      "nom": "Pastel",
+      "emoji": "🎨",
+      "gamme": "haut",
+      "genre": "Brasserie au musée",
+      "quartier": "Centre (musée d'Art)",
+      "adresse": "27 boulevard Shaul HaMelech (musée d'Art de Tel Aviv), Tel Aviv",
+      "lat": 32.0771,
+      "lng": 34.78621,
+      "prix": "≈ 50 à 70 €",
+      "prix_min": 50,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Classé par La Liste 2027 (75/100)",
+      "texte": "Au pied du musée d'Art, une grande brasserie à la française revue par le chef Gal Ben Moshe : huîtres, poissons, viandes grillées, desserts soignés, et un comptoir de bar très prisé. Idéal pour enchaîner musée et déjeuner.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour le soir",
+      "photo": {
+        "auteur": "Yair Haklai",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHerta_and_Paul_Amir_Building-Tel_Aviv_Museum_of_Art-2.jpg",
+        "src": "img/restos/TLV/pastel.jpg"
+      }
+    },
+    {
+      "id": "taizu",
+      "nom": "Taizu",
+      "emoji": "🥢",
+      "gamme": "haut",
+      "genre": "Cuisine de rue asiatique revisitée",
+      "quartier": "Centre (Menachem Begin)",
+      "adresse": "23 route Menachem Begin, Tel Aviv",
+      "lat": 32.0639,
+      "lng": 34.77994,
+      "prix": "≈ 70 à 90 €",
+      "prix_min": 70,
+      "texte": "Un voyage de la Thaïlande à l'Inde en passant par le Vietnam : nems, curry de moules, poisson tandoori, bœuf au poivre vietnamien, dans une salle spectaculaire au pied des tours. L'un des restaurants les plus courus de Tel Aviv depuis plus de dix ans.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant",
+      "badges": [],
+      "photo": {
+        "auteur": "Nowforever",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AVietnamese_spring_roll.jpg",
+        "src": "img/restos/TLV/taizu.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "george-john",
+      "nom": "George & John",
+      "emoji": "🍷",
+      "gamme": "haut",
+      "genre": "Gastronomie israélienne",
+      "quartier": "Jaffa (colonie américaine)",
+      "adresse": "6 rue Auerbach (hôtel The Drisco), Jaffa",
+      "lat": 32.05686,
+      "lng": 34.76259,
+      "prix": "≈ 90 à 130 €",
+      "prix_min": 90,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Membre de Relais & Châteaux",
+      "texte": "Dans un hôtel de 1866 magnifiquement restauré, au cœur de l'ancienne colonie américaine de Jaffa, le chef Tom Aviv sert une cuisine raffinée et généreuse, inspirée des marchés israéliens. Plafonds peints, service attentionné : la table romantique de la ville.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant",
+      "photo": {
+        "auteur": "Avishai Teicher",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AThe_Drisco_Hotel_%286%29.jpg",
+        "src": "img/restos/TLV/george-john.jpg"
+      }
+    }
+  ]
+}

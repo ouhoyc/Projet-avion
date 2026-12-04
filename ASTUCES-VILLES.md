@@ -350,3 +350,10 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
 - Brest (déc. 2026) : Wanderlog géo 10314, listes trouvées par recherche web (46112, 58607, 105099, 1822347) : 257 listes, ~209 restaurants notés (C = 4,241).
   **brest-metropole-tourisme.fr** se lit par `curl` : sitemaps `activite-sitemap.xml` et `restaurant-sitemap.xml` (prix, horaires, GPS). Page Michelin Bretagne via r.jina.ai.
   Penn Ar Bed (bateaux d'Ouessant) répond 403 : prix estimé. Commons : `upload.wikimedia.org` en 429, `thumb.php?f=…&w=960` marche. Nominatim : 3 s entre deux requêtes.
+- Tel Aviv (déc. 2026) : France Diplomatie a changé d'adresse (`/fr/information-par-pays/israel-palestine/conseils-aux-voyageurs-securite` et `…-entree-sejour`,
+  trouvées dans `sitemap.xml?page=1` et `?page=2`) : tout Israël « déconseillé sauf raison impérative » (15/09/2026), mention dans `avant_de_partir`. Wanderlog géo 85940,
+  départ `geoCategory/208783/restaurants` (et 377815, 546847…), listes dont l'adresse contient « tel-aviv » ou « jaffa » : 192 listes, ~1 530 lieux, 598 restaurants notés
+  (C = 4,286) ; positions dans `boardSections` (`"place":{…"longitude","latitude"}`) car Nominatim répondait « 629 ». Pas de Michelin : La Liste 2027 (Times of Israel, 28/11/2026).
+  **Fermés** : Manta Ray et Alma Beach (février 2026), Merloza, Abie (veille mensuelle sur debbestfood.com). Bauhaus Center : visites guidées suspendues (audioguide seulement).
+  Prix lisibles par `curl` : tamuseum.org.il/en/visit/, parks.org.il (Césarée, Massada), languages.safari.co.il/tickets, ilanagoormuseum.org, abrahamtours.com (`"price"` dans le JSON).
+  anumuseum.org.il, hatachana.co.il et les sites des agrégateurs (GetYourGuide, Viator) répondent 403. Pas d'Apify (non lancé) : Tel Aviv ajoutée aux « Tendances à faire plus tard ».
