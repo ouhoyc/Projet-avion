@@ -1,0 +1,1477 @@
+{
+ "city_code": "FLR",
+ "statut": "préparé en autonomie, prix relevés le 04/12/2026",
+ "verifie_le": "2026-12-04",
+ "prix_match": 40,
+ "transport": "le tram ou le bus",
+ "transport_loin": "le train ou le car, au départ de la gare Santa Maria Novella",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "hotel_petit_prix_max": 110,
+ "activites": [
+  {
+   "id": "duomo",
+   "nom": "Cathédrale Santa Maria del Fiore (le Duomo)",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 43.7731,
+   "lng": 11.256,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Cathédrale",
+     "gratuit"
+    ],
+    [
+     "Crypte, baptistère, musée",
+     "compris dans les pass du Duomo (15 à 30 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "À l'ouverture (10 h 15) ou en fin d'après-midi ; la file avance vite",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Marbres blancs, verts et roses, une façade qui ressemble à une boîte à bijoux géante : la cathédrale de Florence coupe le souffle dès qu'on débouche sur la place. L'entrée est gratuite ; levez les yeux vers le Jugement dernier peint sous la coupole, l'une des plus grandes fresques du monde.",
+   "site_officiel": "https://duomo.firenze.it/",
+   "note": "Épaules et genoux couverts exigés. Fermée le dimanche matin pour les offices.",
+   "a_verifier": false
+  },
+  {
+   "id": "coupole",
+   "nom": "Monter sur la coupole de Brunelleschi",
+   "emoji": "🧗",
+   "type": "vue",
+   "quartier": "Centre historique",
+   "lat": 43.7732,
+   "lng": 11.257,
+   "prix": 30,
+   "prix_detail": [
+    [
+     "Brunelleschi Pass (coupole + campanile + baptistère + musée + crypte, 3 jours)",
+     "30 €"
+    ],
+    [
+     "De 7 à 14 ans",
+     "12 €"
+    ],
+    [
+     "Moins de 7 ans",
+     "gratuit (billet nominatif quand même)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 30,
+    "enfants": [
+     [
+      6,
+      0
+     ],
+     [
+      14,
+      12
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "les créneaux de la coupole partent souvent 1 à 2 semaines avant, d'avril à octobre",
+   "duree": "1 h 30 pour la coupole, une demi-journée avec le reste",
+   "moment": "Le créneau du matin, avant la chaleur ; 463 marches sans ascenseur",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le chef-d'œuvre de Brunelleschi, construit sans échafaudage il y a six siècles : on monte entre les deux coques de la coupole, on frôle les fresques du Jugement dernier, puis on débouche à 91 mètres au-dessus des toits rouges. Le pass comprend aussi le campanile, le baptistère et ses portes du Paradis, et le musée de l'Œuvre.",
+   "site_officiel": "https://tickets.duomo.firenze.it/",
+   "note": "Créneau horaire fixe pour la coupole : réservez plusieurs jours avant en saison. Déconseillé si l'on craint les espaces étroits.",
+   "a_verifier": false
+  },
+  {
+   "id": "campanile",
+   "nom": "Campanile de Giotto",
+   "emoji": "🔔",
+   "type": "vue",
+   "quartier": "Centre historique",
+   "lat": 43.7728,
+   "lng": 11.2556,
+   "prix": 20,
+   "prix_detail": [
+    [
+     "Giotto Pass (campanile + baptistère + musée + crypte)",
+     "20 €"
+    ],
+    [
+     "De 7 à 14 ans",
+     "7 €"
+    ],
+    [
+     "Moins de 7 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 20,
+    "enfants": [
+     [
+      6,
+      0
+     ],
+     [
+      14,
+      7
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "duree": "1 h",
+   "moment": "En fin de journée, pour la lumière dorée sur la coupole",
+   "enfants": true,
+   "texte": "414 marches pour la plus belle vue sur la coupole elle-même : du haut du clocher de marbre, la cathédrale semble à portée de main. Moins de monde que sur la coupole, et pas de créneau horaire à respecter.",
+   "site_officiel": "https://tickets.duomo.firenze.it/",
+   "note": "Inutile si vous prenez le Brunelleschi Pass, qui l'inclut déjà.",
+   "a_verifier": false
+  },
+  {
+   "id": "offices",
+   "nom": "Galerie des Offices",
+   "emoji": "🖼️",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 43.7678,
+   "lng": 11.2553,
+   "prix": 29,
+   "prix_detail": [
+    [
+     "Billet réservé à l'avance",
+     "29 €"
+    ],
+    [
+     "Billet acheté le jour même",
+     "25 €"
+    ],
+    [
+     "Vendredi soir",
+     "20 à 24 €"
+    ],
+    [
+     "De 18 à 25 ans (UE)",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 29,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant (une semaine d'avril à octobre)",
+   "duree": "3 h",
+   "moment": "Le premier créneau du matin (8 h 15) ; fermée le lundi",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La Naissance de Vénus et le Printemps de Botticelli, Léonard, Raphaël, Michel-Ange, le Caravage : le plus grand musée de la Renaissance, dans le palais des Médicis. Entre deux salles, la vue sur l'Arno et le Ponte Vecchio depuis les fenêtres du couloir vaut à elle seule une pause.",
+   "site_officiel": "https://www.uffizi.it/",
+   "note": "Achetez uniquement sur le site officiel : beaucoup de revendeurs facturent le double. Gratuit le premier dimanche du mois (très longue file).",
+   "a_verifier": false
+  },
+  {
+   "id": "accademia",
+   "nom": "Le David de Michel-Ange (Galleria dell'Accademia)",
+   "emoji": "🗿",
+   "type": "culture",
+   "quartier": "San Marco",
+   "lat": 43.7768,
+   "lng": 11.2587,
+   "prix": 20,
+   "prix_detail": [
+    [
+     "Billet + réservation en ligne",
+     "16 € + 4 €"
+    ],
+    [
+     "Billet combiné Accademia + Bargello (48 h)",
+     "26 € + 4 €"
+    ],
+    [
+     "De 18 à 25 ans (UE)",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 20,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant, plus en saison",
+   "duree": "1 h 30",
+   "moment": "Le premier créneau du matin ou après 17 h ; fermée le lundi",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Cinq mètres de marbre sous une coupole de lumière : on a beau l'avoir vu mille fois en photo, le David surprend toujours en vrai. Le long de l'allée, les Prisonniers inachevés de Michel-Ange semblent sortir de la pierre.",
+   "site_officiel": "https://www.galleriaaccademiafirenze.it/",
+   "note": "Sans réservation, comptez souvent 1 à 2 h de file d'attente.",
+   "a_verifier": false
+  },
+  {
+   "id": "palazzo-vecchio",
+   "nom": "Palazzo Vecchio et tour d'Arnolfo",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 43.7694,
+   "lng": 11.2561,
+   "prix": 18,
+   "prix_detail": [
+    [
+     "Musée du Palazzo Vecchio",
+     "18 € (+1 € en ligne)"
+    ],
+    [
+     "Tour d'Arnolfo",
+     "20 € (+1 € en ligne)"
+    ],
+    [
+     "De 18 à 25 ans",
+     "12 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 18,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "duree": "2 h",
+   "moment": "Le matin pour le palais ; la tour au coucher du soleil (fermée par temps de pluie)",
+   "enfants": true,
+   "texte": "L'hôtel de ville de Florence depuis 700 ans : la salle des Cinq-Cents, immense et couverte de batailles peintes par Vasari, les appartements des Médicis et la salle des cartes du monde. Sur la place, la copie du David et les statues de la Loggia dei Lanzi forment un musée en plein air gratuit.",
+   "site_officiel": "https://ticketsmuseums.comune.fi.it/",
+   "note": "La tour est interdite aux moins de 6 ans ; 223 marches, pas de poussette.",
+   "a_verifier": false
+  },
+  {
+   "id": "ponte-vecchio",
+   "nom": "Ponte Vecchio",
+   "emoji": "🌉",
+   "type": "balade",
+   "quartier": "Centre historique",
+   "lat": 43.768,
+   "lng": 11.2531,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "30 min",
+   "moment": "Tôt le matin pour la photo sans foule, puis à la tombée de la nuit quand les bijouteries ferment leurs volets de bois",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le seul pont de Florence épargné en 1944, avec ses boutiques d'orfèvres suspendues au-dessus de l'Arno depuis le XVIe siècle. Pour la plus belle photo, regardez-le depuis le pont Santa Trinita voisin au coucher du soleil.",
+   "site_officiel": "https://www.feelflorence.it/",
+   "note": "Foule dense en journée : gardez votre sac devant vous.",
+   "a_verifier": false
+  },
+  {
+   "id": "piazzale-michelangelo",
+   "nom": "Coucher de soleil au Piazzale Michelangelo",
+   "emoji": "🌇",
+   "type": "vue",
+   "quartier": "San Niccolò",
+   "lat": 43.7629,
+   "lng": 11.265,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ],
+    [
+     "Bus 12 ou 13 depuis le centre",
+     "1,70 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Arrivez 45 min avant le coucher du soleil ; montée à pied par les escaliers de San Niccolò (15 min)",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La carte postale de Florence : le Duomo, le Palazzo Vecchio et les ponts de l'Arno qui s'embrasent au coucher du soleil, avec les collines de Toscane derrière. Juste en dessous, la roseraie (giardino delle Rose, gratuite) est un coin plus calme pour la même vue.",
+   "site_officiel": "https://www.feelflorence.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "san-miniato",
+   "nom": "Basilique San Miniato al Monte",
+   "emoji": "🕯️",
+   "type": "culture",
+   "quartier": "San Niccolò",
+   "lat": 43.7595,
+   "lng": 11.2648,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Basilique",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "En fin d'après-midi, juste après le Piazzale ; les moines y chantent les vêpres en grégorien vers 17 h 30",
+   "enfants": true,
+   "texte": "Perchée au-dessus du Piazzale Michelangelo, la plus belle église romane de Florence : façade de marbre bicolore, mosaïque dorée, crypte aux colonnes antiques. La vue depuis le parvis est encore plus large, et bien plus calme.",
+   "site_officiel": "https://www.sanminiatoalmonte.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "pitti-boboli",
+   "nom": "Palais Pitti et jardin de Boboli",
+   "emoji": "🌳",
+   "type": "nature",
+   "quartier": "Oltrarno",
+   "lat": 43.7642,
+   "lng": 11.249,
+   "prix": 22,
+   "prix_detail": [
+    [
+     "Pitti + Boboli (jour même)",
+     "22 €"
+    ],
+    [
+     "Pitti + Boboli (réservé à l'avance)",
+     "25 €"
+    ],
+    [
+     "Boboli seul",
+     "10 € (13 € réservé)"
+    ],
+    [
+     "Boboli + jardin Bardini",
+     "15 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 22,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "3 h",
+   "moment": "Le matin, Boboli d'abord tant qu'il fait frais ; fermé le lundi",
+   "enfants": true,
+   "texte": "Le palais des grands-ducs de Toscane et ses salons tapissés de Raphaël et de Titien, puis 45 hectares de jardin à l'italienne : grotte de Buontalenti, fontaine de Neptune, allée des cyprès et vue sur la ville depuis le jardin des Chevaliers.",
+   "site_officiel": "https://www.uffizi.it/",
+   "note": "Gratuit le premier dimanche du mois.",
+   "a_verifier": false
+  },
+  {
+   "id": "bardini",
+   "nom": "Jardin Bardini",
+   "emoji": "🌸",
+   "type": "vue",
+   "quartier": "Oltrarno",
+   "lat": 43.7639,
+   "lng": 11.2577,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Jardin",
+     "10 €"
+    ],
+    [
+     "Jardin + exposition",
+     "15 €"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "Fin avril à mi-mai pour le tunnel de glycines en fleurs ; fermé le premier et le dernier lundi du mois",
+   "enfants": true,
+   "texte": "Le jardin secret de Florence : un escalier baroque fleuri qui grimpe vers une terrasse avec vue plongeante sur le Duomo et les toits. Au printemps, la tonnelle de glycines mauves est l'une des photos les plus partagées de la ville.",
+   "site_officiel": "https://www.villabardini.it/",
+   "note": "Pente raide et marches : bonnes chaussures conseillées.",
+   "a_verifier": false
+  },
+  {
+   "id": "bargello",
+   "nom": "Musée du Bargello",
+   "emoji": "🗡️",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 43.7704,
+   "lng": 11.2581,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Billet",
+     "12 €"
+    ],
+    [
+     "Combiné Accademia + Bargello (48 h)",
+     "26 €"
+    ],
+    [
+     "De 18 à 25 ans (UE)",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "En fin de matinée ; rarement de file d'attente",
+   "enfants": true,
+   "texte": "L'ancienne prison de Florence abrite le plus beau musée de sculpture de la Renaissance : le David en bronze de Donatello, le Bacchus de Michel-Ange, les panneaux de bronze du concours des portes du baptistère. La cour à arcades et escalier extérieur est superbe.",
+   "site_officiel": "https://bargellomusei.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "medicee",
+   "nom": "Chapelles des Médicis",
+   "emoji": "👑",
+   "type": "culture",
+   "quartier": "San Lorenzo",
+   "lat": 43.775,
+   "lng": 11.2535,
+   "prix": 11,
+   "prix_detail": [
+    [
+     "Billet",
+     "11 €"
+    ],
+    [
+     "De 18 à 25 ans (UE)",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 11,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "En début d'après-midi ; fermées le mardi",
+   "enfants": true,
+   "texte": "Le mausolée des Médicis : une chapelle des Princes entièrement couverte de marbres et de pierres dures, puis la Nouvelle Sacristie dessinée et sculptée par Michel-Ange, avec ses allégories de la Nuit, du Jour, de l'Aurore et du Crépuscule.",
+   "site_officiel": "https://bargellomusei.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "santa-croce",
+   "nom": "Basilique Santa Croce",
+   "emoji": "✝️",
+   "type": "culture",
+   "quartier": "Santa Croce",
+   "lat": 43.7685,
+   "lng": 11.2624,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Billet",
+     "10 € (11 € en ligne)"
+    ],
+    [
+     "De 12 à 17 ans",
+     "6 €"
+    ],
+    [
+     "Moins de 18 ans avec leurs parents",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 15",
+   "moment": "En fin de matinée en semaine ; le dimanche, ouverte seulement l'après-midi",
+   "enfants": true,
+   "texte": "Le panthéon de l'Italie : les tombeaux de Michel-Ange, Galilée et Machiavel, des fresques de Giotto et la chapelle des Pazzi de Brunelleschi. C'est en sortant d'ici que Stendhal aurait eu le vertige qui a donné son nom au « syndrome de Stendhal ».",
+   "site_officiel": "https://www.santacroceopera.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "santa-maria-novella",
+   "nom": "Santa Maria Novella et sa pharmacie historique",
+   "emoji": "🌿",
+   "type": "culture",
+   "quartier": "Santa Maria Novella",
+   "lat": 43.7746,
+   "lng": 11.2494,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Basilique et cloîtres",
+     "10 € (+1 € en ligne)"
+    ],
+    [
+     "De 18 à 25 ans",
+     "8 €"
+    ],
+    [
+     "Pharmacie (Officina Profumo)",
+     "entrée libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "En fin de matinée, à deux pas de la gare",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La Trinité de Masaccio, premier tableau en vraie perspective de l'histoire, et les fresques de Ghirlandaio dans une basilique à la façade de marbre parfaite. Juste à côté, l'Officina Profumo-Farmaceutica, fondée par les moines en 1612, est la plus vieille pharmacie d'Europe : salons de fresques, parfums et eaux de rose, entrée gratuite.",
+   "site_officiel": "https://www.smn.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "buchette",
+   "nom": "Chasse aux « buchette del vino »",
+   "emoji": "🍷",
+   "type": "balade",
+   "quartier": "Oltrarno",
+   "lat": 43.7689,
+   "lng": 11.2479,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ],
+    [
+     "Verre de vin servi par la fenêtre (Babae, via Santo Spirito)",
+     "≈ 5 à 8 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin d'après-midi, pour finir par un verre servi par la petite fenêtre",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Ces petites fenêtres en arc, creusées au XVIIe siècle dans les murs des palais, servaient à vendre le vin des familles nobles sans ouvrir la porte, et même pendant la peste. Il en reste environ 150 : les repérer devient un jeu de piste, et quelques-unes servent de nouveau un verre de vin, une glace ou un café.",
+   "site_officiel": "https://buchettedelvino.org/",
+   "note": "Le site de l'association recense toutes les fenêtres sur une carte.",
+   "a_verifier": false
+  },
+  {
+   "id": "oltrarno",
+   "nom": "Santo Spirito et San Frediano, la Florence des Florentins",
+   "emoji": "🛠️",
+   "type": "sortir",
+   "quartier": "Oltrarno",
+   "lat": 43.7672,
+   "lng": 11.2474,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ],
+    [
+     "Spritz en terrasse",
+     "≈ 8 à 10 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Une soirée",
+   "moment": "En fin d'après-midi pour les ateliers d'artisans, puis l'apéritif sur la place Santo Spirito",
+   "enfants": true,
+   "texte": "De l'autre côté de l'Arno, les ateliers de doreurs, de relieurs et de luthiers côtoient les bars à vin. Le soir, la place Santo Spirito, devant la façade nue de Brunelleschi, devient le salon à ciel ouvert de la jeunesse florentine.",
+   "site_officiel": "https://www.feelflorence.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "corridor-vasari",
+   "nom": "Corridor de Vasari",
+   "emoji": "🚶",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 43.7672,
+   "lng": 11.2525,
+   "prix": 47,
+   "prix_detail": [
+    [
+     "Offices + corridor (réservé à l'avance)",
+     "47 €"
+    ],
+    [
+     "Offices + corridor (jour même, selon places)",
+     "43 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit (réservation obligatoire)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 47,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs semaines avant",
+   "duree": "1 h (+ les Offices)",
+   "moment": "Créneau fixe, 2 h après l'entrée aux Offices",
+   "enfants": true,
+   "texte": "Le passage secret des Médicis : un kilomètre de couloir suspendu qui relie le Palazzo Vecchio au palais Pitti en passant au-dessus des Offices et du Ponte Vecchio. Rouvert fin 2024 après des années de travaux, il offre des vues uniques sur l'Arno par ses fenêtres rondes.",
+   "site_officiel": "https://www.uffizi.it/",
+   "note": "Places limitées : à réserver dès l'ouverture des ventes.",
+   "a_verifier": false
+  },
+  {
+   "id": "strozzi",
+   "nom": "Exposition au palais Strozzi",
+   "emoji": "🎨",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 43.7713,
+   "lng": 11.2519,
+   "prix": 15,
+   "prix_detail": [
+    [
+     "Billet à date fixe",
+     "15 €"
+    ],
+    [
+     "Billet date libre",
+     "20 €"
+    ],
+    [
+     "De 6 à 18 ans",
+     "5 €"
+    ],
+    [
+     "Famille (1-2 adultes + enfants)",
+     "25 €"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 15,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      18,
+      5
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 10 h à 20 h, le jeudi jusqu'à 23 h",
+   "enfants": true,
+   "texte": "Le grand palais Renaissance accueille les meilleures expositions d'art de la ville, souvent contemporaines, souvent spectaculaires. Jusqu'au 24 janvier 2027 : « Broken », sur la beauté des fragments. La cour, avec son café, est en accès libre.",
+   "site_officiel": "https://www.palazzostrozzi.org/",
+   "note": "Le programme change deux à trois fois par an : regardez l'exposition en cours avant de partir.",
+   "a_verifier": false
+  },
+  {
+   "id": "galileo",
+   "nom": "Musée Galilée",
+   "emoji": "🔭",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 43.7676,
+   "lng": 11.2562,
+   "prix": 14,
+   "prix_detail": [
+    [
+     "Billet",
+     "14 €"
+    ],
+    [
+     "De 6 à 18 ans",
+     "7 €"
+    ],
+    [
+     "Famille (2 adultes + 2 enfants)",
+     "32 €"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 14,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      18,
+      7
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Par temps de pluie ; fermé le mardi après-midi",
+   "enfants": true,
+   "texte": "Les vraies lunettes de Galilée, la lentille qui lui a fait découvrir les lunes de Jupiter (et même l'un de ses doigts, conservé comme une relique), des globes géants et des instruments de science des Médicis. Le musée préféré des enfants curieux, juste derrière les Offices.",
+   "site_officiel": "https://www.museogalileo.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "brancacci",
+   "nom": "Chapelle Brancacci",
+   "emoji": "🎨",
+   "type": "culture",
+   "quartier": "Oltrarno",
+   "lat": 43.7682,
+   "lng": 11.2435,
+   "prix": 15,
+   "prix_detail": [
+    [
+     "Billet (créneau réservé)",
+     "15 € (+1 € en ligne)"
+    ],
+    [
+     "De 18 à 25 ans",
+     "10 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 15,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "la veille ou quelques jours avant",
+   "duree": "45 min",
+   "moment": "Le matin ; entrée par petits groupes à heure fixe",
+   "enfants": true,
+   "texte": "La « chapelle Sixtine de la Renaissance » : les fresques de Masaccio, dont l'Adam et Ève chassés du Paradis, ont appris à peindre à toute une génération, Michel-Ange compris. Un petit lieu, beaucoup d'émotion, jamais de foule.",
+   "site_officiel": "https://ticketsmuseums.comune.fi.it/",
+   "a_verifier": false
+  },
+  {
+   "id": "fiesole",
+   "nom": "Fiesole, la colline au-dessus de Florence",
+   "emoji": "🏛️",
+   "type": "nature",
+   "quartier": "Fiesole",
+   "lat": 43.807,
+   "lng": 11.2947,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Zone archéologique et musée",
+     "10 €"
+    ],
+    [
+     "Bus 7 depuis la place San Marco (20 min)",
+     "1,70 € l'aller"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "L'après-midi, pour redescendre à pied au coucher du soleil",
+   "enfants": true,
+   "texte": "À 20 minutes de bus, le village étrusque perché qui domine Florence : théâtre romain, thermes, cyprès et une vue sur toute la vallée de l'Arno. Montez jusqu'au couvent San Francesco pour le panorama, puis redescendez par la via Vecchia Fiesolana, entre villas et oliviers.",
+   "site_officiel": "https://www.museidifiesole.it/",
+   "note": "Le premier dimanche du mois, la zone archéologique est gratuite.",
+   "a_verifier": false
+  },
+  {
+   "id": "pise",
+   "nom": "Pise et sa tour penchée (excursion)",
+   "emoji": "🗼",
+   "type": "nature",
+   "quartier": "Pise",
+   "lat": 43.723,
+   "lng": 10.3966,
+   "prix": 20,
+   "prix_detail": [
+    [
+     "Train régional Florence - Pise (1 h)",
+     "≈ 9,30 € l'aller"
+    ],
+    [
+     "Montée de la tour",
+     "≈ 20 €"
+    ],
+    [
+     "Place des Miracles",
+     "accès libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 20,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la montée de la tour quelques jours avant en été",
+   "duree": "Journée (ou demi-journée)",
+   "moment": "Le matin ; trains toutes les 20-30 min depuis la gare Santa Maria Novella",
+   "enfants": false,
+   "texte": "Une heure de train pour la photo la plus célèbre d'Italie : la tour penchée, la cathédrale et le baptistère posés sur la pelouse de la place des Miracles. Ensuite, flânez le long de l'Arno et dans les rues étudiantes de Pise, plus calmes que Florence.",
+   "site_officiel": "https://www.opapisa.it/",
+   "note": "Montée de la tour interdite aux moins de 8 ans ; créneau horaire réservé conseillé en saison.",
+   "a_verifier": false
+  },
+  {
+   "id": "toscane",
+   "nom": "Sienne, San Gimignano et le Chianti en excursion",
+   "emoji": "🍇",
+   "type": "nature",
+   "quartier": "Toscane",
+   "lat": 43.3183,
+   "lng": 11.3314,
+   "prix": 80,
+   "prix_detail": [
+    [
+     "Excursion en car avec guide et déjeuner dans un domaine viticole",
+     "≈ 65 à 80 €"
+    ],
+    [
+     "Sienne en car régional (1 h 15)",
+     "≈ 9 € l'aller"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 80,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant",
+   "duree": "Journée",
+   "moment": "Départ vers 8 h, retour vers 19 h ; d'avril à octobre pour les vignes",
+   "enfants": false,
+   "texte": "La Toscane des cartes postales en une journée : la place en coquille de Sienne, les tours médiévales de San Gimignano, puis les collines du Chianti et un déjeuner arrosé de vin chez un vigneron. Sans voiture, l'excursion organisée est la façon la plus simple de tout voir.",
+   "site_officiel": "https://www.visittuscany.com/",
+   "note": "Réservez auprès d'un organisateur bien noté ; le vin n'est pas servi aux mineurs.",
+   "a_verifier": false
+  },
+  {
+   "id": "fiorentina",
+   "nom": "Match de la Fiorentina au stade Franchi",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Campo di Marte",
+   "lat": 43.7809,
+   "lng": 11.2822,
+   "prix": 40,
+   "prix_detail": [
+    [
+     "Curva Ferrovia (virage)",
+     "≈ 17 à 20 €"
+    ],
+    [
+     "Maratona (tribune latérale)",
+     "≈ 37 à 41 €"
+    ],
+    [
+     "Tribune centrale",
+     "≈ 50 à 66 €"
+    ],
+    [
+     "Moins de 14 ans",
+     "3 à 5 € selon les matchs"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 40,
+    "enfants": [
+     [
+      13,
+      5
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "dès la mise en vente sur le site du club",
+   "duree": "3 h",
+   "moment": "Les soirs de match ; arrivez 1 h avant pour l'ambiance",
+   "enfants": true,
+   "club": "Fiorentina",
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le violet partout, les chants de la Fiesole et un stade signé Pier Luigi Nervi : la Fiorentina, c'est la passion de toute une ville. Le stade est à 15 minutes de bus ou de train du centre.",
+   "site_officiel": "https://www.acffiorentina.com/",
+   "note": "Stade en travaux jusqu'en 2027 : moins de places, achetez tôt sur le site officiel du club (billets nominatifs, pièce d'identité demandée).",
+   "a_verifier": false
+  },
+  {
+   "id": "rooftop",
+   "nom": "Apéritif sur les toits",
+   "emoji": "🍸",
+   "type": "sortir",
+   "quartier": "Oltrarno",
+   "lat": 43.7665,
+   "lng": 11.247,
+   "prix": 15,
+   "prix_detail": [
+    [
+     "Cocktail en terrasse sur les toits",
+     "≈ 15 à 20 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 15,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille en saison",
+   "duree": "1 h 30",
+   "moment": "Au coucher du soleil, d'avril à octobre",
+   "enfants": false,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "À Florence, l'aperitivo se prend en hauteur : la Loggia Roof Bar du palais Guadagni, au-dessus de la place Santo Spirito, offre ses colonnes Renaissance, ses canapés et une vue sur les toits et la coupole. Le Duomo s'allume quand le soleil se couche.",
+   "site_officiel": "https://www.palazzoguadagni.com/",
+   "note": "Réservez une table au bord pour le coucher du soleil.",
+   "a_verifier": false
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "antico-vinaio",
+   "nom": "All'Antico Vinaio",
+   "emoji": "🥪",
+   "gamme": "petit",
+   "genre": "Schiacciata farcie (sandwich toscan)",
+   "quartier": "Centre historique",
+   "adresse": "Via dei Neri 65, 50122 Firenze",
+   "lat": 43.768467,
+   "lng": 11.25746,
+   "prix": "8 à 12 €",
+   "prix_min": 8,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "La file d'attente la plus célèbre d'Italie : une schiacciata tiède et croustillante, huilée et salée, garnie de mortadelle, de crème de pistache ou de truffe, grande comme une assiette. Elle se mange debout dans la rue, et c'est tout le plaisir.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation : comptez 10 à 30 min de file aux heures de repas (plus rapide vers 11 h ou 16 h)"
+  },
+  {
+   "id": "nerbone",
+   "nom": "Da Nerbone",
+   "emoji": "🥩",
+   "gamme": "petit",
+   "genre": "Lampredotto, le sandwich des Florentins",
+   "quartier": "San Lorenzo",
+   "adresse": "Mercato Centrale (rez-de-chaussée), Piazza del Mercato Centrale, 50123 Firenze",
+   "lat": 43.776285,
+   "lng": 11.253287,
+   "prix": "5 à 15 €",
+   "prix_min": 5,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Le comptoir du marché central qui sert les Florentins depuis 1872 : le lampredotto, tripe mijotée dans un bouillon d'herbes et glissée dans un petit pain trempé, avec sauce verte et piment. Pour les moins aventureux, le bollito (bœuf bouilli) est aussi fondant.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert le midi seulement, fermé le dimanche"
+  },
+  {
+   "id": "mario",
+   "nom": "Trattoria Mario",
+   "emoji": "🍝",
+   "gamme": "petit",
+   "genre": "Trattoria ouvrière du midi",
+   "quartier": "San Lorenzo",
+   "adresse": "Via Rosina 2r, 50123 Firenze",
+   "lat": 43.776525,
+   "lng": 11.254637,
+   "prix": "20 à 30 €",
+   "prix_min": 20,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Tables partagées, menu écrit à la main et cuisine ouverte : depuis 1953, la même famille nourrit les marchands de San Lorenzo de ribollita, de tripes et de bistecca. Une vraie trattoria populaire, bruyante et joyeuse.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation : arrivez à l'ouverture (12 h) ; ouvert le midi seulement, du lundi au samedi"
+  },
+  {
+   "id": "vivoli",
+   "nom": "Vivoli",
+   "emoji": "🍨",
+   "gamme": "petit",
+   "genre": "Glacier historique",
+   "quartier": "Santa Croce",
+   "adresse": "Via Isola delle Stinche 7r, 50122 Firenze",
+   "lat": 43.769935,
+   "lng": 11.260089,
+   "prix": "3 à 6 €",
+   "prix_min": 3,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "La plus vieille gelateria de Florence (1930), cachée dans une ruelle près de Santa Croce : glaces servies en pot uniquement, parfums de saison et un affogato au café célèbre. Florence revendique l'invention de la glace : c'est ici qu'on le comprend.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation"
+  },
+  {
+   "id": "gustapizza",
+   "nom": "Gustapizza",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Pizza napolitaine",
+   "quartier": "Oltrarno",
+   "adresse": "Via Maggio 46r, 50125 Firenze",
+   "lat": 43.766499,
+   "lng": 11.2487,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "badges": [],
+   "texte": "La pizzeria préférée de l'Oltrarno : pâte épaisse et moelleuse façon Naples, four à bois, quelques pizzas seulement et une ambiance de cantine. On commande au comptoir, on attend son numéro, puis on file manger sur la place Santo Spirito.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation : arrivez tôt (19 h) ou prenez à emporter ; fermé le lundi"
+  },
+  {
+   "id": "melaleuca",
+   "nom": "Melaleuca",
+   "emoji": "🥐",
+   "gamme": "petit",
+   "genre": "Brunch et café de spécialité au bord de l'Arno",
+   "quartier": "Santa Croce",
+   "adresse": "Lungarno delle Grazie 18, 50122 Firenze",
+   "lat": 43.766838,
+   "lng": 11.26006,
+   "prix": "12 à 25 €",
+   "prix_min": 12,
+   "badges": [],
+   "texte": "Un couple de pâtissiers venus d'Australie et du Canada a ouvert ce café lumineux face à l'Arno : pain au levain maison, pâtisseries, œufs et pancakes, café de torréfacteur. Le bon plan pour un petit-déjeuner copieux avant les musées.",
+   "reservation": "conseille",
+   "reservation_delai": "réservation en ligne conseillée le week-end"
+  },
+  {
+   "id": "sostanza",
+   "nom": "Trattoria Sostanza",
+   "emoji": "🍗",
+   "gamme": "moyen",
+   "genre": "Trattoria historique (poulet au beurre, bistecca)",
+   "quartier": "Santa Maria Novella",
+   "adresse": "Via del Porcellana 25r, 50123 Firenze",
+   "lat": 43.772637,
+   "lng": 11.247085,
+   "prix": "40 à 55 €",
+   "prix_min": 40,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "Depuis 1869, une salle étroite carrelée de blanc, des tables communes et deux plats mythiques : le petto di pollo al burro, poulet grésillant dans son beurre, et le tortino di carciofi, omelette aux artichauts. L'une des adresses préférées des chefs du monde entier.",
+   "reservation": "indispensable",
+   "reservation_delai": "réservez par téléphone quelques jours à une semaine avant ; deux services le soir"
+  },
+  {
+   "id": "zaza",
+   "nom": "Trattoria Zà Zà",
+   "emoji": "🍷",
+   "gamme": "moyen",
+   "genre": "Trattoria toscane en terrasse",
+   "quartier": "San Lorenzo",
+   "adresse": "Piazza del Mercato Centrale 26r, 50123 Firenze",
+   "lat": 43.776355,
+   "lng": 11.254448,
+   "prix": "30 à 50 €",
+   "prix_min": 30,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La grande terrasse face au marché central, les salles voûtées couvertes de bouteilles et toute la cuisine toscane sur une seule carte : crostini, ribollita, pappardelle au sanglier et bistecca. Une adresse vivante, pratique pour un premier dîner florentin.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou le jour même pour la terrasse ; plusieurs jours avant en été"
+  },
+  {
+   "id": "vecchi-sapori",
+   "nom": "Osteria Vini e Vecchi Sapori",
+   "emoji": "🫕",
+   "gamme": "moyen",
+   "genre": "Petite osteria de cuisine du terroir",
+   "quartier": "Centre historique",
+   "adresse": "Via dei Magazzini 3r, 50122 Firenze",
+   "lat": 43.770096,
+   "lng": 11.256764,
+   "prix": "30 à 45 €",
+   "prix_min": 30,
+   "badges": [],
+   "texte": "Une salle minuscule à cent mètres du Palazzo Vecchio, un menu à la craie qui change chaque jour, et une cuisine de grand-mère toscane : ragoût, pâtes fraîches, raviolis à la sauge. On y est serré, accueilli comme à la maison, et on comprend pourquoi c'est toujours complet.",
+   "reservation": "indispensable",
+   "reservation_delai": "réservez quelques jours avant (souvent complet) ; fermé le dimanche"
+  },
+  {
+   "id": "brindellone",
+   "nom": "I' Brindellone",
+   "emoji": "🥘",
+   "gamme": "moyen",
+   "genre": "Trattoria de quartier populaire",
+   "quartier": "San Frediano",
+   "adresse": "Piazza Piattellina 10, 50124 Firenze",
+   "lat": 43.76862,
+   "lng": 11.242863,
+   "prix": "25 à 40 €",
+   "prix_min": 25,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La trattoria des Florentins de San Frediano, loin de la foule : nappes en papier, portions généreuses, pappa al pomodoro, bistecca et tiramisu maison à des prix de quartier. L'ambiance d'une cantine de famille, où les touristes sont encore minoritaires.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, surtout le week-end"
+  },
+  {
+   "id": "volpi",
+   "nom": "Le Volpi e l'Uva",
+   "emoji": "🧀",
+   "gamme": "moyen",
+   "genre": "Bar à vins (crostini, fromages)",
+   "quartier": "Oltrarno",
+   "adresse": "Piazza dei Rossi 1r, 50125 Firenze",
+   "lat": 43.766999,
+   "lng": 11.252828,
+   "prix": "25 à 40 €",
+   "prix_min": 25,
+   "badges": [],
+   "texte": "À deux pas du Ponte Vecchio, sur une petite place cachée, un comptoir de vins de petits producteurs toscans servis au verre, avec des crostini chauds, des fromages affinés et de la charcuterie. Parfait pour un dîner léger ou un apéritif qui se prolonge.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation : arrivez vers 18 h 30 pour une table en terrasse"
+  },
+  {
+   "id": "cibreo",
+   "nom": "Cibrèo Trattoria",
+   "emoji": "🫒",
+   "gamme": "moyen",
+   "genre": "Cuisine florentine sans pâtes",
+   "quartier": "Sant'Ambrogio",
+   "adresse": "Via dei Macci 122r, 50122 Firenze",
+   "lat": 43.771278,
+   "lng": 11.2665,
+   "prix": "35 à 50 €",
+   "prix_min": 35,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "La petite trattoria de la maison Cibrèo, fondée par le chef Fabio Picchi, qui a fait connaître la vraie cuisine florentine au monde : pâté de foies de volaille, soupe de pain, polpettone, et pas de pâtes, par principe. À côté du marché de Sant'Ambrogio, le Florence des habitants.",
+   "reservation": "conseille",
+   "reservation_delai": "réservation en ligne quelques jours avant le week-end"
+  },
+  {
+   "id": "pinchiorri",
+   "nom": "Enoteca Pinchiorri",
+   "emoji": "🍾",
+   "gamme": "haut",
+   "genre": "Grande table et cave légendaire",
+   "quartier": "Santa Croce",
+   "adresse": "Via Ghibellina 87, 50122 Firenze",
+   "lat": 43.77,
+   "lng": 11.262222,
+   "prix": "390 € et plus (menu dégustation)",
+   "prix_min": 390,
+   "badges": [
+    "recompense",
+    "institution"
+   ],
+   "recompense": "3 étoiles au guide Michelin",
+   "texte": "La seule table trois étoiles de Florence, dans un palais du XVe siècle : argenterie, service en gants blancs et l'une des plus grandes caves du monde, plus de 100 000 bouteilles. Une soirée d'exception pour une grande occasion.",
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs semaines avant ; tenue soignée exigée"
+  },
+  {
+   "id": "gucci",
+   "nom": "Gucci Osteria da Massimo Bottura",
+   "emoji": "✨",
+   "gamme": "haut",
+   "genre": "Cuisine d'auteur sur la Piazza della Signoria",
+   "quartier": "Centre historique",
+   "adresse": "Piazza della Signoria 10, 50122 Firenze",
+   "lat": 43.769737,
+   "lng": 11.256819,
+   "prix": "175 € (menu « Voyage en Toscane »)",
+   "prix_min": 175,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile au guide Michelin",
+   "texte": "Le restaurant de Massimo Bottura, chef de l'Osteria Francescana, dans le palais Gucci face au Palazzo Vecchio : une petite salle verte et rose, et une cuisine joueuse qui revisite le tortellino et le hamburger. L'adresse à la mode de Florence.",
+   "reservation": "indispensable",
+   "reservation_delai": "1 à 3 semaines avant"
+  },
+  {
+   "id": "borgo-san-jacopo",
+   "nom": "Borgo San Jacopo",
+   "emoji": "🌊",
+   "gamme": "haut",
+   "genre": "Gastronomique les pieds dans l'Arno",
+   "quartier": "Oltrarno",
+   "adresse": "Borgo San Jacopo 62r, 50125 Firenze",
+   "lat": 43.767907,
+   "lng": 11.251261,
+   "prix": "170 à 200 € (menus dégustation)",
+   "prix_min": 170,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile au guide Michelin",
+   "texte": "Une terrasse suspendue au-dessus de l'Arno, avec le Ponte Vecchio juste à côté : l'une des tables les plus romantiques d'Italie. La cuisine, raffinée et méditerranéenne, est à la hauteur du décor.",
+   "reservation": "indispensable",
+   "reservation_delai": "1 à 2 semaines avant ; demandez une table sur la terrasse ; ouvert le soir du mercredi au dimanche"
+  },
+  {
+   "id": "atto",
+   "nom": "Atto di Vito Mollica",
+   "emoji": "🍽️",
+   "gamme": "haut",
+   "genre": "Gastronomique italien dans un palais",
+   "quartier": "Centre historique",
+   "adresse": "Via del Corso 6, 50122 Firenze",
+   "lat": 43.771513,
+   "lng": 11.25739,
+   "prix": "≈ 150 à 200 € (menus dégustation)",
+   "prix_min": 150,
+   "badges": [
+    "recompense",
+    "tendance"
+   ],
+   "recompense": "1 étoile au guide Michelin",
+   "texte": "Le chef Vito Mollica, ancien du Four Seasons, a installé sa table dans le palais Portinari Salviati, celui de la Béatrice de Dante : plafonds peints, cour à arcades et une cuisine italienne lumineuse, de la pasta parfaite au poisson. Le bistrot du même palais est plus abordable.",
+   "reservation": "indispensable",
+   "reservation_delai": "1 à 2 semaines avant"
+  },
+  {
+   "id": "buca-lapi",
+   "nom": "Buca Lapi",
+   "emoji": "🥩",
+   "gamme": "haut",
+   "genre": "Bistecca alla fiorentina dans une cave historique",
+   "quartier": "Santa Maria Novella",
+   "adresse": "Via del Trebbio 1r, 50123 Firenze",
+   "lat": 43.772848,
+   "lng": 11.251275,
+   "prix": "60 à 90 €",
+   "prix_min": 60,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "Depuis 1880, dans les caves du palais Antinori, sous des murs couverts de vieilles affiches de voyage : la bistecca alla fiorentina, épaisse de trois doigts, grillée au charbon et servie saignante, pour deux. L'adresse pour goûter LA spécialité de Florence dans les règles.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant ; ouvert le soir (et le midi le week-end)"
+  },
+  {
+   "id": "golden-view",
+   "nom": "Golden View",
+   "emoji": "🌉",
+   "gamme": "haut",
+   "genre": "Restaurant avec vue sur le Ponte Vecchio",
+   "quartier": "Oltrarno",
+   "adresse": "Via de' Bardi 58r, 50125 Firenze",
+   "lat": 43.767286,
+   "lng": 11.253232,
+   "prix": "50 à 80 €",
+   "prix_min": 50,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Les baies vitrées donnent directement sur l'Arno et le Ponte Vecchio : au coucher du soleil, c'est l'une des plus belles vues de Florence à table. Cuisine toscane, poissons, pizzas et une grande cave, souvent avec un pianiste le soir.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant en demandant une table à la fenêtre"
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "centro",
+   "nom": "Centre historique (Duomo, Signoria)",
+   "lat": 43.771,
+   "lng": 11.256,
+   "texte": "Au pied du Duomo et des Offices : tout se fait à pied et les monuments sont à la porte. Les prix sont les plus élevés, les rues bondées en journée, et les chambres parfois petites dans de vieux palais."
+  },
+  {
+   "id": "santa-croce",
+   "nom": "Santa Croce et Sant'Ambrogio",
+   "lat": 43.7695,
+   "lng": 11.263,
+   "texte": "À 10 minutes à pied du Duomo, autour de la basilique et du marché de Sant'Ambrogio : trattorias, bars à vins et ambiance de quartier. Un bon compromis entre centre et calme."
+  },
+  {
+   "id": "oltrarno",
+   "nom": "Oltrarno (Santo Spirito, San Frediano)",
+   "lat": 43.7666,
+   "lng": 11.2475,
+   "texte": "De l'autre côté de l'Arno, le quartier des artisans et des Florentins : places animées, palais Pitti et Boboli tout près, et le Ponte Vecchio à 5 minutes. Le choix préféré des voyageurs qui reviennent ; la place Santo Spirito est animée tard le soir."
+  },
+  {
+   "id": "san-lorenzo",
+   "nom": "San Lorenzo et Santa Maria Novella (gare)",
+   "lat": 43.7755,
+   "lng": 11.251,
+   "texte": "Autour du marché central et de la gare : pratique pour arriver de l'aéroport (tram T2 direct) et partir en excursion en train. Beaucoup d'hôtels à prix moyens ; les rues autour de la gare sont moins agréables le soir."
+  },
+  {
+   "id": "san-niccolo",
+   "nom": "San Niccolò",
+   "lat": 43.7639,
+   "lng": 11.2595,
+   "texte": "Un petit village au pied du Piazzale Michelangelo, avec ses bars à vins et ses ruelles calmes, à 10 minutes à pied du Ponte Vecchio. Peu d'hôtels, plutôt des appartements et maisons d'hôtes."
+  }
+ ]
+}

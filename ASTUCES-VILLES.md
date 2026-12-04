@@ -363,3 +363,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   Gault&Millau (`fr.gaultmillau.com/fr/restaurants/<nom>`) donne par `curl` budget et prix des menus. Michelin et r.jina.ai refusés d'ici : liste des étoilés
   sur la page « restaurants étoilés » de toulouse-tourisme.com. ter.sncf.com bloque (Datadome) : prix des trains estimés. Commons : vignettes en « 429 » par
   vagues, compter ~1 min par planche de 4 vignettes et ~1 min par photo finale (API `extmetadata` pour auteur et licence).
+- Florence (déc. 2026) : Wanderlog géo 9630, départ `geoCategory/59949` (+ 200198, 72444, 104656…), listes dont l'adresse contient « florence » : 93 listes,
+  1 300 lieux, 728 restaurants notés (C = 4,478). Michelin (CloudFront 403) et r.jina.ai refusés d'ici : étoilés 2026 lus dans la presse (theflorentine.net).
+  Prix lisibles par `curl` : uffizi.it/en/tickets (Offices, Pitti, Boboli, corridor de Vasari), galleriaaccademiafirenze.it/en/tickets, santacroceopera.it/en/organise-your-visit,
+  ticketsmuseums.comune.fi.it (musées municipaux, hausse du 01/02/2026 : finestresullarte.info), smn.it/en/tickets, billetterie Fiorentina (`acffiorentina.com/en/ticketing/<id>`).
+  Bloqués : duomo.firenze.it (403, prix des pass via la presse : 30/20/15 €), museidifiesole.it, trenitalia.com. Commons : l'API a répondu « 429 » tout de suite ;
+  recherche HTML (`ns6=1`) + `thumb.php` (~1 min par planche de 8). Apify lancé (1 passage, crédit restant ~12 $ le 04/12) : Reddit vide.
