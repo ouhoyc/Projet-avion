@@ -357,3 +357,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   **Fermés** : Manta Ray et Alma Beach (février 2026), Merloza, Abie (veille mensuelle sur debbestfood.com). Bauhaus Center : visites guidées suspendues (audioguide seulement).
   Prix lisibles par `curl` : tamuseum.org.il/en/visit/, parks.org.il (Césarée, Massada), languages.safari.co.il/tickets, ilanagoormuseum.org, abrahamtours.com (`"price"` dans le JSON).
   anumuseum.org.il, hatachana.co.il et les sites des agrégateurs (GetYourGuide, Viator) répondent 403. Pas d'Apify (non lancé) : Tel Aviv ajoutée aux « Tendances à faire plus tard ».
+- Toulouse (déc. 2026) : **toulouse-tourisme.com** se lit par `curl` (fiches `/activite/<nom>/` et `/restaurant/<nom>/` : tarifs, horaires, GPS dans `"latitude"`) ;
+  trouver le nom de la fiche par la recherche `?s=<mots>` (les sitemaps sont incomplets). Wanderlog géo 9709, départ `geoCategory/74295/restaurants`, listes
+  contenant « toulouse » : 300 listes, 1 100 lieux, 648 restaurants notés (C = 4,377) ; détails dans `"placeMetadata"` (`{"id":…,"name":…,"placeId":…}`).
+  Gault&Millau (`fr.gaultmillau.com/fr/restaurants/<nom>`) donne par `curl` budget et prix des menus. Michelin et r.jina.ai refusés d'ici : liste des étoilés
+  sur la page « restaurants étoilés » de toulouse-tourisme.com. ter.sncf.com bloque (Datadome) : prix des trains estimés. Commons : vignettes en « 429 » par
+  vagues, compter ~1 min par planche de 4 vignettes et ~1 min par photo finale (API `extmetadata` pour auteur et licence).

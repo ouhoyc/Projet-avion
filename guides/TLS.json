@@ -1,0 +1,1361 @@
+{
+ "city_code": "TLS",
+ "statut": "préparé en autonomie, prix relevés le 04/12/2026",
+ "verifie_le": "2026-12-04",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "activites": [
+  {
+   "id": "capitole",
+   "nom": "Le Capitole et sa place",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Capitole",
+   "lat": 43.604492,
+   "lng": 1.443977,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Place et salles d'apparat",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "En journée, du lundi au samedi, pour les salles (fermées lors des mariages et cérémonies) ; la place est superbe de nuit, illuminée",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le cœur battant de Toulouse : une place immense, une façade de brique rose et de pierre longue de 135 mètres, et la croix occitane dessinée dans le pavé. À l'étage du Capitole, l'hôtel de ville le plus théâtral de France ouvre gratuitement ses salons dorés, dont la salle des Illustres et les grandes toiles d'Henri Martin.",
+   "site_officiel": "https://metropole.toulouse.fr/",
+   "note": "Entrée par la cour Henri-IV. L'office de tourisme est juste derrière, dans le donjon du Capitole.",
+   "a_verifier": false
+  },
+  {
+   "id": "saint-sernin",
+   "nom": "Basilique Saint-Sernin",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Saint-Sernin",
+   "lat": 43.608329,
+   "lng": 1.441831,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Basilique",
+     "gratuit"
+    ],
+    [
+     "Cryptes et déambulatoire",
+     "≈ 3 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Tous les jours de 8 h 30 à 18 h (19 h l'été) ; cryptes de 10 h à 17 h 30, l'après-midi seulement le dimanche",
+   "enfants": true,
+   "texte": "La plus grande église romane d'Europe encore debout, étape majeure des chemins de Saint-Jacques et classée par l'Unesco. Son clocher octogonal de brique domine tout le quartier ; à l'intérieur, la nef immense baigne désormais dans les couleurs de la nouvelle rosace signée Jean-Michel Othoniel.",
+   "site_officiel": "https://www.basilique-saint-sernin.fr/",
+   "note": "Accès limité pendant les offices. Le dimanche matin, marché aux puces tout autour de la basilique.",
+   "a_verifier": false
+  },
+  {
+   "id": "jacobins",
+   "nom": "Couvent des Jacobins",
+   "emoji": "🌴",
+   "type": "culture",
+   "quartier": "Capitole",
+   "lat": 43.603339,
+   "lng": 1.440676,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Église",
+     "gratuit"
+    ],
+    [
+     "Cloître, salle capitulaire et réfectoire",
+     "5 €"
+    ],
+    [
+     "Avec l'exposition temporaire",
+     "9 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      3
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "Du mardi au dimanche de 10 h à 18 h ; gratuit pour tous le 1er dimanche du mois",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le chef-d'œuvre du gothique du Midi : sous un extérieur austère de brique, une église lumineuse où une colonne unique de 22 mètres déploie ses nervures comme les feuilles d'un palmier. On s'allonge presque pour la photographier, avant de rejoindre le cloître, l'un des coins les plus paisibles de la ville.",
+   "site_officiel": "https://jacobins.toulouse.fr/",
+   "a_verifier": false
+  },
+  {
+   "id": "augustins",
+   "nom": "Musée des Augustins",
+   "emoji": "🖼️",
+   "type": "culture",
+   "quartier": "Esquirol",
+   "lat": 43.60056,
+   "lng": 1.4459,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Collections",
+     "5 €"
+    ],
+    [
+     "Avec l'exposition temporaire",
+     "9 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      3
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Lundi, jeudi et vendredi de 12 h à 18 h, samedi et dimanche de 10 h à 18 h ; fermé mardi et mercredi",
+   "enfants": true,
+   "texte": "Le musée des Beaux-Arts de Toulouse a rouvert fin 2025 après six ans de travaux, dans un couvent du XIVe siècle. Gargouilles grimaçantes, sculptures romanes, grands tableaux de Rubens, Delacroix ou Toulouse-Lautrec : le cadre, avec ses salles voûtées et son grand escalier, vaut à lui seul la visite.",
+   "site_officiel": "https://augustins.toulouse.fr/",
+   "note": "Le cloître est encore en partie en travaux et l'église rouvrira au second semestre 2027. Gratuit le 1er dimanche du mois.",
+   "a_verifier": false
+  },
+  {
+   "id": "bemberg",
+   "nom": "Fondation Bemberg (hôtel d'Assézat)",
+   "emoji": "🎨",
+   "type": "culture",
+   "quartier": "Saint-Georges",
+   "lat": 43.600288,
+   "lng": 1.44209,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Collections",
+     "12 €"
+    ],
+    [
+     "Avec l'exposition temporaire",
+     "15 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": [
+     [
+      9,
+      0
+     ],
+     [
+      18,
+      8
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Du mardi au dimanche de 10 h à 18 h",
+   "enfants": true,
+   "texte": "Le plus bel hôtel particulier de Toulouse, bâti avec la fortune du pastel, abrite la collection d'un mécène argentin : Bonnard, Monet, Pissarro, Matisse et des salons Renaissance où tableaux et meubles d'époque se répondent. La cour Renaissance, elle, est en accès libre.",
+   "site_officiel": "https://www.fondation-bemberg.fr/",
+   "a_verifier": false
+  },
+  {
+   "id": "saint-raymond",
+   "nom": "Musée Saint-Raymond",
+   "emoji": "🏺",
+   "type": "culture",
+   "quartier": "Saint-Sernin",
+   "lat": 43.603563,
+   "lng": 1.435562,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Collections",
+     "5 €"
+    ],
+    [
+     "Avec l'exposition temporaire",
+     "9 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      3
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 15",
+   "moment": "Du mardi au dimanche de 10 h à 18 h ; gratuit le 1er dimanche du mois",
+   "enfants": true,
+   "texte": "Face à Saint-Sernin, le musée d'archéologie raconte la Tolosa romaine. Sa galerie de bustes d'empereurs, retrouvés dans une villa voisine, est l'une des plus riches hors d'Italie ; au sous-sol, on marche entre les vestiges d'une nécropole paléochrétienne.",
+   "site_officiel": "https://saintraymond.toulouse.fr/",
+   "a_verifier": false
+  },
+  {
+   "id": "abattoirs",
+   "nom": "Les Abattoirs, art moderne",
+   "emoji": "🖌️",
+   "type": "culture",
+   "quartier": "Saint-Cyprien",
+   "lat": 43.600921,
+   "lng": 1.429608,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Entrée",
+     "12 €"
+    ],
+    [
+     "13 à 17 ans",
+     "6 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": [
+     [
+      12,
+      0
+     ],
+     [
+      17,
+      6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Du mercredi au vendredi de 12 h à 18 h, samedi et dimanche de 10 h à 18 h",
+   "enfants": true,
+   "texte": "Les anciens abattoirs de brique de la rive gauche, devenus musée d'art moderne et contemporain. Le choc de la visite : le gigantesque rideau de scène peint par Picasso, « La Dépouille du Minotaure », dévoilé une partie de l'année. Le jardin Raymond-VI, derrière, offre une jolie vue sur la Garonne.",
+   "site_officiel": "https://www.lesabattoirs.org/",
+   "note": "Le rideau de Picasso n'est pas exposé toute l'année : vérifiez sur le site avant de venir.",
+   "a_verifier": false
+  },
+  {
+   "id": "museum",
+   "nom": "Muséum de Toulouse",
+   "emoji": "🦖",
+   "type": "culture",
+   "quartier": "Saint-Michel",
+   "lat": 43.593892,
+   "lng": 1.449152,
+   "prix": 9,
+   "prix_detail": [
+    [
+     "Hors exposition temporaire",
+     "9 €"
+    ],
+    [
+     "Pendant une exposition temporaire",
+     "12 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 9,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "2 h",
+   "moment": "Du mardi au dimanche (10 h à 18 h, à partir de 11 h en semaine hors vacances)",
+   "enfants": true,
+   "texte": "L'un des plus beaux muséums d'histoire naturelle de France : un squelette de reptile volant géant accueille les visiteurs, puis 2 millions d'objets racontent la Terre, le vivant et l'aventure humaine dans une scénographie moderne. Le jardin botanique voisin complète la visite.",
+   "site_officiel": "https://museum.toulouse-metropole.fr/",
+   "note": "Gratuit pour tous le 1er dimanche du mois (collections permanentes).",
+   "a_verifier": false
+  },
+  {
+   "id": "cite-espace",
+   "nom": "Cité de l'espace",
+   "emoji": "🚀",
+   "type": "sortir",
+   "quartier": "Montaudran",
+   "lat": 43.58902,
+   "lng": 1.49103,
+   "prix": 29,
+   "prix_detail": [
+    [
+     "Adulte (selon la date)",
+     "29 à 32 €"
+    ],
+    [
+     "5 à 18 ans",
+     "22,50 à 25,50 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 29,
+    "enfants": [
+     [
+      4,
+      0
+     ],
+     [
+      18,
+      22.5
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "billets datés en ligne, un peu moins chers et sans file d'attente",
+   "duree": "Journée",
+   "moment": "Arrivez à l'ouverture (10 h) : une journée entière n'est pas de trop ; fermé le lundi hors vacances",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Toulouse, capitale de l'espace, en grandeur nature : on entre dans la station Mir, on marche au pied d'une fusée Ariane 5 de 53 mètres, on s'entraîne comme un astronaute et l'on voyage dans les étoiles au planétarium. Le parc incontournable des familles, qui passionne autant les adultes.",
+   "site_officiel": "https://www.cite-espace.com/",
+   "note": "Navette ou bus 37 depuis le métro Jolimont.",
+   "a_verifier": false
+  },
+  {
+   "id": "aeroscopia",
+   "nom": "Musée Aeroscopia",
+   "emoji": "✈️",
+   "type": "culture",
+   "quartier": "Blagnac",
+   "lat": 43.660501,
+   "lng": 1.360456,
+   "prix": 16,
+   "prix_detail": [
+    [
+     "Adulte",
+     "16 €"
+    ],
+    [
+     "Mineurs",
+     "13 €"
+    ],
+    [
+     "Combiné avec la visite d'Airbus",
+     "29 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 16,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      13
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "2 h 30",
+   "moment": "Tous les jours de 9 h 30 à 18 h ; à combiner le même jour avec la visite d'Airbus",
+   "enfants": true,
+   "texte": "Monter à bord du Concorde, se sentir minuscule sous le ventre du Super Guppy, visiter un A380 garé sur le tarmac : dans la ville où naissent les Airbus, ce musée géant réunit les avions qui ont fait l'histoire, de la Caravelle aux appareils d'aujourd'hui.",
+   "site_officiel": "https://www.aeroscopia.fr/",
+   "note": "Tram T1, arrêt « Beauzelle – Aeroscopia ». La halle n'est ni chauffée ni climatisée.",
+   "a_verifier": false
+  },
+  {
+   "id": "airbus",
+   "nom": "Visite des usines Airbus",
+   "emoji": "🛫",
+   "type": "culture",
+   "quartier": "Blagnac",
+   "lat": 43.657177,
+   "lng": 1.362333,
+   "prix": 18,
+   "prix_detail": [
+    [
+     "Visite A350 ou A321",
+     "18 €"
+    ],
+    [
+     "Tarif réduit (mineurs)",
+     "15 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 18,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      15
+     ]
+    ]
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs semaines à l'avance, les créneaux partent vite",
+   "duree": "1 h 30",
+   "moment": "En semaine ; venez au moins 30 minutes avant, contrôle d'identité à l'entrée",
+   "enfants": true,
+   "texte": "Une visite unique au monde : un car traverse les 700 hectares d'Airbus jusqu'au belvédère qui domine la chaîne d'assemblage de l'A350, où l'on voit naître les avions de ligne. Une version « Airbus Kids » existe pour les 6-12 ans.",
+   "site_officiel": "https://www.manatour.fr/airbus/",
+   "note": "Pièce d'identité originale obligatoire (carte d'identité ou passeport, pas de permis ni de copie). Appareils photo interdits sur le site.",
+   "a_verifier": false
+  },
+  {
+   "id": "halle-machine",
+   "nom": "Halle de La Machine et le Minotaure",
+   "emoji": "🐂",
+   "type": "sortir",
+   "quartier": "Montaudran",
+   "lat": 43.57233,
+   "lng": 1.47871,
+   "prix": 11.6,
+   "prix_detail": [
+    [
+     "Visite de la Halle",
+     "11,60 €"
+    ],
+    [
+     "Voyage à dos de Minotaure",
+     "11,60 €"
+    ],
+    [
+     "Visite + voyage",
+     "20,70 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 11.6,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      12,
+      5.8
+     ],
+     [
+      17,
+      8.4
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "pour le voyage en Minotaure, places limitées",
+   "duree": "2 h",
+   "moment": "Du mardi au dimanche (tous les jours pendant les vacances) ; le Minotaure sort sur la piste plusieurs fois par jour",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un minotaure de bois et d'acier de 14 mètres qui marche, souffle et emporte 50 passagers sur son dos : les machines géantes de la compagnie La Machine (celle de l'éléphant de Nantes) vivent ici, sur l'ancienne piste de l'Aéropostale. Les machinistes les font bouger devant vous, et l'on peut en piloter certaines.",
+   "site_officiel": "https://www.halledelamachine.fr/",
+   "a_verifier": false
+  },
+  {
+   "id": "envol",
+   "nom": "L'Envol des Pionniers",
+   "emoji": "🛩️",
+   "type": "culture",
+   "quartier": "Montaudran",
+   "lat": 43.574236,
+   "lng": 1.476934,
+   "prix": 6.5,
+   "prix_detail": [
+    [
+     "Exposition permanente",
+     "6,50 €"
+    ],
+    [
+     "Avec l'exposition temporaire",
+     "9,50 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 6.5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      18,
+      6.5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 15",
+   "moment": "Mercredi après-midi, samedi et dimanche hors vacances ; à combiner avec la Halle de La Machine voisine",
+   "enfants": true,
+   "texte": "Dans les bâtiments d'où décollaient les avions de l'Aéropostale, le musée raconte l'épopée de Mermoz, Guillaumet et Saint-Exupéry, qui portaient le courrier jusqu'en Amérique du Sud au-dessus du désert, de l'océan et des Andes. Une histoire de héros, racontée de façon vivante.",
+   "site_officiel": "https://www.lenvol-des-pionniers.com/",
+   "note": "Billet « Piste des Géants » (18,30 €) : Halle de La Machine + Envol des Pionniers.",
+   "a_verifier": false
+  },
+  {
+   "id": "quais",
+   "nom": "Les quais de la Garonne au coucher du soleil",
+   "emoji": "🌅",
+   "type": "balade",
+   "quartier": "Saint-Pierre / La Daurade",
+   "lat": 43.600577,
+   "lng": 1.439576,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "Au coucher du soleil, quand la brique devient rose orangé ; les soirs d'été, tout Toulouse s'assoit sur les marches",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le rituel toulousain : s'asseoir sur les quais de la Daurade ou dans la prairie des Filtres face au Pont-Neuf et au dôme de la Grave, et regarder le soleil embraser la ville rose. On remonte ensuite jusqu'au port Viguerie et à la place Saint-Pierre, où l'apéritif se prolonge.",
+   "site_officiel": "https://www.toulouse-tourisme.com/",
+   "a_verifier": false
+  },
+  {
+   "id": "canal",
+   "nom": "Le canal du Midi à pied ou à vélo",
+   "emoji": "🚲",
+   "type": "balade",
+   "quartier": "Port Saint-Sauveur",
+   "lat": 43.595173,
+   "lng": 1.460846,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ],
+    [
+     "Vélo en libre-service",
+     "quelques euros"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "2 h",
+   "moment": "Le matin ou en fin de journée, à l'ombre des platanes ; le dimanche, le chemin de halage se remplit de cyclistes",
+   "enfants": true,
+   "texte": "Creusé sous Louis XIV et classé par l'Unesco, le canal traverse Toulouse entre deux rangées d'arbres. Le chemin de halage se suit à pied ou à vélo, du port Saint-Sauveur et ses péniches jusqu'aux écluses et au pont-jumeaux, où il rejoint le canal de Brienne.",
+   "site_officiel": "https://www.canal-du-midi.com/",
+   "note": "Vélos en libre-service VélôToulouse le long du canal.",
+   "a_verifier": false
+  },
+  {
+   "id": "japonais",
+   "nom": "Jardin japonais",
+   "emoji": "🎋",
+   "type": "nature",
+   "quartier": "Compans-Caffarelli",
+   "lat": 43.612052,
+   "lng": 1.432425,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "Tous les jours de 8 h à 18 h (plus tard l'été) ; au printemps pour les fleurs, à l'automne pour les érables",
+   "enfants": true,
+   "texte": "Un petit coin de Kyoto au milieu des bureaux : pont rouge, lac aux carpes, pavillon de thé, jardin sec ratissé et mont Fuji miniature. Un jardin classé « remarquable », idéal pour une pause au calme.",
+   "site_officiel": "https://metropole.toulouse.fr/",
+   "note": "Fermé par grand vent. Métro B, station Compans-Caffarelli.",
+   "a_verifier": false
+  },
+  {
+   "id": "jardin-plantes",
+   "nom": "Jardin des Plantes et Grand Rond",
+   "emoji": "🌳",
+   "type": "nature",
+   "quartier": "Saint-Michel",
+   "lat": 43.59365,
+   "lng": 1.45118,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Par une belle journée ; idéal avec des enfants (manèges, jeux, canards)",
+   "enfants": true,
+   "texte": "Trois jardins reliés par des passerelles : le Grand Rond et son kiosque à musique, le jardin Royal et le jardin des Plantes, avec ses grands arbres, ses bassins et ses manèges. Le poumon vert du centre, à deux pas du Muséum.",
+   "site_officiel": "https://metropole.toulouse.fr/",
+   "a_verifier": false
+  },
+  {
+   "id": "bateaux",
+   "nom": "Croisière sur la Garonne ou le canal",
+   "emoji": "⛴️",
+   "type": "balade",
+   "quartier": "La Daurade",
+   "lat": 43.6001,
+   "lng": 1.4404,
+   "prix": 13,
+   "prix_detail": [
+    [
+     "Croisière (selon le parcours)",
+     "9 à 15 €"
+    ],
+    [
+     "Enfant de 3 à 12 ans",
+     "5 à 7 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 13,
+    "enfants": [
+     [
+      2,
+      0
+     ],
+     [
+      12,
+      6
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille l'été",
+   "duree": "1 h 15",
+   "moment": "De mars à octobre (canal du Midi au printemps, Garonne l'été) ; croisières de Noël certains jours de décembre",
+   "enfants": true,
+   "texte": "Toulouse vue de l'eau : les bateaux partent du quai de la Daurade, passent sous le Pont-Neuf, longent l'hôpital de la Grave et son dôme, puis s'aventurent jusqu'à l'écluse Saint-Pierre et le canal de Brienne. Une heure de balade au fil de l'eau, très agréable par beau temps.",
+   "site_officiel": "https://www.bateaux-toulousains.com/",
+   "a_verifier": false
+  },
+  {
+   "id": "saint-etienne",
+   "nom": "Cathédrale Saint-Étienne",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Saint-Étienne",
+   "lat": 43.599925,
+   "lng": 1.450517,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "30 min",
+   "moment": "En journée ; à combiner avec une balade dans les rues d'hôtels particuliers du quartier",
+   "enfants": true,
+   "texte": "Une cathédrale « bancale » unique : deux églises de deux époques soudées l'une à l'autre, dont l'axe ne tombe pas juste. On vient pour cette curiosité, pour les vitraux et pour l'orgue suspendu dans le vide. Autour, le quartier Saint-Étienne aligne antiquaires et hôtels particuliers.",
+   "site_officiel": "https://www.toulouse-tourisme.com/activite/la-cathedrale-saint-etienne/",
+   "a_verifier": false
+  },
+  {
+   "id": "bazacle",
+   "nom": "Espaces EDF Bazacle",
+   "emoji": "🐟",
+   "type": "culture",
+   "quartier": "Saint-Pierre",
+   "lat": 43.604583,
+   "lng": 1.432359,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "Du mardi au dimanche de 10 h à 18 h ; au printemps, saison de la remontée des poissons",
+   "enfants": true,
+   "texte": "Une centrale hydroélectrique toujours en activité, au bord de la Garonne, ouverte gratuitement : expositions, vitres donnant sur la passe à poissons où l'on voit saumons et aloses remonter le fleuve, et une terrasse au-dessus de la chaussée avec l'une des plus belles vues sur Toulouse.",
+   "site_officiel": "https://www.edf.fr/espaces-edf-bazacle",
+   "a_verifier": false
+  },
+  {
+   "id": "chateau-eau",
+   "nom": "Le Château d'Eau, galerie de photographie",
+   "emoji": "📷",
+   "type": "culture",
+   "quartier": "Saint-Cyprien",
+   "lat": 43.598719,
+   "lng": 1.436938,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Entrée",
+     "5 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      3
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "Du mardi au dimanche de 13 h à 19 h",
+   "enfants": true,
+   "texte": "Un château d'eau rond de 1823, au bout du Pont-Neuf, transformé en 1974 en première galerie publique de France consacrée à la photographie. Des expositions de grands noms dans un lieu étonnant, avec une salle dans l'ancienne cuve.",
+   "site_officiel": "https://galeriechateaudeau.org/",
+   "a_verifier": false
+  },
+  {
+   "id": "stade-toulousain",
+   "nom": "Match du Stade Toulousain",
+   "emoji": "🏉",
+   "type": "sport",
+   "quartier": "Stade Ernest-Wallon",
+   "lat": 43.6219,
+   "lng": 1.41537,
+   "prix": 35,
+   "prix_detail": [
+    [
+     "Billet de Top 14 (selon le match et la place)",
+     "≈ 25 à 80 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 35,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "dès l'ouverture de la vente, les matchs sont souvent complets",
+   "duree": "3 h",
+   "moment": "Week-end de match : arrivez une heure avant pour l'ambiance autour du stade",
+   "enfants": true,
+   "club": "Stade Toulousain",
+   "texte": "Le club le plus titré d'Europe, champion de France à répétition : à Toulouse, le rugby est une religion. Assister à un match du Stade Toulousain à Ernest-Wallon, au milieu des drapeaux rouge et noir et des chants, c'est vivre la ville de l'intérieur.",
+   "site_officiel": "https://www.stadetoulousain.fr/",
+   "note": "Achetez seulement sur la billetterie officielle du club. Les plus grandes affiches se jouent parfois au Stadium. Visite du stade possible hors match (11 à 14 €).",
+   "a_verifier": false
+  },
+  {
+   "id": "tfc",
+   "nom": "Match du Toulouse FC",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Stadium de Toulouse",
+   "lat": 43.583271,
+   "lng": 1.434013,
+   "prix": 25,
+   "prix_detail": [
+    [
+     "Billet de Ligue 1",
+     "≈ 15 à 60 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 25,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "duree": "3 h",
+   "moment": "Soir de match : le Stadium est sur l'île du Ramier, à 20 minutes à pied du centre",
+   "enfants": true,
+   "club": "Toulouse FC",
+   "texte": "Le « Téfécé » joue au Stadium, une enceinte posée sur une île au milieu de la Garonne. Ambiance familiale et populaire, places abordables : une soirée facile à caler pendant un séjour.",
+   "site_officiel": "https://www.toulousefc.com/",
+   "note": "Billets uniquement sur la billetterie officielle du club.",
+   "a_verifier": false
+  },
+  {
+   "id": "saint-pierre",
+   "nom": "Soirée place Saint-Pierre",
+   "emoji": "🍻",
+   "type": "sortir",
+   "quartier": "Saint-Pierre",
+   "lat": 43.603704,
+   "lng": 1.437518,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Soirée",
+   "moment": "Le soir, surtout du jeudi au samedi ; ambiance étudiante et matchs de rugby sur écran",
+   "enfants": false,
+   "texte": "La place où Toulouse sort : terrasses serrées au bord de la Garonne, verres de « mètre de shooter » et foule étudiante jusque tard. Pour une ambiance plus posée, les bars à vin du quartier des Carmes sont à dix minutes à pied.",
+   "site_officiel": "https://www.toulouse-tourisme.com/",
+   "a_verifier": false
+  },
+  {
+   "id": "carcassonne",
+   "nom": "Excursion à la Cité de Carcassonne",
+   "emoji": "🏰",
+   "type": "nature",
+   "quartier": "Carcassonne (1 h en train)",
+   "lat": 43.206337,
+   "lng": 2.363635,
+   "prix": 30,
+   "prix_detail": [
+    [
+     "Train aller-retour",
+     "≈ 30 €"
+    ],
+    [
+     "Château comtal et remparts",
+     "13 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 30,
+    "enfants": [
+     [
+      3,
+      0
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Journée",
+   "moment": "En semaine et hors été si possible (très fréquenté) ; départ le matin",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La plus grande cité médiévale fortifiée d'Europe : 3 km de remparts, 52 tours à toits pointus et un château comtal, comme sortis d'un conte. Les rues intérieures sont touristiques, mais la promenade entre les deux enceintes et la vue au coucher du soleil depuis le pont Vieux sont inoubliables.",
+   "site_officiel": "https://www.tourisme-carcassonne.fr/",
+   "note": "Trains réguliers depuis la gare Matabiau (env. 1 h). La Cité est à 30 minutes à pied de la gare de Carcassonne, ou en navette.",
+   "a_verifier": false
+  },
+  {
+   "id": "albi",
+   "nom": "Excursion à Albi, la cité épiscopale",
+   "emoji": "🧱",
+   "type": "nature",
+   "quartier": "Albi (1 h en train)",
+   "lat": 43.928611,
+   "lng": 2.142778,
+   "prix": 28,
+   "prix_detail": [
+    [
+     "Train aller-retour",
+     "≈ 28 €"
+    ],
+    [
+     "Grand chœur de la cathédrale",
+     "6 €"
+    ],
+    [
+     "Musée Toulouse-Lautrec",
+     "≈ 10 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 28,
+    "enfants": [
+     [
+      3,
+      0
+     ],
+     [
+      11,
+      14
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Journée",
+   "moment": "Une journée ensoleillée ; le musée Toulouse-Lautrec est fermé le mardi d'octobre à mars",
+   "enfants": true,
+   "texte": "La plus grande cathédrale de brique du monde, posée comme une forteresse au-dessus du Tarn, et un intérieur entièrement peint. À côté, le palais de la Berbie abrite la plus grande collection de Toulouse-Lautrec, enfant du pays, et ses jardins dominent la rivière. Une cité classée par l'Unesco, à une heure de train.",
+   "site_officiel": "https://www.albi-tourisme.fr/",
+   "note": "Trains depuis la gare Matabiau (env. 1 h) ; le centre est à 15 minutes à pied de la gare d'Albi-Ville.",
+   "a_verifier": false
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "capitole",
+   "nom": "Capitole",
+   "lat": 43.6045,
+   "lng": 1.444,
+   "texte": "Le cœur de la ville : place du Capitole, Jacobins, Saint-Sernin et les quais à pied, métro A et B. Le meilleur choix pour un premier séjour."
+  },
+  {
+   "id": "carmes",
+   "nom": "Carmes",
+   "lat": 43.5978,
+   "lng": 1.4433,
+   "texte": "Le vieux Toulouse, ses ruelles, ses bars à vin et son marché couvert, entre la Garonne et Saint-Étienne. Vivant le soir, métro B."
+  },
+  {
+   "id": "saint-etienne",
+   "nom": "Saint-Étienne",
+   "lat": 43.5998,
+   "lng": 1.451,
+   "texte": "Quartier calme et élégant d'hôtels particuliers et d'antiquaires, autour de la cathédrale, à dix minutes à pied du Capitole et du Muséum."
+  },
+  {
+   "id": "saint-cyprien",
+   "nom": "Saint-Cyprien",
+   "lat": 43.5983,
+   "lng": 1.4325,
+   "texte": "La rive gauche, de l'autre côté du Pont-Neuf : vue sur les quais, les Abattoirs, la prairie des Filtres, et des hôtels souvent moins chers."
+  },
+  {
+   "id": "matabiau",
+   "nom": "Gare Matabiau – canal du Midi",
+   "lat": 43.61,
+   "lng": 1.452,
+   "texte": "Près de la gare et de la navette de l'aéroport, le long du canal : pratique pour les excursions à Albi ou Carcassonne, à 15 minutes à pied du Capitole."
+  }
+ ],
+ "hotel_petit_prix_max": 80,
+ "restaurants": [
+  {
+   "id": "detaillant",
+   "nom": "Le Détaillant",
+   "emoji": "🥖",
+   "gamme": "petit",
+   "genre": "Sandwichs de chef et épicerie fine",
+   "quartier": "Carmes",
+   "adresse": "17 rue Peyrolières, 31000 Toulouse",
+   "lat": 43.600585,
+   "lng": 1.440667,
+   "prix": "10 à 16 €",
+   "prix_min": 10,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un ancien de chez Michel Sarran derrière le comptoir, et des sandwichs garnis à la commande de charcuteries choisies, fromages affinés et légumes du marché. L'adresse du déjeuner sur le pouce dont tout Toulouse parle, à deux pas de la Garonne.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; un peu de queue vers 12 h 30, ouvert le midi seulement"
+  },
+  {
+   "id": "fiancee",
+   "nom": "La Fiancée",
+   "emoji": "🥞",
+   "gamme": "petit",
+   "genre": "Brunch et café de spécialité",
+   "quartier": "Saint-Sernin",
+   "adresse": "9 place Saint-Sernin, 31000 Toulouse",
+   "lat": 43.608923,
+   "lng": 1.441645,
+   "prix": "14 à 25 €",
+   "prix_min": 14,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le brunch qui fait la queue le week-end : pancakes, œufs, tartines et pâtisseries maison, servis à la carte tous les jours, avec la basilique Saint-Sernin en face. Une deuxième adresse existe rue Peyrolières, près du Capitole.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation : venez à l'ouverture le week-end"
+  },
+  {
+   "id": "prima-lova",
+   "nom": "Prima Lova",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Trattoria italienne au décor spectaculaire",
+   "quartier": "Capitole",
+   "adresse": "1 place de la Bourse, 31000 Toulouse",
+   "lat": 43.601468,
+   "lng": 1.442143,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La plus photographiée des trattorias toulousaines : plafonds couverts de fleurs, lustres et néons, pizzas napolitaines et pâtes fraîches à prix doux. On y vient autant pour le décor que pour l'assiette, en terrasse sur la jolie place de la Bourse.",
+   "reservation": "sur_place",
+   "reservation_delai": "souvent de l'attente le soir ; arrivez tôt ou en semaine"
+  },
+  {
+   "id": "grenier-pepe",
+   "nom": "Le Grenier de Pépé",
+   "emoji": "🥞",
+   "gamme": "petit",
+   "genre": "Crêperie et fondues, ambiance chalet",
+   "quartier": "Matabiau",
+   "adresse": "1 rue Denfert-Rochereau, 31000 Toulouse",
+   "lat": 43.607347,
+   "lng": 1.447843,
+   "prix": "12 à 25 €",
+   "prix_min": 12,
+   "badges": [],
+   "texte": "Une salle de bois façon grenier de grand-père, des galettes de sarrasin généreuses, des crêpes et des fondues au fromage pour les soirées d'hiver. Simple, chaleureux et très bien tenu, entre le Capitole et la gare.",
+   "reservation": "conseille",
+   "reservation_delai": "le soir et le week-end, la salle est petite"
+  },
+  {
+   "id": "jiao-zi-guan",
+   "nom": "Jiao Zi Guan",
+   "emoji": "🥟",
+   "gamme": "petit",
+   "genre": "Raviolis chinois faits maison",
+   "quartier": "Victor-Hugo",
+   "adresse": "13 rue du Rempart-Villeneuve, 31000 Toulouse",
+   "lat": 43.60581,
+   "lng": 1.44635,
+   "prix": "12 à 22 €",
+   "prix_min": 12,
+   "badges": [],
+   "texte": "Des raviolis chinois pliés à la main chaque jour, à la vapeur ou grillés, farcis de porc, de crevette ou de légumes, avec une version sans gluten. Une petite adresse sans chichis, adorée des Toulousains, près du marché Victor-Hugo.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas besoin de réserver en semaine ; fermé le dimanche"
+  },
+  {
+   "id": "le-magret",
+   "nom": "Le Magret, au marché Victor-Hugo",
+   "emoji": "🦆",
+   "gamme": "petit",
+   "genre": "Cuisine du Sud-Ouest à l'étage des halles",
+   "quartier": "Victor-Hugo",
+   "adresse": "Marché Victor-Hugo (1er étage), place Victor-Hugo, 31000 Toulouse",
+   "lat": 43.606523,
+   "lng": 1.446683,
+   "prix": "18 à 30 €",
+   "prix_min": 18,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une tradition toulousaine : monter à l'étage du marché couvert Victor-Hugo pour déjeuner au milieu des habitués, avec les produits des étals du rez-de-chaussée. Magret, confit, saucisse de Toulouse et menus du jour à prix d'avant.",
+   "reservation": "sur_place",
+   "reservation_delai": "midi seulement, sans réservation : arrivez avant 12 h 30 (fermé le lundi)"
+  },
+  {
+   "id": "sales-gosses",
+   "nom": "Les Sales Gosses",
+   "emoji": "🎒",
+   "gamme": "moyen",
+   "genre": "Cuisine créative dans un décor de cantine d'école",
+   "quartier": "Riquet",
+   "adresse": "81 rue Pierre-Paul-Riquet, 31000 Toulouse",
+   "lat": 43.60598,
+   "lng": 1.45399,
+   "prix": "25 à 40 €",
+   "prix_min": 25,
+   "badges": [
+    "tendance",
+    "recompense"
+   ],
+   "recompense": "Sélectionné par le guide Michelin",
+   "texte": "Pupitres, tableau noir et dame de cantine : le décor rappelle l'école primaire, mais l'assiette n'a rien d'une cantine. La carte change tous les quinze jours, le soir c'est un menu surprise du chef. Ludique et vraiment bon.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant, la salle est petite (fermé le week-end)"
+  },
+  {
+   "id": "emile",
+   "nom": "Restaurant Émile",
+   "emoji": "🫘",
+   "gamme": "moyen",
+   "genre": "Le cassoulet, institution depuis les années 1940",
+   "quartier": "Saint-Georges",
+   "adresse": "13 place Saint-Georges, 31000 Toulouse",
+   "lat": 43.60225,
+   "lng": 1.44713,
+   "prix": "28 à 70 €",
+   "prix_min": 28,
+   "badges": [
+    "institution"
+   ],
+   "texte": "La maison de brique rose de la place Saint-Georges sert depuis les années 1940 l'un des cassoulets les plus réputés de la ville, au confit de canard, mijoté longuement. Terrasse sur la place aux beaux jours, cuisine du Sud-Ouest raffinée le reste du repas.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, surtout le week-end (fermé dimanche et lundi)"
+  },
+  {
+   "id": "pieds-sous-la-table",
+   "nom": "Aux Pieds Sous la Table",
+   "emoji": "🥗",
+   "gamme": "moyen",
+   "genre": "Bistronomie de saison, menus changés chaque semaine",
+   "quartier": "Arnaud-Bernard",
+   "adresse": "4-8 rue Arnaud-Bernard, 31000 Toulouse",
+   "lat": 43.609537,
+   "lng": 1.439217,
+   "prix": "22 à 38 €",
+   "prix_min": 22,
+   "badges": [],
+   "texte": "Une cuisine 100 % maison, de saison et pleine d'idées, avec des menus qui changent chaque semaine. Maître restaurateur, produits locaux, service détendu : le bon rapport qualité-prix du quartier, à deux pas de Saint-Sernin.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le soir"
+  },
+  {
+   "id": "air-de-famille",
+   "nom": "L'Air de Famille",
+   "emoji": "🍷",
+   "gamme": "moyen",
+   "genre": "Bistrot d'antan, sauces et produits du marché",
+   "quartier": "Capitole",
+   "adresse": "6 rue Jules-Chalande, 31000 Toulouse",
+   "lat": 43.60226,
+   "lng": 1.44424,
+   "prix": "26 à 45 €",
+   "prix_min": 26,
+   "badges": [],
+   "texte": "Vieux comptoir, affiches anciennes et cuisine de bistrot comme on l'aime : agneau du Quercy, canard, asperges sauce mousseline, belles sauces et bons vins du Sud-Ouest. Une table généreuse et sans prétention, cachée dans une ruelle près du Capitole.",
+   "reservation": "conseille",
+   "reservation_delai": "le midi sur réservation ; quelques jours avant pour le soir"
+  },
+  {
+   "id": "agapes",
+   "nom": "Agapes",
+   "emoji": "⭐",
+   "gamme": "moyen",
+   "genre": "Gastronomie dans un bistrot de quartier",
+   "quartier": "Riquet",
+   "adresse": "7 rue de l'Industrie, 31000 Toulouse",
+   "lat": 43.604774,
+   "lng": 1.450951,
+   "prix": "28 à 56 €",
+   "prix_min": 28,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile Michelin",
+   "texte": "Étoilé en 2026 : derrière le décor d'un bistrot de quartier, le chef toulousain Arnaud Darbas signe une cuisine précise et inventive. Le menu du midi est l'une des façons les plus abordables de goûter à une table étoilée en ville.",
+   "reservation": "indispensable",
+   "reservation_delai": "une à deux semaines avant depuis l'étoile"
+  },
+  {
+   "id": "iori",
+   "nom": "IORI",
+   "emoji": "🍶",
+   "gamme": "moyen",
+   "genre": "Izakaya japonais, petites assiettes à partager",
+   "quartier": "Carmes",
+   "adresse": "20 rue des Paradoux, 31000 Toulouse",
+   "lat": 43.598904,
+   "lng": 1.44285,
+   "prix": "20 à 35 €",
+   "prix_min": 20,
+   "badges": [],
+   "texte": "Une taverne japonaise animée des Carmes : petites assiettes à partager, brochettes, ramen, saké et bière japonaise. L'ambiance est bruyante et joyeuse, comme dans un vrai izakaya de Tokyo.",
+   "reservation": "indispensable",
+   "reservation_delai": "la veille, toujours plein"
+  },
+  {
+   "id": "py-r",
+   "nom": "Py-R",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Grande table, deux étoiles",
+   "quartier": "Carmes",
+   "adresse": "19 descente de la Halle-aux-Poissons, 31000 Toulouse",
+   "lat": 43.59945,
+   "lng": 1.44104,
+   "prix": "158 à 188 € (menus)",
+   "prix_min": 158,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "2 étoiles Michelin",
+   "texte": "La seule table doublement étoilée de Toulouse, sous des voûtes de brique blanchies, à deux pas du Pont-Neuf. Pierre Lambinon y travaille les herbes du jardin, la mer et les légumes avec des notes grillées et iodées percutantes.",
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs semaines avant (fermé le week-end)"
+  },
+  {
+   "id": "michel-sarran",
+   "nom": "Michel Sarran",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "La table du chef star de Toulouse",
+   "quartier": "Compans",
+   "adresse": "21 boulevard Armand-Duportal, 31000 Toulouse",
+   "lat": 43.60728,
+   "lng": 1.43463,
+   "prix": "85 à 215 € (menus)",
+   "prix_min": 85,
+   "badges": [
+    "recompense",
+    "institution"
+   ],
+   "recompense": "1 étoile Michelin",
+   "texte": "Le chef le plus célèbre de la ville rose reçoit dans un hôtel particulier aux salons intimes. Cuisine du Sud-Ouest réinventée, entre Gers et Méditerranée ; le menu « Capitole » du déjeuner est la porte d'entrée la plus douce.",
+   "reservation": "indispensable",
+   "reservation_delai": "deux à trois semaines avant (fermé le week-end)"
+  },
+  {
+   "id": "sept",
+   "nom": "Sept",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Menu surprise d'un chef étoilé",
+   "quartier": "Saint-Étienne",
+   "adresse": "11 rue Théodore-Ozenne, 31000 Toulouse",
+   "lat": 43.59676,
+   "lng": 1.44682,
+   "prix": "98 à 158 € (menu unique)",
+   "prix_min": 98,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile Michelin",
+   "texte": "Pas de carte : Guillaume Momboisse compose un menu surprise, en version découverte le midi et dégustation le soir, autour d'associations de saveurs étonnantes. Une salle intime dans le quartier des antiquaires.",
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs semaines avant"
+  },
+  {
+   "id": "ecorce",
+   "nom": "L'Écorce",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Cuisine de produit, épurée et de saison",
+   "quartier": "Saint-Sernin",
+   "adresse": "8 rue de l'Esquile, 31000 Toulouse",
+   "lat": 43.606383,
+   "lng": 1.441839,
+   "prix": "34 à 86 € (menus)",
+   "prix_min": 34,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile Michelin",
+   "texte": "La nouvelle étoile de 2026 : Bertrand Millar travaille en circuit court une cuisine épurée où le produit et la saison décident de tout. Un cadre chaleureux et contemporain, et un menu du midi très accessible pour une table de ce niveau.",
+   "reservation": "indispensable",
+   "reservation_delai": "une à deux semaines avant"
+  },
+  {
+   "id": "acte-2",
+   "nom": "Acte 2",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Le retour d'un grand chef toulousain",
+   "quartier": "Saint-Michel",
+   "adresse": "1 rue Panebœuf, 31400 Toulouse",
+   "lat": 43.593223,
+   "lng": 1.460593,
+   "prix": "48 à 135 € (menus)",
+   "prix_min": 48,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile Michelin",
+   "texte": "Yannick Delpech, ancien doublement étoilé de l'Amphitryon, reçoit comme chez lui dans une maison discrète près du canal. Une « balade gustative » créative et généreuse, étoilée dès son ouverture.",
+   "reservation": "indispensable",
+   "reservation_delai": "une à deux semaines avant"
+  },
+  {
+   "id": "pois-gourmand",
+   "nom": "Au Pois Gourmand",
+   "emoji": "🌿",
+   "gamme": "haut",
+   "genre": "Maison de maître et terrasse sur la Garonne",
+   "quartier": "Saint-Martin-du-Touch",
+   "adresse": "3 rue Émile-Heybrard, 31300 Toulouse",
+   "lat": 43.608632,
+   "lng": 1.4098,
+   "prix": "35 à 85 €",
+   "prix_min": 35,
+   "badges": [
+    "institution",
+    "recompense"
+   ],
+   "recompense": "Sélectionné par le guide Michelin",
+   "texte": "Une maison de style colonial du XIXe siècle les pieds dans la Garonne, avec une grande terrasse au-dessus de l'eau, l'une des plus belles de Toulouse. Les Toulousains y viennent depuis des décennies pour les grandes occasions.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant, surtout pour la terrasse l'été"
+  }
+ ]
+}
