@@ -369,3 +369,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   ticketsmuseums.comune.fi.it (musées municipaux, hausse du 01/02/2026 : finestresullarte.info), smn.it/en/tickets, billetterie Fiorentina (`acffiorentina.com/en/ticketing/<id>`).
   Bloqués : duomo.firenze.it (403, prix des pass via la presse : 30/20/15 €), museidifiesole.it, trenitalia.com. Commons : l'API a répondu « 429 » tout de suite ;
   recherche HTML (`ns6=1`) + `thumb.php` (~1 min par planche de 8). Apify lancé (1 passage, crédit restant ~12 $ le 04/12) : Reddit vide.
+- Palerme (déc. 2026) : ligne saisonnière (champ `ville`). Wanderlog géo 9654, départ `geoCategory/74248` (+ 104676, 207123, 52829), listes dont l'adresse contient « palermo » :
+  82 listes, 915 lieux, 506 restaurants notés (C = 4,30). **Mine d'or** : la fiche « Orari d'apertura dei principali luoghi di interesse » de l'office du tourisme
+  (PDF `turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf`, mise à jour régulière, trouvable par recherche web) donne horaires et prix de ~35 sites.
+  Prix officiels : `federicosecondo.org/visita/` (palais des Normands), `teatromassimo.it/visite-guidate/` ; grille de la cathédrale en image sur la page « orari e modalità »
+  du `ticket-shop-cattedraledipalermo.it`. Google Maps par Playwright (cookie `SOCS`) donne note, adresse, position et « Chiuso temporaneamente » (Dolce Capo écarté ainsi).
+  Michelin 2027 lu dans la presse (lasicilia.it, vaphoto.it). Commons : API en « 429 » après ~20 fichiers ; la recherche HTML + `thumb.php` passent mieux.

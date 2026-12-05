@@ -1,0 +1,1624 @@
+{
+ "city_code": "PMO",
+ "ville": "Palerme",
+ "statut": "préparé en autonomie, prix relevés le 05/12/2026",
+ "verifie_le": "2026-12-05",
+ "prix_match": 22,
+ "transport": "le bus",
+ "transport_loin": "le train ou le car, au départ de la gare centrale",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "hotel_petit_prix_max": 80,
+ "activites": [
+  {
+   "id": "cathedrale",
+   "nom": "Cathédrale et ses toits",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Cassaro",
+   "lat": 38.11433,
+   "lng": 13.35605,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Nef",
+     "gratuit"
+    ],
+    [
+     "Toits + tombes royales",
+     "7 €"
+    ],
+    [
+     "Toits, tombes, crypte, trésor",
+     "12 €"
+    ],
+    [
+     "Pass complet avec le palais des évêques",
+     "15 €"
+    ],
+    [
+     "De 11 à 17 ans",
+     "6 € (pass toits, tombes, crypte, trésor)"
+    ],
+    [
+     "De 6 à 10 ans",
+     "1 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      17,
+      6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Le matin à l'ouverture (9 h 30) ; montée aux toits la plus belle en fin de journée le samedi",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Normande, gothique, baroque : la cathédrale raconte mille ans de Palerme sur une seule façade, entre ses tours crénelées et sa coupole. Dedans dorment Roger II et Frédéric II dans des tombeaux de porphyre, et la chapelle de sainte Rosalie, la patronne adorée. Le clou : le chemin de ronde sur les toits, avec Palerme et le mont Pellegrino à vos pieds.",
+   "site_officiel": "https://www.ticket-shop-cattedraledipalermo.it/",
+   "note": "Épaules et genoux couverts. Prix de la billetterie officielle, la formule la plus complète atteint 18 € avec le musée diocésain.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Carlo Pelagalli",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACattedrale_di_Palermo_-_panoramio.jpg",
+    "src": "img/activites/PMO/cathedrale.jpg"
+   }
+  },
+  {
+   "id": "palais-normands",
+   "nom": "Palais des Normands et chapelle Palatine",
+   "emoji": "✨",
+   "type": "culture",
+   "quartier": "Cassaro",
+   "lat": 38.11097,
+   "lng": 13.35362,
+   "prix": 19,
+   "prix_detail": [
+    [
+     "Du jeudi au lundi (chapelle, appartements royaux, jardins)",
+     "19 €"
+    ],
+    [
+     "Mardi et mercredi (sans les appartements)",
+     "15,50 €"
+    ],
+    [
+     "De 14 à 17 ans",
+     "11 € (9 € mar. et mer.)"
+    ],
+    [
+     "De 18 à 25 ans (UE)",
+     "17 € (13,50 € mar. et mer.)"
+    ],
+    [
+     "Jusqu'à 13 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 19,
+    "enfants": [
+     [
+      13,
+      0
+     ],
+     [
+      17,
+      11
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille en haute saison sur la billetterie officielle (Vivaticket), pour éviter la file",
+   "duree": "2 h",
+   "moment": "À l'ouverture (8 h 30) en semaine ; le dimanche, chapelle fermée de 9 h 30 à 11 h pour la messe",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le trésor de Palerme : une chapelle entièrement tapissée de mosaïques d'or byzantines, sous un plafond de bois sculpté par des artisans arabes. Le palais des rois normands, toujours siège du Parlement sicilien, ajoute ses appartements royaux et ses jardins. On en ressort ébloui, littéralement.",
+   "site_officiel": "https://www.federicosecondo.org/visita/",
+   "note": "Les appartements royaux ferment certains jours (sessions du Parlement, fêtes) : vérifiez sur le site avant de choisir le billet à 19 €.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Liilia Moroz",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACappella_Palatina_2014.jpg",
+    "src": "img/activites/PMO/palais-normands.jpg"
+   }
+  },
+  {
+   "id": "quattro-canti",
+   "nom": "Quattro Canti et fontaine Pretoria",
+   "emoji": "⛲",
+   "type": "balade",
+   "quartier": "Centre historique",
+   "lat": 38.11568,
+   "lng": 13.36147,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Le matin pour la lumière sur les façades, ou le soir quand la via Maqueda devient piétonne et animée",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Au croisement des deux grandes rues, quatre façades baroques en arrondi forment un théâtre à ciel ouvert : saisons, rois d'Espagne et saintes patronnes s'y superposent. À deux pas, la fontaine Pretoria aligne ses statues de marbre nues, surnommée « fontaine de la honte » par les Palermitains. Le cœur photogénique de la ville.",
+   "site_officiel": "https://www.comune.palermo.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Bengt Nyman",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalermo_0613_2013.jpg",
+    "src": "img/activites/PMO/quattro-canti.jpg"
+   }
+  },
+  {
+   "id": "martorana",
+   "nom": "La Martorana et San Cataldo",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 38.11477,
+   "lng": 13.36287,
+   "prix": 4.5,
+   "prix_detail": [
+    [
+     "La Martorana",
+     "2 €"
+    ],
+    [
+     "San Cataldo",
+     "2,50 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4.5,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "En matinée (la Martorana ferme à 13 h ; le dimanche, messe seulement)",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Deux églises côte à côte sur la piazza Bellini, et deux mondes : la Martorana, dont les mosaïques d'or du XIIe siècle montrent le roi Roger couronné par le Christ, et San Cataldo, cube de pierre nue coiffé de trois coupoles rouges qui rappellent une mosquée. Le résumé parfait du Palerme arabo-normand classé à l'UNESCO.",
+   "site_officiel": "https://www.comune.palermo.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Derbrauni",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASan_Cataldo_%26_Chiesa_della_Martorana_%28Palermo%29_02.jpg",
+    "src": "img/activites/PMO/martorana.jpg"
+   }
+  },
+  {
+   "id": "casa-professa",
+   "nom": "Église du Gesù (Casa Professa)",
+   "emoji": "💒",
+   "type": "culture",
+   "quartier": "Albergheria",
+   "lat": 38.11314,
+   "lng": 13.36137,
+   "prix": 2,
+   "prix_detail": [
+    [
+     "Église",
+     "2 €"
+    ],
+    [
+     "Église et musée",
+     "6 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 2,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "En semaine (le dimanche, messes seulement)",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "De l'extérieur, rien ne prépare au choc : à l'intérieur, pas un centimètre sans marbres colorés incrustés, angelots et stucs. Le chef-d'œuvre du « marbre mixte » baroque sicilien, à deux pas du marché de Ballarò. L'église qui fait le plus d'effet sur les réseaux.",
+   "site_officiel": "https://www.comune.palermo.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Effems",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACasa_Professa_PA_09_10_2017_13.jpg",
+    "src": "img/activites/PMO/casa-professa.jpg"
+   }
+  },
+  {
+   "id": "santa-caterina",
+   "nom": "Santa Caterina : église et toits-terrasses",
+   "emoji": "🌇",
+   "type": "vue",
+   "quartier": "Centre historique",
+   "lat": 38.11527,
+   "lng": 13.36269,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Église",
+     "3 €"
+    ],
+    [
+     "Église, monastère et terrasses",
+     "≈ 10 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "En fin d'après-midi, pour la lumière sur les coupoles",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une église baroque éblouissante, un cloître secret où vivaient les sœurs dominicaines, puis l'escalier jusqu'aux terrasses et à la coupole : vue à 360° sur la fontaine Pretoria, les dômes rouges de San Cataldo et la mer. En sortant, la pâtisserie des anciennes recettes des sœurs vous attend dans le cloître.",
+   "site_officiel": "https://www.comune.palermo.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Derbrauni",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASanta_Caterina_2022_%28Palermo%29_12.jpg",
+    "src": "img/activites/PMO/santa-caterina.jpg"
+   }
+  },
+  {
+   "id": "teatro-massimo",
+   "nom": "Visite du Teatro Massimo",
+   "emoji": "🎭",
+   "type": "culture",
+   "quartier": "Via Maqueda",
+   "lat": 38.12026,
+   "lng": 13.35736,
+   "prix": 14,
+   "prix_detail": [
+    [
+     "Visite guidée (40 min)",
+     "14 €"
+    ],
+    [
+     "Moins de 26 ans",
+     "7 €"
+    ],
+    [
+     "Famille (2 adultes + 2 jeunes)",
+     "36 €"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ],
+    [
+     "Avec la visite des coulisses",
+     "+ 5 €"
+    ],
+    [
+     "Avec le palais Butera",
+     "19 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 14,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      17,
+      7
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "Tous les jours de 9 h 30 à 17 h 20 (départ toutes les 30 min environ)",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le plus grand opéra d'Italie, temple néoclassique dont l'escalier a servi au final du « Parrain III ». La visite guidée ouvre la salle rouge et or, la loge royale et la « salle pompéienne » à l'écho étonnant. Le soir, une place pour un opéra ou un concert coûte souvent moins qu'ailleurs en Europe.",
+   "site_officiel": "https://www.teatromassimo.it/visite-guidate/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Vinpao",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalermo_-_Teatro_Massimo_Vittorio_Emanuele.jpg",
+    "src": "img/activites/PMO/teatro-massimo.jpg"
+   }
+  },
+  {
+   "id": "catacombes",
+   "nom": "Catacombes des Capucins",
+   "emoji": "💀",
+   "type": "culture",
+   "quartier": "Cappuccini",
+   "lat": 38.11188,
+   "lng": 13.33949,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Entrée",
+     "5 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "Le matin (9 h à 12 h 30) ou l'après-midi (15 h à 17 h 30)",
+   "enfants": false,
+   "texte": "Le lieu le plus saisissant de Palerme : des galeries où reposent, habillés et alignés, près de 8 000 corps momifiés du XVIIe au XXe siècle, moines, notables, enfants. Au fond, la petite Rosalia Lombardo, morte en 1920, semble simplement endormie. Fascinant et dérangeant à la fois.",
+   "site_officiel": "https://www.catacombepalermo.it/",
+   "note": "Photos interdites. Déconseillé aux jeunes enfants et aux âmes sensibles.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Barberis",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalermo_%E2%80%93_Catacombe_dei_Cappuccini_%28xilografia%29.jpg",
+    "src": "img/activites/PMO/catacombes.jpg"
+   }
+  },
+  {
+   "id": "eremiti",
+   "nom": "San Giovanni degli Eremiti",
+   "emoji": "🌴",
+   "type": "culture",
+   "quartier": "Albergheria",
+   "lat": 38.10965,
+   "lng": 13.35469,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Église et cloître",
+     "8 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ],
+    [
+     "1er dimanche du mois",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "Le matin, avant ou après le palais des Normands (5 min à pied)",
+   "enfants": true,
+   "texte": "Cinq coupoles rouges qui dépassent d'un jardin de palmiers et d'agrumes : cette ancienne église normande, construite sur une mosquée, a l'air tout droit sortie des Mille et Une Nuits. Son petit cloître envahi de verdure est l'un des coins les plus paisibles de la ville.",
+   "site_officiel": "https://www.regione.sicilia.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalermo_Chiesa_di_San_Giovanni_degli_Eremiti_BW_2025-04-29_09-35-41.jpg",
+    "src": "img/activites/PMO/eremiti.jpg"
+   }
+  },
+  {
+   "id": "zisa",
+   "nom": "Château de la Zisa",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Zisa",
+   "lat": 38.11675,
+   "lng": 13.341,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Entrée",
+     "8 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ],
+    [
+     "1er dimanche du mois",
+     "gratuit (réservation)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "Fermé le lundi ; le dimanche, le matin seulement",
+   "enfants": true,
+   "texte": "Le palais d'été des rois normands, bâti par des artisans arabes au XIIe siècle : une salle à fontaine où l'eau ruisselait pour rafraîchir l'air, des stalactites de plâtre (muqarnas) et un musée d'art islamique. Le jardin et son bassin rappellent le paradis qu'il fut.",
+   "site_officiel": "https://www.coopculture.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Matthias Süßen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALa_Zisa_%28Palermo%29-msu-1093.jpg",
+    "src": "img/activites/PMO/zisa.jpg"
+   }
+  },
+  {
+   "id": "abatellis",
+   "nom": "Palazzo Abatellis (galerie régionale)",
+   "emoji": "🖼️",
+   "type": "culture",
+   "quartier": "Kalsa",
+   "lat": 38.11672,
+   "lng": 13.37103,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée",
+     "10 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ],
+    [
+     "1er dimanche du mois",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Fermé le lundi ; le dimanche jusqu'à 13 h 30",
+   "enfants": true,
+   "texte": "Le grand musée d'art de la Sicile, dans un palais gothique : la fresque géante du « Triomphe de la Mort », où un squelette à cheval décoche ses flèches, le buste d'Éléonore d'Aragon et l'« Annonciation » d'Antonello de Messine, regard troublant de la peinture italienne.",
+   "site_officiel": "https://www.regione.sicilia.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Phyrexian",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalermo_-_Palazzo_Abatellis_2364.jpg",
+    "src": "img/activites/PMO/abatellis.jpg"
+   }
+  },
+  {
+   "id": "salinas",
+   "nom": "Musée archéologique Salinas",
+   "emoji": "🏺",
+   "type": "culture",
+   "quartier": "Olivella",
+   "lat": 38.12079,
+   "lng": 13.36031,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Entrée",
+     "8 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ],
+    [
+     "Avec le jardin botanique",
+     "13 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Fermé le lundi ; le dimanche de 9 h à 13 h",
+   "enfants": true,
+   "texte": "Le plus beau musée archéologique de Sicile, autour de deux cloîtres : métopes sculptées des temples de Sélinonte, gargouilles à têtes de lion d'Himère, bronzes grecs et trésors phéniciens. La meilleure façon de comprendre tous les peuples passés par l'île.",
+   "site_officiel": "https://www.regione.sicilia.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "ICarollo77",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AIn_fondo%2C_busto_di_Antonino_Salinas._Museo_Salinas.jpg",
+    "src": "img/activites/PMO/salinas.jpg"
+   }
+  },
+  {
+   "id": "steri",
+   "nom": "Palazzo Steri et prisons de l'Inquisition",
+   "emoji": "⛓️",
+   "type": "culture",
+   "quartier": "Kalsa",
+   "lat": 38.11761,
+   "lng": 13.36995,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Visite accompagnée",
+     "8 €"
+    ],
+    [
+     "Avec le jardin botanique",
+     "12 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 15",
+   "moment": "Tous les jours ; jusqu'à 17 h de novembre à février",
+   "enfants": true,
+   "texte": "Palais du XIVe siècle devenu siège de l'Inquisition : sur les murs des cellules, les prisonniers ont laissé dessins, prières et poèmes, bouleversants. Dans la même visite, le plafond peint médiéval de la grande salle et « La Vucciria », toile célèbre de Guttuso.",
+   "site_officiel": "https://www.unipa.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Matthias Süßen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AExterior_of_Palazzo_Chiaramonte-Steri-msu-0292.jpg",
+    "src": "img/activites/PMO/steri.jpg"
+   }
+  },
+  {
+   "id": "oratoires",
+   "nom": "Oratoires de Santa Cita et du Rosaire",
+   "emoji": "🕊️",
+   "type": "culture",
+   "quartier": "La Loggia",
+   "lat": 38.1208,
+   "lng": 13.36338,
+   "prix": 6,
+   "prix_detail": [
+    [
+     "Billet commun aux deux oratoires",
+     "6 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 6,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "Tous les jours sauf le mardi",
+   "enfants": true,
+   "texte": "Des chapelles secrètes où Giacomo Serpotta a sculpté dans le stuc blanc des scènes d'une finesse inouïe : angelots espiègles, drapés transparents, la bataille de Lépante en miniature. À Santa Cita comme au Rosaire de San Domenico, on se croit dans un gâteau de dentelle.",
+   "site_officiel": "https://www.comune.palermo.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Davide Mauro",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOratorio_del_Rosario_di_Santa_Cita_11.jpg",
+    "src": "img/activites/PMO/oratoires.jpg"
+   }
+  },
+  {
+   "id": "butera",
+   "nom": "Palazzo Butera",
+   "emoji": "🎨",
+   "type": "culture",
+   "quartier": "Kalsa",
+   "lat": 38.11873,
+   "lng": 13.37114,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Entrée (billet en ligne)",
+     "à partir de 11,50 €"
+    ],
+    [
+     "Avec la visite du Teatro Massimo",
+     "19 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Du mardi au dimanche de 10 h à 20 h ; fermé le lundi",
+   "enfants": true,
+   "texte": "Un palais du XVIIIe siècle face à la mer, restauré par deux collectionneurs : trente salles où l'art ancien, les objets d'art et l'art contemporain se répondent sous les plafonds peints. Finissez sur la terrasse qui longe la promenade des Mura delle Cattive.",
+   "site_officiel": "https://palazzobutera.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Wolfgang Moroder",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAffresco_di_Gioacchino_Martorana_Palazzo_Butera_Palermo_quadrato.jpg",
+    "src": "img/activites/PMO/butera.jpg"
+   }
+  },
+  {
+   "id": "pupi",
+   "nom": "Spectacle d'opéra des pupi",
+   "emoji": "🗡️",
+   "type": "sortir",
+   "quartier": "Kalsa",
+   "lat": 38.11851,
+   "lng": 13.37044,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Spectacle",
+     "10 € (réduit 8 €)"
+    ],
+    [
+     "Musée seul",
+     "5 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou le jour même à la billetterie du musée",
+   "duree": "1 h",
+   "moment": "Spectacles à 17 h presque tous les jours, certains dimanches à 11 h",
+   "enfants": true,
+   "texte": "Chevaliers en armure de fer, Roland et les paladins de Charlemagne, combats contre les Sarrasins à grand bruit de bottes : l'opéra des pupi, marionnettes siciliennes classées par l'UNESCO, est un vrai spectacle. Au musée des marionnettes Antonio Pasqualino, le spectacle suit la visite de la collection.",
+   "site_officiel": "https://www.museodellemarionette.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Manuelarosi",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalazzo_BrancifortePalermo3.jpg",
+    "src": "img/activites/PMO/pupi.jpg"
+   }
+  },
+  {
+   "id": "orto-botanico",
+   "nom": "Jardin botanique",
+   "emoji": "🌿",
+   "type": "nature",
+   "quartier": "Kalsa",
+   "lat": 38.11342,
+   "lng": 13.37272,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Entrée",
+     "8 €"
+    ],
+    [
+     "Avec le palais Steri",
+     "12 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Le matin ou en fin d'après-midi, à l'ombre des ficus ; ferme à 17 h en hiver",
+   "enfants": true,
+   "texte": "Un des plus anciens jardins botaniques d'Europe, et le plus tropical : ficus géants aux racines aériennes, palmiers, papyrus et serres d'époque autour d'un pavillon néoclassique. Une parenthèse verte et silencieuse à deux pas de la Kalsa.",
+   "site_officiel": "https://www.ortobotanico.unipa.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "l0da_ralta",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOrto_Botanico_entrance%2C_Palermo%2C_Sicily%2C_Italy_%289455598131%29.jpg",
+    "src": "img/activites/PMO/orto-botanico.jpg"
+   }
+  },
+  {
+   "id": "kalsa",
+   "nom": "La Kalsa et le Foro Italico",
+   "emoji": "🚶",
+   "type": "balade",
+   "quartier": "Kalsa",
+   "lat": 38.11606,
+   "lng": 13.3734,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "2 h",
+   "moment": "En fin d'après-midi, jusqu'au coucher du soleil sur le Foro Italico",
+   "enfants": true,
+   "texte": "L'ancien quartier arabe, longtemps abandonné, renaît : places aux bougainvillées, églises en ruine à ciel ouvert comme Santa Maria dello Spasimo, fresques murales et bars de quartier. On finit sur le Foro Italico, la grande pelouse face à la mer où les Palermitains viennent flâner le soir.",
+   "site_officiel": "https://www.comune.palermo.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "trolvag",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKalsa%2C_Palermo%2C_Italy_-_panoramio_%2815%29.jpg",
+    "src": "img/activites/PMO/kalsa.jpg"
+   }
+  },
+  {
+   "id": "vucciria-soir",
+   "nom": "Soirée à la Vucciria et via Maqueda",
+   "emoji": "🍷",
+   "type": "sortir",
+   "quartier": "La Loggia",
+   "lat": 38.11818,
+   "lng": 13.36338,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ],
+    [
+     "Verre en terrasse",
+     "≈ 3 à 8 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Soirée",
+   "moment": "Du jeudi au samedi soir, après 21 h",
+   "enfants": false,
+   "texte": "Le vieux marché de la Vucciria, rendu célèbre par Guttuso, se transforme la nuit en grand bar à ciel ouvert : grillades fumantes dans la rue, musique et bière bon marché sur la piazza Garraffello. Plus calme et plus chic, la via Maqueda piétonne aligne ensuite ses terrasses jusqu'au Teatro Massimo.",
+   "site_officiel": "https://www.comune.palermo.it/",
+   "note": "Ambiance festive et foule : surveillez vos affaires.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "trolvag",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg",
+    "src": "img/activites/PMO/vucciria-soir.jpg"
+   }
+  },
+  {
+   "id": "mondello",
+   "nom": "Plage de Mondello",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "Mondello",
+   "lat": 38.20006,
+   "lng": 13.32859,
+   "prix": 1.4,
+   "prix_detail": [
+    [
+     "Plage publique",
+     "gratuit"
+    ],
+    [
+     "Bus 806 depuis le centre (≈ 40 min)",
+     "≈ 1,40 €"
+    ],
+    [
+     "Transat et parasol (plages privées, été)",
+     "≈ 20 à 30 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 1.4,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "De juin à octobre pour la baignade ; toute l'année pour la promenade et le pavillon Liberty",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'eau la plus turquoise de Palerme, à 12 km du centre : un croissant de sable blanc entre deux montagnes, une ancienne station balnéaire Art nouveau avec son pavillon sur pilotis et ses villas. Le dimanche, toute la ville y vient manger un « pane e panelle » face à la mer.",
+   "site_officiel": "https://www.comune.palermo.it/",
+   "note": "En août, les plages privées occupent une bonne partie du sable : venez tôt pour la plage publique.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Joefromthebay",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMondello_Beach_in_Spring.jpg",
+    "src": "img/activites/PMO/mondello.jpg"
+   }
+  },
+  {
+   "id": "monte-pellegrino",
+   "nom": "Mont Pellegrino et sanctuaire Sainte-Rosalie",
+   "emoji": "⛰️",
+   "type": "vue",
+   "quartier": "Monte Pellegrino",
+   "lat": 38.16804,
+   "lng": 13.35145,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Sanctuaire",
+     "gratuit"
+    ],
+    [
+     "Bus 812 depuis le Politeama",
+     "≈ 1,40 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "Le matin, puis descente à pied jusqu'à Mondello ou retour pour le coucher du soleil sur la baie",
+   "enfants": true,
+   "texte": "Le « plus beau promontoire du monde » selon Goethe domine Palerme de 600 m. À mi-hauteur, une grotte où vécut sainte Rosalie est devenue sanctuaire, ruisselant d'eau et d'ex-voto. Les belvédères offrent la plus belle vue sur la conque d'or de Palerme.",
+   "site_officiel": "https://www.santuariosantarosalia.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Stendhal55",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASantuario_Santa_Rosalia.jpg",
+    "src": "img/activites/PMO/monte-pellegrino.jpg"
+   }
+  },
+  {
+   "id": "palermo-fc",
+   "nom": "Match du Palermo au stade Renzo Barbera",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Libertà",
+   "lat": 38.15274,
+   "lng": 13.34221,
+   "prix": 22,
+   "prix_detail": [
+    [
+     "Virages (curve)",
+     "22 €"
+    ],
+    [
+     "Gradinata",
+     "28 à 34 €"
+    ],
+    [
+     "Tribune latérale",
+     "48 €"
+    ],
+    [
+     "Moins de 16 ans",
+     "≈ 18 à 30 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 22,
+    "enfants": [
+     [
+      15,
+      18
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "dès la mise en vente sur Vivaticket, une dizaine de jours avant le match",
+   "duree": "3 h",
+   "moment": "Les soirs de match ; arrivez 1 h avant pour l'ambiance",
+   "enfants": true,
+   "club": "Palermo",
+   "texte": "Les « rosanero » remplissent le Barbera comme aucun autre club de Serie B : plus de 30 000 supporters, chants permanents et le mont Pellegrino en toile de fond derrière la tribune. Une plongée dans la passion palermitaine, à 15 min de bus du centre.",
+   "site_officiel": "https://www.palermofc.com/",
+   "note": "Billets nominatifs : pièce d'identité demandée à l'achat et à l'entrée.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "SonoGrazy",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStadio_Renzo_Barbera%2C_20_July_2024_-_02.jpg",
+    "src": "img/activites/PMO/palermo-fc.jpg"
+   }
+  },
+  {
+   "id": "monreale",
+   "nom": "Monreale : cathédrale et cloître",
+   "emoji": "🕍",
+   "type": "nature",
+   "quartier": "Monreale",
+   "lat": 38.08205,
+   "lng": 13.29207,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Cathédrale",
+     "gratuit"
+    ],
+    [
+     "Cloître",
+     "8 €"
+    ],
+    [
+     "Moins de 18 ans (cloître)",
+     "gratuit"
+    ],
+    [
+     "Bus depuis la piazza Indipendenza (≈ 30 min)",
+     "≈ 2 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "Le matin ; cathédrale fermée de 12 h 45 à 14 h et le dimanche matin",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "6 400 m² de mosaïques d'or : dans la cathédrale de Monreale, le Christ Pantocrator géant vous regarde depuis l'abside, et toute la Bible défile sur les murs. À côté, le cloître aligne 228 colonnes jumelles incrustées de mosaïques. Depuis la terrasse, vue sur toute la conque d'or jusqu'à la mer.",
+   "site_officiel": "https://www.coopculture.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMonreale_BW_2012-10-09_09-23-24.JPG",
+    "src": "img/activites/PMO/monreale.jpg"
+   }
+  },
+  {
+   "id": "cefalu",
+   "nom": "Cefalù (excursion)",
+   "emoji": "🏘️",
+   "type": "nature",
+   "quartier": "Cefalù",
+   "lat": 38.03987,
+   "lng": 14.02339,
+   "prix": 7,
+   "prix_detail": [
+    [
+     "Train depuis Palerme (≈ 45 min)",
+     "≈ 7 € l'aller"
+    ],
+    [
+     "Cathédrale",
+     "gratuit"
+    ],
+    [
+     "Tours et terrasses de la cathédrale",
+     "10 à 13 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 7,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "Journée",
+   "moment": "Toute l'année ; de juin à septembre pour la plage",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un village de pêcheurs au pied d'un rocher géant, une cathédrale normande aux mosaïques d'or et une plage de sable en pleine ville : Cefalù est la carte postale de la Sicile, à 45 minutes de train. Ruelles, lavoir arabe et coucher de soleil sur le vieux port.",
+   "site_officiel": "https://www.duomocefalu.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACefal%C3%B9_Porto_Vecchio_BW_2025-05-01_09-56-13.jpg",
+    "src": "img/activites/PMO/cefalu.jpg"
+   }
+  },
+  {
+   "id": "segesta",
+   "nom": "Temple de Ségeste (excursion)",
+   "emoji": "🏛️",
+   "type": "nature",
+   "quartier": "Calatafimi-Segesta",
+   "lat": 37.94142,
+   "lng": 12.83238,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Parc archéologique",
+     "12 €"
+    ],
+    [
+     "Réduit (18-25 ans UE)",
+     "7 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ],
+    [
+     "Car depuis Palerme (≈ 1 h 15)",
+     "≈ 8 € l'aller"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "Journée",
+   "moment": "Le matin ou en fin d'après-midi, hors des grosses chaleurs",
+   "enfants": true,
+   "texte": "Un temple grec presque intact, seul au milieu des collines couvertes de fleurs et d'oliviers, depuis 2 400 ans. Plus haut, un théâtre antique taillé dans la colline regarde le golfe de Castellammare. L'un des plus beaux sites grecs du monde, et l'un des moins fréquentés.",
+   "site_officiel": "https://www.coopculture.it/",
+   "note": "Prenez de l'eau et un chapeau : peu d'ombre sur le site. Une navette monte au théâtre (quelques euros).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Aritrek",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATempio_di_Segesta_2026.jpg",
+    "src": "img/activites/PMO/segesta.jpg"
+   }
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "chiluzzo",
+   "nom": "Friggitoria Chiluzzo",
+   "emoji": "🥪",
+   "gamme": "petit",
+   "genre": "Pane e panelle, street food",
+   "quartier": "Kalsa",
+   "adresse": "Piazza della Kalsa 11, 90133 Palermo",
+   "lat": 38.11624,
+   "lng": 13.37308,
+   "prix": "3 à 8 €",
+   "prix_min": 3,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Le comptoir de friture le plus aimé de la Kalsa : « pane e panelle » (beignets de pois chiches dans un pain au sésame), « crocchè » de pomme de terre et arancine, à manger sur les tables de la place. Le goût de Palerme pour quelques euros, depuis des décennies.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; midi et début de soirée",
+   "photo": {
+    "auteur": "Dedda71",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APane_e_panelle.jpg",
+    "src": "img/restos/PMO/chiluzzo.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "ke-palle",
+   "nom": "Ke Palle",
+   "emoji": "🍙",
+   "gamme": "petit",
+   "genre": "Arancine",
+   "quartier": "Via Maqueda",
+   "adresse": "Via Maqueda 270, 90134 Palermo",
+   "lat": 38.11771,
+   "lng": 13.36002,
+   "prix": "3 à 8 €",
+   "prix_min": 3,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Des arancine (boules de riz frites) généreuses et dorées, de la classique au ragù jusqu'aux versions pistache, norma ou espadon, en plein milieu de la via Maqueda. Parfait pour une pause entre deux visites, à emporter ou au comptoir.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; service rapide, file courte même aux heures de pointe",
+   "photo": {
+    "auteur": "G. Melfi",
+    "licence": "Domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File%3AArancini_002.jpg",
+    "src": "img/restos/PMO/ke-palle.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "segreti",
+   "nom": "I Segreti del Chiostro",
+   "emoji": "🧁",
+   "gamme": "petit",
+   "genre": "Pâtisserie des sœurs",
+   "quartier": "Centre historique",
+   "adresse": "Piazza Bellini 33, 90133 Palermo",
+   "lat": 38.11543,
+   "lng": 13.36309,
+   "prix": "3 à 10 €",
+   "prix_min": 3,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "Dans le cloître du monastère de Santa Caterina, une pâtisserie ressuscite les recettes secrètes des sœurs dominicaines : cannoli remplis minute, « minne di Sant'Agata », fruits en pâte d'amande, cassata. Dégustation sur une terrasse au-dessus de la piazza Bellini.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; file possible l'après-midi",
+   "photo": {
+    "auteur": "mat's eye",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACannoli_siciliani_%287472226896%29.jpg",
+    "src": "img/restos/PMO/segreti.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "cappadonia",
+   "nom": "Cappadonia Gelati",
+   "emoji": "🍨",
+   "gamme": "petit",
+   "genre": "Glacier",
+   "quartier": "Cassaro",
+   "adresse": "Via Vittorio Emanuele 401, 90134 Palermo",
+   "lat": 38.11475,
+   "lng": 13.35891,
+   "prix": "3 à 6 €",
+   "prix_min": 3,
+   "badges": [],
+   "texte": "Le glacier préféré des Palermitains, à deux pas des Quattro Canti : pistache de Bronte, amande d'Avola, ricotta et cannella… À la sicilienne, demandez votre glace dans une brioche, ou une granita au café le matin.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Rollopack",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABrioche_gelato_con_panna.jpg",
+    "src": "img/restos/PMO/cappadonia.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "biga",
+   "nom": "BIGA Genio e Farina",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Pizzeria",
+   "quartier": "Via Maqueda",
+   "adresse": "Via Maqueda 284-286, 90134 Palermo",
+   "lat": 38.11811,
+   "lng": 13.35979,
+   "prix": "10 à 20 €",
+   "prix_min": 10,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une pizzeria moderne sur la via Maqueda, pâte légère longuement levée et produits siciliens : pistache, mortadelle, câpres, tomate datterino. Ambiance animée et prix doux, idéale avant une soirée dans le centre.",
+   "reservation": "conseille",
+   "reservation_delai": "le jour même pour le soir, surtout le week-end",
+   "photo": {
+    "auteur": "Punch Pizza",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APunch_Neapolitan_Pizza_Margherita.jpg",
+    "src": "img/restos/PMO/biga.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "da-pino",
+   "nom": "Trattoria da Pino",
+   "emoji": "🍝",
+   "gamme": "petit",
+   "genre": "Trattoria populaire",
+   "quartier": "Politeama",
+   "adresse": "Via dello Spezio 6, 90139 Palermo",
+   "lat": 38.12691,
+   "lng": 13.35816,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "badges": [],
+   "texte": "Une trattoria familiale comme on n'en fait plus, près du Politeama : pâtes aux sardines, caponata, poisson grillé et vin de la maison, servis sans chichis à des prix d'un autre temps. Les habitués du quartier y déjeunent depuis des années.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le dîner ; souvent complet le soir",
+   "photo": {
+    "auteur": "Adriao",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APasta_con_le_sarde_%28Palermo%29.jpg",
+    "src": "img/restos/PMO/da-pino.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "cascinari",
+   "nom": "Trattoria Ai Cascinari",
+   "emoji": "🍲",
+   "gamme": "moyen",
+   "genre": "Trattoria historique",
+   "quartier": "Zisa",
+   "adresse": "Via d'Ossuna 43/45, 90138 Palermo",
+   "lat": 38.11548,
+   "lng": 13.34986,
+   "prix": "25 à 35 €",
+   "prix_min": 25,
+   "badges": [
+    "institution"
+   ],
+   "texte": "L'institution de la cuisine palermitaine, près du marché du Capo : pas de carte, le serveur récite les plats du jour, pâtes aux sardines, involtini d'espadon, artichauts farcis. Salles en enfilade toujours pleines de familles du quartier.",
+   "reservation": "indispensable",
+   "reservation_delai": "2 à 3 jours avant pour le week-end",
+   "photo": {
+    "auteur": "GeoTrinity",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APasta_con_Sarde.jpg",
+    "src": "img/restos/PMO/cascinari.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "mercede",
+   "nom": "Osteria Mercede",
+   "emoji": "🐟",
+   "gamme": "moyen",
+   "genre": "Poisson et fruits de mer",
+   "quartier": "Libertà",
+   "adresse": "Via Sammartino 1, 90141 Palermo",
+   "lat": 38.12302,
+   "lng": 13.35122,
+   "prix": "35 à 50 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Bib Gourmand du guide Michelin 2027",
+   "texte": "Le poisson le plus frais de la ville, choisi au comptoir puis cuisiné cru, grillé ou en pâtes (spaghettis aux oursins, tartare de thon rouge), dans une salle simple et toujours pleine. Le guide Michelin vient de lui décerner un Bib Gourmand, pour son excellent rapport qualité-prix.",
+   "reservation": "indispensable",
+   "reservation_delai": "3 à 4 jours avant, davantage le week-end",
+   "photo": {
+    "auteur": "Pmk58",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMercato_del_Capo.jpg",
+    "src": "img/restos/PMO/mercede.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "maestro-brodo",
+   "nom": "Il Maestro del Brodo",
+   "emoji": "🥣",
+   "gamme": "moyen",
+   "genre": "Bouillon et buffet d'antipasti",
+   "quartier": "Vucciria",
+   "adresse": "Via Pannieri 7, 90133 Palermo",
+   "lat": 38.11693,
+   "lng": 13.36404,
+   "prix": "20 à 35 €",
+   "prix_min": 20,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Au cœur de la Vucciria, une trattoria d'habitués célèbre pour son bouillon de viande et son buffet d'antipasti : caponata, sardines a beccafico, aubergines, fritures, que l'on choisit soi-même. Simple, copieux et authentique.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le dîner",
+   "photo": {
+    "auteur": "trolvag",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%282%29.jpg",
+    "src": "img/restos/PMO/maestro-brodo.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "archestrato",
+   "nom": "Archestrato di Gela",
+   "emoji": "🍕",
+   "gamme": "moyen",
+   "genre": "Pizza d'auteur",
+   "quartier": "Libertà",
+   "adresse": "Via Emanuele Notarbartolo 2/F, 90141 Palermo",
+   "lat": 38.13333,
+   "lng": 13.34899,
+   "prix": "20 à 35 €",
+   "prix_min": 20,
+   "badges": [],
+   "texte": "L'une des pizzerias les plus réputées de Sicile : pâte aux farines anciennes siciliennes, garnitures travaillées comme en cuisine (sardines, fenouil sauvage, pistache, ricotta). À essayer aussi : le menu dégustation de pizzas.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou le jour même",
+   "photo": {
+    "auteur": "Fabryx98",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APizza-napoletana.jpg",
+    "src": "img/restos/PMO/archestrato.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "corona",
+   "nom": "Corona Trattoria",
+   "emoji": "🍆",
+   "gamme": "moyen",
+   "genre": "Cuisine sicilienne revisitée",
+   "quartier": "Libertà",
+   "adresse": "Via Guglielmo Marconi 9, 90141 Palermo",
+   "lat": 38.12574,
+   "lng": 13.35023,
+   "prix": "30 à 45 €",
+   "prix_min": 30,
+   "badges": [],
+   "texte": "Une néo-trattoria pleine de charme : les classiques siciliens (pâtes alla Norma, caponata, polpette de sardines) revus avec légèreté, produits de petits producteurs, belle carte de vins de l'île. Accueil chaleureux.",
+   "reservation": "conseille",
+   "reservation_delai": "2 jours avant pour le week-end",
+   "photo": {
+    "auteur": "Auregann",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACaponata_nissena.jpg",
+    "src": "img/restos/PMO/corona.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "galleria",
+   "nom": "La Galleria",
+   "emoji": "🍋",
+   "gamme": "moyen",
+   "genre": "Cuisine palermitaine de la mer",
+   "quartier": "Cassaro",
+   "adresse": "Salita Ramirez 2, 90134 Palermo",
+   "lat": 38.11512,
+   "lng": 13.35648,
+   "prix": "30 à 45 €",
+   "prix_min": 30,
+   "badges": [],
+   "texte": "Une table cachée dans une ruelle près de la cathédrale, aux murs couverts de tableaux : busiate au pesto trapanese, pâtes aux oursins, sarde a beccafico et cannoli maison. Un des restaurants les plus cités par les voyageurs, pour l'accueil autant que pour l'assiette.",
+   "reservation": "conseille",
+   "reservation_delai": "2 jours avant pour le dîner",
+   "photo": {
+    "auteur": "8w9d",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APesto_alla_Trapanese_-_Wiki_Loves_Sicilia.jpg",
+    "src": "img/restos/PMO/galleria.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "mec",
+   "nom": "MEC Restaurant",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Gastronomique étoilé",
+   "quartier": "Cassaro",
+   "adresse": "Via Vittorio Emanuele 452, 90134 Palermo",
+   "lat": 38.11396,
+   "lng": 13.35732,
+   "prix": "≈ 120 à 150 €",
+   "prix_min": 120,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile au guide Michelin 2027",
+   "texte": "Dans un palais du XVIe siècle qui abrite aussi un musée d'ordinateurs Apple et Olivetti, une table étoilée raffinée : la Sicile réinventée en menus dégustation (terre, mer, végétal), service attentionné et cour intérieure. À deux pas de la cathédrale.",
+   "reservation": "indispensable",
+   "reservation_delai": "une semaine avant",
+   "photo": {
+    "auteur": "Stendhal55",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalazzo_Castrone_Santa_Ninfa.jpg",
+    "src": "img/restos/PMO/mec.jpg"
+   }
+  },
+  {
+   "id": "charleston",
+   "nom": "Charleston by Giovanni Solofra",
+   "emoji": "🥂",
+   "gamme": "haut",
+   "genre": "Étoilé historique",
+   "quartier": "Libertà",
+   "adresse": "Piazzetta Salvatore Fausto Flaccovio 6, 90141 Palermo",
+   "lat": 38.1218,
+   "lng": 13.35663,
+   "prix": "≈ 120 à 160 €",
+   "prix_min": 120,
+   "badges": [
+    "recompense",
+    "institution"
+   ],
+   "recompense": "1 étoile au guide Michelin 2027 (nouvelle étoile)",
+   "texte": "Le Charleston fut le premier restaurant sicilien à obtenir deux étoiles, en 1974. Rouvert fin 2025 par le chef Giovanni Solofra, il vient de retrouver son étoile : menus « Back to the future » qui revisitent les grands classiques, comme le filet flambé, et desserts de Roberta Merolli.",
+   "reservation": "indispensable",
+   "reservation_delai": "une à deux semaines avant",
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMondello_BW_2012-10-09_14-14-44.JPG",
+    "src": "img/restos/PMO/charleston.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "cuncuma",
+   "nom": "A'Cuncuma",
+   "emoji": "🍽️",
+   "gamme": "haut",
+   "genre": "Cuisine d'auteur sicilienne",
+   "quartier": "Cassaro",
+   "adresse": "Via Judica 21, 90134 Palermo",
+   "lat": 38.11682,
+   "lng": 13.3562,
+   "prix": "≈ 80 à 110 €",
+   "prix_min": 80,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Sélectionné par le guide Michelin, membre des Jeunes Restaurateurs d'Europe",
+   "texte": "Une petite salle élégante près du marché du Capo et deux menus dégustation nommés d'après les portes de la ville, « Porta Felice » (mer) et « Porta Nuova » (terre) : la street food et les recettes palermitaines transformées en assiettes d'auteur.",
+   "reservation": "indispensable",
+   "reservation_delai": "3 à 4 jours avant ; fermé le dimanche",
+   "photo": {
+    "auteur": "Effems",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APorta_Carini_%28Palermo%29_19_06_2026_03.jpg",
+    "src": "img/restos/PMO/cuncuma.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "quattroventi",
+   "nom": "Quattroventi",
+   "emoji": "🌬️",
+   "gamme": "haut",
+   "genre": "Menus dégustation de la mer",
+   "quartier": "Politeama",
+   "adresse": "Via Enrico Albanese 30, 90139 Palermo",
+   "lat": 38.13103,
+   "lng": 13.35763,
+   "prix": "55 à 80 €",
+   "prix_min": 55,
+   "badges": [],
+   "texte": "Un restaurant contemporain et discret qui ne propose que des menus fixes, de 4 à 7 plats, autour du poisson de Sicile : crus, pâtes aux câpres de Salina, desserts aux agrumes. La table gastronomique au meilleur prix de la ville.",
+   "reservation": "indispensable",
+   "reservation_delai": "3 à 4 jours avant ; dîner seulement",
+   "photo": {
+    "auteur": "Auregann",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASagra_del_pesce_spada_Aci_Trezza_2025_07.jpg",
+    "src": "img/restos/PMO/quattroventi.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "ottava-nota",
+   "nom": "L'Ottava Nota",
+   "emoji": "🎵",
+   "gamme": "haut",
+   "genre": "Tradition et mer revisitées",
+   "quartier": "Kalsa",
+   "adresse": "Via Butera 55, 90133 Palermo",
+   "lat": 38.11773,
+   "lng": 13.37168,
+   "prix": "≈ 60 à 90 €",
+   "prix_min": 60,
+   "badges": [],
+   "texte": "Dans la Kalsa, à deux pas du palais Butera, une salle aux voûtes de pierre et une cuisine qui joue avec les classiques palermitains : risotto aux oursins, pigeon, cannolo déstructuré. Idéal pour un dîner en amoureux après une balade au Foro Italico.",
+   "reservation": "indispensable",
+   "reservation_delai": "2 à 3 jours avant ; dîner seulement",
+   "photo": {
+    "auteur": "Matthias Süßen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APorta_Felice_%28Palermo%29_msu2017-0112.jpg",
+    "src": "img/restos/PMO/ottava-nota.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "bye-bye-blues",
+   "nom": "Bye Bye Blues",
+   "emoji": "🌊",
+   "gamme": "haut",
+   "genre": "Mer et touches japonaises, à Mondello",
+   "quartier": "Mondello",
+   "adresse": "Via del Garofalo 23, 90151 Palermo",
+   "lat": 38.19512,
+   "lng": 13.33,
+   "prix": "≈ 60 à 90 €",
+   "prix_min": 60,
+   "badges": [
+    "institution"
+   ],
+   "texte": "La table de la cheffe Patrizia Di Benedetto, étoilée pendant vingt ans, dans une villa de Mondello : poisson local, légumes du jardin et clins d'œil japonais en menus dégustation. Parfait après une journée à la plage.",
+   "reservation": "indispensable",
+   "reservation_delai": "3 à 4 jours avant, une semaine l'été",
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMondello_BW_2012-10-09_13-59-24.JPG",
+    "src": "img/restos/PMO/bye-bye-blues.jpg"
+   },
+   "illustration": true
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "centro-storico",
+   "nom": "Centre historique (Quattro Canti)",
+   "lat": 38.1157,
+   "lng": 13.3615,
+   "texte": "Au carrefour des deux grandes rues, entre la cathédrale, les églises arabo-normandes et la via Maqueda piétonne : tout se fait à pied. Logements dans de vieux palais, parfois sans ascenseur ; la nuit peut être animée."
+  },
+  {
+   "id": "kalsa",
+   "nom": "Kalsa et Foro Italico",
+   "lat": 38.117,
+   "lng": 13.37,
+   "texte": "L'ancien quartier arabe, au bord de la mer : places aux bougainvillées, palais Butera, Abatellis et jardin botanique. Calme le soir, de plus en plus de jolies chambres d'hôtes."
+  },
+  {
+   "id": "cassaro",
+   "nom": "Cassaro et cathédrale",
+   "lat": 38.1135,
+   "lng": 13.357,
+   "texte": "Le long de la via Vittorio Emanuele, entre la cathédrale et le palais des Normands, près du marché de Ballarò : idéal pour voir les grands monuments tôt le matin."
+  },
+  {
+   "id": "politeama",
+   "nom": "Politeama et via Libertà",
+   "lat": 38.125,
+   "lng": 13.356,
+   "texte": "Le Palerme élégant du XIXe siècle : grands boulevards, boutiques, cafés et bons restaurants. Hôtels plus modernes et plus calmes, à 10 min à pied du Teatro Massimo, et bus directs pour Mondello."
+  },
+  {
+   "id": "mondello",
+   "nom": "Mondello",
+   "lat": 38.199,
+   "lng": 13.326,
+   "texte": "Pour un séjour plage de mai à octobre : le sable blanc et l'eau turquoise au pied de l'hôtel, mais 30 à 40 min de bus pour le centre historique."
+  }
+ ]
+}
