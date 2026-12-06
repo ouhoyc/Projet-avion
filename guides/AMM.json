@@ -1,0 +1,1420 @@
+{
+  "city_code": "AMM",
+  "ville": "Amman",
+  "statut": "préparé en autonomie, prix relevés le 06/12/2026 (1 dinar jordanien ≈ 1,30 €)",
+  "verifie_le": "2026-12-06",
+  "avant_de_partir": "Passeport obligatoire, valable au moins 6 mois à l'arrivée (la carte d'identité ne suffit pas). Visa touristique à l'arrivée à l'aéroport ou en ligne : 40 dinars (≈ 52 €), à payer en dinars (bureau de change sur place). Il est offert si vous achetez le Jordan Pass avant de partir (70 à 80 dinars, ≈ 91 à 104 €, sans tarif enfant) et restez au moins 2 nuits : il comprend aussi Pétra, Jerash, la citadelle et une quarantaine de sites, il est donc vite rentabilisé. France Diplomatie demande une vigilance renforcée dans tout le pays ; Amman, Madaba, la mer Morte, Pétra et le Wadi Rum sont accessibles, mais les frontières syrienne et irakienne sont formellement déconseillées, et le nord-est, la vallée du Jourdain (dont le site du Baptême du Christ), Maan et Aqaba sont déconseillés sauf raison impérative (mise à jour du 30/10/2026). Évitez de conduire de nuit et inscrivez-vous sur Ariane.",
+  "transport": "un taxi (Uber ou Careem)",
+  "transport_loin": "un chauffeur ou un taxi (Uber ou Careem)",
+  "prix_match": 4,
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "hotel_petit_prix_max": 60,
+  "activites": [
+    {
+      "id": "citadelle",
+      "nom": "La citadelle (Jabal al-Qal'a)",
+      "emoji": "🏛️",
+      "type": "culture",
+      "quartier": "Jabal al-Qal'a",
+      "lat": 31.95448,
+      "lng": 35.93671,
+      "prix": 4,
+      "prix_detail": [
+        [
+          "Adulte",
+          "3 dinars (≈ 4 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ],
+        [
+          "Avec le Jordan Pass",
+          "compris"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 4,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée, en dinars",
+      "duree": "1 h 30",
+      "moment": "En fin d'après-midi, pour la lumière dorée sur les collines ; ouverte dès 8 h, jusqu'à 17 h environ en hiver et 19 h en été",
+      "enfants": true,
+      "texte": "Sur la plus haute colline du centre, 7 000 ans d'histoire en plein ciel : les colonnes du temple d'Hercule, la main géante de sa statue (la photo d'Amman), le palais omeyyade et sa coupole. Tout autour, la ville blanche dégringole sur ses collines, avec le théâtre romain juste en contrebas. Le plus beau point de vue d'Amman.",
+      "site_officiel": "https://international.visitjordan.com/Wheretogo/Amman",
+      "badges": [
+        "tendance"
+      ],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Mustafa Waad Saeed",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_hand_of_Hercules-Amman_Citadel.jpg",
+        "src": "img/activites/AMM/citadelle.jpg"
+      }
+    },
+    {
+      "id": "theatre-romain",
+      "nom": "Le théâtre romain",
+      "emoji": "🏟️",
+      "type": "culture",
+      "quartier": "Centre-ville (Al-Balad)",
+      "lat": 31.95162,
+      "lng": 35.93929,
+      "prix": 3,
+      "prix_detail": [
+        [
+          "Adulte (avec les musées du Folklore et des Traditions populaires)",
+          "2 dinars (≈ 3 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ],
+        [
+          "Avec le Jordan Pass",
+          "compris"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée, en dinars",
+      "duree": "1 h",
+      "moment": "En fin de journée, puis restez sur la place hachémite qui s'anime le soir ; ouvert jusqu'à 16 h environ en hiver, 19 h en été",
+      "enfants": true,
+      "texte": "Six mille places taillées dans la colline au IIe siècle, du temps où Amman s'appelait Philadelphie. Grimpez tout en haut des gradins (raides !) pour la vue sur la ville et sur la citadelle en face. Le billet ouvre aussi deux petits musées de costumes et de bijoux bédouins, et l'odéon voisin.",
+      "site_officiel": "https://international.visitjordan.com/Wheretogo/Amman",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Medullaoblongata Projekt",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Left_side_of_the_Roman_Theatre_in_Amman.jpg",
+        "src": "img/activites/AMM/theatre-romain.jpg"
+      }
+    },
+    {
+      "id": "balad",
+      "nom": "Le centre-ville et ses souks (Al-Balad)",
+      "emoji": "🧺",
+      "type": "balade",
+      "quartier": "Centre-ville (Al-Balad)",
+      "lat": 31.9518,
+      "lng": 35.933,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Souks, mosquée Al-Husseini, ruelles",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "2 h",
+      "moment": "En fin de matinée ou le soir, quand les souks débordent de monde ; plus calme le vendredi midi (grande prière)",
+      "enfants": true,
+      "texte": "Le vieux cœur populaire d'Amman, au fond de la vallée : le souk de l'or qui brille, les sacs d'épices et de café à la cardamome, les marchands de fruits secs, la mosquée Al-Husseini et ses voisins qui jouent au trictrac. Ici, tout le monde vous lance un « Welcome to Jordan ! », et l'on se perd avec bonheur dans les escaliers qui grimpent vers les collines.",
+      "badges": [
+        "tendance"
+      ],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Tarawneh",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Amman_DownTown,_Saqef_Alsale._42.JPG",
+        "src": "img/activites/AMM/balad.jpg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "nom": "La rue Rainbow et Jabal Amman",
+      "emoji": "🌈",
+      "type": "balade",
+      "quartier": "Jabal Amman",
+      "lat": 31.94955,
+      "lng": 35.929,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Rue, escaliers et façades peintes",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h 30",
+      "moment": "En fin d'après-midi et le soir, quand les cafés et les stands de falafel s'allument",
+      "enfants": true,
+      "texte": "La rue la plus vivante d'Amman, sur la colline de Jabal Amman : villas de pierre blonde des années 1920, fresques et escaliers peints, boutiques d'artisans, cafés en terrasse et toits d'où l'on voit la citadelle. Le jeudi soir, toute la jeunesse d'Amman s'y promène. Poussez jusqu'au premier rond-point et aux ruelles bordées de bougainvilliers.",
+      "badges": [
+        "tendance"
+      ],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "miiika",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rainbow_Street,_Amman_--_Eastward.jpg",
+        "src": "img/activites/AMM/rainbow.jpg"
+      }
+    },
+    {
+      "id": "weibdeh",
+      "nom": "Jabal al-Weibdeh et la place de Paris",
+      "emoji": "🎨",
+      "type": "balade",
+      "quartier": "Jabal al-Weibdeh",
+      "lat": 31.95578,
+      "lng": 35.92793,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade dans le quartier",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h 30",
+      "moment": "En fin de matinée ou à l'heure du café ; agréable aussi le soir",
+      "enfants": true,
+      "texte": "Le quartier bohème des artistes : rues en pente bordées de vieilles villas de pierre, galeries, librairies et petits cafés autour de la place de Paris (« Duwwar Paris »), sous les grands arbres. Moins touristique que la rue Rainbow, c'est l'Amman des étudiants et des créateurs, à quelques minutes à pied du centre-ville par les escaliers.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "روتانا",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jabal_al-Luweibdeh_amman.31.jpg",
+        "src": "img/activites/AMM/weibdeh.jpg"
+      }
+    },
+    {
+      "id": "darat-al-funun",
+      "nom": "Darat al-Funun, la maison des Arts",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Jabal al-Weibdeh",
+      "lat": 31.95399,
+      "lng": 35.93002,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Expositions et jardins",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "Ouvert du samedi au jeudi, de 10 h à 19 h ; fermé le vendredi et tout le mois d'août",
+      "enfants": true,
+      "texte": "Trois villas des années 1920 accrochées à flanc de colline, transformées en centre d'art contemporain arabe. On se promène de salle en salle, puis dans les jardins en terrasses où se dressent les ruines d'une église byzantine, face à la citadelle. Un havre de calme, gratuit, à deux pas du centre-ville.",
+      "site_officiel": "https://daratalfunun.org/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Tarawneh",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Darat_Al_Funun_208.JPG",
+        "src": "img/activites/AMM/darat-al-funun.jpg"
+      }
+    },
+    {
+      "id": "mosquee",
+      "nom": "La mosquée du roi Abdallah Ier",
+      "emoji": "🕌",
+      "type": "culture",
+      "quartier": "Abdali",
+      "lat": 31.96117,
+      "lng": 35.91287,
+      "prix": 3,
+      "prix_detail": [
+        [
+          "Visite (avec le petit musée islamique)",
+          "2 dinars (≈ 3 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée",
+      "duree": "45 min",
+      "moment": "Le matin, en dehors des heures de prière ; fermée aux visiteurs le vendredi",
+      "enfants": true,
+      "texte": "La grande coupole bleue qui se voit de tout Amman : la salle de prière octogonale accueille des milliers de fidèles, avec un immense lustre et des mosaïques bleu et or. C'est l'une des rares mosquées de la ville ouvertes aux non-musulmans, l'occasion d'entrer dans un lieu de culte en activité.",
+      "note": "Tenue couvrante (bras et jambes) ; les femmes se couvrent les cheveux : une robe longue à capuche est prêtée à l'entrée. Chaussures retirées.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Berthold Werner",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Amman_BW_29.JPG",
+        "src": "img/activites/AMM/mosquee.jpg"
+      }
+    },
+    {
+      "id": "musee-jordanie",
+      "nom": "Le musée de la Jordanie",
+      "emoji": "🏺",
+      "type": "culture",
+      "quartier": "Ras al-Ain",
+      "lat": 31.94561,
+      "lng": 35.92711,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Adulte",
+          "5 dinars (≈ 7 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7,
+        "enfants": []
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée",
+      "duree": "2 h",
+      "moment": "Fermé le mardi ; idéal avant la citadelle pour comprendre ce que l'on voit",
+      "enfants": true,
+      "texte": "Le plus grand musée du pays, moderne et clair : il raconte la Jordanie depuis la préhistoire. On y voit les statues d'Ain Ghazal, parmi les plus vieilles statues humaines du monde (9 000 ans), des fragments des manuscrits de la mer Morte, les trésors nabatéens de Pétra et des mosaïques byzantines. Le bon point de départ avant les sites antiques.",
+      "site_officiel": "https://jordanmuseum.jo/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Dan Palraz",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Jordan_Museum.jpg",
+        "src": "img/activites/AMM/musee-jordanie.jpg"
+      }
+    },
+    {
+      "id": "musee-auto",
+      "nom": "Le musée royal de l'Automobile",
+      "emoji": "🚗",
+      "type": "culture",
+      "quartier": "Parc du roi Hussein",
+      "lat": 31.98313,
+      "lng": 35.82634,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Adulte",
+          "5 dinars (≈ 7 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "2 dinars (≈ 3 €)"
+        ],
+        [
+          "Audioguide",
+          "+ 2 dinars (≈ 3 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7,
+        "enfants": [
+          [
+            11,
+            3
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée",
+      "duree": "1 h 30",
+      "moment": "Fermé le mardi ; à combiner avec le parc du roi Hussein",
+      "enfants": true,
+      "texte": "La collection de voitures et de motos de la famille royale, de la Lincoln du roi Abdallah Ier aux bolides de course du roi Hussein, passionné de vitesse. Une belle façon de raconter l'histoire du pays à travers ses voitures, qui plaît autant aux enfants qu'aux amateurs de belles carrosseries.",
+      "site_officiel": "https://www.royalautomuseum.jo/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Hosse",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Automobilmuseum_Amman_2.JPG",
+        "src": "img/activites/AMM/musee-auto.jpg"
+      }
+    },
+    {
+      "id": "musee-chars",
+      "nom": "Le musée royal des Chars",
+      "emoji": "🪖",
+      "type": "culture",
+      "quartier": "Al-Muqabalain (sud)",
+      "lat": 31.90885,
+      "lng": 35.92489,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Adulte",
+          "≈ 5 dinars (≈ 7 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée",
+      "duree": "2 h",
+      "moment": "Fermé le mardi ; ouvert de 10 h à 18 h environ",
+      "enfants": true,
+      "texte": "Plus de 150 chars et blindés, dont beaucoup ont servi dans les guerres de la Jordanie, présentés dans d'immenses halles avec décors et sons de bataille. Considéré comme l'un des plus beaux musées de chars au monde, il impressionne même ceux qui ne s'intéressent pas à l'histoire militaire.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "AliAbuRas",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Royal_tank_museum_-_tank_show.jpg",
+        "src": "img/activites/AMM/musee-chars.jpg"
+      }
+    },
+    {
+      "id": "hammam",
+      "nom": "Le hammam Al-Pasha",
+      "emoji": "🛁",
+      "type": "bains",
+      "quartier": "Jabal Amman",
+      "lat": 31.94744,
+      "lng": 35.92884,
+      "prix": 33,
+      "prix_detail": [
+        [
+          "Formule classique : vapeur, bain, gommage et massage (≈ 1 h 30)",
+          "≈ 25 dinars (≈ 33 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 33,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille, par téléphone (créneaux séparés hommes et femmes certains jours)",
+      "duree": "1 h 30 à 2 h",
+      "moment": "En fin de journée, après la marche dans les collines",
+      "enfants": false,
+      "texte": "Un vrai bain turc à l'ancienne, sous des coupoles de pierre percées d'étoiles : bain de vapeur, bassin chaud, gommage énergique au gant de crin puis massage, avant un thé à l'hibiscus. Le meilleur remède aux jambes fatiguées par les escaliers d'Amman.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Bernard Gagnon",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hammam,_Mandu_04.jpg",
+        "src": "img/activites/AMM/hammam.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "match-wehdat",
+      "nom": "Match d'Al-Wehdat au stade international d'Amman",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Shmeisani",
+      "lat": 31.98515,
+      "lng": 35.90275,
+      "prix": 4,
+      "prix_detail": [
+        [
+          "Billet de championnat",
+          "≈ 3 à 10 dinars (≈ 4 à 13 €)"
+        ],
+        [
+          "Derby contre Al-Faisaly",
+          "vite complet"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 4,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, auprès du club ou au guichet",
+      "duree": "3 h",
+      "moment": "Les soirs de match, de septembre à mai",
+      "enfants": true,
+      "club": "Al-Wehdat",
+      "texte": "Le club le plus populaire de Jordanie, né dans un camp de réfugiés palestiniens, et sa rivalité brûlante avec Al-Faisaly : tambours, drapeaux verts et chants du début à la fin. Une plongée dans la passion du football jordanien, pour quelques dinars.",
+      "note": "Les derbys peuvent être tendus : préférez les tribunes latérales et suivez les consignes des stadiers.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "GhaziTwaissi",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Inside_the_Amman_International_Stadium.jpg",
+        "src": "img/activites/AMM/match-wehdat.jpg"
+      }
+    },
+    {
+      "id": "salt",
+      "nom": "Salt, la ville de pierre jaune",
+      "emoji": "🏘️",
+      "type": "nature",
+      "quartier": "Salt (40 min au nord-ouest)",
+      "lat": 32.03865,
+      "lng": 35.72617,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade dans la vieille ville et musée Abu Jaber",
+          "gratuit"
+        ],
+        [
+          "Taxi aller-retour depuis Amman",
+          "≈ 25 à 35 € la voiture"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "Demi-journée",
+      "moment": "Le matin, quand le souk Hammam s'anime ; évitez le vendredi",
+      "enfants": true,
+      "texte": "Classée à l'Unesco en 2021, Salt était la grande ville de la région avant Amman : ses maisons ottomanes en pierre jaune s'étagent sur trois collines, reliées par des escaliers. On flâne dans le souk Hammam, on visite la belle maison Abu Jaber, et l'on boit un thé face aux toits. Une Jordanie authentique, sans foule.",
+      "site_officiel": "https://international.visitjordan.com/Wheretogo/As-Salt",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Tarawneh",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bait_Jaber_and_Al-Saha_in_Salt,_Jordan_03.JPG",
+        "src": "img/activites/AMM/salt.jpg"
+      }
+    },
+    {
+      "id": "jerash",
+      "nom": "Jerash, la Pompéi du Moyen-Orient",
+      "emoji": "🏛️",
+      "type": "nature",
+      "quartier": "Jerash (50 min au nord)",
+      "lat": 32.27748,
+      "lng": 35.89072,
+      "prix": 13,
+      "prix_detail": [
+        [
+          "Adulte",
+          "10 dinars (≈ 13 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ],
+        [
+          "Avec le Jordan Pass",
+          "compris"
+        ],
+        [
+          "Taxi ou chauffeur aller-retour, avec attente",
+          "≈ 45 à 60 € la voiture"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 13,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée",
+      "duree": "Demi-journée",
+      "moment": "Le matin, avant la chaleur et les groupes ; à combiner avec le château d'Ajloun",
+      "enfants": true,
+      "texte": "L'une des villes romaines les mieux conservées au monde : on passe sous l'arc d'Hadrien, on traverse l'immense place ovale entourée de colonnes, puis on remonte la rue à colonnades jusqu'aux temples de Zeus et d'Artémis. Deux théâtres, des chars de pierre gravés dans le pavé, et presque personne. Un choc, à moins d'une heure d'Amman.",
+      "site_officiel": "https://international.visitjordan.com/Wheretogo/Jerash",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Arian Zwegers",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jerash,_Oval_Plaza_(6738144433).jpg",
+        "src": "img/activites/AMM/jerash.jpg"
+      }
+    },
+    {
+      "id": "ajloun",
+      "nom": "Le château d'Ajloun",
+      "emoji": "🏰",
+      "type": "nature",
+      "quartier": "Ajloun (1 h 15 au nord)",
+      "lat": 32.32524,
+      "lng": 35.72734,
+      "prix": 4,
+      "prix_detail": [
+        [
+          "Adulte",
+          "3 dinars (≈ 4 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ],
+        [
+          "Avec le Jordan Pass",
+          "compris"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 4,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée",
+      "duree": "1 h 30",
+      "moment": "L'après-midi, après Jerash (30 min de route entre les deux)",
+      "enfants": true,
+      "texte": "Un château fort du XIIe siècle bâti par un neveu de Saladin pour surveiller les croisés, perché au milieu des pinèdes et des oliviers. Escaliers, salles voûtées et chemin de ronde mènent à une vue immense sur les collines vertes du nord, jusqu'à la vallée du Jourdain par temps clair.",
+      "site_officiel": "https://international.visitjordan.com/Wheretogo/Ajloun",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Bashar Tabbah",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ajloun_Castle_(Top_of_the_Mountain).jpg",
+        "src": "img/activites/AMM/ajloun.jpg"
+      }
+    },
+    {
+      "id": "madaba",
+      "nom": "Madaba, la ville des mosaïques",
+      "emoji": "🧩",
+      "type": "nature",
+      "quartier": "Madaba (40 min au sud)",
+      "lat": 31.71769,
+      "lng": 35.79413,
+      "prix": 5,
+      "prix_detail": [
+        [
+          "Église Saint-Georges (carte de Madaba)",
+          "≈ 1 dinar (≈ 1,50 €)"
+        ],
+        [
+          "Parc archéologique",
+          "3 dinars (≈ 4 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billets à l'entrée",
+      "duree": "2 h à 3 h",
+      "moment": "Le matin, puis le mont Nébo (15 min) et la mer Morte l'après-midi ; Saint-Georges est fermée pendant les messes",
+      "enfants": true,
+      "texte": "Dans l'église Saint-Georges, au sol, la plus ancienne carte de la Terre sainte : une mosaïque du VIe siècle où l'on reconnaît Jérusalem, le Jourdain et ses poissons. Toute la petite ville chrétienne est pavée de mosaïques byzantines, à découvrir au parc archéologique et dans les églises, entre deux ateliers d'artisans.",
+      "site_officiel": "https://international.visitjordan.com/Wheretogo/Madaba",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Carole Raddato from FRANKFURT, Germany",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Madaba_Map,_part_of_a_floor_mosaic_in_the_early_Byzantine_church_of_Saint_George_depicting_the_Holy_Land_in_the_6th_century_AD,_Madaba,_Jordan_(33798361303).jpg",
+        "src": "img/activites/AMM/madaba.jpg"
+      }
+    },
+    {
+      "id": "mont-nebo",
+      "nom": "Le mont Nébo",
+      "emoji": "⛰️",
+      "type": "vue",
+      "quartier": "Mont Nébo (45 min au sud-ouest)",
+      "lat": 31.76818,
+      "lng": 35.72547,
+      "prix": 4,
+      "prix_detail": [
+        [
+          "Adulte",
+          "3 dinars (≈ 4 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 4,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet à l'entrée",
+      "duree": "1 h",
+      "moment": "Par temps clair, en fin de matinée ; la brume cache souvent la vue l'été",
+      "enfants": true,
+      "texte": "Le sommet d'où Moïse aurait contemplé la Terre promise avant de mourir. Sous le serpent de bronze qui domine l'esplanade, le panorama s'ouvre sur la vallée du Jourdain, la mer Morte et, par beau temps, les clochers de Jérusalem. Dans la basilique, de superbes mosaïques byzantines d'animaux et de chasseurs.",
+      "site_officiel": "https://www.mountnebo.org/",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "OSAMAZ1",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mount_Nebo_%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86.jpg",
+        "src": "img/activites/AMM/mont-nebo.jpg"
+      }
+    },
+    {
+      "id": "mer-morte",
+      "nom": "Flotter dans la mer Morte",
+      "emoji": "🌊",
+      "type": "plage",
+      "quartier": "Mer Morte (1 h au sud-ouest)",
+      "lat": 31.69952,
+      "lng": 35.58101,
+      "prix": 50,
+      "prix_detail": [
+        [
+          "Plage publique (Amman Beach)",
+          "≈ 15 à 25 €"
+        ],
+        [
+          "Journée dans un hôtel : plage, piscines, boue, serviettes",
+          "≈ 35 à 85 €"
+        ],
+        [
+          "Taxi aller-retour depuis Amman",
+          "≈ 50 à 65 € la voiture"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 50,
+        "enfants": [
+          [
+            11,
+            30
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "pour un hôtel le week-end (vendredi, samedi) : appelez la veille",
+      "duree": "Journée",
+      "moment": "Toute l'année : l'eau est douce même en hiver (au point le plus bas de la Terre, il fait bien plus doux qu'à Amman)",
+      "enfants": true,
+      "texte": "L'expérience unique : à 430 mètres sous le niveau de la mer, l'eau si salée vous porte comme un bouchon, et l'on peut lire allongé sur le dos. On s'enduit de boue noire, on se rince, puis on regarde le soleil se coucher sur les collines d'en face. Prenez la journée dans un hôtel : piscines d'eau douce, douches et transats.",
+      "note": "Ne mettez pas la tête sous l'eau, et évitez de vous raser avant. Ne restez pas plus de 15 minutes d'affilée dans l'eau.",
+      "badges": [
+        "tendance"
+      ],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "لا روسا",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dead_Sea_beach_00.JPG",
+        "src": "img/activites/AMM/mer-morte.jpg"
+      }
+    },
+    {
+      "id": "mujib",
+      "nom": "Le canyon du Wadi Mujib",
+      "emoji": "🏞️",
+      "type": "nature",
+      "quartier": "Wadi Mujib (1 h 30 au sud-ouest)",
+      "lat": 31.46674,
+      "lng": 35.57402,
+      "prix": 32,
+      "prix_detail": [
+        [
+          "Sentier du Siq (2 à 3 h dans l'eau, gilet compris)",
+          "21 dinars + 16 % de taxe (≈ 32 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 32,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne ou par téléphone auprès de la Société royale pour la nature, quelques jours avant",
+      "duree": "Demi-journée",
+      "moment": "Ouvert du 1er avril au 31 octobre seulement ; fermé en cas de pluie ou de crue",
+      "enfants": false,
+      "texte": "L'aventure la plus rafraîchissante de Jordanie : on remonte en maillot une gorge de grès rouge et ocre, de l'eau jusqu'à la taille, en s'aidant de cordes, jusqu'à une cascade au fond du canyon. Gilet de sauvetage fourni ; prévoyez des chaussures qui vont dans l'eau.",
+      "site_officiel": "https://www.rscn.org.jo/",
+      "note": "Fermé de novembre à mars. Les crues subites sont dangereuses : ne vous engagez jamais par temps couvert ou pluvieux.",
+      "badges": [],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "YousefTOmar",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:WadiMujib-Canyon.jpg",
+        "src": "img/activites/AMM/mujib.jpg"
+      }
+    },
+    {
+      "id": "petra",
+      "nom": "Pétra en excursion",
+      "emoji": "🏜️",
+      "type": "nature",
+      "quartier": "Pétra (3 h au sud)",
+      "lat": 30.32208,
+      "lng": 35.45153,
+      "prix": 65,
+      "prix_detail": [
+        [
+          "Entrée 1 jour (si vous dormez au moins une nuit en Jordanie)",
+          "50 dinars (≈ 65 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ],
+        [
+          "Avec le Jordan Pass",
+          "compris"
+        ],
+        [
+          "Chauffeur aller-retour depuis Amman",
+          "≈ 130 à 170 € la voiture"
+        ],
+        [
+          "Bus JETT",
+          "≈ 13 à 15 € l'aller"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 65,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "chauffeur ou bus JETT réservé la veille",
+      "duree": "Journée (6 h - 21 h)",
+      "moment": "Partez à l'aube pour arriver à l'ouverture (6 h), ou mieux : dormez sur place une nuit",
+      "enfants": true,
+      "texte": "La merveille du monde : on suit la gorge étroite du Siq, entre des parois roses hautes de 80 mètres, jusqu'au Trésor qui surgit d'un coup dans la lumière. Au-delà s'étend toute une ville taillée dans la roche par les Nabatéens, et les 800 marches qui mènent au Monastère. Une journée suffit à peine : si vous pouvez, restez-y une nuit.",
+      "site_officiel": "https://www.visitpetra.jo/",
+      "note": "Six heures de route aller-retour : une nuit à Wadi Musa (au pied du site) rend la visite bien plus agréable. Sans nuit en Jordanie, l'entrée coûte 90 dinars (≈ 117 €).",
+      "badges": [
+        "tendance"
+      ],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Faraheed",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Petra_,_Al-Khazneh_2.jpg",
+        "src": "img/activites/AMM/petra.jpg"
+      }
+    },
+    {
+      "id": "wadi-rum",
+      "nom": "Une nuit dans le désert du Wadi Rum",
+      "emoji": "🐪",
+      "type": "nature",
+      "quartier": "Wadi Rum (4 h au sud)",
+      "lat": 29.57478,
+      "lng": 35.42183,
+      "prix": 90,
+      "prix_detail": [
+        [
+          "Tour en 4x4 + nuit en camp bédouin avec dîner et petit-déjeuner",
+          "≈ 70 à 110 € par personne"
+        ],
+        [
+          "Entrée de la réserve",
+          "5 dinars (≈ 7 €)"
+        ],
+        [
+          "Avec le Jordan Pass",
+          "compris"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 90,
+        "enfants": [
+          [
+            11,
+            60
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant, auprès d'un camp bien noté",
+      "duree": "2 jours (1 nuit)",
+      "moment": "D'octobre à mai ; à combiner avec Pétra (1 h 30 de route entre les deux)",
+      "enfants": true,
+      "texte": "Le désert de Lawrence d'Arabie : des montagnes de grès rouge posées sur le sable orange, des arches naturelles et des gravures vieilles de 2 000 ans. On le parcourt en 4x4 avec un Bédouin, on regarde le soleil se coucher depuis une dune, puis on dîne d'un zarb cuit sous le sable avant une nuit sous un ciel criblé d'étoiles.",
+      "site_officiel": "https://international.visitjordan.com/Wheretogo/Wadi-Rum",
+      "note": "Trop loin pour un aller-retour dans la journée depuis Amman : prévoyez deux jours, avec Pétra. Les nuits sont froides d'octobre à avril.",
+      "badges": [
+        "tendance"
+      ],
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Berthold Werner",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_BW_16.JPG",
+        "src": "img/activites/AMM/wadi-rum.jpg"
+      }
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "alquds-falafel",
+      "nom": "AlQuds Falafel",
+      "emoji": "🧆",
+      "gamme": "petit",
+      "genre": "Falafel",
+      "quartier": "Jabal Amman",
+      "adresse": "41 rue Rainbow",
+      "lat": 31.949473,
+      "lng": 35.926545,
+      "prix": "≈ 1 à 4 €",
+      "prix_min": 1,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le plus vieux marchand de falafel d'Amman, ouvert en 1966 sur la rue Rainbow : une minuscule échoppe, une file qui ne désemplit pas, et des boulettes croustillantes glissées toutes chaudes dans le pain avec tahiné, tomates et pickles. Même le roi est venu y prendre son petit-déjeuner.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; à emporter, ouvert tard le soir",
+      "photo": {
+        "auteur": "Levi Meir Clancy",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Falafel_and_samun_sandwich_Erbil,_the_Kurdistan_Region_DSF4363.jpg",
+        "src": "img/restos/AMM/alquds-falafel.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "habibah",
+      "nom": "Habibah",
+      "emoji": "🍮",
+      "gamme": "petit",
+      "genre": "Knafeh",
+      "quartier": "Centre-ville (Al-Balad)",
+      "adresse": "Ruelle de la rue Al-Malek Hussein",
+      "lat": 31.951928,
+      "lng": 35.933378,
+      "prix": "≈ 1 à 3 €",
+      "prix_min": 1,
+      "badges": [
+        "institution"
+      ],
+      "texte": "La knafeh la plus célèbre de Jordanie, servie depuis 1951 au fond d'une ruelle du centre-ville : une galette de fromage fondant sous une croûte de semoule orange, arrosée de sirop et de pistaches. On la mange debout, brûlante, sur une assiette en carton, au milieu des habitués.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; on paie à la caisse puis on présente le ticket",
+      "photo": {
+        "auteur": "Ali Abu Ras",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Habibah_sweets_service.jpg",
+        "src": "img/restos/AMM/habibah.jpg"
+      }
+    },
+    {
+      "id": "rumi",
+      "nom": "Rumi Café",
+      "emoji": "☕",
+      "gamme": "petit",
+      "genre": "Café de quartier",
+      "quartier": "Jabal al-Weibdeh",
+      "adresse": "14 rue Al-Shariaah College",
+      "lat": 31.956136,
+      "lng": 35.925862,
+      "prix": "≈ 4 à 10 €",
+      "prix_min": 4,
+      "badges": [],
+      "texte": "Le café chéri de Weibdeh : une petite salle de pierre et une terrasse sur le trottoir, où l'on vient pour le café à la cardamome, les gâteaux maison et les sandwichs, entre étudiants, artistes et voyageurs. L'endroit idéal pour une pause après la balade dans le quartier.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; souvent plein le soir, il faut parfois patienter",
+      "photo": {
+        "auteur": "Slywire",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Arabic_coffee_with_dates.jpg",
+        "src": "img/restos/AMM/rumi.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "jafra",
+      "nom": "Jafra",
+      "emoji": "🎶",
+      "gamme": "petit",
+      "genre": "Café palestinien",
+      "quartier": "Centre-ville (Al-Balad)",
+      "adresse": "Rue du Prince-Mohammed, à l'étage",
+      "lat": 31.952344,
+      "lng": 35.930748,
+      "prix": "≈ 8 à 15 €",
+      "prix_min": 8,
+      "badges": [],
+      "texte": "Un grand café populaire à l'étage, plein de lanternes, de vieilles radios et de photos d'autrefois : on y mange houmous, fattoush et maqlouba, on y fume le narguilé et, certains soirs, un joueur de oud fait chanter toute la salle. L'ambiance des cafés d'Amman d'hier.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; musique en direct plusieurs soirs par semaine",
+      "photo": {
+        "auteur": "Rudolph.A.furtado",
+        "licence": "Domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Smoking_'Peace_Pipe(Hookah)'_at_Khan_-I-Khalil_Bazaar..JPG",
+        "src": "img/restos/AMM/jafra.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "al-khather",
+      "nom": "Al-Khather Mansaf",
+      "emoji": "🍚",
+      "gamme": "petit",
+      "genre": "Mansaf",
+      "quartier": "Abdali",
+      "adresse": "Rue Suleiman al-Nabulsi",
+      "lat": 31.962221,
+      "lng": 35.906437,
+      "prix": "≈ 8 à 15 €",
+      "prix_min": 8,
+      "badges": [],
+      "texte": "Le plat national, comme à Karak d'où vient la recette : de l'agneau mijoté dans le jameed, une sauce au yaourt de brebis séché, posé sur un lit de riz et de pain fin, parsemé d'amandes et de pignons. Portions généreuses et accueil chaleureux, tout près de la mosquée du roi Abdallah.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; venez à midi, le mansaf se mange plutôt au déjeuner",
+      "photo": {
+        "auteur": "Fjmustak",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%D8%B3%D8%AF%D8%B1_%D9%85%D9%86%D8%B3%D9%81_02.jpg",
+        "src": "img/restos/AMM/al-khather.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "bayt-sara",
+      "nom": "Bayt Sara",
+      "emoji": "🥙",
+      "gamme": "petit",
+      "genre": "Cuisine végane maison",
+      "quartier": "Jabal Amman",
+      "adresse": "38 rue Omar Bin Al-Khattab",
+      "lat": 31.946833,
+      "lng": 35.929919,
+      "prix": "≈ 8 à 15 €",
+      "prix_min": 8,
+      "badges": [],
+      "texte": "Une maison de famille près de la rue Rainbow où tout est végétal, du shawarma aux milkshakes : on s'installe sur des coussins, autour de tables basses, et l'on partage des plats copieux cuisinés par Sara et son frère. Les bénéfices nourrissent les chats des rues et aident des familles réfugiées.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; paiement en espèces, et fermeture parfois avant 21 h",
+      "photo": {
+        "auteur": "Roee Shpernik",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vegan_Shawarma.JPG",
+        "src": "img/restos/AMM/bayt-sara.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "jubran",
+      "nom": "Jubran",
+      "emoji": "🔥",
+      "gamme": "moyen",
+      "genre": "Grillades palestiniennes",
+      "quartier": "Abdali",
+      "adresse": "Boulevard Abdali, rue Rafiq Hariri",
+      "lat": 31.964278,
+      "lng": 35.904784,
+      "prix": "≈ 15 à 30 €",
+      "prix_min": 15,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "L'adresse que tout Amman recommande, avec des dizaines de milliers d'avis enthousiastes : musakhan (poulet aux oignons et au sumac sur pain taboun), kebabs khashkhash, houmous et mezzés à partager, sur un toit-terrasse face au coucher du soleil. Copieux, animé, et ouvert du petit-déjeuner à tard dans la nuit.",
+      "reservation": "conseille",
+      "reservation_delai": "un ou deux jours avant pour le soir et le week-end",
+      "photo": {
+        "auteur": "Kokaly",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mushakhan_Dish.jpg",
+        "src": "img/restos/AMM/jubran.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "sufra",
+      "nom": "Sufra",
+      "emoji": "🍲",
+      "gamme": "moyen",
+      "genre": "Cuisine jordanienne",
+      "quartier": "Jabal Amman",
+      "adresse": "26 rue Rainbow",
+      "lat": 31.949242,
+      "lng": 35.929127,
+      "prix": "≈ 20 à 35 €",
+      "prix_min": 20,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Dans une vieille villa de pierre au jardin fleuri, la vitrine de la cuisine jordanienne : mansaf, galayet bandora (tomates mijotées), maqlouba renversée à table et mezzés maison. L'adresse où les familles d'Amman emmènent leurs invités pour leur faire goûter le pays.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, surtout le vendredi midi",
+      "photo": {
+        "auteur": "Ramadan9044",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%D8%B7%D8%A8%D8%AE%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D9%84%D9%88%D8%A8%D8%A9_Maqluba.jpg",
+        "src": "img/restos/AMM/sufra.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "dar-nemeh",
+      "nom": "Dar Ne'meh",
+      "emoji": "🫖",
+      "gamme": "moyen",
+      "genre": "Cuisine de maison",
+      "quartier": "Jabal al-Qal'a",
+      "adresse": "Rue du Musée, au pied de la citadelle",
+      "lat": 31.954526,
+      "lng": 35.938002,
+      "prix": "≈ 10 à 20 €",
+      "prix_min": 10,
+      "badges": [],
+      "texte": "Une terrasse perchée au-dessus du centre-ville, face au théâtre romain, à deux pas de la citadelle : on y sert les classiques jordaniens préparés par des femmes du quartier, formées à la cuisine et à l'artisanat. Une pause parfaite après la visite, avec l'une des plus belles vues d'Amman.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; service au comptoir",
+      "photo": {
+        "auteur": "Daniel Case",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:View_from_Amman_Citadel_to_palace_flagpole.jpg",
+        "src": "img/restos/AMM/dar-nemeh.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "em-sherif",
+      "nom": "Em Sherif Café",
+      "emoji": "🫒",
+      "gamme": "moyen",
+      "genre": "Mezzés libanais",
+      "quartier": "Abdali",
+      "adresse": "14 boulevard Rafiq Hariri",
+      "lat": 31.964497,
+      "lng": 35.902728,
+      "prix": "≈ 20 à 35 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "La version décontractée de la grande maison libanaise de Beyrouth : un décor de maison de grand-mère, et une ribambelle de mezzés colorés, taboulé, fattouch, kebbé et grillades, à partager au soleil sur la terrasse du boulevard Abdali.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner",
+      "photo": {
+        "auteur": "Tatakdh",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nourriture_terreste_dans_un_restaurant_libanais,_quartie_des_Grottes_%C3%A0_Gen%C3%AAve_(cropped).jpg",
+        "src": "img/restos/AMM/em-sherif.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "wild-jordan",
+      "nom": "Wild Jordan House",
+      "emoji": "🌿",
+      "gamme": "moyen",
+      "genre": "Cuisine saine avec vue",
+      "quartier": "Jabal Amman",
+      "adresse": "Rue Othman Bin Affan",
+      "lat": 31.950996,
+      "lng": 35.930867,
+      "prix": "≈ 12 à 25 €",
+      "prix_min": 12,
+      "badges": [],
+      "texte": "Le café de la Société royale pour la nature, tout en baies vitrées au bord de la colline : salades, wraps, jus frais et plats du terroir jordanien, sur une terrasse qui fait face à la citadelle et au grand drapeau de Raghadan. Le spectacle est magique au coucher du soleil, quand les appels à la prière résonnent dans la vallée.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; venez tôt pour une table en terrasse au coucher du soleil",
+      "photo": {
+        "auteur": "Mohammad hajeer",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Citadel_Mountain_01.jpg",
+        "src": "img/restos/AMM/wild-jordan.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "cantaloupe",
+      "nom": "Cantaloupe",
+      "emoji": "🍸",
+      "gamme": "moyen",
+      "genre": "Toit-terrasse et cocktails",
+      "quartier": "Jabal Amman",
+      "adresse": "Rue Rainbow",
+      "lat": 31.949493,
+      "lng": 35.930867,
+      "prix": "≈ 20 à 35 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Le toit-terrasse le plus couru de la rue Rainbow : burgers, salades et plats à partager, cocktails et bière locale, avec toute la ville qui s'illumine sur les collines d'en face. Pour finir la soirée en hauteur, quand l'air fraîchit.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le jeudi et le vendredi soir",
+      "photo": {
+        "auteur": "Freedom's Falcon",
+        "licence": "Domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Amman_Night_Down_Town.JPG",
+        "src": "img/restos/AMM/cantaloupe.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "shams-el-balad",
+      "nom": "Shams El Balad",
+      "emoji": "🌻",
+      "gamme": "haut",
+      "genre": "Cuisine du terroir créative",
+      "quartier": "Jabal Amman",
+      "adresse": "69 rue Mu'ath Bin Jabal",
+      "lat": 31.950833,
+      "lng": 35.927091,
+      "prix": "≈ 30 à 45 €",
+      "prix_min": 30,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "26e des 50 meilleurs restaurants du Moyen-Orient et d'Afrique du Nord, et meilleur restaurant de Jordanie (MENA's 50 Best, 2026)",
+      "texte": "Née d'une petite boutique de fleurs, une maison lumineuse et pleine de plantes où l'on cuisine les produits des fermes jordaniennes au fil des saisons : houmous au sumac et aux noix, aubergine brûlée au tahiné et à la grenade, pains sortis du four. Élue meilleur restaurant de Jordanie en 2026.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour le déjeuner du week-end",
+      "photo": {
+        "auteur": "Aziz1005",
+        "licence": "Domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Fattoush.JPG",
+        "src": "img/restos/AMM/shams-el-balad.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "alee",
+      "nom": "Alee",
+      "emoji": "✨",
+      "gamme": "haut",
+      "genre": "Menu dégustation jordanien",
+      "quartier": "Jabal Amman",
+      "adresse": "44 rue Othman Bin Affan, premier rond-point",
+      "lat": 31.9505,
+      "lng": 35.9298,
+      "prix": "≈ 50 à 70 €",
+      "prix_min": 50,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "28e des 50 meilleurs restaurants du Moyen-Orient et d'Afrique du Nord (MENA's 50 Best, 2026)",
+      "texte": "La table du chef Ali Ghzawi, vainqueur de Top Chef Arabia : un long menu dégustation qui revisite les plats de son enfance jordanienne, chaque assiette racontant un souvenir. L'adresse la plus créative d'Amman, dans une maison du premier rond-point.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant",
+      "photo": {
+        "auteur": "Charles Haynes from Hobart, Australia",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Grilled_Lamb_Chop_(9152469676).jpg",
+        "src": "img/restos/AMM/alee.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "dara-dining",
+      "nom": "Dara Dining by Sara Aqel",
+      "emoji": "🍷",
+      "gamme": "haut",
+      "genre": "Méditerranéen et levantin",
+      "quartier": "Jabal Amman",
+      "adresse": "46 rue Al-Mutanabbi",
+      "lat": 31.953968,
+      "lng": 35.902318,
+      "prix": "≈ 40 à 55 €",
+      "prix_min": 40,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "30e des 50 meilleurs restaurants du Moyen-Orient et d'Afrique du Nord (MENA's 50 Best, 2026)",
+      "texte": "Une villa restaurée avec amour et son jardin, où la cheffe Sara Aqel, élue meilleure cheffe du Moyen-Orient, signe une cuisine de saison franche et généreuse : agneau d'Amman grillé au zaatar et citron confit, pâtes maison, pizzas au feu de bois et tarte aux dattes et tahiné.",
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant, surtout le week-end",
+      "photo": {
+        "auteur": "Theipu",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Knafeh_From_Yaffa_Knafeh.jpg",
+        "src": "img/restos/AMM/dara-dining.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "fakhreldin",
+      "nom": "Fakhreldin",
+      "emoji": "🥂",
+      "gamme": "haut",
+      "genre": "Grande table libanaise",
+      "quartier": "Jabal Amman",
+      "adresse": "Rue Taha Hussein, près du deuxième rond-point",
+      "lat": 31.952138,
+      "lng": 35.920381,
+      "prix": "≈ 40 à 50 €",
+      "prix_min": 40,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Depuis 1997, la grande table d'Amman, installée dans la maison d'un ancien Premier ministre restaurée avec ses meubles d'origine : nappes blanches, jardin en terrasse, et un défilé de mezzés libanais, de grillades et de kebbé parmi les meilleurs du Moyen-Orient.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, quelques jours avant pour une table au jardin",
+      "photo": {
+        "auteur": "Vyacheslav Argenberg",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Syria,_Al-Husn,_Arabic_meze_or_mezze.jpg",
+        "src": "img/restos/AMM/fakhreldin.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "romero",
+      "nom": "Romero",
+      "emoji": "🍝",
+      "gamme": "haut",
+      "genre": "Italien",
+      "quartier": "Jabal Amman",
+      "adresse": "3 rue Mohammad Hussein Haykal, près du troisième rond-point",
+      "lat": 31.952697,
+      "lng": 35.912341,
+      "prix": "≈ 40 à 55 €",
+      "prix_min": 40,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le plus ancien restaurant italien d'Amman, ouvert en 1979 par l'Italienne Flavia Romero : une élégante maison de pierre, des pâtes fraîches, des risottos et des poissons, et un service à l'ancienne qui en fait l'adresse préférée des dîners en amoureux.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner",
+      "photo": {
+        "auteur": "Izzy Boscawen ib1994",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_temptress_(Unsplash).jpg",
+        "src": "img/restos/AMM/romero.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "levant",
+      "nom": "Levant",
+      "emoji": "🥟",
+      "gamme": "haut",
+      "genre": "Cuisine arménienne",
+      "quartier": "Jabal Amman",
+      "adresse": "Rue Methqal Al-Fayez, près du troisième rond-point",
+      "lat": 31.952528,
+      "lng": 35.907408,
+      "prix": "≈ 35 à 45 €",
+      "prix_min": 35,
+      "badges": [],
+      "texte": "Une cuisine qu'on goûte rarement : celle des Arméniens d'Amman, servie en deux menus à partager qui couvrent la table de feuilles de vigne farcies, de manti (petits raviolis), de freekeh aux champignons et au fromage. Salle à lustres et, surtout, une terrasse avec vue sur les toits de la ville.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour une table en terrasse",
+      "photo": {
+        "auteur": "Benoît Prieur",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Carousel_Restaurant_Hollywood_July_2022_Manti.JPG",
+        "src": "img/restos/AMM/levant.jpg",
+        "illustration": true
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "jabal-amman",
+      "nom": "Jabal Amman et la rue Rainbow",
+      "lat": 31.95,
+      "lng": 35.925,
+      "texte": "La colline des vieilles villas de pierre, entre le premier et le troisième rond-point : la rue Rainbow, ses cafés et restaurants, la citadelle et le centre-ville à 15 minutes à pied. Le plus agréable et le plus pratique pour un premier séjour."
+    },
+    {
+      "id": "balad",
+      "nom": "Le centre-ville (Al-Balad)",
+      "lat": 31.952,
+      "lng": 35.933,
+      "texte": "Au pied de la citadelle et du théâtre romain, au milieu des souks : des hôtels simples et bon marché, une ambiance populaire du matin au soir. Pratique pour tout voir à pied, mais bruyant, avec peu d'hôtels de standing."
+    },
+    {
+      "id": "weibdeh",
+      "nom": "Jabal al-Weibdeh",
+      "lat": 31.957,
+      "lng": 35.926,
+      "texte": "Le quartier bohème des artistes, calme et arboré : maisons d'hôtes et petits hôtels de charme, cafés autour de la place de Paris, galeries. Le centre-ville est à 10 minutes à pied par les escaliers."
+    },
+    {
+      "id": "abdali",
+      "nom": "Abdali",
+      "lat": 31.964,
+      "lng": 35.9067,
+      "texte": "Le nouveau quartier d'affaires d'Amman : tours modernes, boulevard piéton, centre commercial et grands hôtels internationaux, au pied de la mosquée du roi Abdallah. Confortable et animé le soir, à 10 minutes de taxi du centre-ville."
+    },
+    {
+      "id": "shmeisani",
+      "nom": "Shmeisani",
+      "lat": 31.97,
+      "lng": 35.896,
+      "texte": "Le quartier chic des affaires des années 1980 : grands hôtels, restaurants et boutiques, rues calmes, près du stade international. Plus loin des sites (15 minutes de taxi), mais souvent de bons prix pour des hôtels confortables."
+    }
+  ]
+}

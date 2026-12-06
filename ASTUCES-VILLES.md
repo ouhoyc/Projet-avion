@@ -375,3 +375,11 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   Prix officiels : `federicosecondo.org/visita/` (palais des Normands), `teatromassimo.it/visite-guidate/` ; grille de la cathédrale en image sur la page « orari e modalità »
   du `ticket-shop-cattedraledipalermo.it`. Google Maps par Playwright (cookie `SOCS`) donne note, adresse, position et « Chiuso temporaneamente » (Dolce Capo écarté ainsi).
   Michelin 2027 lu dans la presse (lasicilia.it, vaphoto.it). Commons : API en « 429 » après ~20 fichiers ; la recherche HTML + `thumb.php` passent mieux.
+- Amman (déc. 2026) : **tarifs officiels de tous les sites jordaniens** (citadelle, théâtre, Jerash, Pétra, réserves RSCN…) lisibles par `curl` sur
+  `international.visitjordan.com/page/17/entrance-fees/` (même tableau sur `mota.gov.jo/EN/Pages/Entrance_Fees`) ; Jordan Pass sur `jordanpass.jo/Contents/Prices.aspx`.
+  Carte de France Diplomatie (bande orange le long du Jourdain au nord de la mer Morte, nord-est, Aqaba) : image `files/files/cav/jordanie/…-fcv.jpg` de la page Sécurité.
+  Wanderlog géo 85944, départ `geoCategory/30884` (+ 91572, 377818, 1533496), listes contenant « amman » (sauter les traductions) : ~200 listes, 940 lieux, 526 restaurants
+  notés (C = 4,41). Pas de Michelin : MENA's 50 Best 2026 (Shams El Balad 26e, Alee 28e, Dara Dining 30e) + « 50 Discovery » (Levant, Romero, Fakhreldin, Em Sherif Café).
+  Pas d'Apify (destination moyenne).
+  Commons : API et `upload.wikimedia.org` en « 429 » ; la recherche HTML (`Special:Search`, `ns6=1`) et les vignettes `thumb.wikimedia.org/…/960px-…` passent.
+  Peu de photos libres des restaurants (seul Habibah) : photos de plats en illustration. Wild Jordan Center : la vue depuis la citadelle plutôt que le bâtiment.
