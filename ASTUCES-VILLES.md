@@ -387,3 +387,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   Les pages « discovery » de World's 50 Best (MENA) donnent le prix moyen par personne et se lisent par `curl`. Prix officiels du téléphérique de Jounieh
   sur `teleferiquelb.com`. Commons en « 429 » : les pages de catégorie HTML + `thumb.php` passent. Google Maps par Playwright montre « Définitivement fermé »
   / « Fermé temporairement » (Tawlet, Enab, Fekharit el Sultan écartés). Prix des sites publics en livres libanaises (1 000 000 LL ≈ 10 €) : souvent à estimer.
+- **Caen (06/12/2026)** : **caenlamer-tourisme.fr** se lit par `curl` (sitemaps `patrimoine-culturel-`, `loisirs-` et `restaurants-sitemap.xml` ; fiches avec horaires,
+  tarifs détaillés et GPS dans `"latitude"`). memorial-caen.fr : certificat incomplet (curl refuse), tarifs pris dans la presse (20,80 € / 18,50 € les 10-18 ans).
+  **Fermés ou changés** : restaurant étoilé Ivan Vautier (fermé le 22/08/2026, remplacé par la pizzeria Bistrozza : plus aucun étoilé à Caen), musée de la Tapisserie
+  de Bayeux (travaux jusqu'à l'automne 2027), Mémorial Pegasus (travaux jusqu'en mai 2027), thalasso Thalazur Ouistreham (juin 2027), Greedy Guts. A Contre Sens a
+  déménagé quai François-Mitterrand. Michelin refusé d'ici (202 vide) : récompenses tirées de Gault&Millau (`fr.gaultmillau.com/fr/normandie/calvados/caen/restaurants`,
+  2 pages, `curl`). Wanderlog géo 10320, départ `geoCategory/74673` (27 listes, 384 lieux, C = 4,40). Commons : API en « 429 », recherche HTML + `thumb.php`. Pas d'Apify.

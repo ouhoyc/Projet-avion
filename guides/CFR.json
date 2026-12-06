@@ -1,0 +1,1622 @@
+{
+  "city_code": "CFR",
+  "statut": "préparé en autonomie, prix relevés le 06/12/2026",
+  "verifie_le": "2026-12-06",
+  "transport": "le tram",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "activites": [
+    {
+      "id": "memorial",
+      "nom": "Le Mémorial de Caen",
+      "emoji": "🕊️",
+      "type": "culture",
+      "quartier": "Nord (Mémorial)",
+      "lat": 49.19737,
+      "lng": -0.38397,
+      "prix": 20.8,
+      "prix_detail": [
+        [
+          "Adulte (19 à 65 ans)",
+          "20,80 €"
+        ],
+        [
+          "10 à 18 ans et plus de 65 ans",
+          "18,50 €"
+        ],
+        [
+          "Moins de 10 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 20.8,
+        "enfants": [
+          [
+            9,
+            0
+          ],
+          [
+            18,
+            18.5
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille en ligne, pour éviter la file",
+      "duree": "3 h à une demi-journée",
+      "moment": "Le matin, avant les groupes ; prévoyez au moins 3 heures",
+      "enfants": true,
+      "texte": "L'un des plus grands musées d'histoire d'Europe, bâti sur l'ancien poste de commandement allemand. Le parcours vous emmène de la montée du nazisme au Débarquement et à la guerre froide, avec des films saisissants et des objets bouleversants. Le passage obligé avant de partir sur les plages.",
+      "site_officiel": "https://www.memorial-caen.fr/",
+      "note": "Fermé certains mercredis en novembre-décembre et quelques jours en hiver : vérifiez le calendrier du site avant de venir. Déconseillé aux moins de 10 ans pour certaines salles.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Mémorial de Caen",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9morial-de-Caen.jpg",
+        "src": "img/activites/CFR/memorial.jpg"
+      }
+    },
+    {
+      "id": "chateau",
+      "nom": "Château de Caen et ses remparts",
+      "emoji": "🏰",
+      "type": "vue",
+      "quartier": "Centre - Château",
+      "lat": 49.18649,
+      "lng": -0.36265,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Enceinte et remparts",
+          "gratuit"
+        ],
+        [
+          "Musée de Normandie (dans le château)",
+          "5 € (gratuit moins de 26 ans)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Au coucher du soleil, depuis le chemin de ronde",
+      "enfants": true,
+      "texte": "Le château de Guillaume le Conquérant, l'une des plus vastes enceintes fortifiées d'Europe, en plein centre-ville. Grimpez sur les remparts pour la plus belle vue sur Caen et ses clochers, flânez dans le grand parc rénové et poussez la porte du musée de Normandie si l'histoire des Vikings vous tente.",
+      "site_officiel": "https://musee-de-normandie.caen.fr/le-chateau-de-caen/",
+      "note": "Enceinte ouverte tous les jours de 7 h 30 à 22 h 30. Musées gratuits pour tous le 1er week-end du mois.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Florian Pépellin",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Caen_et_Avenue_du_6_Juin_depuis_le_ch%C3%A2teau_(juillet_2025).JPG",
+        "src": "img/activites/CFR/chateau.jpg"
+      }
+    },
+    {
+      "id": "beaux-arts",
+      "nom": "Musée des Beaux-Arts",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Centre - Château",
+      "lat": 49.18675,
+      "lng": -0.362,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Adulte",
+          "4 à 7 € selon les expositions"
+        ],
+        [
+          "Moins de 26 ans",
+          "gratuit"
+        ],
+        [
+          "1er week-end du mois",
+          "gratuit pour tous"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7,
+        "enfants": [
+          [
+            25,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Un matin de pluie, puis le parc de sculptures",
+      "enfants": true,
+      "texte": "Caché dans l'enceinte du château, un musée lumineux qui surprend par la qualité de ses peintures : Pérugin, Véronèse, Rubens, Monet… Dehors, le parc de sculptures (Rodin, Plensa, Olafur Eliasson) se visite gratuitement. Un vrai trésor méconnu.",
+      "site_officiel": "https://mba.caen.fr/",
+      "note": "Fermé le lundi (sauf en juillet-août).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Christophe Finot",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Caen_-_Musee_Beaux_Arts_1.jpg",
+        "src": "img/activites/CFR/beaux-arts.jpg"
+      }
+    },
+    {
+      "id": "abbaye-hommes",
+      "nom": "Abbaye aux Hommes et tombeau de Guillaume",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Saint-Étienne",
+      "lat": 49.18122,
+      "lng": -0.37265,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Visite guidée adulte",
+          "7 € (9 € pendant les expositions)"
+        ],
+        [
+          "12 à 18 ans",
+          "7 €"
+        ],
+        [
+          "Moins de 12 ans",
+          "gratuit"
+        ],
+        [
+          "Église abbatiale seule",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7,
+        "enfants": [
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille en haute saison",
+      "duree": "1 h 30",
+      "moment": "En fin de matinée ; l'abbatiale est magnifique dans la lumière de l'après-midi",
+      "enfants": true,
+      "texte": "Fondée par Guillaume le Conquérant, qui y repose, l'abbaye abrite aujourd'hui… la mairie de Caen, sans doute la plus belle de France. La visite guidée ouvre le cloître, les boiseries du XVIIIᵉ siècle et la salle des Gardes ; l'église Saint-Étienne, chef-d'œuvre roman, se visite librement.",
+      "site_officiel": "https://www.caenlamer-tourisme.fr/patrimoine-culturel/abbaye-aux-hommes/",
+      "note": "Visites guidées à heures fixes (en hiver surtout pendant les vacances scolaires) : vérifiez les horaires à l'office de tourisme.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Andy Li",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Cloister_of_abbaye_aux_Hommes_02_2025-03-24.jpg",
+        "src": "img/activites/CFR/abbaye-hommes.jpg"
+      }
+    },
+    {
+      "id": "abbaye-dames",
+      "nom": "Abbaye aux Dames",
+      "emoji": "🌳",
+      "type": "culture",
+      "quartier": "Saint-Gilles",
+      "lat": 49.18685,
+      "lng": -0.35333,
+      "prix": 5,
+      "prix_detail": [
+        [
+          "Visite guidée adulte",
+          "5 €"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ],
+        [
+          "Parc Michel-d'Ornano",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h",
+      "moment": "La visite de 14 h 30, puis le panorama du parc",
+      "enfants": true,
+      "texte": "La sœur jumelle de l'Abbaye aux Hommes, fondée par la reine Mathilde, qui y repose. La visite guidée descend dans une crypte de l'an mil habituellement fermée, puis traverse le couvent devenu siège de la Région. Juste à côté, le cèdre du parc Michel-d'Ornano offre une jolie vue sur la ville.",
+      "site_officiel": "https://abbayeauxdames.org/",
+      "note": "Visites guidées à 14 h 30 en semaine, 14 h 30 et 16 h le week-end et pendant les vacances.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Johan Allard",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:02_NOR_-_Calvados_-_Caen_-_Abbaye_aux_Dames_(2016-09-08_11-40-32).jpg",
+        "src": "img/activites/CFR/abbaye-dames.jpg"
+      }
+    },
+    {
+      "id": "vaugueux",
+      "nom": "Quartier du Vaugueux et église Saint-Pierre",
+      "emoji": "🏘️",
+      "type": "balade",
+      "quartier": "Vaugueux",
+      "lat": 49.18545,
+      "lng": -0.35985,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Le soir, quand les terrasses s'allument",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le coin le plus charmant de Caen, rescapé des bombardements de 1944 : ruelles pavées, maisons à pans de bois et terrasses de restaurants les unes contre les autres. Descendez ensuite vers l'église Saint-Pierre et sa dentelle de pierre Renaissance, puis la rue Froide et ses boutiques.",
+      "site_officiel": "https://www.caenlamer-tourisme.fr/",
+      "note": "",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "DimiTalen",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rue_du_Vaugueux,_seen_from_the_north,_Caen,_2024.jpg",
+        "src": "img/activites/CFR/vaugueux.jpg"
+      }
+    },
+    {
+      "id": "jardin-plantes",
+      "nom": "Jardin des Plantes",
+      "emoji": "🌿",
+      "type": "balade",
+      "quartier": "Centre - nord",
+      "lat": 49.18924,
+      "lng": -0.37067,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Au printemps, quand tout fleurit, ou dans les serres par temps frais",
+      "enfants": true,
+      "texte": "Un jardin botanique du XVIIIᵉ siècle à dix minutes du château : des milliers d'espèces, des serres tropicales, des collections de plantes normandes et de grandes pelouses. Une parenthèse verte et gratuite, idéale avec des enfants.",
+      "site_officiel": "https://www.caenlamer-tourisme.fr/patrimoine-culturel/jardin-des-plantes-et-jardin-botanique/",
+      "note": "Horaires d'ouverture variables selon la saison.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Stefi123",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:P1030229_le_jardin_des_plantes_a_Caen.JPG",
+        "src": "img/activites/CFR/jardin-plantes.jpg"
+      }
+    },
+    {
+      "id": "colline-oiseaux",
+      "nom": "La Colline aux Oiseaux",
+      "emoji": "🌹",
+      "type": "balade",
+      "quartier": "Nord (Mémorial)",
+      "lat": 49.19747,
+      "lng": -0.38781,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "En juin pour la roseraie, ou juste après le Mémorial",
+      "enfants": true,
+      "texte": "Un grand parc de 17 hectares sur une ancienne décharge, transformé en mosaïque de jardins : roseraie spectaculaire, labyrinthe, jardins du monde et panorama sur la ville. Il est à deux pas du Mémorial, parfait pour respirer après la visite.",
+      "site_officiel": "https://www.caenlamer-tourisme.fr/patrimoine-culturel/parc-de-la-colline-aux-oiseaux/",
+      "note": "Chiens interdits. Crêperie et accrobranche sur place.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Roi.dagobert",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Caen_Colline_aux_Oiseaux_roseraie.JPG",
+        "src": "img/activites/CFR/colline-oiseaux.jpg"
+      }
+    },
+    {
+      "id": "presquile",
+      "nom": "Port de plaisance et Presqu'île",
+      "emoji": "⚓",
+      "type": "balade",
+      "quartier": "Bassin Saint-Pierre",
+      "lat": 49.1829,
+      "lng": -0.3546,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "En fin de journée, pour un verre au bord de l'eau",
+      "enfants": true,
+      "texte": "Le Caen d'aujourd'hui : les voiliers du bassin Saint-Pierre, les quais animés, puis la Presqu'île, ancien port industriel reconverti, avec la bibliothèque Alexis-de-Tocqueville en forme de croix, le Pavillon et les grues portuaires. Une promenade au bord de l'eau, loin des vieilles pierres.",
+      "site_officiel": "https://www.caenlamer-tourisme.fr/",
+      "note": "",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "M.Strīķis",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bassin_Saint_Pierre,_Caen,_Lower_Normandy,_France_-_panoramio.jpg",
+        "src": "img/activites/CFR/presquile.jpg"
+      }
+    },
+    {
+      "id": "vedettes-canal",
+      "nom": "Balade en bateau sur le canal",
+      "emoji": "🚤",
+      "type": "balade",
+      "quartier": "Presqu'île",
+      "lat": 49.18354,
+      "lng": -0.34301,
+      "prix": 14,
+      "prix_detail": [
+        [
+          "Adulte",
+          "14 €"
+        ],
+        [
+          "5 à 11 ans",
+          "9 €"
+        ],
+        [
+          "Moins de 5 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 14,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            11,
+            9
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant",
+      "duree": "1 h",
+      "moment": "Un après-midi ensoleillé",
+      "enfants": true,
+      "texte": "Une heure commentée sur le canal de Caen à la mer, entre grues portuaires, ponts tournants et silhouettes de l'ancienne aciérie : une autre façon de comprendre la ville. Les Vedettes caennaises proposent aussi une balade au départ de Pegasus Bridge.",
+      "site_officiel": "https://www.vedettescaennaises.com/",
+      "note": "Départs surtout de la belle saison et selon un calendrier : vérifiez les dates avant de venir.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Karldupart",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Bateau-Boedic-Canal-Caen-mer.JPG",
+        "src": "img/activites/CFR/vedettes-canal.jpg"
+      }
+    },
+    {
+      "id": "hippodrome",
+      "nom": "Courses de trot à l'hippodrome",
+      "emoji": "🐎",
+      "type": "sortir",
+      "quartier": "La Prairie",
+      "lat": 49.17741,
+      "lng": -0.36544,
+      "prix": 3,
+      "prix_detail": [
+        [
+          "Entrée",
+          "3 €"
+        ],
+        [
+          "Enfants",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "2 à 3 h",
+      "moment": "Un soir d'été, pour les nocturnes",
+      "enfants": true,
+      "texte": "L'un des plus anciens hippodromes de France réservés au trot, posé au milieu de la Prairie, à dix minutes à pied du centre. Les nocturnes de l'été, avec restauration et ambiance populaire, sont une sortie originale et très bon marché.",
+      "site_officiel": "https://www.caenlamer-tourisme.fr/loisirs/hippodrome-de-caen/",
+      "note": "Une trentaine de réunions de mars à novembre : consultez le programme.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Karldupart",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Caen_prarie_trotattel%C3%A9.jpg",
+        "src": "img/activites/CFR/hippodrome.jpg"
+      }
+    },
+    {
+      "id": "sm-caen",
+      "nom": "Match du Stade Malherbe Caen",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Venoix",
+      "lat": 49.17949,
+      "lng": -0.3968,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Place en tribune (estimation)",
+          "à partir de 10 à 15 € environ"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "2 h 30",
+      "moment": "Un soir de match de championnat",
+      "enfants": true,
+      "texte": "Le Stade Malherbe, longtemps pensionnaire de Ligue 1, joue aujourd'hui en National et vise la remontée. Au stade Michel-d'Ornano (21 000 places), les supporters restent fidèles et l'ambiance des soirs de match est chaleureuse, pour un prix doux.",
+      "site_officiel": "https://www.smcaen.fr/",
+      "note": "Billets sur la billetterie officielle du club.",
+      "a_verifier": false,
+      "club": "SM Caen",
+      "photo": {
+        "auteur": "Killian Hoorelbeke",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vue_densemble_dornano.JPG",
+        "src": "img/activites/CFR/sm-caen.jpg"
+      }
+    },
+    {
+      "id": "festyland",
+      "nom": "Festyland, parc d'attractions",
+      "emoji": "🎢",
+      "type": "sortir",
+      "quartier": "Bretteville-l'Orgueilleuse (15 min)",
+      "lat": 49.18173,
+      "lng": -0.42105,
+      "prix": 25,
+      "prix_detail": [
+        [
+          "Adulte",
+          "25 €"
+        ],
+        [
+          "Tarif réduit",
+          "22 €"
+        ],
+        [
+          "Moins de 95 cm",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 25,
+        "enfants": [
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "en ligne la veille",
+      "duree": "Une journée",
+      "moment": "Un jour de beau temps, avec des enfants",
+      "enfants": true,
+      "texte": "Le grand parc d'attractions de Normandie, aux portes de Caen : 28 attractions réparties en univers qui racontent l'histoire de la région, des Vikings à la Belle Époque. Familial et sans la foule des grands parcs.",
+      "site_officiel": "https://festyland.com/",
+      "note": "Ouvert seulement d'avril à l'automne : vérifiez le calendrier.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Suzelfe",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Festyland-Moyen%C3%82ge(3).jpg",
+        "src": "img/activites/CFR/festyland.jpg"
+      }
+    },
+    {
+      "id": "ornavik",
+      "nom": "Ornavik, village viking",
+      "emoji": "🛡️",
+      "type": "culture",
+      "quartier": "Hérouville-Saint-Clair (15 min)",
+      "lat": 49.21772,
+      "lng": -0.31232,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Adulte",
+          "12 à 18 € selon les animations"
+        ],
+        [
+          "Enfant",
+          "9 à 12 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "2 à 3 h",
+      "moment": "Un week-end de fête viking",
+      "enfants": true,
+      "texte": "Un village reconstruit par des passionnés d'archéologie : longue maison viking de 40 mètres, ferme carolingienne, forge, ateliers. Les artisans en costume font revivre les gestes de l'époque. Une sortie vivante pour comprendre d'où vient la Normandie.",
+      "site_officiel": "https://www.ornavik.fr/",
+      "note": "Ouvert seulement à la belle saison (à partir de mi-avril), surtout les week-ends et pendant les vacances : vérifiez les dates.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Pascal Radigue",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maison_viking_de_S%C3%A4by_-Ornavik_-_septembre_2016.jpg",
+        "src": "img/activites/CFR/ornavik.jpg"
+      }
+    },
+    {
+      "id": "pegasus-bridge",
+      "nom": "Pegasus Bridge",
+      "emoji": "🌉",
+      "type": "culture",
+      "quartier": "Bénouville (15 min)",
+      "lat": 49.24252,
+      "lng": -0.2745,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Pont et parc",
+          "gratuit"
+        ],
+        [
+          "Mémorial Pegasus",
+          "10,50 € (fermé jusqu'en mai 2027)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "En route vers la plage de Ouistreham",
+      "enfants": true,
+      "texte": "Le premier lieu libéré de France, dans la nuit du 5 au 6 juin 1944, par des planeurs britanniques posés à quelques mètres du pont. Le pont d'origine, la réplique d'un planeur Horsa et le café Gondrée, première maison libérée, font de ce petit coin un lieu chargé d'émotion.",
+      "site_officiel": "https://www.memorial-pegasus.com/",
+      "note": "Le musée Mémorial Pegasus est fermé pour travaux jusqu'en mai 2027 ; le pont et le parc restent accessibles.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Kev22",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:B%C3%A9nouville_-_Pegasus_Bridge_04.jpg",
+        "src": "img/activites/CFR/pegasus-bridge.jpg"
+      }
+    },
+    {
+      "id": "ouistreham",
+      "nom": "Plage de Ouistreham Riva-Bella",
+      "emoji": "🏖️",
+      "type": "plage",
+      "quartier": "Ouistreham (20 min)",
+      "lat": 49.29143,
+      "lng": -0.2643,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Plage",
+          "gratuite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "Un après-midi d'été, ou à marée basse pour la balade",
+      "enfants": true,
+      "texte": "La plage de Caen, au bout du canal : une immense étendue de sable fin bordée de cabines et de villas, qui fut aussi Sword Beach le 6 juin 1944. Baignade, char à voile, balade jusqu'au phare… et des moules-frites face à la mer pour finir.",
+      "site_officiel": "https://www.caenlamer-tourisme.fr/",
+      "note": "Bus n° 1 depuis le centre de Caen (environ 40 min).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Florian Pépellin",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Promenade_Plage_de_Ouistreham_%C3%A0_midi_(juillet_2025).JPG",
+        "src": "img/activites/CFR/ouistreham.jpg"
+      }
+    },
+    {
+      "id": "juno-beach",
+      "nom": "Centre Juno Beach",
+      "emoji": "🍁",
+      "type": "culture",
+      "quartier": "Courseulles-sur-Mer (30 min)",
+      "lat": 49.33649,
+      "lng": -0.46162,
+      "prix": 9,
+      "prix_detail": [
+        [
+          "Adulte",
+          "9 €"
+        ],
+        [
+          "Musée + visite des bunkers",
+          "13,50 €"
+        ],
+        [
+          "Tarif réduit (jeunes, étudiants)",
+          "7 €"
+        ],
+        [
+          "Moins de 8 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 9,
+        "enfants": [
+          [
+            7,
+            0
+          ],
+          [
+            17,
+            7
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30 à 2 h",
+      "moment": "Avec la visite guidée des bunkers, au bord de la plage",
+      "enfants": true,
+      "texte": "Le seul musée canadien des plages du Débarquement, accueilli par de jeunes guides canadiens passionnés. On y découvre l'histoire des 14 000 Canadiens débarqués à Juno Beach, puis on marche sur la plage elle-même, entre dunes et bunkers.",
+      "site_officiel": "https://www.junobeach.org/",
+      "note": "Horaires réduits en hiver : vérifiez avant de venir.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Dr. Alexander Mayer",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Juno_Beach_Centre.JPG",
+        "src": "img/activites/CFR/juno-beach.jpg"
+      }
+    },
+    {
+      "id": "arromanches",
+      "nom": "Arromanches et le port artificiel",
+      "emoji": "🎬",
+      "type": "vue",
+      "quartier": "Arromanches (40 min)",
+      "lat": 49.33864,
+      "lng": -0.6178,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Arromanches 360 (film)",
+          "7 €"
+        ],
+        [
+          "10 à 18 ans",
+          "6 €"
+        ],
+        [
+          "Moins de 10 ans",
+          "gratuit"
+        ],
+        [
+          "Falaises et plage",
+          "gratuites"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7,
+        "enfants": [
+          [
+            9,
+            0
+          ],
+          [
+            18,
+            6
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "2 h",
+      "moment": "À marée basse, quand les caissons du port émergent",
+      "enfants": true,
+      "texte": "Face à la mer, les restes du port Mulberry, construit en quelques jours par les Alliés, émergent encore des vagues. Montez au cinéma circulaire Arromanches 360 : 20 minutes d'images d'archives projetées sur neuf écrans, une immersion très forte dans la bataille de Normandie.",
+      "site_officiel": "https://www.arromanches360.com/",
+      "note": "Billet combiné avec le Mémorial de Caen : 24 €.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Myrabella",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Arromanches-les-Bains_port_artificiel_Mulberry.jpg",
+        "src": "img/activites/CFR/arromanches.jpg"
+      }
+    },
+    {
+      "id": "cimetiere-americain",
+      "nom": "Cimetière américain et Omaha Beach",
+      "emoji": "🇺🇸",
+      "type": "culture",
+      "quartier": "Colleville-sur-Mer (50 min)",
+      "lat": 49.35896,
+      "lng": -0.85441,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuite (réservation gratuite d'avril à août)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, d'avril à août",
+      "duree": "1 h 30 à 2 h",
+      "moment": "Le matin, puis descendre sur la plage d'Omaha",
+      "enfants": true,
+      "texte": "Près de 9 400 croix et étoiles de David alignées sur la falaise qui domine Omaha Beach : l'un des lieux les plus émouvants de Normandie. Le centre d'accueil raconte des destins individuels, puis un sentier descend vers la plage où tant de soldats sont tombés le 6 juin 1944.",
+      "site_officiel": "https://www.abmc.gov/normandy-reservations/",
+      "note": "Réservation gratuite obligatoire du 1er avril au 31 août (site de l'ABMC).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Myrabella",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Cimetiere_americain_Colleville-sur-Mer.jpg",
+        "src": "img/activites/CFR/cimetiere-americain.jpg"
+      }
+    },
+    {
+      "id": "pointe-du-hoc",
+      "nom": "La Pointe du Hoc",
+      "emoji": "🪨",
+      "type": "vue",
+      "quartier": "Cricqueville-en-Bessin (1 h)",
+      "lat": 49.39719,
+      "lng": -0.98927,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Par temps clair, avec le vent du large",
+      "enfants": true,
+      "texte": "Une falaise de 30 mètres que les Rangers américains ont escaladée à la corde sous le feu ennemi. Le sol est resté labouré de cratères de bombes, entre bunkers éventrés et vue vertigineuse sur la mer : un paysage unique au monde.",
+      "site_officiel": "https://www.abmc.gov/",
+      "note": "Restez sur les chemins : le bord de la falaise est fragile.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Myrabella",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:03_Pointe_du_Hoc_bunker.jpg",
+        "src": "img/activites/CFR/pointe-du-hoc.jpg"
+      }
+    },
+    {
+      "id": "bayeux",
+      "nom": "Bayeux, sa cathédrale et sa vieille ville",
+      "emoji": "🧵",
+      "type": "culture",
+      "quartier": "Bayeux (25 min en train)",
+      "lat": 49.27547,
+      "lng": -0.70347,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Cathédrale",
+          "gratuite"
+        ],
+        [
+          "Exposition immersive « De lin et de laine »",
+          "7 €"
+        ],
+        [
+          "Moins de 18 ans",
+          "4 €"
+        ],
+        [
+          "Moins de 10 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7,
+        "enfants": [
+          [
+            9,
+            0
+          ],
+          [
+            17,
+            4
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "Une demi-journée",
+      "moment": "Une journée de semaine, en train depuis Caen",
+      "enfants": true,
+      "texte": "Épargnée par la guerre, Bayeux a gardé intactes ses rues médiévales, ses moulins au bord de l'Aure et une cathédrale gothique immense. La célèbre Tapisserie est en travaux de rénovation de son musée : une exposition immersive à l'Hôtel du Doyen vous fait entrer au cœur de ses fils de lin et de laine.",
+      "site_officiel": "https://www.bayeuxmuseum.com/",
+      "note": "La Tapisserie de Bayeux n'est pas visible avant la réouverture de son musée, prévue à l'automne 2027. L'exposition immersive est ouverte jusqu'au 19 septembre 2027.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jebulon",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Aure_watermill_Bayeux.jpg",
+        "src": "img/activites/CFR/bayeux.jpg"
+      }
+    },
+    {
+      "id": "mont-saint-michel",
+      "nom": "Le Mont-Saint-Michel",
+      "emoji": "🏔️",
+      "type": "nature",
+      "quartier": "Manche (1 h 30)",
+      "lat": 48.63606,
+      "lng": -1.51152,
+      "prix": 13,
+      "prix_detail": [
+        [
+          "Abbaye, adulte",
+          "13 €"
+        ],
+        [
+          "Moins de 26 ans (Union européenne)",
+          "gratuit"
+        ],
+        [
+          "Village et remparts",
+          "gratuits"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 13,
+        "enfants": [
+          [
+            25,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant en été",
+      "duree": "Une journée",
+      "moment": "Tôt le matin ou en fin de journée, pour éviter la foule ; un soir de grande marée",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La merveille de l'Occident, à une heure et demie de Caen : une abbaye perchée sur un rocher au milieu d'une baie aux marées parmi les plus fortes d'Europe. Montez la Grande Rue, visitez l'abbaye et ses cloîtres suspendus, puis regardez la mer monter depuis les remparts.",
+      "site_officiel": "https://www.abbaye-mont-saint-michel.fr/",
+      "note": "Parking puis navette gratuite jusqu'au Mont. Billet de l'abbaye à réserver en ligne en été.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Giladtop",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_at_sunset,_April_2025.jpg",
+        "src": "img/activites/CFR/mont-saint-michel.jpg"
+      }
+    },
+    {
+      "id": "honfleur",
+      "nom": "Honfleur et son Vieux Bassin",
+      "emoji": "⛵",
+      "type": "balade",
+      "quartier": "Honfleur (50 min)",
+      "lat": 49.41961,
+      "lng": 0.23276,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "En fin d'après-midi, quand la lumière dore les façades",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le port le plus photogénique de Normandie : de hautes maisons étroites aux façades d'ardoise se reflètent dans le Vieux Bassin, là où sont nés les impressionnistes. Ne manquez pas l'église Sainte-Catherine, tout en bois, construite par des charpentiers de marine.",
+      "site_officiel": "https://www.ot-honfleur.fr/",
+      "note": "",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Rebexho",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vieux_bassin_Honfleur.JPG",
+        "src": "img/activites/CFR/honfleur.jpg"
+      }
+    },
+    {
+      "id": "deauville",
+      "nom": "Deauville et Trouville",
+      "emoji": "⛱️",
+      "type": "plage",
+      "quartier": "Deauville (45 min)",
+      "lat": 49.3608,
+      "lng": 0.06658,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Plage et Planches",
+          "gratuites"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "Un week-end ensoleillé, en passant le pont vers Trouville pour le marché aux poissons",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Les célèbres Planches et leurs parasols multicolores, les villas Belle Époque, le casino et les cabines aux noms de stars : Deauville, c'est le chic normand. Traversez la Touques à pied vers Trouville, sa voisine plus populaire, pour son marché aux poissons et sa plage de cinéma.",
+      "site_officiel": "https://www.indeauville.fr/",
+      "note": "",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Guillaume Paumier",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parasols_on_the_beach_in_Deauville_008.jpg",
+        "src": "img/activites/CFR/deauville.jpg"
+      }
+    },
+    {
+      "id": "calvados-drouin",
+      "nom": "Distillerie de calvados Christian Drouin",
+      "emoji": "🍏",
+      "type": "culture",
+      "quartier": "Pays d'Auge (45 min)",
+      "lat": 49.30457,
+      "lng": 0.16532,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Visite et dégustation",
+          "gratuites"
+        ],
+        [
+          "Visite d'exception",
+          "45 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "sur_place",
+      "duree": "1 h",
+      "moment": "Au printemps, quand les pommiers sont en fleurs",
+      "enfants": false,
+      "texte": "Une maison familiale à colombages au milieu des vergers du Pays d'Auge : pressoir, alambics, chais où vieillissent les calvados… La visite, suivie d'une dégustation, est gratuite. La carte postale normande dans toute sa splendeur.",
+      "site_officiel": "https://www.calvados-drouin.com/",
+      "note": "L'abus d'alcool est dangereux pour la santé ; prévoyez un conducteur qui ne boit pas.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Philippe Alès",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Tilleul_(France),_apple_orchard_with_grazing_cows.JPG",
+        "src": "img/activites/CFR/calvados-drouin.jpg"
+      }
+    },
+    {
+      "id": "suisse-normande",
+      "nom": "La Suisse normande",
+      "emoji": "🧗",
+      "type": "nature",
+      "quartier": "Clécy (40 min)",
+      "lat": 48.92963,
+      "lng": -0.4764,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuite"
+        ],
+        [
+          "Canoë sur l'Orne",
+          "environ 15 à 25 € (en saison)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée à une journée",
+      "moment": "Un jour de printemps ou d'été",
+      "enfants": true,
+      "texte": "Des gorges et des falaises au bord de l'Orne, inattendues en Normandie. Grimpez au Pain de Sucre pour sa vue sur la vallée, descendez la rivière en canoë ou regardez les grimpeurs et les parapentistes au-dessus de Clécy. Le bol d'air nature de la région.",
+      "site_officiel": "https://www.suisse-normande-tourisme.com/",
+      "note": "Pas de transport en commun pratique : venez en voiture.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Osbern",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Suisse_Normande_Orne.jpg",
+        "src": "img/activites/CFR/suisse-normande.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "centre",
+      "nom": "Saint-Pierre (centre historique)",
+      "lat": 49.1838,
+      "lng": -0.3615,
+      "texte": "Le cœur de Caen, au pied du château : église Saint-Pierre, rues piétonnes commerçantes, restaurants et office de tourisme. Tout se fait à pied, et le tram passe à côté. Le meilleur choix pour un premier séjour."
+    },
+    {
+      "id": "vaugueux",
+      "nom": "Vaugueux (pied du château)",
+      "lat": 49.1858,
+      "lng": -0.36,
+      "texte": "Le petit quartier médiéval aux maisons à pans de bois, collé au château : charmant, animé le soir grâce à ses terrasses, mais parfois bruyant tard en fin de semaine."
+    },
+    {
+      "id": "saint-sauveur",
+      "nom": "Saint-Sauveur et Abbaye aux Hommes",
+      "lat": 49.1826,
+      "lng": -0.37,
+      "texte": "Le Caen élégant et calme : belles demeures en pierre de Caen, place Saint-Sauveur et son marché du vendredi, rue Écuyère et ses bars, à deux pas de l'Abbaye aux Hommes."
+    },
+    {
+      "id": "port",
+      "nom": "Quai Vendeuvre (port de plaisance)",
+      "lat": 49.183,
+      "lng": -0.353,
+      "texte": "Le quartier du port de plaisance : quais animés, brasseries, et la Presqu'île en pleine transformation. Pratique, entre le centre et la gare, avec des hôtels récents."
+    },
+    {
+      "id": "gare",
+      "nom": "Caen-Gare (rive droite)",
+      "lat": 49.1775,
+      "lng": -0.35,
+      "texte": "Autour de la gare, de l'autre côté de l'Orne : les hôtels y sont souvent moins chers, et le tram rejoint le centre en quelques minutes. Pratique pour partir en train vers Bayeux ou les plages."
+    },
+    {
+      "id": "ouistreham",
+      "nom": "Ouistreham Riva-Bella (bord de mer)",
+      "lat": 49.2895,
+      "lng": -0.26,
+      "texte": "Pour dormir face à la mer, à 15 km du centre : grande plage, casino, port et ferries pour l'Angleterre. Idéal l'été pour combiner plage et plages du Débarquement ; le bus n° 1 rejoint Caen."
+    }
+  ],
+  "hotel_petit_prix_max": 80,
+  "restaurants": [
+    {
+      "id": "la-ficelle",
+      "nom": "Crêperie La Ficelle",
+      "emoji": "🥞",
+      "gamme": "petit",
+      "genre": "Crêpes et galettes",
+      "quartier": "Centre - Saint-Jean",
+      "adresse": "47 rue de Bernières, 14000 Caen",
+      "lat": 49.18233,
+      "lng": -0.3592,
+      "prix": "12 à 20 €",
+      "prix_min": 12,
+      "texte": "La crêperie préférée des Caennais : galettes de sarrasin bien croustillantes garnies de produits normands (camembert, andouille, pommes), crêpes sucrées au caramel au beurre salé, et une belle cave à cidres du Pays d'Auge. Simple, généreux et pas cher.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le samedi soir",
+      "photo": {
+        "auteur": "Arnaud 25",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Galette_de_sarrasin_compl%C3%A8te_bretonne.jpg",
+        "src": "img/restos/CFR/la-ficelle.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "mian-mian",
+      "nom": "Mian Mian",
+      "emoji": "🍜",
+      "gamme": "petit",
+      "genre": "Soupes de nouilles asiatiques",
+      "quartier": "Centre - château",
+      "adresse": "9 rue de Geôle, 14000 Caen",
+      "lat": 49.18431,
+      "lng": -0.36202,
+      "prix": "12 à 20 €",
+      "prix_min": 12,
+      "texte": "Une petite cantine asiatique au pied du château, connue pour ses grands bols de soupe de nouilles (au canard laqué, aux crevettes), ses bo buns et ses nems. Copieux, réconfortant, très bon marché, et parfait après une visite des remparts.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation : venez tôt, la salle est petite",
+      "photo": {
+        "auteur": "Aerous",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pansit_Bihon_with_lots_of_carrots.jpg",
+        "src": "img/restos/CFR/mian-mian.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "le-potager",
+      "nom": "Le Potager",
+      "emoji": "🫓",
+      "gamme": "petit",
+      "genre": "Cuisine persane",
+      "quartier": "Centre - Saint-Jean",
+      "adresse": "35 boulevard Maréchal-Leclerc, 14000 Caen",
+      "lat": 49.18191,
+      "lng": -0.36156,
+      "prix": "15 à 25 €",
+      "prix_min": 15,
+      "texte": "Une table iranienne familiale et chaleureuse : riz au safran, ragoûts aux herbes, brochettes grillées et desserts à l'eau de rose. Une cuisine parfumée et généreuse, très appréciée des Caennais, à prix doux.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le week-end",
+      "photo": {
+        "auteur": "Rkarimiy",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sayda_Vegan_karaj_Food.jpg",
+        "src": "img/restos/CFR/le-potager.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "benazir",
+      "nom": "Benazir",
+      "emoji": "🍛",
+      "gamme": "petit",
+      "genre": "Cuisine indienne et pakistanaise",
+      "quartier": "Gare - rive droite",
+      "adresse": "45 avenue du Six-Juin, 14000 Caen",
+      "lat": 49.17866,
+      "lng": -0.3533,
+      "prix": "15 à 25 €",
+      "prix_min": 15,
+      "texte": "Le restaurant indien que tout Caen connaît : butter chicken fondant, agneau karahi, naans au fromage tout juste sortis du four tandoor. Les plats tournent autour de 16 à 18 €, servis avec le sourire, à deux pas de la gare.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le week-end",
+      "photo": {
+        "auteur": "Miscellaneous contributor",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_with_Garlic_Naan.jpg",
+        "src": "img/restos/CFR/benazir.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "canaglia",
+      "nom": "Pizzeria Canaglia",
+      "emoji": "🍕",
+      "gamme": "petit",
+      "genre": "Pizzas napolitaines et cocktails",
+      "quartier": "Saint-Sauveur",
+      "adresse": "5 rue Écuyère, 14000 Caen",
+      "lat": 49.18192,
+      "lng": -0.36753,
+      "prix": "12 à 22 €",
+      "prix_min": 12,
+      "texte": "Des pizzas napolitaines à pâte légère et bords gonflés, avec mozzarella fior di latte et produits italiens : de 10 € la margherita à 14 € les classiques. Le bar à cocktails fait de la soirée une vraie sortie.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 jours avant le week-end",
+      "photo": {
+        "auteur": "Thomas",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pizza_Napoletana_(33247617972).jpg",
+        "src": "img/restos/CFR/canaglia.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "lembroche",
+      "nom": "L'Embroche",
+      "emoji": "🍲",
+      "gamme": "petit",
+      "genre": "Cuisine normande et tripes",
+      "quartier": "Vaugueux",
+      "adresse": "17 rue Porte-au-Berger, 14000 Caen",
+      "lat": 49.18526,
+      "lng": -0.36015,
+      "prix": "15 à 30 €",
+      "prix_min": 15,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le Gault&Millau",
+      "texte": "Le bon endroit pour goûter les fameuses tripes à la mode de Caen, ici primées « Tripière d'or » trois années de suite. Cuisine traditionnelle maison (camembert rôti, entrecôte sauce camembert) et l'une des terrasses les plus courues du Vaugueux.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, et 2 à 3 jours avant pour la terrasse en été",
+      "photo": {
+        "auteur": "Andy Li",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Tripes_%C3%A0_la_mode_de_Caen,_Boucherie_Sabot_-_El_Olivo_2025-03-23.jpg",
+        "src": "img/restos/CFR/lembroche.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "bouchon-vaugueux",
+      "nom": "Le Bouchon du Vaugueux",
+      "emoji": "🍷",
+      "gamme": "moyen",
+      "genre": "Bistrot de terroir",
+      "quartier": "Vaugueux",
+      "adresse": "12 rue Graindorge, 14000 Caen",
+      "lat": 49.18495,
+      "lng": -0.3596,
+      "prix": "26 à 39 €",
+      "prix_min": 26,
+      "badges": [
+        "recompense",
+        "institution"
+      ],
+      "recompense": "11,5/20 au Gault&Millau",
+      "texte": "Derrière sa façade rouge, à l'entrée du Vaugueux, le bistrot gourmand le plus apprécié de Caen : cuisine du marché revisitée, produits de petits producteurs normands, vins choisis avec soin. Petite salle, grande ambiance.",
+      "reservation": "indispensable",
+      "reservation_delai": "3 à 5 jours avant (souvent complet le week-end)",
+      "photo": {
+        "auteur": "Chabe01",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rue_Vaugueux_-_Caen_(FR14)_-_2021-11-13_-_2.jpg",
+        "src": "img/restos/CFR/bouchon-vaugueux.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "le-mancel",
+      "nom": "Le Mancel",
+      "emoji": "🏰",
+      "gamme": "moyen",
+      "genre": "Bistronomie au château",
+      "quartier": "Centre - château",
+      "adresse": "Château de Caen, 14000 Caen",
+      "lat": 49.18568,
+      "lng": -0.3616,
+      "prix": "25 à 40 €",
+      "prix_min": 25,
+      "texte": "Le restaurant du château de Caen, logé dans ses remparts : cuisine de terroir bien tournée par un chef caennais, deux terrasses sur la cour du château et le jardin des sculptures, et un rooftop avec vue plongeante sur la ville aux beaux jours.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, plus tôt pour le rooftop en été",
+      "photo": {
+        "auteur": "Andy Li",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_roof_of_Le_Mancel_Restaurant_du_Ch%C3%A2teau_2025-03-28.jpg",
+        "src": "img/restos/CFR/le-mancel.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "le-carlotta",
+      "nom": "Le Carlotta",
+      "emoji": "🦪",
+      "gamme": "moyen",
+      "genre": "Brasserie de la mer",
+      "quartier": "Bassin Saint-Pierre",
+      "adresse": "16 quai Vendeuvre, 14000 Caen",
+      "lat": 49.1833,
+      "lng": -0.35671,
+      "prix": "30 à 50 €",
+      "prix_min": 30,
+      "badges": [
+        "recompense",
+        "institution"
+      ],
+      "recompense": "11/20 au Gault&Millau",
+      "texte": "La grande brasserie des Caennais depuis plus de trente ans, face au port, dans une salle Art nouveau. Plateaux de fruits de mer, bulots, poissons, tripes à la mode de Caen et pièces du boucher : un classique toujours bien fait, ouvert tous les jours.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le week-end",
+      "photo": {
+        "auteur": "Karldupart",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Caen_pavillonsavare_bassinsaintpierre.jpg",
+        "src": "img/restos/CFR/le-carlotta.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "boeuf-cow",
+      "nom": "Bœuf & Cow",
+      "emoji": "🥩",
+      "gamme": "moyen",
+      "genre": "Viandes normandes et burgers",
+      "quartier": "Centre - Saint-Pierre",
+      "adresse": "6 boulevard des Alliés, 14000 Caen",
+      "lat": 49.18343,
+      "lng": -0.36042,
+      "prix": "20 à 40 €",
+      "prix_min": 20,
+      "texte": "Des viandes de bêtes élevées en Normandie, travaillées maison : pièces de bœuf grillées, tartares, burgers généreux, avec vue sur l'église Saint-Pierre. L'une des adresses les plus plébiscitées de la ville, à prix raisonnables.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 jours avant le week-end",
+      "photo": {
+        "auteur": "Missvain",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Reel_and_Brand_-_September_2021_-_Sarah_Stierch_05.jpg",
+        "src": "img/restos/CFR/boeuf-cow.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "monsieur-louis",
+      "nom": "Monsieur Louis",
+      "emoji": "🥂",
+      "gamme": "moyen",
+      "genre": "Cuisine normande",
+      "quartier": "Saint-Sauveur",
+      "adresse": "11 place Saint-Sauveur, 14000 Caen",
+      "lat": 49.1828,
+      "lng": -0.3685,
+      "prix": "25 à 45 €",
+      "prix_min": 25,
+      "texte": "Une table élégante sur la plus jolie place du vieux Caen, avec boiseries, rosaces et bibliothèque. La carte fait la part belle à la Normandie : huîtres d'Asnelles, Saint-Jacques, camembert, ris de veau… La terrasse sur la place est un régal les jours de marché.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le week-end",
+      "photo": {
+        "auteur": "Florian Pépellin",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Place_et_rue_Saint-Sauveur_de_Caen_en_soir%C3%A9e_(juillet_2025).JPG",
+        "src": "img/restos/CFR/monsieur-louis.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "cave-huitres",
+      "nom": "La Cave à Huîtres",
+      "emoji": "🦪",
+      "gamme": "moyen",
+      "genre": "Bar à huîtres",
+      "quartier": "Bassin Saint-Pierre",
+      "adresse": "24 quai Vendeuvre, 14000 Caen",
+      "lat": 49.18292,
+      "lng": -0.35583,
+      "prix": "20 à 35 €",
+      "prix_min": 20,
+      "texte": "Des huîtres d'Asnelles et d'Isigny, tout droit des parcs normands, à déguster sur le port avec un verre de vin blanc ou de cidre, et des planches à partager. Simple et iodé, l'apéritif parfait face aux bateaux.",
+      "reservation": "sur_place",
+      "reservation_delai": "possible pour les groupes ; sinon venez à l'heure de l'apéritif",
+      "photo": {
+        "auteur": "David Monniaux",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Oysters_p1040741.jpg",
+        "src": "img/restos/CFR/cave-huitres.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "a-contre-sens",
+      "nom": "A Contre Sens",
+      "emoji": "✨",
+      "gamme": "haut",
+      "genre": "Cuisine créative",
+      "quartier": "Presqu'île",
+      "adresse": "37 quai François-Mitterrand, 14000 Caen",
+      "lat": 49.18159,
+      "lng": -0.34993,
+      "prix": "52 à 98 €",
+      "prix_min": 52,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin",
+      "texte": "La table d'Anthony Caillot, longtemps étoilée, a retrouvé une nouvelle maison sur la Presqu'île : bois blond, cuisine ouverte et menus « Intuition » qui changent au gré du marché. Une cuisine créative et contrastée, parmi les plus personnelles de Normandie.",
+      "reservation": "indispensable",
+      "reservation_delai": "1 à 2 semaines avant",
+      "photo": {
+        "auteur": "Bex Walton from London, England",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Seven-course_tasting_menu_at_Monstera_Bistro,_Ljubljana_(48702049837).jpg",
+        "src": "img/restos/CFR/a-contre-sens.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "stephane-carbone",
+      "nom": "Stéphane Carbone",
+      "emoji": "🍽️",
+      "gamme": "haut",
+      "genre": "Grande cuisine d'auteur",
+      "quartier": "Bassin Saint-Pierre",
+      "adresse": "14 rue de Courtonne, 14000 Caen",
+      "lat": 49.18435,
+      "lng": -0.35445,
+      "prix": "36 à 80 €",
+      "prix_min": 36,
+      "badges": [
+        "recompense",
+        "institution"
+      ],
+      "recompense": "12/20 au Gault&Millau",
+      "texte": "Une institution chic à deux pas du port, pour les grandes occasions : produits nobles, assiettes travaillées comme des tableaux, menus de saison et accords mets-vins. Un service attentionné dans une salle feutrée.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant le week-end",
+      "photo": {
+        "auteur": "Bex Walton from London, England",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Seven-course_tasting_menu_at_Monstera_Bistro,_Ljubljana_(48701367492).jpg",
+        "src": "img/restos/CFR/stephane-carbone.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "simplexite",
+      "nom": "Simplexité",
+      "emoji": "🌱",
+      "gamme": "haut",
+      "genre": "Cuisine moderne de saison",
+      "quartier": "Saint-Martin",
+      "adresse": "102 rue Saint-Martin, 14000 Caen",
+      "lat": 49.18264,
+      "lng": -0.37365,
+      "prix": "29 à 64 €",
+      "prix_min": 29,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "12/20 au Gault&Millau",
+      "texte": "Le chef Maxime Le Gallo signe une cuisine personnelle et inventive, servie en menus à 4 ou 5 temps le soir (54 et 64 €), plus abordable le midi. Une salle intime, une démarche éco-responsable et l'une des meilleures notes de clients de la ville.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant",
+      "photo": {
+        "auteur": "Bex Walton from London, England",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Seven-course_tasting_menu_at_Monstera_Bistro,_Ljubljana_(48701551773).jpg",
+        "src": "img/restos/CFR/simplexite.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "magma",
+      "nom": "Magma",
+      "emoji": "🔥",
+      "gamme": "haut",
+      "genre": "Menus surprises",
+      "quartier": "Saint-Martin",
+      "adresse": "24 rue Saint-Manvieu, 14000 Caen",
+      "lat": 49.18294,
+      "lng": -0.37137,
+      "prix": "23 à 82 €",
+      "prix_min": 23,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "12/20 au Gault&Millau",
+      "texte": "L'adresse branchée de Caen : un ancien chef de château a ouvert ici une table aux matériaux bruts, où l'on se laisse guider par des menus « cachés » qui changent avec les saisons. Bien exécuté, surprenant et parfait pour un dîner en amoureux.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant le week-end",
+      "photo": {
+        "auteur": "Bex Walton from London, England",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Seven-course_tasting_menu_at_Monstera_Bistro,_Ljubljana_(48702042632).jpg",
+        "src": "img/restos/CFR/magma.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "sequence",
+      "nom": "Séquence",
+      "emoji": "🍇",
+      "gamme": "haut",
+      "genre": "Cuisine moderne et bar à vins",
+      "quartier": "Gare - rive droite",
+      "adresse": "6 rue du 11-Novembre, 14000 Caen",
+      "lat": 49.1778,
+      "lng": -0.35876,
+      "prix": "39 à 75 €",
+      "prix_min": 39,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "11/20 au Gault&Millau",
+      "texte": "Une table moderne doublée d'un bar à vins, de l'autre côté de l'Orne : assiettes précises et créatives, belle carte de vins nature et ambiance décontractée. Le bon compromis entre gastronomie et soirée entre amis.",
+      "reservation": "conseille",
+      "reservation_delai": "3 à 4 jours avant le week-end",
+      "photo": {
+        "auteur": "Ajacquet69390",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vsop_gourmet_lyon.jpg",
+        "src": "img/restos/CFR/sequence.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "table-hotes-ouistreham",
+      "nom": "La Table d'Hôtes",
+      "emoji": "🐟",
+      "gamme": "haut",
+      "genre": "Cuisine de la mer",
+      "quartier": "Ouistreham (20 min)",
+      "adresse": "10 avenue du Général-Leclerc, 14150 Ouistreham",
+      "lat": 49.28348,
+      "lng": -0.25904,
+      "prix": "30 à 60 €",
+      "prix_min": 30,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "13,5/20 au Gault&Millau",
+      "texte": "La meilleure table de la côte près de Caen : un chef passé par la Ferme Saint-Siméon de Honfleur y rend hommage à la mer normande, bar taillé au couteau, retour de pêche du jour… À combiner avec une balade sur la plage de Ouistreham.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant le week-end",
+      "photo": {
+        "auteur": "PattayaPatrol",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:DFC_1189_Pan-seared_salmon_fillet_served_with_creamy_mashed_potatoes_a_lime_wedge_and_a_side_of_sauce.jpg",
+        "src": "img/restos/CFR/table-hotes-ouistreham.jpg",
+        "illustration": true
+      }
+    }
+  ]
+}
