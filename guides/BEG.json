@@ -1,0 +1,1355 @@
+{
+  "city_code": "BEG",
+  "ville": "Belgrade",
+  "statut": "préparé en autonomie, prix relevés le 06/12/2026 (1 € ≈ 117 dinars)",
+  "verifie_le": "2026-12-06",
+  "avant_de_partir": "Pas de visa : la carte d'identité ou le passeport suffit pour un séjour de moins de 90 jours, à condition d'être valable pendant tout le séjour (un document déclaré perdu ou volé, même retrouvé, est refusé). Vérifiez que la police tamponne bien votre entrée. La Serbie n'est pas dans l'Union européenne : le ministère des Affaires étrangères demande d'avoir une assurance qui couvre les frais médicaux et le rapatriement. On paie en dinars (1 € ≈ 117 dinars) ; tout le pays est en vigilance normale.",
+  "transport": "le bus ou le tram (gratuits à Belgrade)",
+  "prix_match": 6,
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "hotel_petit_prix_max": 60,
+  "activites": [
+    {
+      "id": "kalemegdan",
+      "nom": "La forteresse de Kalemegdan et le Vainqueur",
+      "emoji": "🏰",
+      "type": "vue",
+      "quartier": "Kalemegdan (Stari Grad)",
+      "lat": 44.82303,
+      "lng": 20.44771,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Parc et remparts",
+          "gratuit"
+        ],
+        [
+          "Billet 5 lieux (tour Nebojša, tour de l'Horloge, puits romain, grande poudrière, bunker)",
+          "450 dinars (≈ 3,80 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "2 h",
+      "moment": "En fin d'après-midi, pour le coucher du soleil sur le confluent depuis la statue du Vainqueur",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le balcon de Belgrade : une immense forteresse posée au-dessus du confluent de la Save et du Danube, avec remparts, portes ottomanes et allées de parc où toute la ville vient se promener. Au bout, la statue du Vainqueur regarde les deux fleuves et les tours de Novi Beograd : le coucher du soleil y est un rendez-vous quotidien, et entièrement gratuit.",
+      "site_officiel": "https://www.beogradskatvrdjava.co.rs/",
+      "note": "Parc ouvert jour et nuit. Les lieux payants (tour Nebojša, puits romain, poudrière…) ouvrent de 10 h à 17 h en hiver, de 11 h à 19 h en été, fermés le lundi (et le mardi pour la tour Nebojša).",
+      "a_verifier": false
+    },
+    {
+      "id": "ruzica",
+      "nom": "Les églises Ružica et Sainte-Petka",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Kalemegdan (ville basse)",
+      "lat": 44.8255,
+      "lng": 20.4513,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "30 min",
+      "moment": "En descendant de la forteresse vers le Danube",
+      "enfants": true,
+      "texte": "Deux petites églises cachées dans les remparts de la ville basse : Ružica, dont les lustres ont été fabriqués par des soldats avec des douilles d'obus et des sabres de la Grande Guerre, et juste à côté la chapelle Sainte-Petka, couverte de mosaïques dorées, construite sur une source que les Belgradois disent miraculeuse.",
+      "site_officiel": "https://www.beogradskatvrdjava.co.rs/",
+      "note": "Tenue correcte (épaules couvertes) ; photos à l'intérieur avec discrétion.",
+      "a_verifier": false
+    },
+    {
+      "id": "saint-sava",
+      "nom": "Le temple de Saint-Sava",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Vračar",
+      "lat": 44.79805,
+      "lng": 20.46919,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Église et crypte",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "45 min",
+      "moment": "En journée, puis le soir quand le dôme est illuminé",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "L'une des plus grandes églises orthodoxes du monde, blanche à l'extérieur et entièrement dorée à l'intérieur : sous la coupole, 1 200 m² de mosaïques d'or montent jusqu'au Christ Pantocrator. Ne manquez pas la crypte, un trésor de dorures et de lustres qui laisse les visiteurs bouche bée.",
+      "site_officiel": "https://hramsvetogsave.rs/",
+      "note": "Entrée gratuite, tous les jours du matin au soir ; tenue correcte. Le dimanche matin, la messe se fait avec chœurs.",
+      "a_verifier": false
+    },
+    {
+      "id": "tesla",
+      "nom": "Le musée Nikola Tesla",
+      "emoji": "⚡",
+      "type": "culture",
+      "quartier": "Vračar (rue Krunska)",
+      "lat": 44.80509,
+      "lng": 20.47069,
+      "prix": 6.8,
+      "prix_detail": [
+        [
+          "Visite guidée en anglais (comprise)",
+          "800 dinars (≈ 6,80 €)"
+        ],
+        [
+          "Visite en serbe",
+          "400 dinars"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6.8,
+        "enfants": []
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation pour les visiteurs seuls ; venez tôt, la petite salle se remplit vite",
+      "duree": "1 h",
+      "moment": "En semaine, à l'ouverture (10 h)",
+      "enfants": true,
+      "texte": "Le musée du génie né dans les Balkans qui a inventé le courant alternatif : manuscrits, objets personnels, l'urne dorée qui contient ses cendres, et surtout des démonstrations en direct pendant la visite guidée, quand un visiteur tient un tube néon qui s'allume tout seul près de la bobine de Tesla. Petit, mais très vivant.",
+      "site_officiel": "https://tesla-museum.org/en/",
+      "note": "Ouvert tous les jours de 10 h à 20 h (18 h le lundi). Paiement en dinars et en espèces uniquement.",
+      "a_verifier": false
+    },
+    {
+      "id": "yougoslavie",
+      "nom": "Le musée de Yougoslavie et la Maison des fleurs",
+      "emoji": "🌺",
+      "type": "culture",
+      "quartier": "Dedinje",
+      "lat": 44.78676,
+      "lng": 20.45163,
+      "prix": 6.8,
+      "prix_detail": [
+        [
+          "Adulte",
+          "800 dinars (≈ 6,80 €)"
+        ],
+        [
+          "Élèves et étudiants",
+          "400 dinars"
+        ],
+        [
+          "Moins de 10 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6.8,
+        "enfants": [
+          [
+            9,
+            0
+          ],
+          [
+            17,
+            3.4
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h 30",
+      "moment": "En matinée, avant la foule ; gratuit le premier jeudi du mois",
+      "enfants": true,
+      "texte": "Pour comprendre la Yougoslavie de Tito en une visite : la Maison des fleurs, jardin d'hiver où repose le maréchal, les milliers de bâtons de relais offerts par la jeunesse pour son anniversaire, et les cadeaux venus du monde entier. Un voyage dans le temps, sur une colline verte au sud du centre.",
+      "site_officiel": "https://www.muzej-jugoslavije.org/en/",
+      "note": "Du mardi au dimanche, de 10 h à 18 h ; fermé le lundi. Bus 40 ou 41 depuis le centre (transports gratuits).",
+      "a_verifier": false
+    },
+    {
+      "id": "narodni-muzej",
+      "nom": "Le Musée national de Serbie",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Place de la République",
+      "lat": 44.81679,
+      "lng": 20.45965,
+      "prix": 2.6,
+      "prix_detail": [
+        [
+          "Collection permanente",
+          "300 dinars (≈ 2,60 €)"
+        ],
+        [
+          "Avec l'exposition du moment",
+          "600 dinars"
+        ],
+        [
+          "Le dimanche",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2.6,
+        "enfants": [
+          [
+            6,
+            0
+          ],
+          [
+            17,
+            1.3
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h 30 à 2 h",
+      "moment": "Le jeudi ou le samedi soir (ouvert jusqu'à 20 h), ou le dimanche, gratuit",
+      "enfants": true,
+      "texte": "Le grand musée du pays, rouvert après quinze ans de travaux : trésors de Lepenski Vir et de l'âge du fer, fresques et icônes médiévales serbes, puis une belle galerie de peinture européenne avec Renoir, Monet, Picasso et Van Gogh. Parfait pour une heure de pluie, en plein centre.",
+      "site_officiel": "https://www.narodnimuzej.rs/",
+      "note": "Mardi, mercredi, vendredi et dimanche de 10 h à 18 h ; jeudi et samedi de 12 h à 20 h ; fermé le lundi. Billet famille : 300 dinars pour tous.",
+      "a_verifier": false
+    },
+    {
+      "id": "knez-mihailova",
+      "nom": "La rue Knez-Mihailova et la place de la République",
+      "emoji": "🛍️",
+      "type": "balade",
+      "quartier": "Stari Grad",
+      "lat": 44.8164,
+      "lng": 20.45861,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "À la tombée du jour, quand toute la ville sort se promener",
+      "enfants": true,
+      "texte": "La grande rue piétonne de Belgrade, bordée de façades Belle Époque, de cafés et de boutiques, qui relie la place de la République et sa statue du prince Michel à la forteresse. C'est ici que les Belgradois font leur promenade du soir : un bon point de départ pour sentir l'énergie de la ville.",
+      "site_officiel": "https://www.tob.rs/en",
+      "note": "Le Centre d'information touristique est au n° 56 (cartes, plans, idées de visites).",
+      "a_verifier": false
+    },
+    {
+      "id": "skadarlija",
+      "nom": "Skadarlija, la rue des bohèmes",
+      "emoji": "🎻",
+      "type": "balade",
+      "quartier": "Skadarlija",
+      "lat": 44.8181,
+      "lng": 20.46476,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "45 min",
+      "moment": "Le soir, quand les orchestres passent de table en table",
+      "enfants": true,
+      "texte": "Une rue pavée en pente, ses maisons basses couvertes de fresques et ses vieilles kafanas où poètes et peintres refaisaient le monde au début du XXe siècle. Le soir, les musiciens tziganes jouent aux tables des terrasses : c'est le Montmartre de Belgrade, un peu touristique, mais toujours charmant.",
+      "site_officiel": "https://www.tob.rs/en",
+      "note": "À voir aussi tout près : le marché de Bajloni et la fontaine de Skadarlija, en bas de la rue.",
+      "a_verifier": false
+    },
+    {
+      "id": "kosancicev",
+      "nom": "Kosančićev venac et la cathédrale Saint-Michel",
+      "emoji": "🕍",
+      "type": "balade",
+      "quartier": "Kosančićev venac",
+      "lat": 44.81808,
+      "lng": 20.45219,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Cathédrale et balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "Le matin, puis un café face à la Save",
+      "enfants": true,
+      "texte": "Le plus vieux quartier de Belgrade, avec ses rues pavées au-dessus de la Save : la cathédrale Saint-Michel et son iconostase dorée, la résidence de la princesse Ljubica (un intérieur ottoman du XIXe siècle) et la plus ancienne kafana de la ville, « ? » (Znak pitanja), qui a gardé ce nom de point d'interrogation depuis 1892.",
+      "site_officiel": "https://www.tob.rs/en",
+      "note": "La résidence de la princesse Ljubica (musée de la Ville) se visite du mardi au dimanche, pour quelques euros.",
+      "a_verifier": false
+    },
+    {
+      "id": "zemun",
+      "nom": "Zemun et la tour Gardoš",
+      "emoji": "🗼",
+      "type": "vue",
+      "quartier": "Zemun",
+      "lat": 44.84832,
+      "lng": 20.40973,
+      "prix": 1.7,
+      "prix_detail": [
+        [
+          "Balade et quais du Danube",
+          "gratuit"
+        ],
+        [
+          "Montée dans la tour Gardoš",
+          "200 dinars (≈ 1,70 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 1.7,
+        "enfants": []
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "2 h à 3 h",
+      "moment": "L'après-midi, puis le coucher du soleil sur le Danube et un dîner de poisson sur les quais",
+      "enfants": true,
+      "texte": "L'ancienne ville autrichienne, au bord du Danube, a gardé son air de petite ville de province : ruelles pavées, maisons basses, marché et longue promenade sur les quais. En haut de la colline, la tour Gardoš, élevée en 1896 pour le millénaire de la Hongrie, offre la plus belle vue sur les toits rouges et le fleuve.",
+      "site_officiel": "https://www.tob.rs/en",
+      "note": "Bus 15, 84 ou 704 depuis le centre (20 min, gratuits), ou une jolie balade de 1 h à pied par les quais de Novi Beograd. Tour Gardoš : escalier étroit, paiement en espèces.",
+      "a_verifier": false
+    },
+    {
+      "id": "savamala",
+      "nom": "Savamala, la Beton Hala et la promenade de la Save",
+      "emoji": "🌉",
+      "type": "balade",
+      "quartier": "Savamala",
+      "lat": 44.81986,
+      "lng": 20.44843,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "1 h 30",
+      "moment": "En fin de journée, pour l'apéritif au bord de l'eau",
+      "enfants": true,
+      "texte": "Sous la forteresse, les anciens entrepôts du port sont devenus le coin le plus vivant de la ville : la Beton Hala aligne ses restaurants face à la Save, les façades de Savamala se couvrent de street art, et la promenade continue jusqu'aux tours de verre de Belgrade Waterfront. Le meilleur endroit pour un verre au coucher du soleil.",
+      "site_officiel": "https://www.tob.rs/en",
+      "note": "Les croisières sur la Save et le Danube partent devant la Beton Hala.",
+      "a_verifier": false
+    },
+    {
+      "id": "croisiere",
+      "nom": "Croisière sur la Save et le Danube",
+      "emoji": "🛳️",
+      "type": "vue",
+      "quartier": "Beton Hala (départ)",
+      "lat": 44.8194,
+      "lng": 20.4478,
+      "prix": 22,
+      "prix_detail": [
+        [
+          "Croisière commentée de 1 h 30",
+          "22 €"
+        ],
+        [
+          "Moins de 6 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 22,
+        "enfants": [
+          [
+            5,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille ; départs chaque jour, 1 à 3 par jour en hiver",
+      "duree": "1 h 30",
+      "moment": "L'après-midi, ou au coucher du soleil en été",
+      "enfants": true,
+      "texte": "Belgrade est née de ses deux fleuves, et c'est depuis l'eau qu'on le comprend le mieux : la forteresse au-dessus du confluent, la tour Nebojša, Zemun, la Grande île de la guerre restée sauvage, les péniches et les ponts. Commentaire en anglais et en serbe, verre à la main sur le pont.",
+      "site_officiel": "https://serbianadventures.com/en/adventure/view/387/cruising-on-rivers-danube-and-sava-",
+      "note": "Départ devant le restaurant Ambar (Beton Hala, Karađorđeva 2-4). Boissons à commander à bord. Paiement sur place, espèces ou carte.",
+      "a_verifier": false
+    },
+    {
+      "id": "splav",
+      "nom": "Soirée sur une péniche-club (splav)",
+      "emoji": "🎶",
+      "type": "sortir",
+      "quartier": "Quais de la Save",
+      "lat": 44.8183,
+      "lng": 20.4455,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "Entrée",
+          "souvent gratuite (5 à 20 € les soirs de concert ou de DJ connu)"
+        ],
+        [
+          "Cocktail",
+          "8 à 12 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "réservez une table 1 à 2 jours avant le week-end (par message sur Instagram ou par téléphone)",
+      "duree": "toute la soirée",
+      "moment": "Le vendredi ou le samedi, à partir de minuit : la fête dure jusqu'à l'aube",
+      "enfants": false,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "La nuit de Belgrade est célèbre dans toute l'Europe, et elle se passe sur l'eau : des dizaines de splavovi, péniches amarrées sur la Save et le Danube, servent de bars, de restaurants et de clubs. Au programme : techno, musique pop des Balkans ou turbo-folk, selon la péniche, et une ambiance qui ne retombe pas avant le lever du soleil.",
+      "site_officiel": "https://www.tob.rs/en",
+      "note": "Les péniches changent de nom et de style chaque saison : demandez à votre hôtel celles qui sont ouvertes. En été, les clubs du centre déménagent tous sur l'eau. Réservé aux adultes.",
+      "a_verifier": false
+    },
+    {
+      "id": "ada",
+      "nom": "Ada Ciganlija, la plage de Belgrade",
+      "emoji": "🏖️",
+      "type": "nature",
+      "quartier": "Ada Ciganlija",
+      "lat": 44.78617,
+      "lng": 20.40383,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès à l'île et aux plages",
+          "gratuit"
+        ],
+        [
+          "Location de vélo",
+          "≈ 3 € l'heure"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "demi-journée",
+      "moment": "De juin à septembre pour la baignade ; à vélo le reste de l'année",
+      "enfants": true,
+      "texte": "Une presqu'île sur la Save avec un lac de 4 km et des plages de galets : l'été, la moitié de Belgrade vient s'y baigner, faire du vélo, du ski nautique ou boire un verre les pieds dans l'eau. Hors saison, le tour du lac à vélo, sous les arbres, est une belle échappée à 15 minutes du centre.",
+      "site_officiel": "https://www.adaciganlija.rs/",
+      "note": "Bus 52, 53 ou 56 depuis le centre (gratuits). Baignade surveillée seulement en été.",
+      "a_verifier": false
+    },
+    {
+      "id": "avala",
+      "nom": "La tour Avala",
+      "emoji": "📡",
+      "type": "vue",
+      "quartier": "Mont Avala",
+      "lat": 44.69596,
+      "lng": 20.51466,
+      "prix": 3.4,
+      "prix_detail": [
+        [
+          "Adulte",
+          "400 dinars (≈ 3,40 €)"
+        ],
+        [
+          "Élèves, étudiants",
+          "200 dinars"
+        ],
+        [
+          "Moins de 7 ans",
+          "1 dinar"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3.4,
+        "enfants": [
+          [
+            6,
+            0
+          ],
+          [
+            17,
+            1.7
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "2 h 30 avec le trajet",
+      "moment": "Par temps clair, en fin d'après-midi",
+      "enfants": true,
+      "texte": "La plus haute tour des Balkans, reconstruite après les bombardements de 1999, se dresse sur une colline boisée à 20 km au sud de la ville : un ascenseur file à 122 mètres, et la vue embrasse Belgrade, la plaine de Voïvodine et les collines de Šumadija. Au retour, faites un saut au monument au Héros inconnu, juste à côté.",
+      "site_officiel": "https://www.avalskitoranj.rs/",
+      "note": "Taxi (CarGo ou Yandex) : environ 12 à 15 € l'aller depuis le centre, 30 minutes ; pas de bus direct jusqu'en haut. Billets en vente au pied de la tour.",
+      "a_verifier": false
+    },
+    {
+      "id": "msu",
+      "nom": "Le musée d'Art contemporain",
+      "emoji": "🎨",
+      "type": "culture",
+      "quartier": "Ušće (Novi Beograd)",
+      "lat": 44.81959,
+      "lng": 20.4424,
+      "prix": 5.1,
+      "prix_detail": [
+        [
+          "Adulte",
+          "600 dinars (≈ 5,10 €)"
+        ],
+        [
+          "Élèves, étudiants",
+          "300 dinars"
+        ],
+        [
+          "Enfants avant l'école",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5.1,
+        "enfants": [
+          [
+            6,
+            0
+          ],
+          [
+            17,
+            2.6
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h 30",
+      "moment": "L'après-midi, puis le parc d'Ušće au bord de l'eau",
+      "enfants": true,
+      "texte": "Un bâtiment moderniste en cristaux de verre, posé dans un parc face à la forteresse : à l'intérieur, l'art yougoslave du XXe siècle, de l'avant-garde des années 1920 à Marina Abramović, qui a fait ses débuts à Belgrade. La vue sur le confluent depuis les grandes baies vaut à elle seule la traversée du pont.",
+      "site_officiel": "https://msub.org.rs/",
+      "note": "De 11 h à 19 h (jeudi et samedi de 12 h à 20 h) ; fermé le mardi.",
+      "a_verifier": false
+    },
+    {
+      "id": "novi-beograd",
+      "nom": "Novi Beograd, la ville brutaliste",
+      "emoji": "🏢",
+      "type": "balade",
+      "quartier": "Novi Beograd",
+      "lat": 44.8202,
+      "lng": 20.4049,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "reservation_delai": "",
+      "duree": "2 h",
+      "moment": "L'après-midi, avec un passage au bord du Danube",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "De l'autre côté de la Save, la ville nouvelle construite par la Yougoslavie socialiste : barres géantes, blocs aux formes audacieuses et surtout la tour Genex, la « porte de l'Ouest », deux tours de béton reliées par une passerelle et coiffées d'un restaurant rond. Un décor de film qui fascine les amateurs d'architecture et d'Instagram.",
+      "site_officiel": "https://www.tob.rs/en",
+      "note": "La tour Genex ne se visite pas (immeuble d'habitation). Bus et tramways gratuits depuis le centre.",
+      "a_verifier": false
+    },
+    {
+      "id": "militaire",
+      "nom": "Le Musée militaire",
+      "emoji": "🛡️",
+      "type": "culture",
+      "quartier": "Kalemegdan (ville haute)",
+      "lat": 44.82192,
+      "lng": 20.44981,
+      "prix": 3.0,
+      "prix_detail": [
+        [
+          "Adulte",
+          "350 dinars (≈ 3 €)"
+        ],
+        [
+          "Élèves, étudiants",
+          "250 dinars"
+        ],
+        [
+          "Famille",
+          "500 dinars"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3.0,
+        "enfants": [
+          [
+            17,
+            2.1
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h 30",
+      "moment": "En visitant la forteresse",
+      "enfants": true,
+      "texte": "Dans la forteresse, deux mille ans de batailles des Balkans : armures romaines, sabres ottomans, uniformes des guerres serbes, et dehors, une cour remplie de chars et de canons où les enfants s'en donnent à cœur joie.",
+      "site_officiel": "https://www.muzej.mod.gov.rs/eng",
+      "note": "Du mardi au dimanche, de 10 h à 17 h (derniers billets à 16 h) ; fermé le lundi.",
+      "a_verifier": false
+    },
+    {
+      "id": "aviation",
+      "nom": "Le musée de l'Aviation",
+      "emoji": "✈️",
+      "type": "culture",
+      "quartier": "Aéroport Nikola-Tesla",
+      "lat": 44.81858,
+      "lng": 20.28531,
+      "prix": 3.0,
+      "prix_detail": [
+        [
+          "Adulte",
+          "350 dinars (≈ 3 €)"
+        ],
+        [
+          "Élèves, étudiants",
+          "250 dinars"
+        ],
+        [
+          "Famille",
+          "800 dinars"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3.0,
+        "enfants": [
+          [
+            17,
+            2.1
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "Le jour du départ ou de l'arrivée : il est à l'aéroport",
+      "enfants": true,
+      "texte": "Une soucoupe de verre posée devant l'aéroport, qui abrite une cinquantaine d'avions : chasseurs yougoslaves, Spitfire, Messerschmitt, avions soviétiques, et la carlingue du F-117 furtif abattu en 1999. Une visite parfaite pour les passionnés et les enfants, juste avant de reprendre l'avion.",
+      "site_officiel": "https://muzejvazduhoplovstva.mod.gov.rs/eng",
+      "note": "Gratuit le dernier dimanche du mois. Fermé le lundi.",
+      "a_verifier": false
+    },
+    {
+      "id": "zoo",
+      "nom": "Le zoo de Belgrade",
+      "emoji": "🦁",
+      "type": "nature",
+      "quartier": "Kalemegdan",
+      "lat": 44.82499,
+      "lng": 20.45421,
+      "prix": 6.8,
+      "prix_detail": [
+        [
+          "Adulte (plus de 15 ans)",
+          "800 dinars (≈ 6,80 €)"
+        ],
+        [
+          "Enfants de 3 à 15 ans",
+          "500 dinars"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6.8,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            15,
+            4.3
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h 30 à 2 h",
+      "moment": "Le matin, quand les animaux sont actifs",
+      "enfants": true,
+      "texte": "Le « jardin de Bonne Espérance » se cache dans les remparts de la forteresse : un petit zoo à l'ancienne, avec ses lions blancs et ses allées ombragées entre les murailles. Un bon moment avec des enfants, à combiner avec la balade à Kalemegdan.",
+      "site_officiel": "https://www.beozoovrt.rs/",
+      "a_verifier": false
+    },
+    {
+      "id": "jevremovac",
+      "nom": "Le jardin botanique Jevremovac",
+      "emoji": "🌿",
+      "type": "nature",
+      "quartier": "Palilula",
+      "lat": 44.81588,
+      "lng": 20.47331,
+      "prix": 3.4,
+      "prix_detail": [
+        [
+          "Adulte",
+          "400 dinars (≈ 3,40 €)"
+        ],
+        [
+          "Enfants de 7 à 17 ans",
+          "150 dinars"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3.4,
+        "enfants": [
+          [
+            6,
+            0
+          ],
+          [
+            17,
+            1.3
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "",
+      "duree": "1 h",
+      "moment": "Au printemps et en été ; le jardin japonais en avril-mai",
+      "enfants": true,
+      "texte": "Un jardin secret en plein centre-ville : une grande serre victorienne de verre et de fer, un petit jardin japonais avec son pont et ses carpes, et de grands arbres centenaires. Une pause de calme à dix minutes à pied de Skadarlija.",
+      "site_officiel": "https://jevremovac.bio.bg.ac.rs/",
+      "note": "De novembre à avril, de 10 h à 17 h (plus tard en été).",
+      "a_verifier": false
+    },
+    {
+      "id": "theatre",
+      "nom": "Opéra ou ballet au Théâtre national",
+      "emoji": "🎭",
+      "type": "sortir",
+      "quartier": "Place de la République",
+      "lat": 44.81701,
+      "lng": 20.461,
+      "prix": 15,
+      "prix_detail": [
+        [
+          "Billet (selon la place)",
+          "1 000 à 3 500 dinars (≈ 9 à 30 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 15,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 semaines avant ; le Casse-Noisette de décembre est complet en un jour",
+      "duree": "2 h 30 à 3 h",
+      "moment": "Le soir, de septembre à juin",
+      "enfants": true,
+      "texte": "Le plus vieux théâtre de Serbie, un palais néo-Renaissance sur la place de la République, où l'on applaudit opéras, ballets et pièces pour le prix d'une place de cinéma à Paris. Une soirée élégante, sous les ors et le velours rouge.",
+      "site_officiel": "https://narodnopozoriste.rs/en",
+      "note": "Billets en ligne ou au guichet (rue Francuska 3). Pour un premier soir, choisissez un ballet : pas besoin de comprendre la langue.",
+      "a_verifier": false
+    },
+    {
+      "id": "match-zvezda",
+      "nom": "Match de l'Étoile rouge au « Marakana »",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Stade Rajko-Mitić",
+      "lat": 44.78322,
+      "lng": 20.46468,
+      "prix": 8,
+      "prix_detail": [
+        [
+          "Billet (championnat de Serbie)",
+          "400 à 1 400 dinars (≈ 4 à 12 €)"
+        ],
+        [
+          "Coupe d'Europe",
+          "800 à 2 800 dinars (≈ 7 à 24 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 8,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant (en ligne ou au guichet du stade) ; dès l'ouverture des ventes pour le derby",
+      "duree": "3 h",
+      "moment": "Les soirs de match (championnat d'août à mai)",
+      "enfants": true,
+      "texte": "Le club le plus titré de Serbie, vainqueur de la Coupe des champions en 1991, joue dans un chaudron de 50 000 places surnommé le « Marakana ». Chants sans fin, tifos et fumigènes : l'ambiance est l'une des plus impressionnantes d'Europe, surtout pour le « derby éternel » contre le Partizan.",
+      "site_officiel": "https://www.crvenazvezdafk.com/",
+      "note": "Prenez une place en tribune Ouest (Zapad), la plus calme, et évitez la tribune Nord des supporters. Le ministère des Affaires étrangères signale des débordements possibles autour des grands matchs.",
+      "a_verifier": false,
+      "club": "Crvena zvezda"
+    },
+    {
+      "id": "match-basket",
+      "nom": "Match de basket de l'Euroligue",
+      "emoji": "🏀",
+      "type": "sport",
+      "quartier": "Belgrade Arena",
+      "lat": 44.81412,
+      "lng": 20.42139,
+      "prix": 20,
+      "prix_detail": [
+        [
+          "Billet (selon le match et la place)",
+          "≈ 15 à 45 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 20,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "dès l'ouverture des ventes : les grands matchs sont vite complets",
+      "duree": "2 h 30",
+      "moment": "Les soirs de match, d'octobre à mai",
+      "enfants": true,
+      "texte": "À Belgrade, le basket est presque une religion : le Partizan et l'Étoile rouge remplissent une salle de 18 000 places pour l'Euroligue, avec une ferveur digne d'un match de foot. Un spectacle intense, même pour qui ne suit pas le basket.",
+      "site_officiel": "https://www.euroleaguebasketball.net/",
+      "note": "Prix estimés : vérifiez sur la billetterie du club. Les jours de match, la salle est desservie par les bus et tramways (gratuits).",
+      "a_verifier": false,
+      "club": "Partizan"
+    },
+    {
+      "id": "novi-sad",
+      "nom": "Novi Sad et la forteresse de Petrovaradin en train rapide",
+      "emoji": "🚄",
+      "type": "balade",
+      "quartier": "Novi Sad",
+      "lat": 45.25216,
+      "lng": 19.86383,
+      "prix": 11.6,
+      "prix_detail": [
+        [
+          "Train rapide Soko aller-retour (2e classe)",
+          "1 358 dinars (≈ 11,60 €)"
+        ],
+        [
+          "Forteresse et vieille ville",
+          "gratuit"
+        ],
+        [
+          "Moins de 7 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 11.6,
+        "enfants": [
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille, sur l'appli ou au site de Srbijavoz (les trains du week-end se remplissent)",
+      "duree": "journée",
+      "moment": "Un jour de beau temps ; le festival EXIT y a lieu en juillet",
+      "enfants": true,
+      "texte": "À 40 minutes en train rapide, la deuxième ville du pays a un charme d'Europe centrale : rue piétonne Zmaj Jovina, façades pastel et cathédrale, puis la forteresse de Petrovaradin et sa tour de l'horloge aux aiguilles inversées, au-dessus du Danube. Ajoutez le village de Sremski Karlovci et ses vins doux si vous avez une voiture.",
+      "site_officiel": "https://srbijavoz.rs/",
+      "note": "Train Soko depuis la gare Belgrade-Centre (Prokop), arrêt Novi Sad ou Petrovaradin ; prix du 15/07/2026.",
+      "a_verifier": false
+    },
+    {
+      "id": "golubac",
+      "nom": "Golubac et les Portes de Fer",
+      "emoji": "🏞️",
+      "type": "nature",
+      "quartier": "Danube (vallée du Đerdap)",
+      "lat": 44.6608,
+      "lng": 21.6317,
+      "prix": 95,
+      "prix_detail": [
+        [
+          "Excursion d'une journée en groupe (transport, guide)",
+          "≈ 90 à 100 €"
+        ],
+        [
+          "Entrée de la forteresse de Golubac",
+          "750 dinars (≈ 6,50 €)"
+        ],
+        [
+          "Repas",
+          "≈ 15 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 95,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "2 à 3 jours avant (agences de Belgrade ou plateformes en ligne)",
+      "duree": "journée (11 à 12 h)",
+      "moment": "D'avril à octobre, quand les bateaux circulent dans les gorges",
+      "enfants": false,
+      "texte": "Le plus beau paysage de Serbie : le Danube se faufile entre des falaises de 300 mètres dans les gorges des Portes de Fer. La journée passe par la forteresse de Golubac, ses dix tours au bord du fleuve, et le site préhistorique de Lepenski Vir, avec souvent une sortie en bateau dans les gorges.",
+      "site_officiel": "https://www.tvrdjavagolubackigrad.rs/",
+      "note": "Comparez ce qui est compris (entrées, bateau, repas) : les prix varient beaucoup d'une agence à l'autre. Longue journée de route (2 h 30 à l'aller).",
+      "a_verifier": false
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "stari-grad",
+      "nom": "Stari Grad (Knez-Mihailova)",
+      "lat": 44.8164,
+      "lng": 20.4585,
+      "texte": "Le cœur historique, entre la place de la République et la forteresse : tout se fait à pied, de Kalemegdan à Skadarlija. Le plus pratique pour un premier séjour, un peu plus cher et animé tard le soir."
+    },
+    {
+      "id": "dorcol",
+      "nom": "Dorćol",
+      "lat": 44.8218,
+      "lng": 20.4625,
+      "texte": "Le quartier des cafés, des petites adresses et des rues calmes bordées d'arbres, à 10 minutes à pied de Kalemegdan et de Knez-Mihailova. Notre préféré pour se sentir comme un Belgradois."
+    },
+    {
+      "id": "savamala",
+      "nom": "Savamala et Belgrade Waterfront",
+      "lat": 44.8095,
+      "lng": 20.451,
+      "texte": "Au bord de la Save, entre les vieux entrepôts devenus bars et les tours neuves de Belgrade Waterfront : hôtels modernes, promenade sur l'eau et Beton Hala tout près. Idéal pour sortir le soir."
+    },
+    {
+      "id": "vracar",
+      "nom": "Vračar",
+      "lat": 44.8015,
+      "lng": 20.4705,
+      "texte": "Le quartier résidentiel élégant autour du temple de Saint-Sava, du musée Tesla et du marché Kalenić : rues tranquilles, bons restaurants et cafés, à 20 minutes à pied du centre ou en bus."
+    },
+    {
+      "id": "zemun",
+      "nom": "Zemun",
+      "lat": 44.8445,
+      "lng": 20.4115,
+      "texte": "L'ancienne ville autrichienne au bord du Danube : ruelles pavées, quais et restaurants de poisson, plus calme et souvent moins cher. Le centre de Belgrade est à 20 minutes en bus."
+    },
+    {
+      "id": "novi-beograd",
+      "nom": "Novi Beograd",
+      "lat": 44.814,
+      "lng": 20.425,
+      "texte": "La ville moderne de l'autre côté de la Save, près de la Belgrade Arena et des centres commerciaux : grands hôtels d'affaires souvent moins chers, quais animés l'été. Prévoyez le bus ou le tram (gratuits) pour le centre."
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "trpkovic",
+      "nom": "Pekara Trpković",
+      "emoji": "🥐",
+      "gamme": "petit",
+      "genre": "Boulangerie : burek et pâtisseries",
+      "quartier": "Vračar (Slavija)",
+      "adresse": "Nemanjina 32, Belgrade",
+      "lat": 44.80316,
+      "lng": 20.46416,
+      "prix": "≈ 2 à 5 €",
+      "prix_min": 2,
+      "badges": [
+        "institution"
+      ],
+      "texte": "La boulangerie la plus célèbre de Belgrade, où la file d'attente déborde sur le trottoir dès le matin : burek feuilleté au fromage ou à la viande, pogačice, pain encore chaud et gâteaux maison, à emporter pour quelques centaines de dinars. Le petit-déjeuner des Belgradois, avec un verre de yaourt à boire.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; souvent une file le matin, mais elle avance vite"
+    },
+    {
+      "id": "to-je-to",
+      "nom": "Sarajevski ćevap « To je to »",
+      "emoji": "🥙",
+      "gamme": "petit",
+      "genre": "Ćevapi à la bosniaque",
+      "quartier": "Dorćol (bd Despota Stefana)",
+      "adresse": "Bulevar despota Stefana 21, Belgrade",
+      "lat": 44.81673,
+      "lng": 20.46646,
+      "prix": "≈ 7 à 12 €",
+      "prix_min": 7,
+      "badges": [],
+      "texte": "Les meilleurs ćevapi de la ville selon beaucoup de Belgradois : de petites saucisses de bœuf grillées, servies par cinq ou dix dans une galette de pain moelleux (somun) avec oignons crus et kajmak, une crème fraîche épaisse. Simple, rapide et terriblement bon.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation ; petite salle, service rapide"
+    },
+    {
+      "id": "ferdinand",
+      "nom": "Ferdinand knedle",
+      "emoji": "🍑",
+      "gamme": "petit",
+      "genre": "Knedle (boulettes sucrées)",
+      "quartier": "Zemun",
+      "adresse": "Bežanijska 48, Zemun",
+      "lat": 44.84327,
+      "lng": 20.40665,
+      "prix": "≈ 4 à 8 €",
+      "prix_min": 4,
+      "badges": [],
+      "texte": "Une petite adresse de Zemun entièrement consacrée aux knedle, boulettes de pâte de pomme de terre fourrées à la prune, à l'abricot ou au Nutella, roulées dans la chapelure dorée et la cannelle. Le goûter idéal après la montée à la tour Gardoš.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation"
+    },
+    {
+      "id": "smokvica",
+      "nom": "Smokvica Jovanova",
+      "emoji": "🥗",
+      "gamme": "petit",
+      "genre": "Brunch et café-jardin",
+      "quartier": "Dorćol",
+      "adresse": "Gospodar Jovanova 45a, Belgrade",
+      "lat": 44.82098,
+      "lng": 20.461,
+      "prix": "≈ 12 à 20 €",
+      "prix_min": 12,
+      "badges": [],
+      "texte": "Une maison basse et son jardin caché derrière les arbres de Dorćol : grands petits-déjeuners, salades fraîches, pâtes et gâteaux maison, à l'ombre l'été ou au coin du feu l'hiver. Le repaire préféré des Belgradois pour un brunch qui traîne.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour un brunch le week-end"
+    },
+    {
+      "id": "korcagin",
+      "nom": "Kafana Pavle Korčagin",
+      "emoji": "🪗",
+      "gamme": "petit",
+      "genre": "Kafana yougoslave en musique",
+      "quartier": "Zvezdara",
+      "adresse": "Ćirila i Metodija 2a, Belgrade",
+      "lat": 44.80381,
+      "lng": 20.48171,
+      "prix": "≈ 15 à 25 €",
+      "prix_min": 15,
+      "badges": [
+        "tendance",
+        "institution"
+      ],
+      "texte": "Un décor qui ne ressemble à rien d'autre : portraits de Tito, drapeaux rouges et souvenirs de la Yougoslavie sur tous les murs, et un orchestre qui fait chanter et danser toute la salle jusqu'à tard. Dans l'assiette, une généreuse cuisine de kafana (grillades, sarma, gibanica). Une soirée que l'on n'oublie pas.",
+      "reservation": "indispensable",
+      "reservation_delai": "2 à 3 jours avant par téléphone : c'est complet presque tous les soirs"
+    },
+    {
+      "id": "mayka",
+      "nom": "Mayka",
+      "emoji": "🥬",
+      "gamme": "petit",
+      "genre": "Végétarien et vegan des Balkans",
+      "quartier": "Kosančićev venac",
+      "adresse": "Nikole Spasića 5, Belgrade",
+      "lat": 44.81811,
+      "lng": 20.45425,
+      "prix": "≈ 12 à 20 €",
+      "prix_min": 12,
+      "badges": [],
+      "texte": "La preuve que la cuisine serbe peut se passer de viande : sarma de chou, ajvar maison, gibanica, burgers et bowls, servis dans une jolie salle à deux pas de Knez-Mihailova. Une adresse précieuse pour souffler entre deux kafanas.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas besoin de réserver, sauf le samedi soir"
+    },
+    {
+      "id": "tri-sesira",
+      "nom": "Tri šešira",
+      "emoji": "🎩",
+      "gamme": "moyen",
+      "genre": "Kafana historique de Skadarlija",
+      "quartier": "Skadarlija",
+      "adresse": "Skadarska 29, Belgrade",
+      "lat": 44.81812,
+      "lng": 20.46475,
+      "prix": "≈ 20 à 35 €",
+      "prix_min": 20,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Les « Trois chapeaux » servent depuis 1864 dans la rue des bohèmes : nappes à carreaux, plats serbes copieux (agneau cuit sous la cloche, sarma, viandes grillées) et surtout les musiciens tziganes, les tamburaši, qui jouent à votre table. L'incontournable soirée de Skadarlija.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner du week-end"
+    },
+    {
+      "id": "iva",
+      "nom": "Iva New Balkan Cuisine",
+      "emoji": "🍽️",
+      "gamme": "moyen",
+      "genre": "Cuisine serbe revisitée",
+      "quartier": "Vračar (Slavija)",
+      "adresse": "Svetog Save 14, Belgrade",
+      "lat": 44.801,
+      "lng": 20.46709,
+      "prix": "≈ 25 à 40 €",
+      "prix_min": 25,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Bib Gourmand Michelin 2026",
+      "texte": "Les grands classiques serbes (pljeskavica, sarma, ćevapi, gibanica) repensés par une jeune cheffe, servis joliment dans une petite salle chaleureuse, avec une belle carte de vins serbes. Le meilleur endroit pour goûter la cuisine du pays sans l'ambiance enfumée des kafanas.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 jours avant pour le dîner"
+    },
+    {
+      "id": "ambar",
+      "nom": "Ambar",
+      "emoji": "🫙",
+      "gamme": "moyen",
+      "genre": "Petites assiettes des Balkans",
+      "quartier": "Savamala (Beton Hala)",
+      "adresse": "Karađorđeva 2-4 (Beton Hala), Belgrade",
+      "lat": 44.81982,
+      "lng": 20.44809,
+      "prix": "≈ 30 à 40 €",
+      "prix_min": 30,
+      "badges": [],
+      "texte": "Sous la forteresse, face à la Save, toute la cuisine des Balkans en petites assiettes à partager : ajvar, pljeskavica, beignets de fromage, poivrons farcis, avec une carte de rakija longue comme le bras. Grande terrasse au bord de l'eau l'été.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le dîner"
+    },
+    {
+      "id": "saran",
+      "nom": "Šaran",
+      "emoji": "🐟",
+      "gamme": "moyen",
+      "genre": "Poissons du Danube",
+      "quartier": "Zemun (quais du Danube)",
+      "adresse": "Kej Oslobođenja 53, Zemun",
+      "lat": 44.8481,
+      "lng": 20.41301,
+      "prix": "≈ 30 à 50 €",
+      "prix_min": 30,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Depuis plus d'un siècle sur les quais de Zemun, la grande maison du poisson de rivière : soupe de poisson épicée (riblja čorba), carpe et silure grillés, et aujourd'hui aussi des produits de la mer. À réserver en terrasse face au Danube pour le coucher du soleil.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, surtout pour la terrasse en été"
+    },
+    {
+      "id": "kakalamba",
+      "nom": "Lorenzo & Kakalamba",
+      "emoji": "🎪",
+      "gamme": "moyen",
+      "genre": "Italo-serbe au décor fou",
+      "quartier": "Vračar (Cvijićeva)",
+      "adresse": "Cvijićeva 110, Belgrade",
+      "lat": 44.80958,
+      "lng": 20.48039,
+      "prix": "≈ 25 à 40 €",
+      "prix_min": 25,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le restaurant le plus extravagant de Belgrade : une salle mi-cirque, mi-cabinet de curiosités, avec des toilettes devenues célèbres sur les réseaux sociaux. La carte mélange la Toscane (Lorenzo) et le Pirot serbe (Kakalamba) : pâtes fraîches, steaks et plats paysans, en portions copieuses.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 jours avant le week-end"
+    },
+    {
+      "id": "klub-knjizevnika",
+      "nom": "Klub književnika",
+      "emoji": "📚",
+      "gamme": "moyen",
+      "genre": "Restaurant des écrivains (1946)",
+      "quartier": "Stari Grad (rue Francuska)",
+      "adresse": "Francuska 7, Belgrade",
+      "lat": 44.81769,
+      "lng": 20.46216,
+      "prix": "≈ 30 à 50 €",
+      "prix_min": 30,
+      "badges": [
+        "institution",
+        "recompense"
+      ],
+      "recompense": "Sélection du guide Michelin 2026",
+      "texte": "Le Club des écrivains, ouvert en 1946 dans une demeure du XIXe siècle, a reçu les grands noms de la littérature, de Sartre à Ivo Andrić. Sous les boiseries ou dans le jardin, le chef Branko Kisić signe une cuisine serbe et française raffinée, saluée par le guide Michelin.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 jours avant le dîner"
+    },
+    {
+      "id": "langouste",
+      "nom": "Langouste",
+      "emoji": "🦞",
+      "gamme": "haut",
+      "genre": "Gastronomique étoilé",
+      "quartier": "Kosančićev venac",
+      "adresse": "Kosančićev venac 29, Belgrade",
+      "lat": 44.81791,
+      "lng": 20.4507,
+      "prix": "≈ 75 à 130 €",
+      "prix_min": 75,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile Michelin 2026",
+      "texte": "La seule table étoilée de Belgrade, sur la crête de Kosančićev venac avec la Save à ses pieds : le chef Marko Đerić revisite les saveurs serbes avec une finesse toute française, en menus de cinq plats (mer ou terre) ou en grand menu de huit plats. À réserver pour le coucher du soleil.",
+      "reservation": "indispensable",
+      "reservation_delai": "1 à 2 semaines avant (en ligne ou par téléphone)"
+    },
+    {
+      "id": "salon-1905",
+      "nom": "Salon 1905",
+      "emoji": "🏛️",
+      "gamme": "haut",
+      "genre": "Menu dégustation dans l'ancienne Bourse",
+      "quartier": "Savamala",
+      "adresse": "Karađorđeva 48, Belgrade",
+      "lat": 44.81329,
+      "lng": 20.45198,
+      "prix": "≈ 90 à 170 €",
+      "prix_min": 90,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélection du guide Michelin 2026",
+      "texte": "Une salle à couper le souffle, toute de marbre, de laiton et de dorures, dans l'ancien bâtiment de la Bourse de 1905. Le menu raconte la Serbie plat après plat (lapin de Šumadija, carpe de la Voïvodine…), en cinq ou sept services, avec des accords de vins serbes. Menu de trois plats au déjeuner.",
+      "reservation": "indispensable",
+      "reservation_delai": "1 semaine avant pour le dîner"
+    },
+    {
+      "id": "homa",
+      "nom": "Homa",
+      "emoji": "🌿",
+      "gamme": "haut",
+      "genre": "Cuisine créative",
+      "quartier": "Dorćol",
+      "adresse": "Senjanina Ive 4, Belgrade",
+      "lat": 44.82226,
+      "lng": 20.46813,
+      "prix": "≈ 60 à 100 €",
+      "prix_min": 60,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélection du guide Michelin 2026",
+      "texte": "L'une des tables les plus créatives de la ville, dans une salle élégante et lumineuse de Dorćol : deux menus dégustation ou une courte carte, autour de produits serbes de saison travaillés avec des techniques modernes. Pour un grand dîner sans l'apparat d'un palace.",
+      "reservation": "indispensable",
+      "reservation_delai": "3 à 5 jours avant"
+    },
+    {
+      "id": "skylounge",
+      "nom": "SkyLounge",
+      "emoji": "🌃",
+      "gamme": "haut",
+      "genre": "Rooftop asiatique au 8e étage",
+      "quartier": "Place Slavija (Hilton)",
+      "adresse": "Kralja Milana 35 (hôtel Hilton), Belgrade",
+      "lat": 44.80428,
+      "lng": 20.46596,
+      "prix": "≈ 50 à 90 €",
+      "prix_min": 50,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélection du guide Michelin 2026",
+      "texte": "Tout le dernier étage du Hilton, avec ses baies vitrées et sa terrasse sur les toits de Belgrade et le dôme de Saint-Sava : sushis, gyozas, homard et crabe royal, puis cocktails au coucher du soleil. La plus belle vue pour dîner en ville.",
+      "reservation": "conseille",
+      "reservation_delai": "2 à 3 jours avant, et demandez une table près de la vitre"
+    },
+    {
+      "id": "toro",
+      "nom": "Toro Latin Gastro Bar",
+      "emoji": "🌮",
+      "gamme": "haut",
+      "genre": "Latino-américain festif",
+      "quartier": "Savamala (Beton Hala)",
+      "adresse": "Karađorđeva 2 (Beton Hala), Belgrade",
+      "lat": 44.81943,
+      "lng": 20.44835,
+      "prix": "≈ 45 à 70 €",
+      "prix_min": 45,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Un bar-restaurant latino signé Richard Sandoval, sur la Beton Hala, avec une grande verrière face à la Save : ceviches, tacos, viandes grillées et cocktails au mezcal, dans une ambiance qui monte à mesure que la soirée avance.",
+      "reservation": "conseille",
+      "reservation_delai": "1 à 2 jours avant le week-end"
+    },
+    {
+      "id": "magellan",
+      "nom": "Magellan",
+      "emoji": "🧭",
+      "gamme": "haut",
+      "genre": "Gastronomique moderne",
+      "quartier": "Novi Beograd",
+      "adresse": "Jurija Gagarina 14ž, Novi Beograd",
+      "lat": 44.80572,
+      "lng": 20.40896,
+      "prix": "≈ 50 à 80 €",
+      "prix_min": 50,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélection du guide Michelin 2026",
+      "texte": "Une table discrète de Novi Beograd, au milieu des blocs, saluée par le guide Michelin : menu dégustation ou carte qui marie la technique italienne aux produits serbes, avec un service attentionné. Pour un dîner raffiné loin des circuits touristiques.",
+      "reservation": "conseille",
+      "reservation_delai": "2 à 3 jours avant ; fermé le dimanche"
+    }
+  ]
+}

@@ -399,3 +399,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   position et « Définitivement fermé » (4 adresses écartées ainsi). Prix lisibles : musées municipaux (`<musee>.larochelle.fr/preparer-la-visite/acces-tarifs-et-horaires`),
   tours-la-rochelle.fr, aquarium-larochelle.com/infos-pratiques/tarifs, inter-iles.com/croisiere/<nom> (Playwright), bus de mer dans la fiche PDF Yélo (airweb.fr).
   larochelle-tourisme.com est en Next.js (rien de lisible par `curl`). Commons : API en « 429 », recherche HTML (`ns6=1`) + `thumb.php` par `curl` (urllib de Python bloqué).
+- **Belgrade (06/12/2026)** : pas de vol depuis Lyon ce jour-là (champ `ville`). Wanderlog géo 9687, départ `geoCategory/29651` (+ 74275, 104703, 1572836), listes contenant
+  « belgrade » : 92 listes, 1 274 lieux, 516 restaurants notés (C = 4,50). Michelin refusé d'ici (202 vide) : sélection 2026 complète lue sur `serbia.travel/en/stories-items/michelin-in-serbia`
+  (+ communiqué PDF sur espacioprensa.michelin.es). Google Maps par Playwright : **fermés** Little Bay, Legat 1903, Ferdinand knedle de la rue Cara Lazara (celui de Zemun reste ouvert), Dačo.
+  Prix officiels lisibles par `curl` : beogradskatvrdjava.co.rs (lieux payants de la forteresse), cenovnik PDF du musée de Yougoslavie, narodnimuzej.rs/visit-us, msub.org.rs/poseta,
+  muzej.mod.gov.rs (Musée militaire), muzejvazduhoplovstva.mod.gov.rs, avalskitoranj.rs, beozoovrt.rs/cene-ulaznica, tesla-museum.org/?p=1857, serbianadventures.com (croisière 22 €).
+  tob.rs répond 403. Prix des billets de l'Étoile rouge : presse (novosti.rs). Transports publics gratuits depuis 2025 (`transport`). Pas d'Apify (destination moyenne).
