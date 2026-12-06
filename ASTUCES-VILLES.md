@@ -383,3 +383,7 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   Pas d'Apify (destination moyenne).
   Commons : API et `upload.wikimedia.org` en « 429 » ; la recherche HTML (`Special:Search`, `ns6=1`) et les vignettes `thumb.wikimedia.org/…/960px-…` passent.
   Peu de photos libres des restaurants (seul Habibah) : photos de plats en illustration. Wild Jordan Center : la vue depuis la citadelle plutôt que le bâtiment.
+- **Beyrouth (06/12/2026)** : Wanderlog, zone `geo 85945` (listes de départ 75509 et 105937) : 77 listes, 954 lieux, 264 restaurants notés (C = 4,34).
+  Les pages « discovery » de World's 50 Best (MENA) donnent le prix moyen par personne et se lisent par `curl`. Prix officiels du téléphérique de Jounieh
+  sur `teleferiquelb.com`. Commons en « 429 » : les pages de catégorie HTML + `thumb.php` passent. Google Maps par Playwright montre « Définitivement fermé »
+  / « Fermé temporairement » (Tawlet, Enab, Fekharit el Sultan écartés). Prix des sites publics en livres libanaises (1 000 000 LL ≈ 10 €) : souvent à estimer.

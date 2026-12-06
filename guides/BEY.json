@@ -1,0 +1,1466 @@
+{
+ "city_code": "BEY",
+ "ville": "Beyrouth",
+ "statut": "préparé en autonomie, prix relevés le 06/12/2026 (1 € ≈ 1,08 $ ≈ 97 000 livres libanaises)",
+ "verifie_le": "2026-12-06",
+ "avant_de_partir": "France Diplomatie déconseille les voyages au Liban, sauf raison impérative (mise à jour du 15/09/2026) : malgré les trêves, des frappes israéliennes ont encore visé le pays, y compris Beyrouth, et l'aéroport peut fermer sans préavis. La banlieue sud de Beyrouth, la Bekaa (Baalbek, Anjar), le Sud et le Nord au-delà de Tripoli sont formellement déconseillés. Si vous partez, inscrivez-vous sur Ariane, prenez des taxis de compagnie ou un VTC, et ne photographiez ni militaires ni bâtiments officiels. Passeport valable au moins 6 mois (la carte d'identité ne suffit pas) ; le visa d'un mois est délivré gratuitement à l'arrivée à l'aéroport. L'entrée est refusée si votre passeport porte un tampon ou un visa israélien. Sur place, on paie surtout en espèces, en dollars américains : prévoyez des petites coupures.",
+ "transport": "un taxi ou un VTC (Uber, Bolt)",
+ "prix_match": 5,
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "hotel_petit_prix_max": 90,
+ "activites": [
+  {
+   "id": "raouche",
+   "nom": "Les rochers de la Grotte aux pigeons",
+   "emoji": "🪨",
+   "type": "vue",
+   "quartier": "Raouché",
+   "lat": 33.8904,
+   "lng": 35.4717,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Belvédère de la corniche",
+     "gratuit"
+    ],
+    [
+     "Tour en barque des pêcheurs jusqu'à la grotte (d'avril à octobre, mer calme)",
+     "≈ 10 $ (≈ 9 €) par personne, à négocier"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Au coucher du soleil, quand les falaises virent à l'or, avec un café ou un jus de fruits frais à la terrasse d'un des cafés du belvédère",
+   "texte": "Deux arches de calcaire jaillies de la mer, à quelques mètres de la côte : c'est la carte postale de Beyrouth, et elle tient ses promesses. Du belvédère, la vue plonge sur l'eau turquoise ; en été, les barques des pêcheurs vous emmènent passer sous l'arche et entrer dans la grotte. Au crépuscule, toute la ville vient s'y accouder.",
+   "note": "Le chemin qui descend vers les rochers est raide et sans garde-fou : restez sur le belvédère avec des enfants.",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Eternalsleeper",
+    "licence": "domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File%3APigeons_Rock%2C_Raouch%C3%A9%2C_Beirut_%282007%29.jpg",
+    "src": "img/activites/BEY/raouche.jpg"
+   }
+  },
+  {
+   "id": "corniche",
+   "nom": "La corniche, de Manara à Aïn el-Mreisseh",
+   "emoji": "🌊",
+   "type": "balade",
+   "quartier": "Ras Beyrouth",
+   "lat": 33.901,
+   "lng": 35.48,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ],
+    [
+     "Location de vélo (stations le long de la corniche)",
+     "≈ 5 $ (≈ 5 €) l'heure"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin d'après-midi : joggeurs, pêcheurs à la ligne, vendeurs de maïs et de café ambulants, toute la ville sort prendre l'air",
+   "texte": "Cinq kilomètres de promenade face à la Méditerranée, des rochers de Raouché au phare de Manara puis jusqu'au port de pêche d'Aïn el-Mreisseh. C'est le grand salon de Beyrouth : on y croise des familles avec leur narguilé, des pêcheurs, des sportifs et des amoureux, sur fond de montagnes du Liban qui plongent dans la mer.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "marviikad from Al Khobar, Saudi Arabia",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABeirut%2C_Manara_%285587136615%29.jpg",
+    "src": "img/activites/BEY/corniche.jpg"
+   }
+  },
+  {
+   "id": "musee-national",
+   "nom": "Le Musée national de Beyrouth",
+   "emoji": "🏺",
+   "type": "culture",
+   "quartier": "Mathaf",
+   "lat": 33.8784,
+   "lng": 35.515,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée adulte (étrangers)",
+     "1 000 000 livres (≈ 11 $, ≈ 10 €), en espèces"
+    ],
+    [
+     "Film sur le sauvetage des collections pendant la guerre",
+     "compris"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Le matin, à l'ouverture (9 h), du mardi au dimanche ; fermé le lundi",
+   "texte": "Six mille ans d'histoire dans un écrin Art déco : sarcophages phéniciens et romains, statuettes de bronze dorées de Byblos, mosaïques, et le bouleversant sarcophage d'Ahiram, qui porte l'un des plus anciens textes de l'alphabet. Pendant la guerre civile, les conservateurs ont muré les œuvres dans du béton pour les sauver : le court film qui le raconte donne des frissons.",
+   "note": "Tarif relevé dans les avis récents des visiteurs (les prix des musées libanais changent souvent avec la livre) : prévoyez des espèces.",
+   "site_officiel": "https://www.culture.gov.lb/",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANational_Museum_of_Beirut%2C_Beirut%2C_Lebanon.jpg",
+    "src": "img/activites/BEY/musee-national.jpg"
+   }
+  },
+  {
+   "id": "sursock",
+   "nom": "Le musée Sursock",
+   "emoji": "🖼️",
+   "type": "culture",
+   "quartier": "Achrafieh",
+   "lat": 33.8932,
+   "lng": 35.5164,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuite (don libre)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Du mercredi au dimanche, de 10 h à 18 h ; gardez du temps pour la rue Sursock et ses palais",
+   "texte": "Un palais blanc de 1912, mi-vénitien mi-ottoman, devenu le musée d'art moderne de Beyrouth. Soufflé par l'explosion du port en 2020, il a rouvert, restauré, avec ses vitraux, son salon arabe et ses expositions d'artistes libanais. La rue autour, bordée de demeures aristocratiques, est la plus élégante de la ville.",
+   "note": "",
+   "site_officiel": "https://sursock.museum/",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Bdx",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASursock_Museum%2C_Beirut%2C_2017.jpg",
+    "src": "img/activites/BEY/sursock.jpg"
+   }
+  },
+  {
+   "id": "mim",
+   "nom": "Le musée des minéraux MIM",
+   "emoji": "💎",
+   "type": "culture",
+   "quartier": "Achrafieh (Mathaf)",
+   "lat": 33.8798,
+   "lng": 35.5141,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Entrée adulte",
+     "≈ 5 $ (≈ 5 €)"
+    ],
+    [
+     "Moins de 12 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      12,
+      0
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "Du mardi au dimanche, de 10 h à 13 h et de 14 h à 18 h ; à combiner avec le Musée national, à 5 minutes à pied",
+   "texte": "L'une des plus belles collections privées de minéraux au monde : près de 2 000 pierres venues de 70 pays, mises en scène dans le noir comme des bijoux, avec une salle de minéraux fluorescents qui s'allument sous la lumière ultraviolette. À l'étage, des fossiles marins du Liban, dont un ptérosaure. Les enfants adorent.",
+   "note": "",
+   "site_officiel": "https://www.mim.museum/",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Naxh",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMim_museum.jpg",
+    "src": "img/activites/BEY/mim.jpg"
+   }
+  },
+  {
+   "id": "beit-beirut",
+   "nom": "Beit Beirut, la maison jaune",
+   "emoji": "🏚️",
+   "type": "culture",
+   "quartier": "Sodeco",
+   "lat": 33.887,
+   "lng": 35.5084,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuite"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "L'après-midi (ouverture à midi), quand une exposition est en cours",
+   "texte": "Sur l'ancienne ligne de démarcation qui coupait la ville en deux, un immeuble des années 1920 criblé de balles : les francs-tireurs s'y postaient pendant la guerre civile. Gardé tel quel et devenu musée de la mémoire, il se visite avec ses impacts, ses meurtrières de sacs de sable et ses expositions sur l'histoire de Beyrouth. Saisissant.",
+   "note": "Ouvert surtout pendant les expositions : vérifiez sur ses réseaux sociaux avant d'y aller.",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Auteur inconnu",
+    "licence": "domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABarakat_Building%2C_Beirut.jpg",
+    "src": "img/activites/BEY/beit-beirut.jpg"
+   }
+  },
+  {
+   "id": "mosquee",
+   "nom": "La mosquée Mohammad al-Amine",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Centre-ville",
+   "lat": 33.8952,
+   "lng": 35.5063,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuite"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "30 min",
+   "moment": "En dehors des heures de prière, surtout pas le vendredi midi",
+   "texte": "Ses quatre minarets de 65 mètres et son dôme bleu dominent la place des Martyrs, collés au clocher de la cathédrale maronite Saint-Georges : l'image même du Liban. À l'intérieur, sous d'immenses lustres, la lumière filtre à travers les vitraux sur des tapis rouges. Un lieu calme et accueillant au cœur de la ville.",
+   "note": "Tenue couvrant bras et jambes ; foulard pour les femmes, prêté à l'entrée.",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Radosław Botev",
+    "licence": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMohammad_Al-Amin_Mosque_and_St._George_Maronite_Cathedral%2C_Beirut_%281%29.jpg",
+    "src": "img/activites/BEY/mosquee.jpg"
+   }
+  },
+  {
+   "id": "centre-ville",
+   "nom": "Le centre-ville, de la place des Martyrs à l'Étoile",
+   "emoji": "🕰️",
+   "type": "balade",
+   "quartier": "Centre-ville",
+   "lat": 33.8964,
+   "lng": 35.505,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin de matinée, puis déjeuner dans les rues de Saïfi ou de Gemmayzeh, juste à côté",
+   "texte": "Le cœur reconstruit de Beyrouth : la place des Martyrs et sa statue trouée d'éclats, la place de l'Étoile et sa tour de l'horloge entourée d'arcades ocre, les thermes romains au pied du Grand Sérail, les églises et les mosquées côte à côte. Une heure et demie pour lire toutes les vies de la ville dans ses pierres.",
+   "note": "Certaines rues autour du Parlement restent fermées par l'armée ; ne photographiez ni les soldats ni les barrages.",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Heinz Hövel",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABeirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+    "src": "img/activites/BEY/centre-ville.jpg"
+   }
+  },
+  {
+   "id": "saint-georges",
+   "nom": "La cathédrale Saint-Georges et sa crypte",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Centre-ville",
+   "lat": 33.8966,
+   "lng": 35.5051,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Cathédrale",
+     "gratuite"
+    ],
+    [
+     "Musée de la crypte (fouilles archéologiques)",
+     "≈ 5 $ (≈ 5 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "En semaine, entre deux offices",
+   "texte": "La plus ancienne église de Beyrouth, grecque-orthodoxe, avec ses fresques byzantines et son iconostase dorée. Sous ses dalles, la crypte dévoile un mille-feuille de l'histoire : rues hellénistiques, colonnades romaines, tombes byzantines et médiévales, découvertes en reconstruisant l'église après la guerre.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Evilscaught",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABeirut_Orthodox_Cathedral_-_panoramio.jpg",
+    "src": "img/activites/BEY/saint-georges.jpg"
+   }
+  },
+  {
+   "id": "souks",
+   "nom": "Les souks de Beyrouth et Saïfi Village",
+   "emoji": "🛍️",
+   "type": "balade",
+   "quartier": "Centre-ville",
+   "lat": 33.8989,
+   "lng": 35.5048,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "L'après-midi ; le samedi matin, le marché de producteurs Souk el-Tayeb s'installe à côté",
+   "texte": "Les anciens souks, rebâtis sur le plan des ruelles d'avant-guerre, avec leurs longues galeries de pierre blonde, leurs boutiques et leurs cafés. Juste à côté, Saïfi Village aligne des maisons aux façades pastel, ses galeries d'art et ses créateurs libanais : idéal pour un bijou ou un vêtement fabriqué sur place.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "n.karim",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABeirut_Souks.jpg",
+    "src": "img/activites/BEY/souks.jpg"
+   }
+  },
+  {
+   "id": "gemmayzeh",
+   "nom": "Gemmayzeh et l'escalier Saint-Nicolas",
+   "emoji": "🪜",
+   "type": "balade",
+   "quartier": "Gemmayzeh",
+   "lat": 33.8945,
+   "lng": 35.5155,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin de journée, pour enchaîner sur un verre rue Gouraud",
+   "texte": "Le Beyrouth des cartes postales anciennes : maisons à arcades et à triples fenêtres, balcons de fer forgé, bougainvilliers, et le grand escalier Saint-Nicolas (ou « de l'Art ») qui grimpe vers Achrafieh au milieu des plantes. Durement touché par l'explosion de 2020, le quartier a été restauré maison par maison et respire de nouveau.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Frédéric Blancart",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEscalier_saint-nicolas_beyrouth.jpg",
+    "src": "img/activites/BEY/gemmayzeh.jpg"
+   }
+  },
+  {
+   "id": "mar-mikhael-soir",
+   "nom": "Une soirée à Mar Mikhaël",
+   "emoji": "🍸",
+   "type": "sortir",
+   "quartier": "Mar Mikhaël",
+   "lat": 33.8972,
+   "lng": 35.525,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ],
+    [
+     "Cocktail",
+     "≈ 10 à 14 $ (≈ 9 à 13 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Une soirée",
+   "moment": "Du jeudi au samedi, à partir de 22 h ; la rue s'anime vraiment vers minuit",
+   "texte": "La rue d'Arménie et ses ruelles concentrent des dizaines de bars minuscules, de terrasses et de caves à cocktails, dans d'anciens garages et ateliers. On passe d'un bar à l'autre, verre à la main, au son de l'électro et de la musique arabe : c'est ici que bat la nuit beyrouthine, réputée l'une des plus folles de la Méditerranée.",
+   "note": "Prenez un taxi de compagnie ou un VTC pour rentrer, et évitez de marcher seul dans les rues peu éclairées.",
+   "site_officiel": "",
+   "enfants": false,
+   "badges": [
+    "tendance"
+   ],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Leon petrosyan",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AArmenia_street_in_Beirut.jpg",
+    "src": "img/activites/BEY/mar-mikhael-soir.jpg"
+   }
+  },
+  {
+   "id": "hamra-aub",
+   "nom": "Hamra et le campus de l'Université américaine",
+   "emoji": "🎓",
+   "type": "balade",
+   "quartier": "Hamra",
+   "lat": 33.8995,
+   "lng": 35.4838,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Campus et musée archéologique de l'AUB",
+     "gratuit (pièce d'identité à l'entrée)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "2 h",
+   "moment": "En semaine (le musée archéologique est fermé le week-end), puis un café rue Hamra",
+   "texte": "La rue Hamra, ses librairies, ses vieux cafés d'intellectuels et ses bars, puis le campus de l'Université américaine, fondée en 1866 : un parc en terrasses plongeant vers la mer, avec ses cyprès, ses bâtiments de pierre et son petit musée archéologique, l'un des plus anciens du Proche-Orient. Une bulle de calme en pleine ville.",
+   "note": "",
+   "site_officiel": "https://www.aub.edu.lb/museum_archeo/",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Not home",
+    "licence": "domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAmerican-University-Beirut-NW.jpg",
+    "src": "img/activites/BEY/hamra-aub.jpg"
+   }
+  },
+  {
+   "id": "zaitunay",
+   "nom": "Zaitunay Bay et le front de mer",
+   "emoji": "⛵",
+   "type": "balade",
+   "quartier": "Minet el-Hosn",
+   "lat": 33.9022,
+   "lng": 35.4982,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Le soir, quand les yachts et les tours s'illuminent",
+   "texte": "La marina chic de Beyrouth : une promenade en bois face aux yachts, des terrasses de restaurants et de glaciers, la silhouette de l'ancien hôtel Saint-Georges et le mont Liban à l'horizon. Parfait pour flâner après le dîner, glace à la main.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Choinowski",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABeirut_Zaituna_Bay.jpg",
+    "src": "img/activites/BEY/zaitunay.jpg"
+   }
+  },
+  {
+   "id": "bourj-hammoud",
+   "nom": "Bourj Hammoud, le quartier arménien",
+   "emoji": "🧵",
+   "type": "balade",
+   "quartier": "Bourj Hammoud",
+   "lat": 33.8938,
+   "lng": 35.5406,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin de matinée, en semaine, quand les ateliers et les boutiques sont ouverts",
+   "texte": "Fondé par les rescapés du génocide arménien, c'est le quartier le plus vivant et le plus dense de Beyrouth : enseignes en alphabet arménien, bijoutiers, cordonniers, épiciers d'épices et de basterma, enchevêtrements de fils électriques au-dessus des ruelles. Un dépaysement complet, à quinze minutes de Mar Mikhaël.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Daieuxetdailleurs",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABeirut_Bourj_Hammoud_-_2018_-_11.jpg",
+    "src": "img/activites/BEY/bourj-hammoud.jpg"
+   }
+  },
+  {
+   "id": "jeita",
+   "nom": "La grotte de Jeita",
+   "emoji": "🦇",
+   "type": "nature",
+   "quartier": "Jeita (20 km)",
+   "lat": 33.9437,
+   "lng": 35.6409,
+   "prix": 14,
+   "prix_detail": [
+    [
+     "Entrée adulte (grottes haute et basse, téléphérique et petit train compris)",
+     "15 $ (≈ 14 €)"
+    ],
+    [
+     "Enfant",
+     "9 $ (≈ 8 €)"
+    ],
+    [
+     "Taxi aller-retour depuis Beyrouth, avec attente",
+     "≈ 50 à 70 $"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 14,
+    "enfants": [
+     [
+      3,
+      0
+     ],
+     [
+      11,
+      8
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Une demi-journée",
+   "moment": "Le matin, du mardi au dimanche (fermé le lundi) ; à combiner avec Harissa et Byblos dans la journée. La grotte basse, en barque, ferme en hiver quand la rivière monte.",
+   "texte": "À trente minutes de Beyrouth, une cathédrale de calcaire creusée par la rivière du Chien : dans la grotte haute, on marche entre des stalactites géantes, dont l'une des plus longues du monde (8 mètres) ; dans la grotte basse, on glisse en barque sur un lac souterrain d'un vert irréel. Un des plus beaux sites naturels du Proche-Orient.",
+   "note": "Photos interdites à l'intérieur (téléphones déposés à l'entrée).",
+   "site_officiel": "https://www.jeitagrotto.com/",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Dennis Chanter",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJeita_Grotto_ITH041.jpg",
+    "src": "img/activites/BEY/jeita.jpg"
+   }
+  },
+  {
+   "id": "harissa",
+   "nom": "Téléphérique de Jounieh et Notre-Dame du Liban",
+   "emoji": "🚡",
+   "type": "vue",
+   "quartier": "Jounieh (20 km)",
+   "lat": 33.9817,
+   "lng": 35.6513,
+   "prix": 11,
+   "prix_detail": [
+    [
+     "Téléphérique + funiculaire, aller-retour, adulte",
+     "1 100 000 livres (≈ 12 $, ≈ 11 €)"
+    ],
+    [
+     "Enfant",
+     "600 000 livres (≈ 6 €) ; gratuit avant 8 ans"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 11,
+    "enfants": [
+     [
+      7,
+      0
+     ],
+     [
+      12,
+      6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "2 h",
+   "moment": "L'après-midi, pour le coucher du soleil sur la baie ; depuis la guerre, le téléphérique ne tourne parfois que du vendredi au dimanche (11 h - 17 h 30) : vérifiez avant",
+   "texte": "Des cabines des années 1960 qui grimpent au-dessus des toits de Jounieh jusqu'au sanctuaire de Harissa, où une Vierge blanche de 15 tonnes ouvre les bras sur la baie. Du sommet, on embrasse toute la côte, de Beyrouth à Byblos : l'un des panoramas les plus célèbres du Liban.",
+   "note": "",
+   "site_officiel": "https://www.teleferiquelb.com/",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Paul Saad",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOur_Lady_Of_Lebanon_Harissa.jpg",
+    "src": "img/activites/BEY/harissa.jpg"
+   }
+  },
+  {
+   "id": "byblos",
+   "nom": "Byblos, la plus vieille ville du monde",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Byblos (40 km)",
+   "lat": 34.1198,
+   "lng": 35.6465,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Site archéologique et château croisé",
+     "≈ 1 000 000 livres (≈ 11 $, ≈ 10 €)"
+    ],
+    [
+     "Vieux souk et port",
+     "gratuits"
+    ],
+    [
+     "Taxi aller-retour depuis Beyrouth, avec attente",
+     "≈ 60 à 80 $"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Une demi-journée",
+   "moment": "Toute l'année ; restez jusqu'au coucher du soleil sur le petit port",
+   "texte": "Habitée depuis plus de 7 000 ans, la cité phénicienne qui a donné son nom à la Bible et notre alphabet : temples, remparts, théâtre romain et château des croisés face à la mer. Autour, le vieux souk aux pavés polis et le port de pêche, avec ses restaurants de poisson, en font l'escapade la plus charmante depuis Beyrouth.",
+   "note": "Inscrite au patrimoine mondial de l'Unesco. Comme toute la côte, en zone « déconseillée sauf raison impérative » chez France Diplomatie.",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "xiquinhosilva",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AByblos_-_9239520597.jpg",
+    "src": "img/activites/BEY/byblos.jpg"
+   }
+  },
+  {
+   "id": "batroun",
+   "nom": "Batroun, son port et son mur phénicien",
+   "emoji": "🍋",
+   "type": "balade",
+   "quartier": "Batroun (55 km)",
+   "lat": 34.2553,
+   "lng": 35.6581,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ],
+    [
+     "Musée Nabu (art et archéologie, à 15 min)",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Une journée",
+   "moment": "De mai à octobre pour la baignade, mais la vieille ville est belle toute l'année ; goûtez la célèbre limonade",
+   "texte": "La petite ville côtière où les Beyrouthins viennent souffler : un vieux quartier de pierre, l'église Notre-Dame-de-la-Mer posée sur les rochers, un mur phénicien taillé dans le grès, des plages et des bars les pieds dans l'eau. À un quart d'heure, le musée Nabu expose art moderne et antiquités dans un cube d'acier rouillé face à la mer.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Amalmc",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABatroun_port_IMG_1038.jpg",
+    "src": "img/activites/BEY/batroun.jpg"
+   }
+  },
+  {
+   "id": "beiteddine",
+   "nom": "Le palais de Beiteddine et Deir el-Qamar",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Chouf (45 km)",
+   "lat": 33.6959,
+   "lng": 35.58,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Entrée du palais",
+     "≈ 1 000 000 livres (≈ 11 $, ≈ 10 €)"
+    ],
+    [
+     "Village de Deir el-Qamar",
+     "gratuit"
+    ],
+    [
+     "Taxi à la journée depuis Beyrouth",
+     "≈ 80 à 100 $"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Une journée",
+   "moment": "Du mardi au dimanche, jusqu'à 16 h 15 ; les routes de montagne sont plus belles au printemps et à l'automne",
+   "texte": "Dans les montagnes du Chouf, le palais d'un émir du XIXe siècle : cours dallées, fontaines, salons aux plafonds de bois peint, hammam, et une collection de mosaïques byzantines étonnantes. Juste en face, le village de Deir el-Qamar, avec sa place, sa mosquée et ses maisons de pierre à toits rouges, est l'un des plus beaux du Liban.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Peripitus",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACourtyard_at_Beiteddine_Palace_-_2009.jpg",
+    "src": "img/activites/BEY/beiteddine.jpg"
+   }
+  },
+  {
+   "id": "qadisha-cedres",
+   "nom": "La vallée de la Qadisha et les cèdres de Dieu",
+   "emoji": "🌲",
+   "type": "nature",
+   "quartier": "Bcharré (120 km)",
+   "lat": 34.2439,
+   "lng": 36.0489,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Musée Gibran",
+     "≈ 5 $ (≈ 5 €)"
+    ],
+    [
+     "Forêt des cèdres",
+     "don libre"
+    ],
+    [
+     "Excursion en petit groupe depuis Beyrouth (transport et guide)",
+     "≈ 60 à 80 $ (≈ 55 à 75 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant pour une excursion",
+   "duree": "Une journée",
+   "moment": "De mai à octobre ; en hiver, la route des cèdres est souvent enneigée",
+   "texte": "Une vallée sacrée aux parois vertigineuses, où des moines ont creusé leurs ermitages dans la falaise depuis mille ans. Au-dessus, Bcharré, le village natal du poète Khalil Gibran (son musée occupe l'ancien monastère où il repose), puis les derniers cèdres millénaires du Liban, ceux du drapeau. Une journée de nature grandiose, à 2 h 30 de route.",
+   "note": "Inscrites au patrimoine mondial de l'Unesco. Route longue et sinueuse : mieux vaut un chauffeur ou une excursion organisée.",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Evan Williams",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AQadisha_Valley%2C_Aerial_View_From_Qannoubine_Monastery.jpg",
+    "src": "img/activites/BEY/qadisha-cedres.jpg"
+   }
+  },
+  {
+   "id": "baatara",
+   "nom": "Le gouffre de Baatara",
+   "emoji": "💧",
+   "type": "nature",
+   "quartier": "Tannourine (90 km)",
+   "lat": 34.1706,
+   "lng": 35.8702,
+   "prix": 3,
+   "prix_detail": [
+    [
+     "Entrée",
+     "≈ 3 $ (≈ 3 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "libre",
+   "duree": "Une demi-journée",
+   "moment": "De mars à juin seulement, quand la cascade coule avec la fonte des neiges",
+   "texte": "Une cascade qui plonge de 255 mètres dans un gouffre, en passant derrière trois ponts de roche naturels superposés : un spectacle qui semble sorti d'un film fantastique. Un court sentier descend jusqu'au belvédère, au milieu des falaises.",
+   "note": "Facile à combiner avec Batroun ou la Qadisha dans la même journée.",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Lodo27 from Moscow, Russia",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABaatara_waterfall%2C_Lebanon_44216.jpg",
+    "src": "img/activites/BEY/baatara.jpg"
+   }
+  },
+  {
+   "id": "ski-mzaar",
+   "nom": "Ski à Mzaar Kfardebian",
+   "emoji": "⛷️",
+   "type": "sport",
+   "quartier": "Kfardebian (50 km)",
+   "lat": 33.9928,
+   "lng": 35.8432,
+   "prix": 50,
+   "prix_detail": [
+    [
+     "Forfait journée adulte",
+     "≈ 50 à 60 $ (≈ 46 à 55 €)"
+    ],
+    [
+     "Location de skis",
+     "≈ 25 $ (≈ 23 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 50,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Une journée",
+   "moment": "De fin décembre à mars, selon la neige ; en semaine pour éviter la foule",
+   "texte": "Skier le matin avec vue sur la Méditerranée et déjeuner au bord de la mer le soir : à une heure de Beyrouth, Mzaar est la plus grande station du Proche-Orient, avec 80 kilomètres de pistes entre 1 850 et 2 465 mètres. Une expérience qu'on ne peut vivre qu'au Liban.",
+   "note": "",
+   "site_officiel": "",
+   "enfants": true,
+   "badges": [],
+   "reservation_delai": "",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Gaël FROUIN",
+    "licence": "Licence Art Libre",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMontagnes_Faraya.jpg",
+    "src": "img/activites/BEY/ski-mzaar.jpg"
+   }
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "hamra",
+   "nom": "Hamra",
+   "lat": 33.8963,
+   "lng": 35.483,
+   "texte": "Le quartier vivant de l'Ouest : rue commerçante, cafés, bars et université américaine, la corniche à 10 minutes à pied. Hôtels nombreux et abordables, pratique pour un premier séjour."
+  },
+  {
+   "id": "achrafieh",
+   "nom": "Achrafieh et la rue Sursock",
+   "lat": 33.89,
+   "lng": 35.515,
+   "texte": "Le Beyrouth chrétien et bourgeois, sur la colline : rues calmes, palais, musée Sursock, boutiques et restaurants chics. Agréable et sûr, mais en pente."
+  },
+  {
+   "id": "gemmayzeh",
+   "nom": "Gemmayzeh et Mar Mikhaël",
+   "lat": 33.896,
+   "lng": 35.52,
+   "texte": "Les quartiers les plus charmants et les plus animés le soir : vieilles maisons, escaliers, galeries, bars et restaurants à chaque coin de rue. Idéal pour sortir, plus bruyant la nuit."
+  },
+  {
+   "id": "centre",
+   "nom": "Le centre-ville et Zaitunay Bay",
+   "lat": 33.9,
+   "lng": 35.502,
+   "texte": "Le cœur reconstruit, entre la place des Martyrs, les souks et la marina : grands hôtels, tout à pied ou presque. Plus calme le soir et parfois traversé de barrages de sécurité."
+  },
+  {
+   "id": "raouche",
+   "nom": "Raouché et Ras Beyrouth",
+   "lat": 33.889,
+   "lng": 35.476,
+   "texte": "Face à la mer, le long de la corniche et des rochers de la Grotte aux pigeons : chambres avec vue, promenades au coucher du soleil. Un peu à l'écart des quartiers pour sortir."
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "sahyoun",
+   "nom": "Falafel Sahyoun",
+   "emoji": "🧆",
+   "gamme": "petit",
+   "genre": "Falafel",
+   "quartier": "Bachoura",
+   "adresse": "Rue de Damas, Bachoura",
+   "lat": 33.890486,
+   "lng": 35.5066858,
+   "prix": "≈ 3 à 6 €",
+   "prix_min": 3,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Depuis 1933, la famille Sahyoun roule ses falafels à la main et les plonge dans l'huile sous vos yeux : croustillants dehors, verts et moelleux dedans, glissés dans un pain fin avec tomates, radis, menthe et sauce tahini. Le meilleur sandwich de Beyrouth, pour le prix d'un café.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; on commande au comptoir, fermé le dimanche",
+   "photo": {
+    "auteur": "Al Jazeera English",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AA_stuffed_felafel_-_Flickr_-_Al_Jazeera_English.jpg",
+    "src": "img/restos/BEY/sahyoun.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "al-soussi",
+   "nom": "Al Soussi",
+   "emoji": "🫘",
+   "gamme": "petit",
+   "genre": "Petit-déjeuner libanais",
+   "quartier": "Mar Elias",
+   "adresse": "Mar Elias",
+   "lat": 33.8871866,
+   "lng": 35.4914185,
+   "prix": "≈ 6 à 10 €",
+   "prix_min": 6,
+   "badges": [
+    "institution"
+   ],
+   "texte": "La petite salle où les Beyrouthins viennent prendre le vrai petit-déjeuner libanais : foul (fèves à l'ail et au citron), fatteh au pois chiches et yaourt, houmous à la viande, servis par un patron devenu célèbre. On s'assoit où il reste de la place, et tout arrive avec une montagne de pain chaud et de légumes croquants.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert de l'aube à 13 h 30 environ, venez avant 10 h",
+   "photo": {
+    "auteur": "Marsupium",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFoul_Mohamed_Ahmed_-_foul.jpg",
+    "src": "img/restos/BEY/al-soussi.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "basterma-mano",
+   "nom": "Basterma Mano",
+   "emoji": "🥩",
+   "gamme": "petit",
+   "genre": "Spécialités arméniennes",
+   "quartier": "Bourj Hammoud",
+   "adresse": "Bourj Hammoud",
+   "lat": 33.8941889,
+   "lng": 35.5401174,
+   "prix": "≈ 4 à 8 €",
+   "prix_min": 4,
+   "badges": [
+    "institution"
+   ],
+   "texte": "La maison arménienne du basterma, ce bœuf séché enrobé d'épices au fenugrec, et du soujouk, saucisse épicée : on les goûte en sandwich chaud, tout juste tranchés, au cœur du quartier arménien. Une adresse de quartier sans chichis, ouverte jusque tard dans la nuit.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert jusqu'à 1 h du matin",
+   "photo": {
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AYerevan%2C_Sujuk%2C_Basturma%2C_Armenian_dried_meat%2C_Armenia.jpg",
+    "src": "img/restos/BEY/basterma-mano.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "le-chef",
+   "nom": "Le Chef",
+   "emoji": "🍲",
+   "gamme": "petit",
+   "genre": "Cuisine familiale",
+   "quartier": "Gemmayzeh",
+   "adresse": "Rue Gouraud, Gemmayzeh",
+   "lat": 33.8948775,
+   "lng": 35.515081,
+   "prix": "≈ 8 à 15 €",
+   "prix_min": 8,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une cantine de 1967 où le serveur vous accueille d'un « Welcome! » qui résonne dans toute la rue : nappes en papier, plats du jour mijotés (moloukhieh, riz à la viande, haricots verts à la tomate), et des habitués de toujours à côté des voyageurs. Le Liban des grands-mères, à prix doux.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert le midi et en début de soirée, fermé le dimanche",
+   "photo": {
+    "auteur": "Bazel",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKibbeh3.jpg",
+    "src": "img/restos/BEY/le-chef.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "kalei",
+   "nom": "Kalei Coffee Co.",
+   "emoji": "☕",
+   "gamme": "petit",
+   "genre": "Café et brunch",
+   "quartier": "Mar Mikhaël",
+   "adresse": "Mar Mikhaël (Rmeil)",
+   "lat": 33.8961131,
+   "lng": 35.5288655,
+   "prix": "≈ 12 à 20 €",
+   "prix_min": 12,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une vieille maison beyrouthine aux volets bleus et son jardin ombragé, devenue le café de spécialité le plus photographié de la ville : cafés torréfiés sur place, brunch frais et généreux, gâteaux maison. Le bon endroit pour commencer une journée à Mar Mikhaël.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; venez tôt le week-end",
+   "photo": {
+    "auteur": "Cloud Consciousness",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AArabian_Coffee.jpg",
+    "src": "img/restos/BEY/kalei.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "hanna-mitri",
+   "nom": "Hanna Mitri",
+   "emoji": "🍨",
+   "gamme": "petit",
+   "genre": "Glacier",
+   "quartier": "Achrafieh",
+   "adresse": "Rue Mar Mitr, Achrafieh",
+   "lat": 33.8879322,
+   "lng": 35.5253087,
+   "prix": "≈ 2 à 5 €",
+   "prix_min": 2,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Depuis 1949, une minuscule boutique familiale qui fait la glace comme autrefois : à la crème de lait (ashta), à l'eau de rose, au mastic ou au citron, servie avec des pistaches. Pas de décor, pas de vitrine tape-à-l'œil, juste la meilleure glace de Beyrouth.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; fermé le dimanche",
+   "photo": {
+    "auteur": "Graham van der Wielen from Perth, Australia",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABakdash_Icecream_%282789962718%29.jpg",
+    "src": "img/restos/BEY/hanna-mitri.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "mayrig",
+   "nom": "Mayrig",
+   "emoji": "🍒",
+   "gamme": "moyen",
+   "genre": "Arménien",
+   "quartier": "Gemmayzeh",
+   "adresse": "282 rue Pasteur, Gemmayzeh",
+   "lat": 33.8957025,
+   "lng": 35.5186928,
+   "prix": "≈ 35 à 50 €",
+   "prix_min": 35,
+   "badges": [
+    "institution"
+   ],
+   "texte": "« Mayrig » veut dire « maman » en arménien : depuis 2003, cette maison de famille sert les recettes des grands-mères d'Arménie et de Cilicie. À goûter absolument, les boulettes aux cerises acidulées, les mantes (petits raviolis au yaourt) et le mouhammara. Détruite par l'explosion de 2020, elle a rouvert, plus belle que jamais.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou quelques jours avant le week-end",
+   "photo": {
+    "auteur": "Tom Bahar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AArmenian_Manti.jpg",
+    "src": "img/restos/BEY/mayrig.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "t-marbouta",
+   "nom": "T-Marbouta",
+   "emoji": "🫓",
+   "gamme": "moyen",
+   "genre": "Mezze et grillades",
+   "quartier": "Hamra",
+   "adresse": "Hamra Square, rue Hamra",
+   "lat": 33.8957819,
+   "lng": 35.4829984,
+   "prix": "≈ 20 à 30 €",
+   "prix_min": 20,
+   "badges": [],
+   "texte": "Le repaire des étudiants, des artistes et des journalistes de Hamra : une salle chaleureuse sous les voûtes, une terrasse, et tous les classiques libanais faits avec soin, du fattouche au kebbé, des grillades à la batata harra (pommes de terre épicées). Idéal pour découvrir les mezze sans se ruiner.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le soir",
+   "photo": {
+    "auteur": "smart mohsin12 from Pixabay",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AArab_Salad.jpg",
+    "src": "img/restos/BEY/t-marbouta.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "buco",
+   "nom": "Buco",
+   "emoji": "🍔",
+   "gamme": "moyen",
+   "genre": "Bistrot et cocktails",
+   "quartier": "Saïfi",
+   "adresse": "Rue Gouraud, Saïfi Village",
+   "lat": 33.8949706,
+   "lng": 35.5080539,
+   "prix": "≈ 30 à 40 €",
+   "prix_min": 30,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Classé parmi les 50 meilleurs restaurants du Moyen-Orient et d'Afrique du Nord (World's 50 Best, 2026)",
+   "texte": "Le bistrot dont tout Beyrouth parle : burgers juteux, frites servies dans un verre à martini, petites assiettes inventives et cocktails parfaits, dans une salle sombre et vibrante. Le jeune chef y mélange la street-food et la grande cuisine, et ça marche.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant pour le jeudi, le vendredi et le samedi soir",
+   "photo": {
+    "auteur": "Linda Marie",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABurgers_%26_Fries_at_Charcoal%2C_Jackson_%26_Magazine_New_Orleans_2013.jpg",
+    "src": "img/restos/BEY/buco.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "baron",
+   "nom": "Baron",
+   "emoji": "🥦",
+   "gamme": "moyen",
+   "genre": "Cuisine du marché",
+   "quartier": "Mar Mikhaël",
+   "adresse": "125 rue Pharaon, Mar Mikhaël",
+   "lat": 33.8977578,
+   "lng": 35.5254779,
+   "prix": "≈ 35 à 55 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Classé parmi les 50 meilleurs restaurants du Moyen-Orient et d'Afrique du Nord (World's 50 Best, 2025)",
+   "texte": "Une ancienne maison à l'étage, une terrasse sous les arbres et une cuisine de produits cuits au feu de bois : le chou-fleur entier rôti, devenu célèbre, les poissons du jour et les légumes du marché. Simple en apparence, éblouissant dans l'assiette.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant",
+   "photo": {
+    "auteur": "HaJunkiyada",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALiat_Portal_for_Foodie_Disorder_%E2%80%93_Whole_roasted_cauliflower.jpg",
+    "src": "img/restos/BEY/baron.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "casablanca",
+   "nom": "Casablanca",
+   "emoji": "🌅",
+   "gamme": "moyen",
+   "genre": "Cuisine du monde",
+   "quartier": "Aïn el-Mreisseh",
+   "adresse": "Rue Dar el-Mreisseh, Aïn el-Mreisseh",
+   "lat": 33.9010271,
+   "lng": 35.4882457,
+   "prix": "≈ 35 à 50 €",
+   "prix_min": 35,
+   "badges": [],
+   "texte": "Une vieille maison beyrouthine aux hautes fenêtres posée face à la mer, avec ses salons de carreaux anciens : le brunch au soleil le week-end ou le dîner au coucher du soleil y sont un moment rare. La cuisine voyage, de l'Asie à la Méditerranée.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant pour une table près des fenêtres ; fermé le lundi",
+   "photo": {
+    "auteur": "Bahaa iaali",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACorniche_El-Manara_%E2%80%93_Beirut_%282017%29.jpg",
+    "src": "img/restos/BEY/casablanca.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "beit-kanz",
+   "nom": "Beit Kanz",
+   "emoji": "🏡",
+   "gamme": "moyen",
+   "genre": "Libanais revisité",
+   "quartier": "Achrafieh",
+   "adresse": "61 rue Sursock, Achrafieh",
+   "lat": 33.8930268,
+   "lng": 35.5126109,
+   "prix": "≈ 35 à 45 €",
+   "prix_min": 35,
+   "badges": [],
+   "texte": "Une demeure patrimoniale de la rue Sursock, son jardin et sa véranda : on y déjeune de plats libanais revisités avec les produits de petits fermiers, et les bénéfices financent l'association Beit el Baraka, qui aide les familles en difficulté. On repart avec des confitures de l'épicerie.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Azad Efrîn",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFet%C3%BB%C5%9F.jpeg",
+    "src": "img/restos/BEY/beit-kanz.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "em-sherif",
+   "nom": "Em Sherif",
+   "emoji": "👑",
+   "gamme": "haut",
+   "genre": "Grand libanais",
+   "quartier": "Achrafieh",
+   "adresse": "Rue Victor Hugo, Achrafieh",
+   "lat": 33.8888348,
+   "lng": 35.5073979,
+   "prix": "≈ 60 à 90 €",
+   "prix_min": 60,
+   "badges": [
+    "recompense",
+    "institution"
+   ],
+   "recompense": "Classé parmi les 50 meilleurs restaurants du Moyen-Orient et d'Afrique du Nord (World's 50 Best, 2026)",
+   "texte": "Le palais de la cuisine libanaise : lustres de cristal, argenterie, et un menu unique où défilent une trentaine de mezze, grillades et desserts jusqu'à ce que vous demandiez grâce. Une expérience de générosité à la libanaise, à vivre au moins une fois.",
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs jours avant, surtout le week-end",
+   "photo": {
+    "auteur": "Tatakdh",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANourriture_terreste_dans_un_restaurant_libanais%2C_quartie_des_Grottes_%C3%A0_Gen%C3%AAve_%28cropped%29.jpg",
+    "src": "img/restos/BEY/em-sherif.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "beihouse",
+   "nom": "Beihouse",
+   "emoji": "🌿",
+   "gamme": "haut",
+   "genre": "Cuisine d'auteur",
+   "quartier": "Gemmayzeh",
+   "adresse": "Rue Pasteur, Gemmayzeh",
+   "lat": 33.8962479,
+   "lng": 35.5155743,
+   "prix": "≈ 60 à 90 €",
+   "prix_min": 60,
+   "badges": [
+    "recompense",
+    "tendance"
+   ],
+   "recompense": "Meilleur restaurant du Liban et 5e du Moyen-Orient et d'Afrique du Nord (World's 50 Best, 2026)",
+   "texte": "Trois maisons du XIXe siècle réunies autour d'une cour et d'un vieil olivier : le jeune chef, passé par le Noma de Copenhague, y réinvente les produits du Liban, fermentés, fumés, grillés, dans des assiettes aussi belles que surprenantes. La nouvelle grande table du Moyen-Orient.",
+   "reservation": "indispensable",
+   "reservation_delai": "1 à 2 semaines avant ; dîner seulement, à partir de 19 h 30",
+   "photo": {
+    "auteur": "Sluggh Mcgee",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARue_Gouraud_%28155509387%29.jpeg",
+    "src": "img/restos/BEY/beihouse.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "liza",
+   "nom": "Liza",
+   "emoji": "🏛️",
+   "gamme": "haut",
+   "genre": "Libanais chic",
+   "quartier": "Achrafieh",
+   "adresse": "Rue Doumani, Achrafieh",
+   "lat": 33.8889657,
+   "lng": 35.5122018,
+   "prix": "≈ 60 à 75 €",
+   "prix_min": 60,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Dans les salons d'un palais ottoman aux murs couverts de papiers peints extravagants, une cuisine libanaise de famille, raffinée et généreuse. Le décor le plus instagrammé de Beyrouth, et une adresse qui a essaimé jusqu'à Paris.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant",
+   "photo": {
+    "auteur": "James Bradbury",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAlexandre_Sursock%27s_house_on_Sursock_Street%2C_Beirut.jpg",
+    "src": "img/restos/BEY/liza.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "babel-bay",
+   "nom": "Babel Bay",
+   "emoji": "🐟",
+   "gamme": "haut",
+   "genre": "Poisson et mezze de la mer",
+   "quartier": "Zaitunay Bay",
+   "adresse": "Zaitunay Bay, Minet el-Hosn",
+   "lat": 33.9036123,
+   "lng": 35.498728,
+   "prix": "≈ 50 à 90 €",
+   "prix_min": 50,
+   "badges": [],
+   "texte": "Une grande terrasse au-dessus des yachts de Zaitunay Bay et la cuisine libanaise de la mer : poissons du jour grillés, sayadiyeh (poisson au riz et aux oignons caramélisés), crudo à la libanaise et le célèbre baklava au poisson. Le soir, la marina s'illumine sous vos yeux.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour une table en terrasse",
+   "photo": {
+    "auteur": "young shanahan",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFish_Sayadieh.jpg",
+    "src": "img/restos/BEY/babel-bay.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "burgundy",
+   "nom": "Burgundy",
+   "emoji": "🍷",
+   "gamme": "haut",
+   "genre": "Gastronomie française",
+   "quartier": "Saïfi",
+   "adresse": "752 rue Gouraud, Saïfi",
+   "lat": 33.8950467,
+   "lng": 35.5085065,
+   "prix": "≈ 110 à 230 €",
+   "prix_min": 110,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Considérée comme la plus grande table française de Beyrouth ; cave de vins de Bourgogne parmi les plus riches du Proche-Orient",
+   "texte": "La grande table gastronomique de Beyrouth : une cuisine française de haute volée, un service aux petits soins et une cave impressionnante de vins de Bourgogne, qu'on visite avant de passer à table. Pour un dîner d'exception.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant ; déjeuner du lundi au vendredi, dîner du lundi au samedi",
+   "photo": {
+    "auteur": "Denkhenk",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_Musar_B%C3%A9kaa_Valley_Libanon.jpg",
+    "src": "img/restos/BEY/burgundy.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "mosaic",
+   "nom": "Mosaic au Phoenicia",
+   "emoji": "🥂",
+   "gamme": "haut",
+   "genre": "Buffet de palace",
+   "quartier": "Minet el-Hosn",
+   "adresse": "Hôtel Phoenicia, rue Fakhreddine, Minet el-Hosn",
+   "lat": 33.9006561,
+   "lng": 35.4937464,
+   "prix": "≈ 50 à 70 €",
+   "prix_min": 50,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Le buffet du mythique hôtel Phoenicia, rendez-vous de la jet-set depuis les années 1960 : des stands de mezze, de grillades, de poissons, de sushis et une table de desserts orientaux à n'en plus finir. Le brunch du dimanche est une institution beyrouthine.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant pour le brunch du dimanche",
+   "photo": {
+    "auteur": "Wusel007",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASt_Georges_Bay_Towers_and_Marina.JPG",
+    "src": "img/restos/BEY/mosaic.jpg",
+    "illustration": true
+   }
+  }
+ ]
+}
