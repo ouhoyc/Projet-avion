@@ -287,6 +287,18 @@ visibles via ?da=… (barre d'essai seulement dans ce cas) ; à supprimer une fo
 
 ## Fait
 
+- ✅ (06/12/2026) **Page guide de La Rochelle** (`guides/LRH.json`), préparée en autonomie : 24 activités (les 3 tours 9,50 € (gratuit avant 18 ans,
+  et avant 26 ans pour les résidents UE), Vieux-Port, rue du Palais et Grosse Horloge, Aquarium 18,50 €, musée Maritime, Muséum et musée du Nouveau Monde 8 €
+  (gratuits avant 18 ans), Bunker 9,50 €, bus de mer 3 €, Minimes et phare du Bout du Monde, plages de la Concurrence et des Minimes, Saint-Martin-de-Ré (bus 150,
+  2,50 € le trajet), phare des Baleines 4,80 €, croisières Inter-Îles (Fort Boyard 23,50 €, île d'Aix 32,50 €, 3 ports et base sous-marine 22 €, Oléron 27,50 € ;
+  pas de bateau l'hiver, reprise en avril 2027), Rochefort et Corderie royale 10 €, Brouage, Marais poitevin (≈ 14 €, estimation), Châtelaillon-Plage, match du
+  Stade Rochelais (estimation 35 €, stade presque toujours complet), Francofolies (60-80 € en 2026)), 18 restaurants (note pondérée, C = 4,443, ~140 restaurants
+  lus via les listes Wanderlog, complétés par Google Maps ; Michelin 2026 : seul Christopher Coutanceau, 3 étoiles (L'Hysope a perdu la sienne) ; Gault&Millau
+  pour les autres récompenses : Les Flots 14,5, Impressions 14, Marah 13,5, Le Mail, DIJO et La Yole de Chris 12,5, Annette et Host 12 ; institution : Les 4 Sergents ;
+  tendance (recherche web, pas d'Apify) : Iséo, La Storia), 5 quartiers (Vieux-Port, centre historique, Saint-Nicolas et Gabut, Concurrence, Minimes), `transport` =
+  le bus, pas de formalités. Écartés : musée des Beaux-Arts (fermé pour travaux), Moule Shop, A 2 Pas du Marché, Opaline, La Cabane de Pampin (définitivement fermés),
+  L'Écailler (La Flotte, fermé pour l'hiver), Bar André et Café de la Paix (notes Google trop basses). `ville.js` : « à La Rochelle » (le « La » garde sa majuscule).
+
 - ✅ (06/12/2026) **Page guide de Beyrouth** (`guides/BEY.json`, `ville` = « Beyrouth » : pas de vol en ce moment ; `transport` = « un taxi ou un VTC (Uber, Bolt) », pas de métro ; `prix_match` = 5 €), préparée en autonomie :
   23 activités (centre-ville, corniche, musées, quartiers, plus les sorties d'une journée : Jeita, Harissa, Byblos, Batroun, Beiteddine, Qadisha et cèdres, Baatara, ski à Mzaar),
   18 restaurants (6 par gamme, notes Google pondérées avec C = 4,34 ; Tawlet, Enab et Fekharit el Sultan écartés car fermés), 5 quartiers. Baalbek, Anjar et Saïda écartés

@@ -198,6 +198,8 @@ function cityIn(prep) {
   const m = /^(Le|La|Les) (.+)$/.exec(cityName);
   if (!m) return prep === 'de' ? (/^[aeiouyéèêâîôh]/i.test(cityName) ? `d'${cityName}` : `de ${cityName}`) : `${prep} ${cityName}`;
   const [, art, rest] = m;
+  // « La » ne se contracte pas et garde sa majuscule : « à La Rochelle », « de La Rochelle ».
+  if (art === 'La') return `${prep === 'dans tout' ? 'dans toute' : prep} ${cityName}`;
   if (prep === 'à') return { Le: 'au', La: 'à la', Les: 'aux' }[art] + ' ' + rest;
   if (prep === 'de') return { Le: 'du', La: 'de la', Les: 'des' }[art] + ' ' + rest;
   return `${prep} ${art.toLowerCase()} ${rest}`;

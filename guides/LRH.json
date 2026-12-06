@@ -1,0 +1,1621 @@
+{
+ "city_code": "LRH",
+ "ville": "La Rochelle",
+ "statut": "préparé en autonomie, prix relevés le 06/12/2026",
+ "verifie_le": "2026-12-06",
+ "transport": "le bus",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "activites": [
+  {
+   "id": "tours",
+   "nom": "Les tours de La Rochelle",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Vieux-Port",
+   "lat": 46.1558,
+   "lng": -1.15337,
+   "prix": 9.5,
+   "prix_detail": [
+    [
+     "Adulte (billet pour les 3 tours)",
+     "9,50 €"
+    ],
+    [
+     "Moins de 18 ans, et 18-25 ans résidents de l'Union européenne",
+     "gratuit"
+    ],
+    [
+     "Billet jumelé tours + musée Maritime ou Muséum",
+     "15 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 9.5,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille en été (billet en ligne, sans attente)",
+   "duree": "2 h pour les trois tours",
+   "moment": "Le matin, ou en fin de journée pour la lumière sur le port depuis la tour de la Chaîne",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Les deux tours qui gardent l'entrée du Vieux-Port, Saint-Nicolas et la Chaîne, sont l'image de La Rochelle depuis six siècles. On grimpe leurs escaliers à vis jusqu'aux terrasses, puis on longe le rempart jusqu'à la tour de la Lanterne, ancien phare et prison couverte de graffitis de marins. Un seul billet pour les trois.",
+   "site_officiel": "https://www.tours-la-rochelle.fr/",
+   "note": "Monument national : gratuit pour les moins de 26 ans résidents de l'Union européenne. Fermé le 1er janvier, le 1er mai et le 25 décembre.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Pline",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tours-St-Nicolas-et-de-la-Chaine-La-Rochelle-DSC_4647.jpg",
+    "src": "img/activites/LRH/tours.jpg"
+   }
+  },
+  {
+   "id": "vieux-port",
+   "nom": "Balade sur le Vieux-Port",
+   "emoji": "⛵",
+   "type": "balade",
+   "quartier": "Vieux-Port",
+   "lat": 46.1572,
+   "lng": -1.1529,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "À l'heure de l'apéritif, quand le soleil couchant dore les tours",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le cœur battant de la ville : les quais Duperré et Valin, leurs terrasses, les voiliers serrés au pied des tours et la Grosse Horloge qui ouvre sur la vieille ville. Le soir, les artistes de rue s'installent sur le cours des Dames et tout La Rochelle vient y prendre l'air.",
+   "site_officiel": "https://www.larochelle-tourisme.com/",
+   "note": "Le quai devient piéton l'été en soirée.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Florian Pépellin",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux-Port_de_La_Rochelle_au_matin_%28juin_2023%29.JPG",
+    "src": "img/activites/LRH/vieux-port.jpg"
+   }
+  },
+  {
+   "id": "arcades",
+   "nom": "Rue du Palais, arcades et Grosse Horloge",
+   "emoji": "🕰️",
+   "type": "balade",
+   "quartier": "Centre historique",
+   "lat": 46.15812,
+   "lng": -1.15369,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin de matinée, jusqu'au marché central",
+   "enfants": true,
+   "texte": "Passé la Grosse Horloge, la vieille ville se parcourt à l'abri des arcades : rue du Palais, rue des Merciers, rue Chaudrier, bordées d'hôtels d'armateurs, de maisons à pans de bois et de façades Renaissance. On y croise l'hôtel de ville à la cour gothique, la cathédrale Saint-Louis et les halles du marché central.",
+   "site_officiel": "https://www.larochelle-tourisme.com/",
+   "note": "Le marché central est ouvert tous les matins ; les rues sont piétonnes.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Chris06",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Grosse_Horloge_%28La_Rochelle%29.jpg",
+    "src": "img/activites/LRH/arcades.jpg"
+   }
+  },
+  {
+   "id": "aquarium",
+   "nom": "Aquarium La Rochelle",
+   "emoji": "🦈",
+   "type": "culture",
+   "quartier": "Ville en Bois",
+   "lat": 46.15324,
+   "lng": -1.15061,
+   "prix": 18.5,
+   "prix_detail": [
+    [
+     "Adulte",
+     "18,50 €"
+    ],
+    [
+     "13 à 17 ans",
+     "14,50 €"
+    ],
+    [
+     "3 à 12 ans",
+     "12,50 €"
+    ],
+    [
+     "Moins de 3 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 18.5,
+    "enfants": [
+     [
+      2,
+      0
+     ],
+     [
+      12,
+      12.5
+     ],
+     [
+      17,
+      14.5
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille en ligne (billet horodaté, sans attente)",
+   "duree": "2 h 30",
+   "moment": "Un jour de pluie, ou à l'ouverture en été pour éviter la foule",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'un des plus grands aquariums privés d'Europe, à deux pas du Vieux-Port : 12 000 animaux, des méduses qui dansent dans le noir, une serre tropicale et le grand bassin des requins, qu'on observe nez à nez à travers une vitre géante. Une valeur sûre en famille, par tous les temps.",
+   "site_officiel": "https://www.aquarium-larochelle.com/",
+   "note": "Ouvert tous les jours de l'année. Billet horodaté en ligne pour passer sans attendre.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Arnaud 25",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aquarium_La_Rochelle_074.jpg",
+    "src": "img/activites/LRH/aquarium.jpg"
+   }
+  },
+  {
+   "id": "musee-maritime",
+   "nom": "Musée Maritime",
+   "emoji": "⚓",
+   "type": "culture",
+   "quartier": "Ville en Bois",
+   "lat": 46.15023,
+   "lng": -1.15142,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Adulte",
+     "8 €"
+    ],
+    [
+     "Moins de 18 ans, étudiants de moins de 26 ans",
+     "gratuit"
+    ],
+    [
+     "Billet 3 musées (Maritime, Muséum, Nouveau Monde)",
+     "18 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "2 h",
+   "moment": "Le matin, avant de déjeuner sur les quais du Gabut",
+   "enfants": true,
+   "texte": "Un musée à flot : on monte à bord du France 1, dernier navire météorologique français, d'un chalutier et du Joshua de Bernard Moitessier, le voilier mythique des courses autour du monde. Passerelles, salles des machines, cabines : les enfants explorent tout, les grands rêvent de large.",
+   "site_officiel": "https://museemaritime.larochelle.fr/",
+   "note": "Fermé le lundi. Gratuit pour tous le 1er dimanche du mois (hors juillet-août).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Jean-Pierre Bazard",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flotte_patrimoniale_du_Mus%C3%A9e_Maritime_de_La_Rochelle_%281%29.JPG",
+    "src": "img/activites/LRH/musee-maritime.jpg"
+   }
+  },
+  {
+   "id": "museum",
+   "nom": "Muséum d'histoire naturelle",
+   "emoji": "🦒",
+   "type": "culture",
+   "quartier": "Jardin des Plantes",
+   "lat": 46.16497,
+   "lng": -1.15127,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Adulte",
+     "8 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ],
+    [
+     "Billet jumelé avec les tours",
+     "15 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Un après-midi gris, puis le jardin des Plantes",
+   "enfants": true,
+   "texte": "Un cabinet de curiosités du XVIIIe siècle devenu muséum : la girafe Zarafa offerte à Charles X, des masques d'Océanie, des oiseaux du monde entier dans leurs vitrines d'origine. Un lieu plein de charme, idéal avec des enfants, au bord du jardin des Plantes.",
+   "site_officiel": "https://museum.larochelle.fr/",
+   "note": "Fermé le lundi. Gratuit le 1er dimanche du mois.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "PHGCOM",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_Histoire_Naturelle_animals_1.jpg",
+    "src": "img/activites/LRH/museum.jpg"
+   }
+  },
+  {
+   "id": "nouveau-monde",
+   "nom": "Musée du Nouveau Monde",
+   "emoji": "🗺️",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 46.16173,
+   "lng": -1.15107,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Adulte",
+     "8 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "En complément de la balade sous les arcades",
+   "enfants": false,
+   "texte": "Dans le bel hôtel Fleuriau, demeure d'un armateur, le musée raconte les liens de La Rochelle avec les Amériques : la Nouvelle-France, les Antilles, le commerce du sucre et la traite négrière, sans fard. Papiers peints panoramiques, cartes anciennes et objets d'art amérindien.",
+   "site_officiel": "https://museedunouveaumonde.larochelle.fr/",
+   "note": "Fermé le mardi. Gratuit le 1er dimanche du mois.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Guiguilacagouille",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Fleuriau_1.jpg",
+    "src": "img/activites/LRH/nouveau-monde.jpg"
+   }
+  },
+  {
+   "id": "bunker",
+   "nom": "Le Bunker",
+   "emoji": "🪖",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 46.16098,
+   "lng": -1.14908,
+   "prix": 9.5,
+   "prix_detail": [
+    [
+     "Adulte",
+     "9,50 €"
+    ],
+    [
+     "5 à 12 ans",
+     "7 €"
+    ],
+    [
+     "Moins de 5 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 9.5,
+    "enfants": [
+     [
+      4,
+      0
+     ],
+     [
+      12,
+      7
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "Un jour de pluie",
+   "enfants": true,
+   "texte": "Caché sous une rue du centre, un véritable abri de la marine allemande resté intact : 280 m² de couloirs et de salles restaurées, avec leurs fresques d'époque. On y découvre La Rochelle occupée, dernière ville de France libérée en mai 1945. Saisissant.",
+   "site_officiel": "https://www.bunkerlarochelle.com/",
+   "note": "Billets aussi en ligne.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "BunkerLaRochelle",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_du_Bunker.jpg",
+    "src": "img/activites/LRH/bunker.jpg"
+   }
+  },
+  {
+   "id": "bus-de-mer",
+   "nom": "Bus de mer jusqu'aux Minimes",
+   "emoji": "🛥️",
+   "type": "vue",
+   "quartier": "Vieux-Port",
+   "lat": 46.1556,
+   "lng": -1.154,
+   "prix": 3,
+   "prix_detail": [
+    [
+     "Traversée",
+     "3 €"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ],
+    [
+     "Passeur (traversée du chenal, 3 min)",
+     "1,50 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3,
+    "enfants": [
+     [
+      5,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "20 min",
+   "moment": "Par beau temps, pour rejoindre la plage des Minimes",
+   "enfants": true,
+   "texte": "Le plus joli trajet de la ville : vingt minutes en bateau entre le Vieux-Port et le port des Minimes, en passant sous les tours puis le long de la côte. Une petite croisière pour le prix d'un ticket de bus, avec la plus belle vue sur la ville depuis l'eau.",
+   "site_officiel": "https://www.yelo-larochelle.fr/",
+   "note": "Tickets vendus à bord (carte bancaire). Toute l'année, départs plus espacés en hiver.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Jean-Pierre Bazard",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_bus_de_mer_Copernic_%281%29.JPG",
+    "src": "img/activites/LRH/bus-de-mer.jpg"
+   }
+  },
+  {
+   "id": "minimes",
+   "nom": "Port des Minimes et phare du Bout du Monde",
+   "emoji": "🗼",
+   "type": "vue",
+   "quartier": "Les Minimes",
+   "lat": 46.13781,
+   "lng": -1.17917,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "Au coucher du soleil, face à l'île de Ré",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le premier port de plaisance de la côte atlantique : une forêt de mâts, puis une digue qui mène au petit phare du Bout du Monde, réplique de celui de la Terre de Feu. Au bout, la vue file vers l'île de Ré et le grand large. La photo du coucher de soleil rochelais.",
+   "site_officiel": "https://www.larochelle-tourisme.com/",
+   "note": "Venez en bus de mer, à vélo ou à pied par le front de mer (40 min depuis le Vieux-Port).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Patrick Despoix",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:479_-_Phare_du_bout_du_monde_-_La_Rochelle.jpg",
+    "src": "img/activites/LRH/minimes.jpg"
+   }
+  },
+  {
+   "id": "concurrence",
+   "nom": "Plage de la Concurrence et parc Charruyer",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "La Concurrence",
+   "lat": 46.15497,
+   "lng": -1.1605,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h à une demi-journée",
+   "moment": "L'été pour la baignade, toute l'année pour la promenade",
+   "enfants": true,
+   "texte": "La plage de la ville, juste après la tour de la Lanterne : du sable, l'allée du Mail et ses villas Belle Époque, et le parc Charruyer, long ruban de verdure avec ses canards et ses grands arbres. Idéal pour souffler à deux minutes du Vieux-Port.",
+   "site_officiel": "https://www.larochelle-tourisme.com/",
+   "note": "Petite plage, très fréquentée en août : préférez le matin.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Guilhem Vellut",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plage_de_la_Concurrence_%40_La_Rochelle_%288381439749%29.jpg",
+    "src": "img/activites/LRH/concurrence.jpg"
+   }
+  },
+  {
+   "id": "plage-minimes",
+   "nom": "Plage des Minimes",
+   "emoji": "🌊",
+   "type": "plage",
+   "quartier": "Les Minimes",
+   "lat": 46.14124,
+   "lng": -1.17088,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Une demi-journée",
+   "moment": "L'été à marée haute ; les écoles de voile y sortent dès le printemps",
+   "enfants": true,
+   "texte": "La grande plage familiale de La Rochelle, surveillée l'été, avec ses pelouses, ses écoles de voile et de paddle. L'eau monte vite et reste calme : parfait pour se baigner avec des enfants, puis rentrer en bus de mer.",
+   "site_officiel": "https://www.larochelle-tourisme.com/",
+   "note": "À marée basse, l'eau se retire loin : regardez les horaires des marées.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Guilhem Vellut",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plage_des_Minimes_%40_La_Rochelle_%288381457291%29.jpg",
+    "src": "img/activites/LRH/plage-minimes.jpg"
+   }
+  },
+  {
+   "id": "saint-martin",
+   "nom": "Saint-Martin-de-Ré",
+   "emoji": "🚲",
+   "type": "nature",
+   "quartier": "Île de Ré (50 min en bus)",
+   "lat": 46.20253,
+   "lng": -1.3664,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Bus régional 150, aller-retour",
+     "5 € (2,50 € le trajet)"
+    ],
+    [
+     "Location de vélo sur l'île",
+     "environ 12 à 15 € la journée"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      3,
+      0
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "duree": "Une journée",
+   "moment": "D'avril à octobre ; tôt le matin en été pour éviter la foule",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "De l'autre côté du pont, l'île de Ré et ses villages blancs aux volets verts. Saint-Martin, sa capitale, s'enroule autour d'un port charmant protégé par les remparts de Vauban, classés à l'Unesco. On y loue un vélo pour filer sur les pistes entre vignes, marais salants et plages sauvages.",
+   "site_officiel": "https://www.iledere.com/",
+   "note": "Bus régional 150 depuis la gare et la place de Verdun (2,50 € le trajet). L'été, bateaux depuis le Vieux-Port (Inter-Îles).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Paul.schrepfer",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2022-10-05_-_Port_de_Saint-Martin_%28%C3%8Ele_de_R%C3%A9%29_-_008.jpg",
+    "src": "img/activites/LRH/saint-martin.jpg"
+   }
+  },
+  {
+   "id": "phare-baleines",
+   "nom": "Phare des Baleines",
+   "emoji": "🗼",
+   "type": "vue",
+   "quartier": "Île de Ré (1 h 15 en bus)",
+   "lat": 46.24418,
+   "lng": -1.56137,
+   "prix": 4.8,
+   "prix_detail": [
+    [
+     "Montée au phare, adulte",
+     "4,80 €"
+    ],
+    [
+     "7 à 12 ans",
+     "3,20 €"
+    ],
+    [
+     "Moins de 7 ans",
+     "gratuit"
+    ],
+    [
+     "Musée et vieille tour en plus, adulte",
+     "10,60 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4.8,
+    "enfants": [
+     [
+      6,
+      0
+     ],
+     [
+      12,
+      3.2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "En fin de journée, pour la vue sur la pointe et l'océan",
+   "enfants": true,
+   "texte": "À la pointe ouest de l'île de Ré, 257 marches mènent au sommet d'un phare de 57 mètres : en haut, l'océan à 360°, les écluses à poissons et la Conche des Baleines, l'une des plus belles plages de l'île. À combiner avec la journée à vélo.",
+   "site_officiel": "https://www.lepharedesbaleines.fr/",
+   "note": "Ouvert toute l'année. Fermeture possible par grand vent.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Franck-fnba",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Cl%C3%A9ment-des-Baleines_phare_des_Baleines_2021_9483.jpg",
+    "src": "img/activites/LRH/phare-baleines.jpg"
+   }
+  },
+  {
+   "id": "fort-boyard",
+   "nom": "Croisière autour de Fort Boyard",
+   "emoji": "🚢",
+   "type": "balade",
+   "quartier": "Vieux-Port (départ du bateau)",
+   "lat": 46.156,
+   "lng": -1.1522,
+   "prix": 23.5,
+   "prix_detail": [
+    [
+     "Adulte",
+     "23,50 €"
+    ],
+    [
+     "Étudiant",
+     "18 €"
+    ],
+    [
+     "4 à 16 ans",
+     "15,50 €"
+    ],
+    [
+     "Moins de 4 ans",
+     "6 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 23.5,
+    "enfants": [
+     [
+      3,
+      6
+     ],
+     [
+      16,
+      15.5
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant en été",
+   "duree": "2 h à 2 h 15",
+   "moment": "D'avril à novembre ; la sortie au coucher du soleil l'été",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le fort le plus célèbre de la télévision se découvre en mer : on quitte le Vieux-Port entre les tours, on longe l'île d'Aix et l'on tourne au pied de l'énorme vaisseau de pierre posé sur l'océan. Commentaire à bord, embruns et belle vue sur les îles.",
+   "site_officiel": "https://www.inter-iles.com/",
+   "note": "Pas de croisière l'hiver : reprise en avril 2027. On ne débarque pas sur le fort (il n'est pas ouvert au public).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Pierre André Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_Boyard_en2013.jpg",
+    "src": "img/activites/LRH/fort-boyard.jpg"
+   }
+  },
+  {
+   "id": "ile-aix",
+   "nom": "Île d'Aix",
+   "emoji": "🏝️",
+   "type": "nature",
+   "quartier": "Vieux-Port (départ du bateau)",
+   "lat": 46.156,
+   "lng": -1.1522,
+   "prix": 32.5,
+   "prix_detail": [
+    [
+     "Bateau aller-retour avec tour de Fort Boyard, adulte",
+     "32,50 €"
+    ],
+    [
+     "Étudiant",
+     "28,50 €"
+    ],
+    [
+     "4 à 16 ans",
+     "21 €"
+    ],
+    [
+     "Moins de 4 ans",
+     "6 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 32.5,
+    "enfants": [
+     [
+      3,
+      6
+     ],
+     [
+      16,
+      21
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant en été",
+   "duree": "Une journée",
+   "moment": "De mai à septembre, par beau temps",
+   "enfants": true,
+   "texte": "Une île sans voitures, à une heure de bateau : on en fait le tour à pied ou à vélo, entre roses trémières, fortifications de Vauban, plages de galets et bosquets de chênes verts. Napoléon y passa ses derniers jours en France. Le bateau fait au passage le tour de Fort Boyard.",
+   "site_officiel": "https://www.inter-iles.com/",
+   "note": "Liaisons d'avril à novembre seulement. Location de vélos à l'arrivée.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "René Hourdry",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ile_d%27Aix_20.jpg",
+    "src": "img/activites/LRH/ile-aix.jpg"
+   }
+  },
+  {
+   "id": "rochefort",
+   "nom": "Rochefort et la Corderie royale",
+   "emoji": "🪢",
+   "type": "culture",
+   "quartier": "Rochefort (40 min en train)",
+   "lat": 45.93836,
+   "lng": -0.95655,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Corderie royale, adulte",
+     "10 € (11 € en juillet-août)"
+    ],
+    [
+     "6 à 15 ans",
+     "6 €"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ],
+    [
+     "Train La Rochelle – Rochefort",
+     "environ 7 € le trajet"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      15,
+      6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "Une demi-journée",
+   "moment": "Un jour sans plage, avec un déjeuner dans la ville",
+   "enfants": true,
+   "texte": "L'arsenal de Louis XIV au bord de la Charente : la Corderie royale, bâtiment de 374 mètres où l'on fabriquait les cordages de la flotte, ses jardins et le musée de la Marine. Rochefort, ville au plan parfait, se visite ensuite à pied, de la place Colbert à la maison de Pierre Loti.",
+   "site_officiel": "https://www.corderie-royale.com/",
+   "note": "Train TER direct depuis la gare de La Rochelle (30 à 40 min). La frégate Hermione n'est plus à Rochefort.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Pline",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corderie-de-l%27Arsenal-a-Rochefort%2C-Charente-Maritime%2C-France--DSC_5863.jpg",
+    "src": "img/activites/LRH/rochefort.jpg"
+   }
+  },
+  {
+   "id": "brouage",
+   "nom": "Brouage, cité fortifiée",
+   "emoji": "🏯",
+   "type": "nature",
+   "quartier": "Marais de Brouage (45 min en voiture)",
+   "lat": 45.86685,
+   "lng": -1.07023,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès au village et aux remparts",
+     "libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Une demi-journée",
+   "moment": "Au printemps ou en automne, avant un déjeuner d'huîtres à Marennes",
+   "enfants": true,
+   "texte": "Une ville fortifiée oubliée au milieu des marais, où naquit Samuel de Champlain, fondateur de Québec. On fait le tour des remparts à pied, entre les ateliers d'artisans et la vue sur les marais salants, avant de filer vers les cabanes ostréicoles de Marennes.",
+   "site_officiel": "https://www.ile-oleron-marennes.com/",
+   "note": "Il faut une voiture (pas de transport en commun pratique).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "JLPC",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brouage_17_Rempart_Sortie_D3_2014.jpg",
+    "src": "img/activites/LRH/brouage.jpg"
+   }
+  },
+  {
+   "id": "marais-poitevin",
+   "nom": "Marais poitevin en barque",
+   "emoji": "🛶",
+   "type": "nature",
+   "quartier": "Coulon (1 h en voiture)",
+   "lat": 46.3226,
+   "lng": -0.5868,
+   "prix": 14,
+   "prix_detail": [
+    [
+     "Promenade d'une heure avec batelier, adulte",
+     "environ 13 à 16 €"
+    ],
+    [
+     "Enfant",
+     "environ 9 €"
+    ],
+    [
+     "Barque sans guide",
+     "environ 30 € l'heure pour 4 à 6 personnes"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 14,
+    "enfants": [
+     [
+      4,
+      0
+     ],
+     [
+      15,
+      9
+     ]
+    ],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille en été",
+   "duree": "Une demi-journée",
+   "moment": "D'avril à octobre, le matin quand l'eau est lisse",
+   "enfants": true,
+   "texte": "La « Venise verte » : un labyrinthe de canaux bordés de frênes têtards, où l'on glisse en barque, poussé à la pigouille par un batelier qui raconte le marais. Silence, libellules et lumière verte : un autre monde à une heure de l'océan.",
+   "site_officiel": "https://www.niortmaraispoitevin.com/",
+   "note": "Embarcadères à Coulon, Arçais ou La Garette. Il faut une voiture.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Ji-Elle",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coulon-Promenade_en_barque.JPG",
+    "src": "img/activites/LRH/marais-poitevin.jpg"
+   }
+  },
+  {
+   "id": "chatelaillon",
+   "nom": "Châtelaillon-Plage",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "Châtelaillon (15 min en train)",
+   "lat": 46.0728,
+   "lng": -1.0896,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Plage",
+     "libre"
+    ],
+    [
+     "Train depuis La Rochelle",
+     "environ 3 € le trajet"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Une demi-journée",
+   "moment": "L'été, à marée haute",
+   "enfants": true,
+   "texte": "Trois kilomètres de sable fin face à l'île d'Aix et à Fort Boyard, une digue-promenade bordée de villas balnéaires et un casino Belle Époque. La vraie plage de vacances des Rochelais, à un quart d'heure de train.",
+   "site_officiel": "https://www.chatelaillon-plage-tourisme.fr/",
+   "note": "Train TER direct depuis la gare de La Rochelle.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Maximilian Dörrbecker",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2telaillon-Plage_Carrelage.JPG",
+    "src": "img/activites/LRH/chatelaillon.jpg"
+   }
+  },
+  {
+   "id": "stade-rochelais",
+   "nom": "Match du Stade Rochelais",
+   "emoji": "🏉",
+   "type": "sport",
+   "quartier": "Port Neuf",
+   "lat": 46.15833,
+   "lng": -1.17833,
+   "prix": 35,
+   "prix_detail": [
+    [
+     "Place (estimation)",
+     "à partir de 35 € environ, selon le match et la tribune"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 35,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "plusieurs semaines avant, sur la bourse aux billets du club",
+   "duree": "2 h 30",
+   "moment": "Un soir de Top 14 ou de Coupe d'Europe",
+   "enfants": true,
+   "texte": "Le double champion d'Europe joue à guichets fermés depuis des années : au stade Marcel-Deflandre, toute la ville chante en jaune et noir. Une ambiance de rugby parmi les plus folles de France, à vivre au moins une fois.",
+   "site_officiel": "https://www.staderochelais.com/",
+   "note": "Stade presque toujours complet par les abonnés : guettez la billetterie et la revente officielle du club.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Arlesdufour",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stade_rochelais_tribune.jpg",
+    "src": "img/activites/LRH/stade-rochelais.jpg"
+   }
+  },
+  {
+   "id": "francofolies",
+   "nom": "Les Francofolies",
+   "emoji": "🎤",
+   "type": "sortir",
+   "quartier": "Vieux-Port",
+   "lat": 46.1553,
+   "lng": -1.1506,
+   "prix": 60,
+   "prix_detail": [
+    [
+     "Soirée sur la grande scène (référence 2026)",
+     "60 à 80 €"
+    ],
+    [
+     "Concerts gratuits en ville",
+     "libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 60,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "indispensable",
+   "reservation_delai": "dès la mise en vente, au printemps",
+   "duree": "Une soirée",
+   "moment": "Mi-juillet (du 10 au 14 juillet en 2027)",
+   "enfants": false,
+   "texte": "Chaque été depuis 1985, le grand festival de la chanson française investit le port : têtes d'affiche sur la grande scène face à la mer, concerts gratuits dans les rues et sur les places. Cinq jours où toute la ville vit au rythme de la musique.",
+   "site_officiel": "https://www.francofolies.fr/",
+   "note": "La grande scène affiche souvent complet des semaines avant : revente officielle au prix d'achat.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "LucasLempereur",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nouvelle_sc%C3%A8ne_des_Francofolies_de_La_Rochelle_2017.jpg",
+    "src": "img/activites/LRH/francofolies.jpg"
+   }
+  },
+  {
+   "id": "base-sous-marine",
+   "nom": "Les 3 ports et la base sous-marine en bateau",
+   "emoji": "⚓",
+   "type": "balade",
+   "quartier": "Vieux-Port (départ du bateau)",
+   "lat": 46.156,
+   "lng": -1.1522,
+   "prix": 22,
+   "prix_detail": [
+    [
+     "Adulte",
+     "22 €"
+    ],
+    [
+     "Étudiant",
+     "17 €"
+    ],
+    [
+     "4 à 16 ans",
+     "15,50 €"
+    ],
+    [
+     "Moins de 4 ans",
+     "6 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 22,
+    "enfants": [
+     [
+      3,
+      6
+     ],
+     [
+      16,
+      15.5
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant en été",
+   "duree": "1 h 45",
+   "moment": "D'avril à novembre, quand le départ inclut l'entrée dans la base",
+   "enfants": true,
+   "texte": "Une croisière par les coulisses : le Vieux-Port, le port des Minimes, le port de pêche de Chef de Baie, puis l'entrée dans l'immense base sous-marine de La Pallice, bloc de béton de la dernière guerre où fut tourné « Das Boot » et une scène d'« Indiana Jones ».",
+   "site_officiel": "https://www.inter-iles.com/",
+   "note": "Pas de départ l'hiver : reprise en avril 2027. Certains horaires n'entrent pas dans la base : vérifiez en réservant.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Pep.per de Ré",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Baselapallice08.jpg",
+    "src": "img/activites/LRH/base-sous-marine.jpg"
+   }
+  },
+  {
+   "id": "oleron",
+   "nom": "Île d'Oléron en bateau",
+   "emoji": "⛴️",
+   "type": "nature",
+   "quartier": "Vieux-Port (départ du bateau)",
+   "lat": 46.156,
+   "lng": -1.1522,
+   "prix": 27.5,
+   "prix_detail": [
+    [
+     "Aller-retour vers Boyardville, adulte",
+     "27,50 €"
+    ],
+    [
+     "4 à 16 ans",
+     "19 €"
+    ],
+    [
+     "Moins de 4 ans",
+     "6 €"
+    ],
+    [
+     "Vélo à bord",
+     "6,70 € l'aller-retour"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 27.5,
+    "enfants": [
+     [
+      3,
+      6
+     ],
+     [
+      16,
+      19
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant en été",
+   "duree": "Une journée",
+   "moment": "D'avril à septembre, en emportant son vélo",
+   "enfants": true,
+   "texte": "La plus grande île de la côte atlantique, à 50 minutes de bateau : on débarque à Boyardville, face à Fort Boyard, pour filer à vélo vers les plages de sable, les forêts de pins et les cabanes colorées du port ostréicole du Château-d'Oléron.",
+   "site_officiel": "https://www.inter-iles.com/",
+   "note": "Liaisons d'avril à septembre (week-ends en début et fin de saison). Reprise en avril 2027.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Jean-Pierre Bazard",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_chalutier_PREDATEUR.JPG",
+    "src": "img/activites/LRH/oleron.jpg"
+   }
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "vieux-port",
+   "nom": "Vieux-Port",
+   "lat": 46.1577,
+   "lng": -1.1528,
+   "texte": "Le cœur de La Rochelle, entre les tours, les quais et la Grosse Horloge : terrasses, restaurants et bateaux au pied de l'hôtel. Le plus beau et le plus animé, tout se fait à pied ; un peu plus cher et bruyant les soirs d'été."
+  },
+  {
+   "id": "centre",
+   "nom": "Centre historique et marché",
+   "lat": 46.1605,
+   "lng": -1.1515,
+   "texte": "Les rues à arcades, l'hôtel de ville, la cathédrale et le marché central : la vieille ville marchande, à cinq minutes du port. Plus calme le soir, avec de bonnes tables et des hôtels de charme dans d'anciens hôtels particuliers."
+  },
+  {
+   "id": "saint-nicolas",
+   "nom": "Saint-Nicolas et le Gabut",
+   "lat": 46.1555,
+   "lng": -1.149,
+   "texte": "Le quartier bohème des artisans et des galeries, entre la gare, l'aquarium et le musée Maritime, avec les cabanes colorées du Gabut. Pratique en arrivant en train ou en bus depuis l'aéroport, et souvent un peu moins cher."
+  },
+  {
+   "id": "concurrence",
+   "nom": "La Concurrence et le Pérot",
+   "lat": 46.1565,
+   "lng": -1.159,
+   "texte": "Côté ouest du port, la plage de la Concurrence, l'allée du Mail et le parc Charruyer : le quartier chic des villas Belle Époque, au calme, avec les tables de Christopher Coutanceau et le Vieux-Port à dix minutes à pied."
+  },
+  {
+   "id": "minimes",
+   "nom": "Les Minimes",
+   "lat": 46.143,
+   "lng": -1.169,
+   "texte": "Le grand port de plaisance, la plage familiale et l'université : un quartier aéré, idéal en famille ou pour la plage, relié au Vieux-Port par le bus de mer en 20 minutes. Prévoyez le bus ou le vélo pour le centre."
+  }
+ ],
+ "hotel_petit_prix_max": 100,
+ "restaurants": [
+  {
+   "id": "comptoir-saoufe",
+   "nom": "Le Comptoir Saoufé",
+   "emoji": "🦪",
+   "gamme": "petit",
+   "genre": "Bar à huîtres et produits de la mer",
+   "quartier": "Vieux-Port",
+   "adresse": "12 rue du Port, 17000 La Rochelle",
+   "lat": 46.15857,
+   "lng": -1.15167,
+   "prix": "20 à 30 €",
+   "prix_min": 20,
+   "texte": "Un comptoir tout simple à deux rues du port, où l'on vient pour les huîtres de producteurs charentais, les rillettes de la mer et un verre de vin blanc. Produits ultra-frais, prix doux et accueil chaleureux : l'apéritif iodé idéal avant de flâner sur les quais.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille l'été (petite salle)",
+   "photo": {
+    "auteur": "Wilfredo Rodríguez",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plate_of_oysters_with_lemon.jpg",
+    "src": "img/restos/LRH/comptoir-saoufe.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "comptoir-walter",
+   "nom": "Le Comptoir de Walter",
+   "emoji": "🥗",
+   "gamme": "petit",
+   "genre": "Cantine de produits frais et locaux",
+   "quartier": "Saint-Nicolas",
+   "adresse": "45 rue Saint-Nicolas, 17000 La Rochelle",
+   "lat": 46.15699,
+   "lng": -1.14914,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "texte": "Dans la rue la plus bohème de la ville, une cantine lumineuse où l'on choisit au comptoir tartares de poisson, salades du marché et plats végétariens, tout fait maison avec des produits locaux. Sain, généreux et rapide, parfait pour le déjeuner.",
+   "reservation": "sur_place",
+   "photo": {
+    "auteur": "Mojmir Churavy",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Poke_Bowl_Losos_Zlaty_Klas_2025.jpg",
+    "src": "img/restos/LRH/comptoir-walter.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "bao-zi",
+   "nom": "Bao Zi Bar",
+   "emoji": "🥟",
+   "gamme": "petit",
+   "genre": "Raviolis et nouilles chinoises",
+   "quartier": "Vieux-Port",
+   "adresse": "18 rue de la Chaîne, 17000 La Rochelle",
+   "lat": 46.15599,
+   "lng": -1.15507,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "texte": "Une toute petite salle colorée près de la tour de la Chaîne, où tout est fait à la main sous vos yeux : xiaolongbao fondants, raviolis grillés et nouilles dandan relevées. La formule du midi est l'une des meilleures affaires du port.",
+   "reservation": "conseille",
+   "reservation_delai": "le jour même (peu de tables)",
+   "photo": {
+    "auteur": "Maksym Kozlenko",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2019-02-22_Xiaolongbao_in_%22Taste_Of_Shanghai%22_restaurant%2C_Sydney%2C_Australia.jpg",
+    "src": "img/restos/LRH/bao-zi.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "creperie-dames",
+   "nom": "Crêperie des Dames",
+   "emoji": "🥞",
+   "gamme": "petit",
+   "genre": "Crêperie",
+   "quartier": "Vieux-Port",
+   "adresse": "36 cours des Dames, 17000 La Rochelle",
+   "lat": 46.15706,
+   "lng": -1.15414,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "texte": "Galettes de sarrasin bien croustillantes et crêpes au caramel au beurre salé, servies en terrasse face aux bateaux et aux tours. Une adresse familiale et sans chichis, ouverte tard, pour un repas simple les pieds presque dans le port.",
+   "reservation": "sur_place",
+   "photo": {
+    "auteur": "Arnaud 25",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galette_de_sarrasin_compl%C3%A8te_bretonne.jpg",
+    "src": "img/restos/LRH/creperie-dames.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "la-storia",
+   "nom": "La Storia",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Pizzeria et trattoria",
+   "quartier": "Vieux-Port",
+   "adresse": "22 cours des Dames, 17000 La Rochelle",
+   "lat": 46.15732,
+   "lng": -1.15393,
+   "prix": "17 à 30 €",
+   "prix_min": 17,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'Italie sur le cours des Dames : pizzas à la pâte maturée 48 heures, burrata, risottos et un tiramisù maison réputé. Formules de 20 à 30 €, terrasse face au port et ambiance de trattoria joyeuse, toujours pleine le soir.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le soir en été",
+   "photo": {
+    "auteur": "Fabryx98",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizza-napoletana.jpg",
+    "src": "img/restos/LRH/la-storia.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "new-rochelle",
+   "nom": "325 New Rochelle",
+   "emoji": "🌯",
+   "gamme": "petit",
+   "genre": "Street-food maison (burgers, wraps)",
+   "quartier": "Vieux-Port",
+   "adresse": "4 rue Léonce Vieljeux, 17000 La Rochelle",
+   "lat": 46.15803,
+   "lng": -1.15408,
+   "prix": "10 à 15 €",
+   "prix_min": 10,
+   "texte": "La street-food préférée des Rochelais, à deux pas du port : burgers généreux, wraps et burritos garnis, frites maison, ouverts tous les jours jusque tard le soir. Pour manger vite et bien entre deux visites, à petit prix.",
+   "reservation": "sur_place",
+   "photo": {
+    "auteur": "RightCowLeftCoast",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oaxacalifornia_Burrito_cross_section.jpg",
+    "src": "img/restos/LRH/new-rochelle.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "iseo",
+   "nom": "Iséo",
+   "emoji": "🍜",
+   "gamme": "moyen",
+   "genre": "Cuisine fusion franco-asiatique",
+   "quartier": "Vieux-Port",
+   "adresse": "4 place de la Chaîne, 17000 La Rochelle",
+   "lat": 46.15621,
+   "lng": -1.15448,
+   "prix": "25 à 45 €",
+   "prix_min": 25,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'adresse la plus courue du port : une cuisine qui marie produits de l'Atlantique et saveurs d'Asie (curry thaï, poisson laqué, desserts au thé matcha), servie face à la tour de la Chaîne. Plus de dix mille avis enthousiastes et des tables prises d'assaut.",
+   "reservation": "indispensable",
+   "reservation_delai": "2 à 3 jours avant, une semaine l'été",
+   "photo": {
+    "auteur": "Joli Rumi",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_ramen_in_Osaka%2C_Japan.jpg",
+    "src": "img/restos/LRH/iseo.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "le-mail",
+   "nom": "Le Mail",
+   "emoji": "🌅",
+   "gamme": "moyen",
+   "genre": "Bistrot de la mer face à l'océan",
+   "quartier": "La Concurrence",
+   "adresse": "16 allée du Mail, 17000 La Rochelle",
+   "lat": 46.1561,
+   "lng": -1.16421,
+   "prix": "29 à 50 €",
+   "prix_min": 29,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Sélectionné par Gault&Millau (12,5/20)",
+   "texte": "Une brasserie d'antan sur l'allée du Mail, avec vue sur l'océan et la plage de la Concurrence. La carte suit la criée : poisson du jour, coquillages, beaux produits charentais cuisinés sans détour. Le déjeuner idéal après la promenade du parc Charruyer.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille (fermé le lundi)",
+   "photo": {
+    "auteur": "Jean-Pierre Bazard",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_All%C3%A9es_du_Mail_%28La_Rochelle%29_%282%29.JPG",
+    "src": "img/restos/LRH/le-mail.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "annette",
+   "nom": "Annette",
+   "emoji": "🍷",
+   "gamme": "moyen",
+   "genre": "Néo-bistrot",
+   "quartier": "Centre historique",
+   "adresse": "14 rue Bletterie, 17000 La Rochelle",
+   "lat": 46.15921,
+   "lng": -1.15091,
+   "prix": "22 à 45 €",
+   "prix_min": 22,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Sélectionné par Gault&Millau (12/20)",
+   "texte": "Le bistrot du moment dans une ruelle de la vieille ville : ardoise courte qui change chaque semaine, assiettes de saison franches et gourmandes, vins de vignerons. Le menu du midi est une aubaine, le soir l'ambiance devient joyeusement animée.",
+   "reservation": "conseille",
+   "reservation_delai": "2 jours avant pour le soir",
+   "photo": {
+    "auteur": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Delicious_gourmet_dish_served_at_a_restaurant_highlighting_tender_meat_undefined.jpg",
+    "src": "img/restos/LRH/annette.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "quatre-sergents",
+   "nom": "Les 4 Sergents",
+   "emoji": "🌿",
+   "gamme": "moyen",
+   "genre": "Brasserie sous verrière",
+   "quartier": "Saint-Jean-du-Pérot",
+   "adresse": "49 rue Saint-Jean-du-Pérot, 17000 La Rochelle",
+   "lat": 46.15615,
+   "lng": -1.15649,
+   "prix": "35 à 60 €",
+   "prix_min": 35,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une institution rochelaise, nommée d'après les quatre sergents de La Rochelle exécutés en 1822 : on dîne sous une grande verrière ancienne envahie de plantes, comme dans un jardin d'hiver. Plateaux de fruits de mer, poissons et menus classiques bien tenus.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, plus tôt le week-end",
+   "photo": {
+    "auteur": "Benreis",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assiette_de_fruits_de_mer_March%C3%A9_des_Capucins_Bordeaux_%281%29.jpg",
+    "src": "img/restos/LRH/quatre-sergents.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "dijo",
+   "nom": "DIJO",
+   "emoji": "🥕",
+   "gamme": "moyen",
+   "genre": "Cuisine créative, carte courte",
+   "quartier": "Saint-Jean-du-Pérot",
+   "adresse": "18 rue Saint-Jean-du-Pérot, 17000 La Rochelle",
+   "lat": 46.15651,
+   "lng": -1.15517,
+   "prix": "21 à 54 €",
+   "prix_min": 21,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Sélectionné par Gault&Millau (12,5/20)",
+   "texte": "Ici, le chef est aussi le patron, derrière une cuisine ouverte sur la salle : une carte courte renouvelée sans cesse, des légumes à l'honneur, des assiettes précises et colorées. L'une des meilleures tables du quartier du port, à prix encore très raisonnables.",
+   "reservation": "conseille",
+   "reservation_delai": "2 à 3 jours avant",
+   "photo": {
+    "auteur": "Israel Zeller",
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:95870_jaffa_dish_of_hummus_PikiWiki_Israel.jpg",
+    "src": "img/restos/LRH/dijo.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "host",
+   "nom": "Host",
+   "emoji": "✨",
+   "gamme": "moyen",
+   "genre": "Cuisine de cheffe, menus de saison",
+   "quartier": "Centre historique",
+   "adresse": "33 rue des Dames, 17000 La Rochelle",
+   "lat": 46.16129,
+   "lng": -1.14927,
+   "prix": "24 à 78 €",
+   "prix_min": 24,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Sélectionné par Gault&Millau (12/20)",
+   "texte": "La jeune table qui fait parler d'elle : la cheffe Alice Roger compose des menus de saison délicats, du déjeuner à 24 € au menu Host du soir. Petite salle intime, service attentionné, accords mets-vins bien pensés. Une belle découverte à prix doux.",
+   "reservation": "indispensable",
+   "reservation_delai": "une semaine avant pour le soir",
+   "photo": {
+    "auteur": "Gzen92",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_-_Dessert_%28millefeuilles%29.jpg",
+    "src": "img/restos/LRH/host.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "coutanceau",
+   "nom": "Christopher Coutanceau",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Grande table de la mer",
+   "quartier": "La Concurrence",
+   "adresse": "Plage de la Concurrence, 17000 La Rochelle",
+   "lat": 46.15515,
+   "lng": -1.16033,
+   "prix": "à partir de 275 €",
+   "prix_min": 275,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Trois étoiles au guide Michelin",
+   "texte": "Le cuisinier-pêcheur de La Rochelle, trois étoiles Michelin, cuisine uniquement les poissons et coquillages de la pêche durable, face à la baie depuis sa grande salle vitrée posée sur la plage. Une expérience rare, entièrement tournée vers l'océan.",
+   "reservation": "indispensable",
+   "reservation_delai": "3 à 4 semaines avant, plus l'été",
+   "photo": {
+    "auteur": "Jean-Pierre Bazard",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Plage_de_la_Concurrence_%281%29.JPG",
+    "src": "img/restos/LRH/coutanceau.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "les-flots",
+   "nom": "Les Flots",
+   "emoji": "🐟",
+   "gamme": "haut",
+   "genre": "Poissons et fruits de mer au pied des tours",
+   "quartier": "Vieux-Port",
+   "adresse": "1 rue de la Chaîne, 17000 La Rochelle",
+   "lat": 46.15592,
+   "lng": -1.15452,
+   "prix": "42 à 119 €",
+   "prix_min": 42,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gault&Millau (14,5/20)",
+   "texte": "La maison de Grégory Coutanceau, dans une bâtisse du XVIIIe siècle collée à la tour de la Chaîne : huîtres spéciales, sole, turbot sauvage et belle cave, avec le Vieux-Port en toile de fond. Le menu Inspiration permet d'y goûter à prix plus doux.",
+   "reservation": "indispensable",
+   "reservation_delai": "une semaine avant, deux l'été",
+   "photo": {
+    "auteur": "Smiley.toerist",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Rochelle_2002_12.jpg",
+    "src": "img/restos/LRH/les-flots.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "impressions",
+   "nom": "Impressions",
+   "emoji": "🎨",
+   "gamme": "haut",
+   "genre": "Cuisine d'auteur",
+   "quartier": "Centre historique",
+   "adresse": "7 rue Saint-Michel, 17000 La Rochelle",
+   "lat": 46.15981,
+   "lng": -1.15016,
+   "prix": "35 à 86 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gault&Millau (14/20)",
+   "texte": "Le chef David Etcheverry signe des menus en « actes » qui changent au gré du marché : Saint-Jacques, pigeonneau, légumes oubliés, desserts d'une grande finesse. Cadre élégant et sobre, service sommelier attentif : la table gastronomique la plus créative de la vieille ville.",
+   "reservation": "indispensable",
+   "reservation_delai": "une semaine avant",
+   "photo": {
+    "auteur": "Misaochan",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scallops_as_entree_dish_.jpg",
+    "src": "img/restos/LRH/impressions.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "yole-chris",
+   "nom": "La Yole de Chris",
+   "emoji": "🔥",
+   "gamme": "haut",
+   "genre": "Bistrot marin au feu de bois",
+   "quartier": "La Concurrence",
+   "adresse": "Plage de la Concurrence, 17000 La Rochelle",
+   "lat": 46.15547,
+   "lng": -1.16036,
+   "prix": "50 à 90 €",
+   "prix_min": 50,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gault&Millau (12,5/20)",
+   "texte": "Le bistrot de Christopher Coutanceau, posé sur la plage de la Concurrence : poissons et coquillages cuits au feu de bois ou à la plancha, grande terrasse face à la mer et au coucher du soleil. Un avant-goût du chef triplement étoilé, dans une ambiance détendue.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant, une semaine l'été",
+   "photo": {
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Nido%2C_Grilled_sea_fish%2C_Palawan%2C_Philippines.jpg",
+    "src": "img/restos/LRH/yole-chris.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "gaya",
+   "nom": "Gaya, par Pierre Gagnaire",
+   "emoji": "🌊",
+   "gamme": "haut",
+   "genre": "Cuisine de bord de mer d'un grand chef",
+   "quartier": "Châtelaillon-Plage (20 min)",
+   "adresse": "8 avenue de la Falaise, 17340 Châtelaillon-Plage",
+   "lat": 46.05792,
+   "lng": -1.08815,
+   "prix": "50 à 90 €",
+   "prix_min": 50,
+   "texte": "Le grand chef Pierre Gagnaire signe la carte de cette salle bleu et blanc perchée au-dessus de l'océan, face à l'île d'Aix et à Fort Boyard : poissons, coquillages et assiettes inventives à partager. Une table élégante, au plus beau coucher de soleil de la côte.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant",
+   "photo": {
+    "auteur": "Patrick Despoix",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:694_-_Casino_-_Ch%C3%A2telaillon.jpg",
+    "src": "img/restos/LRH/gaya.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "marah",
+   "nom": "Marah",
+   "emoji": "🍽️",
+   "gamme": "haut",
+   "genre": "Cuisine française gastronomique",
+   "quartier": "Centre historique",
+   "adresse": "13 rue du Cordouan, 17000 La Rochelle",
+   "lat": 46.16324,
+   "lng": -1.14939,
+   "prix": "30 à 75 €",
+   "prix_min": 30,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Sélectionné par Gault&Millau (13,5/20)",
+   "texte": "Une table sans frontière entre la salle et la cuisine : ce sont les cuisiniers eux-mêmes, autour de la cheffe Léa Viano, qui dressent et viennent présenter chaque plat. Cuisine fine et personnelle, menus du marché, et l'une des meilleures notes de la ville.",
+   "reservation": "indispensable",
+   "reservation_delai": "une semaine avant",
+   "photo": {
+    "auteur": "Aerous",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sisig_in_iron_plate.jpg",
+    "src": "img/restos/LRH/marah.jpg",
+    "illustration": true
+   }
+  }
+ ]
+}

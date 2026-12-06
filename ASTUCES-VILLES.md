@@ -393,3 +393,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   de Bayeux (travaux jusqu'à l'automne 2027), Mémorial Pegasus (travaux jusqu'en mai 2027), thalasso Thalazur Ouistreham (juin 2027), Greedy Guts. A Contre Sens a
   déménagé quai François-Mitterrand. Michelin refusé d'ici (202 vide) : récompenses tirées de Gault&Millau (`fr.gaultmillau.com/fr/normandie/calvados/caen/restaurants`,
   2 pages, `curl`). Wanderlog géo 10320, départ `geoCategory/74673` (27 listes, 384 lieux, C = 4,40). Commons : API en « 429 », recherche HTML + `thumb.php`. Pas d'Apify.
+- **La Rochelle (06/12/2026)** : Wanderlog géo 9898 (départ `geoCategory/74447`, 60168 pour Michelin, 848289 activités), listes contenant « la-rochelle » : 43 listes,
+  195 lieux, 136 restaurants notés (C = 4,443). Michelin refusé d'ici (CloudFront 403, r.jina.ai aussi) ; Gault&Millau se lit par `curl`
+  (`fr.gaultmillau.com/fr/nouvelle-aquitaine/charente-maritime/la-rochelle/restaurants?page=N` : note et budget). Google Maps par Playwright (cookie `SOCS`) donne note,
+  position et « Définitivement fermé » (4 adresses écartées ainsi). Prix lisibles : musées municipaux (`<musee>.larochelle.fr/preparer-la-visite/acces-tarifs-et-horaires`),
+  tours-la-rochelle.fr, aquarium-larochelle.com/infos-pratiques/tarifs, inter-iles.com/croisiere/<nom> (Playwright), bus de mer dans la fiche PDF Yélo (airweb.fr).
+  larochelle-tourisme.com est en Next.js (rien de lisible par `curl`). Commons : API en « 429 », recherche HTML (`ns6=1`) + `thumb.php` par `curl` (urllib de Python bloqué).
