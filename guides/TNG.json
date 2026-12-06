@@ -1,0 +1,1412 @@
+{
+ "city_code": "TNG",
+ "statut": "préparé en autonomie, prix relevés le 06/12/2026 (1 € ≈ 10,8 dirhams)",
+ "verifie_le": "2026-12-06",
+ "avant_de_partir": "Passeport obligatoire, valable pendant tout le séjour, y compris pour les enfants : la carte d'identité ne suffit pas. Pas de visa jusqu'à 3 mois. À l'arrivée, vérifiez que la police a bien tamponné votre passeport.",
+ "prix_match": 5,
+ "transport": "le petit taxi",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "activites": [
+  {
+   "id": "medina",
+   "nom": "Flâner dans la médina et le Petit Socco",
+   "emoji": "🧭",
+   "type": "balade",
+   "quartier": "Médina",
+   "lat": 35.7855,
+   "lng": -5.8106,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade dans la médina",
+     "gratuit"
+    ],
+    [
+     "Guide officiel (badge du ministère du Tourisme)",
+     "≈ 250 à 400 dirhams la demi-journée pour le groupe (≈ 23 à 37 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "une demi-journée",
+   "moment": "En fin de matinée, quand les boutiques ouvrent ; le soir, le Petit Socco s'anime autour des cafés",
+   "enfants": true,
+   "texte": "Une médina à taille humaine, qui grimpe de la mer jusqu'à la kasbah : ruelles blanchies à la chaux, portes bleues, marchés aux épices et, en son cœur, le Petit Socco, la petite place où Paul Bowles, Kerouac et Burroughs refaisaient le monde à la terrasse du Café Tingis.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Tanger",
+   "a_verifier": false,
+   "note": "Refusez poliment les « guides » improvisés qui vous abordent à la sortie du port ou au Grand Socco : un guide officiel se réserve par votre hôtel.",
+   "photo": {
+    "auteur": "Travel4Brews",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tangier_Medina_(39929538915).jpg",
+    "src": "img/activites/TNG/medina.jpg"
+   }
+  },
+  {
+   "id": "kasbah",
+   "nom": "La kasbah et la porte Bab el-Bahr",
+   "emoji": "🏰",
+   "type": "vue",
+   "quartier": "Kasbah",
+   "lat": 35.7889,
+   "lng": -5.8121,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade dans la kasbah",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "En fin d'après-midi, quand le soleil descend sur le détroit",
+   "enfants": true,
+   "texte": "Tout en haut de la médina, l'ancienne citadelle du sultan regarde l'Espagne. Passez la porte Bab el-Bahr (« la porte de la mer ») et avancez jusqu'à la terrasse de Borj el-Hajoui, ses vieux canons et sa vue sur le port, le détroit de Gibraltar et, par temps clair, les côtes andalouses.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Tanger",
+   "a_verifier": false,
+   "note": "Les ruelles sont en pente et en escaliers : prévoyez de bonnes chaussures ; une poussette passe mal.",
+   "photo": {
+    "auteur": "Amal BENTOUMI",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kasbah_Bab_bhar_-_Tanger.jpg",
+    "src": "img/activites/TNG/kasbah.jpg"
+   }
+  },
+  {
+   "id": "musee-kasbah",
+   "nom": "Musée de la Kasbah (palais Dar el-Makhzen)",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Kasbah",
+   "lat": 35.7882181,
+   "lng": -5.8124362,
+   "prix": 3,
+   "prix_detail": [
+    [
+     "Entrée",
+     "30 dirhams (≈ 3 €)"
+    ],
+    [
+     "12 à 18 ans",
+     "15 dirhams"
+    ],
+    [
+     "Moins de 12 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3,
+    "enfants": [
+     [
+      11,
+      0
+     ],
+     [
+      18,
+      1.5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet à l'entrée",
+   "duree": "1 h",
+   "moment": "De 10 h à 18 h ; fermé le mardi",
+   "enfants": true,
+   "texte": "L'ancien palais des sultans, avec son patio en zelliges, ses plafonds de cèdre sculpté et son jardin andalou planté d'orangers. Les salles racontent 3 000 ans d'histoire de Tanger, des Phéniciens aux Portugais, entre mosaïques romaines et cartes anciennes.",
+   "site_officiel": "https://fnm.ma/",
+   "a_verifier": false,
+   "note": "Le jardin seul vaut la visite : un coin de calme et d'ombre au cœur de la kasbah.",
+   "photo": {
+    "auteur": "Yamen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kasbah_Museum_of_Tangier_17092021_002.jpg",
+    "src": "img/activites/TNG/musee-kasbah.jpg"
+   }
+  },
+  {
+   "id": "legation",
+   "nom": "Légation américaine",
+   "emoji": "🇺🇸",
+   "type": "culture",
+   "quartier": "Médina",
+   "lat": 35.783906,
+   "lng": -5.8108665,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Entrée",
+     "50 dirhams (≈ 5 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet à l'entrée",
+   "duree": "1 h",
+   "moment": "Du lundi au vendredi de 10 h à 17 h, le week-end de 10 h à 15 h",
+   "enfants": false,
+   "texte": "Le seul monument historique des États-Unis à l'étranger : un palais mauresque offert par le sultan en 1821, le Maroc ayant été le premier pays à reconnaître l'indépendance américaine. On y découvre une salle consacrée à l'écrivain Paul Bowles, des peintures du Tanger d'autrefois et de beaux patios.",
+   "site_officiel": "https://legation.org/",
+   "a_verifier": false,
+   "note": "Une pause hors du temps au milieu de la médina : demandez à voir la salle Paul Bowles.",
+   "photo": {
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Antiguo_Legado_Estadounidense,_T%C3%A1nger,_Marruecos,_2015-12-11,_DD_44-46_HDR.JPG",
+    "src": "img/activites/TNG/legation.jpg"
+   }
+  },
+  {
+   "id": "dar-niaba",
+   "nom": "Dar Niaba, le musée de la diplomatie",
+   "emoji": "📜",
+   "type": "culture",
+   "quartier": "Médina",
+   "lat": 35.7852577,
+   "lng": -5.8112285,
+   "prix": 2,
+   "prix_detail": [
+    [
+     "Entrée",
+     "20 dirhams (≈ 2 €)"
+    ],
+    [
+     "Moins de 18 ans",
+     "10 dirhams"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 2,
+    "enfants": [
+     [
+      18,
+      1
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet à l'entrée",
+   "duree": "45 min",
+   "moment": "En journée ; fermé le mardi",
+   "enfants": false,
+   "texte": "La maison où le sultan recevait les ambassadeurs étrangers au XIXe siècle, restaurée en musée : archives, uniformes et souvenirs de l'époque où Tanger était une « zone internationale » gérée par neuf pays, la ville des espions et des contrebandiers.",
+   "site_officiel": "https://en.wikipedia.org/wiki/Dar_Niaba",
+   "a_verifier": false,
+   "note": "À deux pas du Petit Socco : idéal à combiner avec la balade dans la médina.",
+   "photo": {
+    "auteur": "Boubloub",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Morocco_Tangier_DarNiaba.jpg",
+    "src": "img/activites/TNG/dar-niaba.jpg"
+   }
+  },
+  {
+   "id": "villa-harris",
+   "nom": "Villa Harris, musée d'art moderne et jardin",
+   "emoji": "🎨",
+   "type": "culture",
+   "quartier": "Malabata",
+   "lat": 35.7827786,
+   "lng": -5.7640216,
+   "prix": 2,
+   "prix_detail": [
+    [
+     "Entrée du musée",
+     "20 dirhams (≈ 2 €)"
+    ],
+    [
+     "Moins de 18 ans",
+     "15 dirhams ; gratuit avant 12 ans"
+    ],
+    [
+     "Jardin",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 2,
+    "enfants": [
+     [
+      11,
+      0
+     ],
+     [
+      18,
+      1.5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet à l'entrée",
+   "duree": "1 h 30",
+   "moment": "En journée ; fermé le mardi ; petit taxi depuis le centre (≈ 20 dirhams)",
+   "enfants": true,
+   "texte": "La villa d'un journaliste anglais excentrique du XIXe siècle, rouverte en 2021 en musée de peinture marocaine moderne, au milieu d'un grand parc de palmiers face à la baie. Un lieu paisible et lumineux, loin de l'agitation de la médina.",
+   "site_officiel": "https://fnm.ma/",
+   "a_verifier": false,
+   "note": "Le parc est ouvert à tous gratuitement : parfait pour une pause avec des enfants.",
+   "photo": {
+    "auteur": "Stelmaris",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Harris_(Tangier)_in_2024.jpg",
+    "src": "img/activites/TNG/villa-harris.jpg"
+   }
+  },
+  {
+   "id": "grand-socco",
+   "nom": "Grand Socco et jardins de la Mendoubia",
+   "emoji": "🌴",
+   "type": "balade",
+   "quartier": "Grand Socco",
+   "lat": 35.7843526,
+   "lng": -5.8130192,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Place et jardins",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "En fin de journée, quand les familles sortent",
+   "enfants": true,
+   "texte": "La grande place ronde qui fait la jonction entre la médina et la ville nouvelle : fontaine, palmiers, marchandes rifaines en chapeau à pompons et, derrière la grille, les jardins de la Mendoubia et leur banian géant de plus de 800 ans.",
+   "site_officiel": "https://en.wikipedia.org/wiki/Grand_Socco",
+   "a_verifier": false,
+   "note": "Le point de départ naturel de toutes les balades : la porte Bab Fahs ouvre directement sur la médina.",
+   "photo": {
+    "auteur": "YoTuT from United States",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tangier,_Morocco_(5405435670)_(3).jpg",
+    "src": "img/activites/TNG/grand-socco.jpg"
+   }
+  },
+  {
+   "id": "cinematheque",
+   "nom": "Cinémathèque de Tanger (cinéma Rif)",
+   "emoji": "🎬",
+   "type": "sortir",
+   "quartier": "Grand Socco",
+   "lat": 35.7838637,
+   "lng": -5.8130882,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Séance",
+     "≈ 40 dirhams (≈ 4 €)"
+    ],
+    [
+     "Café du cinéma",
+     "accès libre"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet sur place avant la séance",
+   "duree": "2 h",
+   "moment": "Le soir ; le café en terrasse est ouvert en journée",
+   "enfants": false,
+   "texte": "Un cinéma Art déco des années 1930 sur le Grand Socco, sauvé par une photographe et transformé en cinémathèque : films d'auteur, classiques et cinéma arabe en version originale sous-titrée. Son café, avec ses affiches et sa terrasse sur la place, est le rendez-vous des artistes de la ville.",
+   "site_officiel": "https://www.cinemathequedetanger.com/",
+   "a_verifier": false,
+   "note": "Regardez le programme sur leur site : beaucoup de films sont sous-titrés en français.",
+   "photo": {
+    "auteur": "Anass Sedrati",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cinema_Rif_by_Night_-_Tangier_-_November_2024.jpg",
+    "src": "img/activites/TNG/cinematheque.jpg"
+   }
+  },
+  {
+   "id": "hafa",
+   "nom": "Thé à la menthe au Café Hafa et tombeaux phéniciens",
+   "emoji": "🍵",
+   "type": "vue",
+   "quartier": "Marshan",
+   "lat": 35.7913719,
+   "lng": -5.8218393,
+   "prix": 2,
+   "prix_detail": [
+    [
+     "Thé à la menthe au Café Hafa",
+     "≈ 15 à 20 dirhams (≈ 2 €)"
+    ],
+    [
+     "Tombeaux phéniciens",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 2,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin d'après-midi, pour le coucher du soleil sur le détroit",
+   "enfants": true,
+   "texte": "Depuis 1921, le Café Hafa étage ses terrasses en gradins au-dessus de la mer : on y boit un thé à la menthe brûlant face à l'Espagne, comme les Beatles, les Rolling Stones ou Paul Bowles avant vous. Juste avant, les tombeaux phéniciens creusés dans la falaise du Marshan offrent l'une des plus belles vues de la ville.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Caf%C3%A9_Hafa",
+   "a_verifier": false,
+   "note": "Pas de réservation ni de carte bancaire : venez avec quelques pièces. Le week-end, arrivez avant 17 h pour une table au bord.",
+   "badges": [
+    "tendance"
+   ],
+   "photo": {
+    "auteur": "Ideophagous",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Hafa,_Tangier_(48169).jpg",
+    "src": "img/activites/TNG/hafa.jpg"
+   }
+  },
+  {
+   "id": "saint-andre",
+   "nom": "Église Saint-André et son cimetière anglais",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Grand Socco",
+   "lat": 35.7836014,
+   "lng": -5.8146788,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Visite",
+     "gratuit (un pourboire au gardien est apprécié)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "30 min",
+   "moment": "En journée, hors heures d'office du dimanche matin",
+   "enfants": true,
+   "texte": "Une église anglicane étonnante, construite en 1894 dans le style d'une mosquée : le Notre Père y est gravé en arabe et son clocher ressemble à un minaret. Dans le jardin, le cimetière garde la tombe du journaliste Walter Harris et de nombreux aventuriers du Tanger international.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Tanger",
+   "a_verifier": false,
+   "note": "Le gardien fait volontiers visiter et raconte l'histoire des tombes.",
+   "photo": {
+    "auteur": "KJP1",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_St_Andrew,_Tangier.jpg",
+    "src": "img/activites/TNG/saint-andre.jpg"
+   }
+  },
+  {
+   "id": "ville-nouvelle",
+   "nom": "Boulevard Pasteur, Terrasse des Paresseux et Librairie des Colonnes",
+   "emoji": "📚",
+   "type": "balade",
+   "quartier": "Ville nouvelle",
+   "lat": 35.780969,
+   "lng": -5.8117914,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "En fin d'après-midi, à l'heure de la promenade",
+   "enfants": true,
+   "texte": "Le Tanger des années 1930 : immeubles Art déco, Gran Café de Paris et la Terrasse des Paresseux, avec ses vieux canons pointés vers le port et l'Espagne en face. Un peu plus bas, la Librairie des Colonnes, fondée en 1949, a vu passer Genet, Beckett et Tennessee Williams.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Librairie_des_Colonnes",
+   "a_verifier": false,
+   "note": "La librairie ferme le dimanche ; idéal pour trouver un livre sur Tanger en français.",
+   "photo": {
+    "auteur": "Nicolas Vigier",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Librairie_des_Colonnes,_Tanger.jpg",
+    "src": "img/activites/TNG/ville-nouvelle.jpg"
+   }
+  },
+  {
+   "id": "marina",
+   "nom": "Corniche et Tanja Marina Bay",
+   "emoji": "⛵",
+   "type": "balade",
+   "quartier": "Corniche",
+   "lat": 35.7840504,
+   "lng": -5.7968438,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "Le soir, quand tout Tanger se promène au frais",
+   "enfants": true,
+   "texte": "La nouvelle marina, avec ses yachts, ses cafés et ses restaurants au pied de la médina, ouvre sur une corniche de plusieurs kilomètres le long de la grande plage. Le soir, les familles s'y promènent, on y mange une glace et on regarde les lumières de la vieille ville s'allumer.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Tanger",
+   "a_verifier": false,
+   "note": "La plage de la ville est agréable pour marcher ; pour se baigner, préférez Achakar, à l'ouest.",
+   "photo": {
+    "auteur": "Jobt1962",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanja_Marina_Bay_International.jpg",
+    "src": "img/activites/TNG/marina.jpg"
+   }
+  },
+  {
+   "id": "cap-spartel",
+   "nom": "Cap Spartel, là où l'Atlantique rencontre la Méditerranée",
+   "emoji": "🗼",
+   "type": "nature",
+   "quartier": "Cap Spartel",
+   "lat": 35.7910118,
+   "lng": -5.9238034,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès au cap",
+     "gratuit"
+    ],
+    [
+     "Petit taxi ou grand taxi depuis le centre",
+     "≈ 100 à 150 dirhams l'aller (≈ 10 à 14 €) pour la voiture"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "En fin d'après-midi, à combiner avec les grottes d'Hercule et le coucher du soleil",
+   "enfants": true,
+   "texte": "La pointe nord-ouest de l'Afrique : un phare blanc de 1864 posé sur la falaise, d'où l'on voit les eaux de l'Atlantique et de la Méditerranée se mêler. La route qui y mène traverse la forêt et les villas de la Montagne, le quartier chic de Tanger.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Cap_Spartel",
+   "a_verifier": false,
+   "note": "Négociez avec un taxi un aller-retour avec arrêts au cap, aux grottes et à la plage (≈ 300 à 400 dirhams la demi-journée pour la voiture).",
+   "photo": {
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Faro_del_cabo_Espartel,_Marruecos,_2015-12-11,_DD_02.JPG",
+    "src": "img/activites/TNG/cap-spartel.jpg"
+   }
+  },
+  {
+   "id": "grottes",
+   "nom": "Grottes d'Hercule",
+   "emoji": "🌊",
+   "type": "nature",
+   "quartier": "Achakar",
+   "lat": 35.7599335,
+   "lng": -5.9392319,
+   "prix": 7.5,
+   "prix_detail": [
+    [
+     "Entrée",
+     "80 dirhams (≈ 7,50 €)"
+    ],
+    [
+     "7 à 13 ans",
+     "40 dirhams"
+    ],
+    [
+     "Moins de 7 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 7.5,
+    "enfants": [
+     [
+      6,
+      0
+     ],
+     [
+      13,
+      3.7
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet à l'entrée ou en ligne sur le site du ministère de la Culture",
+   "duree": "45 min",
+   "moment": "De 9 h à 17 h ; en fin de journée pour enchaîner avec le coucher du soleil",
+   "enfants": true,
+   "texte": "La légende veut qu'Hercule s'y soit reposé après ses travaux. Au fond de la grotte, l'ouverture sur l'océan dessine la carte de l'Afrique à l'envers : la photo que tout le monde vient chercher, avec les vagues qui s'engouffrent juste en dessous.",
+   "site_officiel": "https://e-services.minculture.gov.ma/fr/tickets/grottes-dhercule",
+   "a_verifier": false,
+   "note": "Le vrai prix est celui du guichet officiel : ignorez les « guides » qui proposent l'entrée sur le parking.",
+   "badges": [
+    "tendance"
+   ],
+   "photo": {
+    "auteur": "Amal BENTOUMI",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grotte_d_Hercule_-_Achakar_-_Tangier.jpg",
+    "src": "img/activites/TNG/grottes.jpg"
+   }
+  },
+  {
+   "id": "achakar",
+   "nom": "Plage d'Achakar",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "Achakar",
+   "lat": 35.770752,
+   "lng": -5.9346966,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Plage",
+     "gratuit"
+    ],
+    [
+     "Location de parasol et chaises (été)",
+     "≈ 50 dirhams"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "une demi-journée",
+   "moment": "De juin à septembre pour la baignade ; toute l'année pour la balade",
+   "enfants": true,
+   "texte": "Une immense plage de sable blond face à l'Atlantique, juste à côté des grottes d'Hercule : grandes vagues, dromadaires sur le sable et petits restaurants de poisson grillé. L'endroit où les Tangérois viennent respirer le week-end.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Grottes_d%27Hercule",
+   "a_verifier": false,
+   "note": "Les vagues et les courants sont forts : baignez-vous près des postes de surveillance, en été.",
+   "photo": {
+    "auteur": "Nabilchatt",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Achakar_beach.jpg",
+    "src": "img/activites/TNG/achakar.jpg"
+   }
+  },
+  {
+   "id": "perdicaris",
+   "nom": "Palais Perdicaris et forêt de Rmilat",
+   "emoji": "🌲",
+   "type": "nature",
+   "quartier": "Rmilat",
+   "lat": 35.792147,
+   "lng": -5.8601657,
+   "prix": 6,
+   "prix_detail": [
+    [
+     "Entrée du palais",
+     "60 dirhams (≈ 6 €)"
+    ],
+    [
+     "7 à 13 ans",
+     "30 dirhams"
+    ],
+    [
+     "Forêt",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 6,
+    "enfants": [
+     [
+      6,
+      0
+     ],
+     [
+      13,
+      3
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "reservation_delai": "billet à l'entrée",
+   "duree": "2 h",
+   "moment": "Le matin, à la fraîche, pour la balade en forêt",
+   "enfants": true,
+   "texte": "La maison d'été d'un riche Américain, enlevé en 1904 par un chef rifain : une affaire qui faillit déclencher une guerre et inspira un film avec Sean Connery. Restauré en 2022, le palais domine la mer depuis le parc de Rmilat, une forêt de pins et d'eucalyptus parfaite pour marcher.",
+   "site_officiel": "https://en.wikipedia.org/wiki/Perdicaris_affair",
+   "a_verifier": false,
+   "note": "À 15 min en taxi du centre ; peut se combiner avec le cap Spartel sur la même route.",
+   "photo": {
+    "auteur": "SAMI AZAROUK",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC02950_Ion_Perdicaris_castle_Tanger_Morocco.jpg",
+    "src": "img/activites/TNG/perdicaris.jpg"
+   }
+  },
+  {
+   "id": "hammam",
+   "nom": "Hammam et gommage au savon noir",
+   "emoji": "🧖",
+   "type": "bains",
+   "quartier": "Ville nouvelle",
+   "lat": 35.7795,
+   "lng": -5.8105,
+   "prix": 28,
+   "prix_detail": [
+    [
+     "Hammam traditionnel avec gommage",
+     "≈ 150 à 300 dirhams (≈ 14 à 28 €)"
+    ],
+    [
+     "Formule hammam et massage dans un spa",
+     "≈ 400 à 800 dirhams (≈ 37 à 75 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 28,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou le jour même",
+   "duree": "1 h 30 à 2 h",
+   "moment": "En fin de journée, après la marche",
+   "enfants": false,
+   "texte": "Le rituel marocain par excellence : chaleur humide, savon noir à l'eucalyptus, gommage au gant de kessa qui laisse la peau toute neuve, puis massage à l'huile d'argan. Le meilleur moyen de récupérer après une journée dans les escaliers de la médina.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Hammam",
+   "a_verifier": false,
+   "note": "Votre hôtel ou riad peut réserver un hammam de quartier ou un spa ; demandez le prix complet avant d'entrer.",
+   "photo": {
+    "auteur": "R Prazeres",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hammam_Saffarin_20260705_114039.jpg",
+    "illustration": true,
+    "src": "img/activites/TNG/hammam.jpg"
+   }
+  },
+  {
+   "id": "irt",
+   "nom": "Match de l'Ittihad de Tanger (IRT)",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Grand Stade de Tanger",
+   "lat": 35.7411572,
+   "lng": -5.8580578,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Billet de Botola (championnat du Maroc)",
+     "≈ 30 à 100 dirhams (≈ 3 à 10 €)"
+    ],
+    [
+     "Grands matchs (Raja, Wydad, FAR)",
+     "plus cher et vite complet"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant ; les grands matchs affichent complet",
+   "duree": "3 h",
+   "moment": "Soir de match ; petit taxi depuis le centre (≈ 40 dirhams)",
+   "enfants": true,
+   "club": "IR Tanger",
+   "texte": "L'Ittihad de Tanger joue dans le Grand Stade Ibn Battouta, l'un des plus grands stades d'Afrique, rénové pour la Coupe d'Afrique des nations 2025 et la Coupe du monde 2030. Tribunes bleues et blanches, chants des « Hercules » : une vraie ferveur marocaine.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Ittihad_Riadhi_de_Tanger",
+   "a_verifier": false,
+   "note": "Achetez le billet à l'avance sur la billetterie officielle et évitez la tribune des ultras avec des enfants.",
+   "photo": {
+    "auteur": "Georgie0121",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ibn_Batouta_Stadium_of_Tangier.jpg",
+    "src": "img/activites/TNG/irt.jpg"
+   }
+  },
+  {
+   "id": "asilah",
+   "nom": "Journée à Asilah, la ville blanche sur l'océan",
+   "emoji": "🎨",
+   "type": "balade",
+   "quartier": "Asilah",
+   "lat": 35.4652,
+   "lng": -6.0353,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Train aller-retour depuis Tanger Ville",
+     "≈ 35 à 70 dirhams (≈ 3 à 7 €)"
+    ],
+    [
+     "Grand taxi partagé (place)",
+     "≈ 30 dirhams l'aller"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "libre",
+   "reservation_delai": "billet de train en gare ou sur le site de l'ONCF",
+   "duree": "une journée",
+   "moment": "Toute l'année ; en été, festival d'art et fresques fraîchement peintes",
+   "enfants": true,
+   "texte": "À 35 minutes de train, une petite médina blanche et bleue entourée de remparts portugais qui plongent dans l'Atlantique. Chaque été, des artistes repeignent ses murs de grandes fresques ; le soir, tout le monde se retrouve sur les remparts pour le coucher du soleil.",
+   "site_officiel": "https://www.oncf.ma/",
+   "a_verifier": false,
+   "note": "Déjeunez de poisson grillé dans l'un des petits restaurants face au port.",
+   "photo": {
+    "auteur": "Dans",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assilah_Waterfront2.jpg",
+    "src": "img/activites/TNG/asilah.jpg"
+   }
+  },
+  {
+   "id": "chefchaouen",
+   "nom": "Excursion à Chefchaouen, la perle bleue",
+   "emoji": "💙",
+   "type": "balade",
+   "quartier": "Chefchaouen",
+   "lat": 35.1688,
+   "lng": -5.2636,
+   "prix": 40,
+   "prix_detail": [
+    [
+     "Excursion à la journée avec chauffeur",
+     "≈ 35 à 50 € par personne"
+    ],
+    [
+     "En car CTM (aller)",
+     "≈ 45 à 80 dirhams, 2 h 30 à 3 h"
+    ],
+    [
+     "Kasbah de Chefchaouen",
+     "≈ 80 dirhams"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 40,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour l'excursion",
+   "duree": "une journée",
+   "moment": "Départ tôt le matin, pour profiter des ruelles avant la foule",
+   "enfants": true,
+   "texte": "La ville la plus photographiée du Maroc : toute la médina est peinte en bleu, des marches aux portes, accrochée aux montagnes du Rif. On s'y perd entre les escaliers, les chats endormis et les petites places ombragées, avant un thé face aux sommets.",
+   "site_officiel": "https://fr.wikipedia.org/wiki/Chefchaouen",
+   "a_verifier": false,
+   "note": "2 h 30 de route dans chaque sens : prévoyez une vraie journée. Les excursions en petit groupe font souvent un arrêt photo au-dessus de la ville.",
+   "badges": [
+    "tendance"
+   ],
+   "photo": {
+    "auteur": "Fbrandao.1963",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2018_01_(Blue)_-_Chaouen.jpg",
+    "src": "img/activites/TNG/chefchaouen.jpg"
+   }
+  },
+  {
+   "id": "tetouan",
+   "nom": "Tétouan, la médina andalouse classée par l'Unesco",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Tétouan",
+   "lat": 35.5725,
+   "lng": -5.3725,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Grand taxi ou car aller-retour",
+     "≈ 50 à 80 dirhams (≈ 5 à 8 €)"
+    ],
+    [
+     "Visite guidée avec chauffeur depuis Tanger",
+     "≈ 35 à 50 € par personne"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "libre",
+   "reservation_delai": "sans réservation, ou la veille pour une visite guidée",
+   "duree": "une journée",
+   "moment": "En semaine, quand les souks et les artisans sont ouverts ; vendredi plus calme",
+   "enfants": true,
+   "texte": "À une heure de route, la « colombe blanche » au pied du Rif : une médina fondée par des réfugiés de Grenade, classée par l'Unesco, et une ville nouvelle aux façades espagnoles. Moins touristique que Fès ou Chefchaouen, et d'autant plus authentique.",
+   "site_officiel": "https://whc.unesco.org/fr/list/837/",
+   "a_verifier": false,
+   "note": "Un guide officiel est utile dans la médina, très étendue. Se combine bien avec Chefchaouen sur deux jours.",
+   "photo": {
+    "auteur": "Ideophagous",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tetouan_Old_Medina_streets_4.jpg",
+    "src": "img/activites/TNG/tetouan.jpg"
+   }
+  },
+  {
+   "id": "tarifa",
+   "nom": "Traverser le détroit : journée à Tarifa, en Espagne",
+   "emoji": "⛴️",
+   "type": "balade",
+   "quartier": "Port de Tanger Ville",
+   "lat": 36.0105,
+   "lng": -5.6036,
+   "prix": 82,
+   "prix_detail": [
+    [
+     "Ferry rapide aller-retour Tanger Ville – Tarifa",
+     "≈ 70 à 90 € par adulte (moins cher pour les enfants)"
+    ],
+    [
+     "Durée de la traversée",
+     "≈ 1 h ; décalage d'une heure avec l'Espagne"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 82,
+    "enfants": [],
+    "estimation": true
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant, surtout en été et pendant les vacances",
+   "duree": "une journée",
+   "moment": "Départ le matin depuis le port de Tanger Ville, au pied de la médina ; mer parfois agitée l'hiver",
+   "enfants": true,
+   "texte": "Deux continents dans la même journée : en une heure de ferry rapide, vous passez de l'Afrique à la pointe sud de l'Europe. Tarifa, capitale du kitesurf, offre ses ruelles blanches andalouses, son château du Xe siècle et des plages immenses où l'on voit le Maroc juste en face.",
+   "site_officiel": "https://www.balearia.com/fr/routes-horaires/bateau-tanger-ville-tarifa",
+   "a_verifier": false,
+   "note": "Passeport obligatoire (vous passez une frontière dans chaque sens) ; arrivez au port 1 h avant le départ. Vérifiez l'heure du dernier retour : l'Espagne a une heure d'avance.",
+   "photo": {
+    "auteur": "Nicolas Vollmer",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_sur_le_ch%C3%A2teau_de_Guzman_le_Bon_depuis_le_port_de_p%C3%AAche.jpg",
+    "src": "img/activites/TNG/tarifa.jpg"
+   }
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "kasbah",
+   "nom": "Kasbah",
+   "lat": 35.7885,
+   "lng": -5.8125,
+   "texte": "Le haut de la médina, derrière les remparts : riads de charme aux terrasses tournées vers le détroit, ruelles calmes et vue sur l'Espagne. Le plus romantique, mais on y monte à pied (les taxis s'arrêtent aux portes)."
+  },
+  {
+   "id": "medina",
+   "nom": "Médina et Petit Socco",
+   "lat": 35.7855,
+   "lng": -5.8105,
+   "texte": "Au cœur de la vieille ville, des maisons d'hôtes traditionnelles à deux pas des souks, des cafés du Petit Socco et du port. Pratique pour tout faire à pied, plus animé et parfois bruyant le soir."
+  },
+  {
+   "id": "marshan",
+   "nom": "Marshan",
+   "lat": 35.7895,
+   "lng": -5.8195,
+   "texte": "Le plateau résidentiel à l'ouest de la kasbah, entre villas anciennes, Café Hafa et tombeaux phéniciens. Calme, aéré, avec de beaux hôtels et des couchers de soleil sur le détroit, à 10 minutes à pied de la médina."
+  },
+  {
+   "id": "ville-nouvelle",
+   "nom": "Ville nouvelle (boulevard Pasteur)",
+   "lat": 35.7805,
+   "lng": -5.812,
+   "texte": "Le centre moderne, autour du boulevard Pasteur et de la place de France : grands hôtels, cafés historiques, boutiques et restaurants. Le choix le plus pratique pour un premier séjour, entre la médina et la plage."
+  },
+  {
+   "id": "corniche",
+   "nom": "Corniche et marina",
+   "lat": 35.779,
+   "lng": -5.8,
+   "texte": "Le long de la grande plage et de la nouvelle marina : hôtels récents avec vue sur la mer, promenade du soir et restaurants. Idéal en famille ou en été ; la médina est à 15 à 20 minutes à pied."
+  }
+ ],
+ "hotel_petit_prix_max": 60,
+ "restaurants": [
+  {
+   "id": "chez-hassan",
+   "nom": "Chez Hassan (Bab Kasbah)",
+   "emoji": "🍢",
+   "gamme": "petit",
+   "genre": "Brochettes grillées et tajines",
+   "quartier": "Kasbah",
+   "adresse": "8 rue de la Kasbah",
+   "lat": 35.7868822,
+   "lng": -5.8138322,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "badges": [],
+   "texte": "Une toute petite gargote au pied de la porte de la kasbah, où les brochettes de viande hachée grésillent sur la braise dès midi. Assiette généreuse, pain chaud, thé à la menthe : la cantine préférée des Tangérois et des voyageurs, avec un couscous le vendredi.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; paiement en espèces uniquement",
+   "photo": {
+    "auteur": "Amin Noubahar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kebab_Gerashi.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/chez-hassan.jpg"
+   }
+  },
+  {
+   "id": "abou-tayssir",
+   "nom": "Abou Tayssir",
+   "emoji": "🧆",
+   "gamme": "petit",
+   "genre": "Cuisine syrienne, mezzés et falafels",
+   "quartier": "Grand Socco",
+   "adresse": "11 rue d'Italie",
+   "lat": 35.7864387,
+   "lng": -5.813392,
+   "prix": "5 à 10 €",
+   "prix_min": 5,
+   "badges": [],
+   "texte": "Une adresse tenue par une famille syrienne, juste au-dessus du Grand Socco : houmous crémeux, falafels croustillants, shawarma et taboulé tout frais. Simple, rapide et délicieux, parfait pour déjeuner entre deux visites.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation",
+   "photo": {
+    "auteur": "Dan from Brussels, Europe",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mezze,_Damascus_(2254933486).jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/abou-tayssir.jpg"
+   }
+  },
+  {
+   "id": "dar-harruch",
+   "nom": "Dar Harruch",
+   "emoji": "🍲",
+   "gamme": "petit",
+   "genre": "Cuisine marocaine familiale",
+   "quartier": "Médina",
+   "adresse": "35 rue Hadj Mohamed Torres, médina",
+   "lat": 35.7866802,
+   "lng": -5.8104288,
+   "prix": "10 à 18 €",
+   "prix_min": 10,
+   "badges": [],
+   "texte": "Une maison de famille au cœur de la médina, où l'on mange comme chez une grand-mère tangéroise : couscous du vendredi, tajine d'agneau aux pruneaux, pastilla, et un accueil d'une gentillesse rare. L'une des adresses les plus aimées de la ville.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le dîner ; la salle est petite",
+   "photo": {
+    "auteur": "الحمازي",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moroccan_couscous_with_chicken_chickpeas_and_vegetables_in_a_large_dish.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/dar-harruch.jpg"
+   }
+  },
+  {
+   "id": "dada",
+   "nom": "Dada",
+   "emoji": "🥘",
+   "gamme": "petit",
+   "genre": "Tajines mijotés dans une maison décorée",
+   "quartier": "Médina",
+   "adresse": "51 rue des Almohades, médina",
+   "lat": 35.7864366,
+   "lng": -5.8108402,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "badges": [],
+   "texte": "Une petite salle bohème aux murs couverts de tableaux et d'objets chinés, au fond d'une ruelle de la médina. Les tajines mijotent des heures (poulet au citron confit, kefta aux œufs), servis avec un pain maison : une cuisine marocaine soignée dans une ambiance très tangéroise.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille le week-end",
+   "photo": {
+    "auteur": "Jon Lean",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moroccan_Tajine_with_peas_and_olives.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/dada.jpg"
+   }
+  },
+  {
+   "id": "gran-cafe-paris",
+   "nom": "Gran Café de Paris",
+   "emoji": "☕",
+   "gamme": "petit",
+   "genre": "Café historique",
+   "quartier": "Ville nouvelle",
+   "adresse": "Place de France",
+   "lat": 35.781118,
+   "lng": -5.812564,
+   "prix": "2 à 6 €",
+   "prix_min": 2,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Ouvert en 1927, le grand café de la place de France a vu passer les espions de la zone internationale, Jean Genet, Tennessee Williams et Paul Bowles. On y prend un café noir ou un thé à la menthe en regardant passer tout Tanger, comme il y a cent ans.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; ouvert du matin au soir",
+   "photo": {
+    "auteur": "Nicolas Vigier",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gran_Cafe_de_Paris,_Tanger.jpg",
+    "src": "img/restos/TNG/gran-cafe-paris.jpg"
+   }
+  },
+  {
+   "id": "saveur-poisson",
+   "nom": "Saveur de Poisson",
+   "emoji": "🐟",
+   "gamme": "petit",
+   "genre": "Menu unique de poisson",
+   "quartier": "Ville nouvelle",
+   "adresse": "2 escalier Waller",
+   "lat": 35.7825172,
+   "lng": -5.8124961,
+   "prix": "≈ 23 €",
+   "prix_min": 23,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Pas de carte : on vous sert ce que le patron a rapporté du port le matin, en un menu unique (soupe de poisson, poissons grillés et tajine de la mer, dessert aux fruits secs et jus maison). Une adresse à part, rendue célèbre par le chef Anthony Bourdain.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; déjeuner seulement, de 13 h à 17 h ; fermé le vendredi",
+   "photo": {
+    "auteur": "الحمازي",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%85%D9%83_%D9%85%D8%B4%D9%88%D9%8A_%D9%85%D8%B9_%D8%AE%D8%B6%D8%B1_%D9%85%D8%AD%D9%85%D8%B1%D8%A9.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/saveur-poisson.jpg"
+   }
+  },
+  {
+   "id": "kebdani",
+   "nom": "Kebdani",
+   "emoji": "🫕",
+   "gamme": "moyen",
+   "genre": "Cuisine du Rif en terrasse",
+   "quartier": "Médina",
+   "adresse": "rue Dar Baroud, médina",
+   "lat": 35.7865799,
+   "lng": -5.8094637,
+   "prix": "12 à 20 €",
+   "prix_min": 12,
+   "badges": [],
+   "texte": "Une cuisine marocaine du nord, généreuse et parfumée, servie sur une terrasse qui regarde le port et la baie. Harira, tajine de poisson, couscous et pastilla aux fruits de mer : le bon endroit pour goûter les saveurs du Rif sans quitter la médina.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour une table en terrasse",
+   "photo": {
+    "auteur": "الحمازي",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moroccan_harira_soup_on_a_tiled_table_with_salad_and_accompaniments.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/kebdani.jpg"
+   }
+  },
+  {
+   "id": "salon-bleu",
+   "nom": "Le Salon Bleu",
+   "emoji": "💙",
+   "gamme": "moyen",
+   "genre": "Kémia et cuisine marocaine sur les toits",
+   "quartier": "Kasbah",
+   "adresse": "Place de la Kasbah",
+   "lat": 35.7886554,
+   "lng": -5.811872,
+   "prix": "17 à 26 €",
+   "prix_min": 17,
+   "badges": [],
+   "texte": "Une maison tout en bleu et blanc sur la place de la kasbah, avec plusieurs terrasses en étages d'où l'on voit le détroit jusqu'à l'Espagne. On y partage une kémia (assortiment de petites salades marocaines) avant un tajine, au rythme du port en contrebas.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; pas d'alcool ; espèces uniquement",
+   "photo": {
+    "auteur": "Herbert wie",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_Tanger_Bay_Tangier_Marokko.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/salon-bleu.jpg"
+   }
+  },
+  {
+   "id": "anna-paolo",
+   "nom": "Anna e Paolo",
+   "emoji": "🍝",
+   "gamme": "moyen",
+   "genre": "Trattoria italienne familiale",
+   "quartier": "Ville nouvelle",
+   "adresse": "77 avenue Prince Héritier",
+   "lat": 35.7771137,
+   "lng": -5.8113344,
+   "prix": "14 à 23 €",
+   "prix_min": 14,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Depuis plus de vingt ans, une famille italienne fait vivre cette trattoria chaleureuse, aux murs couverts de photos : pâtes fraîches, osso buco, tiramisu et vin italien. La table où les expatriés de Tanger se sentent comme à la maison.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille le week-end ; fermé le dimanche",
+   "photo": {
+    "auteur": "jaycross (Flickr), retouchée par AlMare",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_alle_vongole.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/anna-paolo.jpg"
+   }
+  },
+  {
+   "id": "tangerino",
+   "nom": "El Tangerino",
+   "emoji": "🥘",
+   "gamme": "moyen",
+   "genre": "Paella et fruits de mer à l'espagnole",
+   "quartier": "Corniche",
+   "adresse": "186 avenue Mohammed VI (corniche)",
+   "lat": 35.7772706,
+   "lng": -5.7985895,
+   "prix": "19 à 33 €",
+   "prix_min": 19,
+   "badges": [],
+   "texte": "Une grande brasserie face à la plage, qui rappelle que l'Espagne n'est qu'à 14 km : paella aux fruits de mer, gambas à l'ail, poulpe grillé et poisson du jour. Une table vivante et décontractée pour un dîner les pieds presque dans le sable.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille le week-end et en été",
+   "photo": {
+    "auteur": "Makbula Nassar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A7%D9%8A%D9%8A%D8%A7_Paella.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/tangerino.jpg"
+   }
+  },
+  {
+   "id": "alma",
+   "nom": "Alma Kitchen & Coffee",
+   "emoji": "🥗",
+   "gamme": "moyen",
+   "genre": "Cuisine méditerranéenne et café de spécialité",
+   "quartier": "Ville nouvelle",
+   "adresse": "44 rue Antaki, place des Nations",
+   "lat": 35.7777064,
+   "lng": -5.8044583,
+   "prix": "10 à 20 €",
+   "prix_min": 10,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'adresse branchée de la jeune génération tangéroise : brunchs copieux, assiettes méditerranéennes très colorées, desserts photogéniques et café torréfié avec soin, dans une grande salle lumineuse et végétale. Ouvert du matin jusqu'à minuit.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; un peu d'attente le week-end à l'heure du brunch",
+   "photo": {
+    "auteur": "Abdulrohmatt",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cup_of_coffee_with_latte_art_2016.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/alma.jpg"
+   }
+  },
+  {
+   "id": "el-korsan",
+   "nom": "El Korsan (hôtel El Minzah)",
+   "emoji": "🎶",
+   "gamme": "moyen",
+   "genre": "Gastronomie marocaine et musique andalouse",
+   "quartier": "Ville nouvelle",
+   "adresse": "Hôtel El Minzah, 85 rue de la Liberté",
+   "lat": 35.7820339,
+   "lng": -5.8121052,
+   "prix": "35 à 45 €",
+   "prix_min": 35,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Le restaurant marocain du mythique hôtel El Minzah, ouvert en 1930 : pastilla, tajines et couscous servis dans un décor de palais, au son d'un orchestre de musique andalouse. Une soirée élégante, dans le Tanger des stars de cinéma.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ; dîner de 19 h à 23 h ; tenue correcte",
+   "photo": {
+    "auteur": "MONUMENTA",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hotel_El_Minzah_14.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/el-korsan.jpg"
+   }
+  },
+  {
+   "id": "mabrouka",
+   "nom": "Villa Mabrouka (L'Orangerie)",
+   "emoji": "🌿",
+   "gamme": "haut",
+   "genre": "Cuisine méditerranéenne dans l'ancienne villa d'Yves Saint Laurent",
+   "quartier": "Marshan",
+   "adresse": "1 rue Sidi Bouknadel",
+   "lat": 35.791372,
+   "lng": -5.821839,
+   "prix": "35 à 60 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gault & Millau (1 toque)",
+   "texte": "La villa où Yves Saint Laurent et Pierre Bergé passaient leurs étés, transformée en hôtel par le designer Jasper Conran. On y dîne dans l'orangerie ou au jardin, face au détroit, d'une cuisine méditerranéenne fine et légère. Un cadre de rêve.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant, en ligne ; paiement par carte uniquement",
+   "photo": {
+    "auteur": "Chris Yunker",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Tangier.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/mabrouka.jpg"
+   }
+  },
+  {
+   "id": "morocco-club",
+   "nom": "El Morocco Club",
+   "emoji": "🎹",
+   "gamme": "haut",
+   "genre": "Cuisine marocaine revisitée et piano-bar",
+   "quartier": "Kasbah",
+   "adresse": "Place du Tabor, kasbah",
+   "lat": 35.7887734,
+   "lng": -5.8144982,
+   "prix": "30 à 50 €",
+   "prix_min": 30,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Dans une maison de la kasbah, un restaurant chic et feutré où les fusions marocaines côtoient les classiques européens, prolongé par un piano-bar à l'ambiance de club anglais. Le soir, la terrasse sous les arbres de la place du Tabor est magique.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ; fermé le lundi",
+   "photo": {
+    "auteur": "Hiroki Ogawa",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kasbah_Tanger.Morocco_-_panoramio.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/morocco-club.jpg"
+   }
+  },
+  {
+   "id": "safran",
+   "nom": "Safran by Kôya",
+   "emoji": "✨",
+   "gamme": "haut",
+   "genre": "Dîner-spectacle oriental",
+   "quartier": "Marina",
+   "adresse": "Tanja Marina Bay",
+   "lat": 35.7825223,
+   "lng": -5.7986289,
+   "prix": "55 à 70 €",
+   "prix_min": 55,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La soirée la plus courue de Tanger : un grand restaurant-spectacle sur la marina, où une cuisine marocaine et méditerranéenne soignée est servie pendant que danseurs et musiciens enflamment la salle à partir de 21 h 30. Pour une soirée de fête.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant, surtout le week-end ; ouvert de 18 h à 2 h",
+   "photo": {
+    "auteur": "Port de Tanger Ville",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanja_Marina_Bay_International_.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/safran.jpg"
+   }
+  },
+  {
+   "id": "nono",
+   "nom": "Nono Sea Taste",
+   "emoji": "🦞",
+   "gamme": "haut",
+   "genre": "Poissons et fruits de mer face à la mer",
+   "quartier": "Malabata",
+   "adresse": "Bahia Azhar, Malabata",
+   "lat": 35.7760799,
+   "lng": -5.784785,
+   "prix": "35 à 50 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gault & Millau",
+   "texte": "Une grande terrasse posée au bord de l'eau, côté Malabata, et une carte qui fait la part belle à la pêche du jour : huîtres, crudos, langouste et poisson entier au four. Venez au coucher du soleil, quand la médina s'illumine de l'autre côté de la baie.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour une table en bord de mer",
+   "photo": {
+    "auteur": "HaannaaH 1 100",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paseo_Mar%C3%ADtimo_T%C3%A1nger_Enero.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/nono.jpg"
+   }
+  },
+  {
+   "id": "mirage",
+   "nom": "Le Mirage",
+   "emoji": "🌅",
+   "gamme": "haut",
+   "genre": "Restaurant face à l'Atlantique",
+   "quartier": "Achakar",
+   "adresse": "Cap Spartel, au-dessus des grottes d'Hercule",
+   "lat": 35.7590538,
+   "lng": -5.9385492,
+   "prix": "40 à 60 €",
+   "prix_min": 40,
+   "badges": [],
+   "texte": "Perché sur la falaise au-dessus des grottes d'Hercule, le restaurant de cet hôtel offre la plus belle vue de Tanger sur l'Atlantique. On y dîne de poisson grillé et de cuisine marocaine pendant que le soleil plonge dans l'océan : une fin de journée inoubliable.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, en précisant une table pour le coucher du soleil",
+   "photo": {
+    "auteur": "Simohnt",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Achakar_Sunset.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/mirage.jpg"
+   }
+  },
+  {
+   "id": "parisa",
+   "nom": "Parisa (Fairmont Tazi Palace)",
+   "emoji": "👑",
+   "gamme": "haut",
+   "genre": "Cuisine persane dans un palais",
+   "quartier": "La Montagne",
+   "adresse": "Fairmont Tazi Palace, route de la Montagne",
+   "lat": 35.7818783,
+   "lng": -5.850713,
+   "prix": "50 à 80 €",
+   "prix_min": 50,
+   "badges": [],
+   "texte": "Dans l'ancien palais de la famille Tazi, devenu un hôtel de grand luxe sur les hauteurs de la Montagne, un restaurant persan à l'ambiance de salon secret : kebabs d'agneau au safran, poulet à la grenade et riz croustillant. Une soirée raffinée et dépaysante.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant ; dîner du mardi au dimanche, de 19 h à 23 h",
+   "photo": {
+    "auteur": "Rkarimiy",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Persian_grilled_kebab_with_saffron_rice_and_assorted_side_dishes.jpg",
+    "illustration": true,
+    "src": "img/restos/TNG/parisa.jpg"
+   }
+  }
+ ]
+}

@@ -405,3 +405,8 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
   Prix officiels lisibles par `curl` : beogradskatvrdjava.co.rs (lieux payants de la forteresse), cenovnik PDF du musée de Yougoslavie, narodnimuzej.rs/visit-us, msub.org.rs/poseta,
   muzej.mod.gov.rs (Musée militaire), muzejvazduhoplovstva.mod.gov.rs, avalskitoranj.rs, beozoovrt.rs/cene-ulaznica, tesla-museum.org/?p=1857, serbianadventures.com (croisière 22 €).
   tob.rs répond 403. Prix des billets de l'Étoile rouge : presse (novosti.rs). Transports publics gratuits depuis 2025 (`transport`). Pas d'Apify (destination moyenne).
+
+## Tanger (TNG, 06/12/2026)
+- Notes Google basses dans toute la ville (moyenne pondérée C ≈ 4,13) : garde-fou abaissé vers 4,1-4,2. Wanderlog : ~180 listes « -tangier » (≈ 450 lieux). Ahlen fermé temporairement ; La Muralla (site en panne) écarté.
+- Wikipédia renvoie vite « too many requests » à l'API (opensearch) : tester directement quelques titres `fr/` puis `en/` (Dar_Niaba, Grand_Socco, Perdicaris_affair existent en anglais seulement).
+- Grottes d'Hercule : prix officiel sur e-services.minculture.gov.ma (80 DH étrangers). Ferry Tarifa : Balearia ≈ 82 € l'aller-retour adulte (DFDS a arrêté la ligne). Prix de Parisa (Fairmont) et Le Mirage introuvables en ligne : estimés d'après le standing.
