@@ -1,0 +1,1149 @@
+{
+ "city_code": "MIR",
+ "statut": "préparé en autonomie, prix relevés le 07/12/2026 (1 € ≈ 3,4 dinars)",
+ "verifie_le": "2026-12-07",
+ "transport": "le petit train du Sahel ou un taxi",
+ "transport_loin": "une excursion organisée ou un chauffeur",
+ "avant_de_partir": "Passeport obligatoire depuis janvier 2025, y compris pour les enfants : la carte d'identité ne suffit plus. Il doit être valable au moins 3 mois à la date d'arrivée. Pas de visa pour un séjour de moins de 3 mois.",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "activites": [
+  {
+   "id": "ribat",
+   "nom": "Ribat de Monastir",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Médina",
+   "lat": 35.7762,
+   "lng": 10.833,
+   "prix": 2.5,
+   "prix_detail": [
+    [
+     "Entrée (ribat et musée des arts islamiques)",
+     "8 dinars (≈ 2,50 €)"
+    ],
+    [
+     "Moins de 12 ans",
+     "≈ 2 dinars (≈ 0,60 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 2.5,
+    "enfants": [
+     [
+      11,
+      0.6
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Tous les jours, de 8 h 30 à 17 h 30 en hiver et de 8 h à 19 h en été ; en fin d'après-midi pour la lumière dorée sur la pierre",
+   "enfants": true,
+   "texte": "L'un des plus anciens forts du Maghreb, bâti en 796 face à la mer : remparts crénelés, cellules des moines-soldats, salle de prière et une tour de guet d'où l'on voit toute la baie. Le décor a tellement de caractère que le cinéma l'a choisi pour Jérusalem dans « La Vie de Brian » des Monty Python et « Jésus de Nazareth » de Zeffirelli. Un petit musée des arts islamiques est installé à l'intérieur.",
+   "note": "Les marches de la tour sont étroites et raides : bonnes chaussures conseillées.",
+   "site_officiel": "https://www.patrimoinedetunisie.com.tn/fr/monuments/ribat-de-monastir/apercu/",
+   "photo": {
+    "auteur": "IssamBarhoumi",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARibat_de_Monastir_111.jpg",
+    "src": "img/activites/MIR/ribat.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "mausolee-bourguiba",
+   "nom": "Mausolée de Habib Bourguiba",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Médina",
+   "lat": 35.7778,
+   "lng": 10.8284,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "Tous les jours, environ de 9 h à 17 h 30 d'avril à octobre et de 9 h à 16 h en hiver",
+   "enfants": true,
+   "texte": "Le père de l'indépendance tunisienne repose dans sa ville natale, sous une coupole dorée encadrée de deux minarets de marbre, au bout d'une longue esplanade bordée de lampadaires. À l'intérieur, une petite exposition montre ses objets personnels et des photos de sa vie : une page d'histoire du pays en un quart d'heure.",
+   "note": "Tenue couvrant les épaules et les genoux. Si l'entrée principale est fermée, faites le tour : il y a une seconde porte.",
+   "photo": {
+    "auteur": "Shoestring (Wikivoyage)",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABourguiba_Mausoleum%2C_Monastir%2C_Tunisia.JPG",
+    "src": "img/activites/MIR/mausolee-bourguiba.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "medina",
+   "nom": "Médina et souks",
+   "emoji": "🧺",
+   "type": "balade",
+   "quartier": "Médina",
+   "lat": 35.7737,
+   "lng": 10.8297,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ],
+    [
+     "Achats (chéchias, poteries, bijoux)",
+     "prix à discuter"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "Le matin ou en fin de journée ; beaucoup de boutiques ferment le dimanche",
+   "enfants": true,
+   "texte": "Une petite médina blanche entourée de remparts ocre, où l'on flâne sans se perdre : souk couvert, artisans, cafés à l'ombre et deux mosquées à voir de l'extérieur, la Grande Mosquée du IXe siècle, toute simple, et la mosquée Bourguiba de 1963 avec ses colonnes de marbre rose. Monastir côté habitants, à deux pas du ribat.",
+   "note": "Les salles de prière sont réservées aux musulmans. Les prix des boutiques se discutent.",
+   "photo": {
+    "auteur": "Yee Tung Eleanor Chan",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMarket_in_the_heart_of_Medina%2C_Monastir.jpg",
+    "src": "img/activites/MIR/medina.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "marina",
+   "nom": "Port de plaisance Cap Monastir",
+   "emoji": "⛵",
+   "type": "balade",
+   "quartier": "Marina",
+   "lat": 35.78,
+   "lng": 10.833,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "En fin de journée, quand le ribat rougit au coucher du soleil et que les terrasses se remplissent",
+   "enfants": true,
+   "texte": "Les voiliers serrés au pied de maisons blanches et bleues, le ribat juste derrière : la carte postale de Monastir. On y vient pour une glace, un thé à la menthe ou un dîner en terrasse, et c'est aussi d'ici que partent les bateaux pour les îles Kuriat.",
+   "photo": {
+    "auteur": "Zerguine f rayene",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALa_marina_monastir_tunisie.jpg",
+    "src": "img/activites/MIR/marina.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "plages",
+   "nom": "Plages de Monastir",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "Corniche",
+   "lat": 35.7712,
+   "lng": 10.8395,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Plage publique",
+     "gratuit"
+    ],
+    [
+     "Transat et parasol sur les plages aménagées",
+     "selon la plage"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "Baignade agréable de juin à octobre (eau à 24-27 °C en août) ; tôt le matin pour le calme",
+   "enfants": true,
+   "texte": "Du sable fin en pleine ville : la plage de la place du 3-Août et de la Karaya s'étire au pied de la corniche, avec le ribat en toile de fond et une mer peu profonde, idéale avec des enfants. Plus à l'ouest, les plages de Skanes déroulent des kilomètres de sable devant les hôtels.",
+   "note": "L'été, les plages du centre sont très fréquentées le week-end par les familles tunisiennes : préférez la semaine.",
+   "photo": {
+    "auteur": "Habib M'henni",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APlage_3_ao%C3%BBt%2C_Monastir_Tunisie_mai%2C_2013.JPG",
+    "src": "img/activites/MIR/plages.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "falaise",
+   "nom": "Route de la Falaise au coucher du soleil",
+   "emoji": "🌅",
+   "type": "vue",
+   "quartier": "Route de la Falaise",
+   "lat": 35.7786,
+   "lng": 10.7985,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Balade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Une heure avant le coucher du soleil",
+   "enfants": true,
+   "texte": "La côte se relève en petite falaise entre la ville et Skanes : un sentier aménagé longe le bord, avec des criques en contrebas et le golfe de Monastir à perte de vue. Le meilleur endroit pour voir le soleil plonger dans la mer, avant un verre dans un café du bord de l'eau.",
+   "photo": {
+    "auteur": "Habib M'henni",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFalaise_de_Monastir%2C_29_mars_2019.jpg",
+    "src": "img/activites/MIR/falaise.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "kuriat",
+   "nom": "Excursion aux îles Kuriat",
+   "emoji": "🐢",
+   "type": "nature",
+   "quartier": "Îles Kuriat (départ de la marina)",
+   "lat": 35.799,
+   "lng": 11.0025,
+   "prix": 50,
+   "prix_detail": [
+    [
+     "Journée en bateau, baignade et déjeuner compris",
+     "≈ 50 à 60 €"
+    ],
+    [
+     "Enfant",
+     "≈ moitié prix"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 50,
+    "enfants": [
+     [
+      11,
+      25
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille, auprès des bateaux du port de plaisance ou de votre hôtel",
+   "duree": "Journée (8 h)",
+   "moment": "De mai à octobre, par mer calme",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "À une heure de bateau, deux îlots plats posés sur une eau turquoise digne des Caraïbes : sable blanc, fonds transparents et pas un immeuble à l'horizon. La petite Kuriat est aussi le principal lieu de ponte des tortues marines de Tunisie, protégé depuis 1997. La sortie préférée des vacanciers de Monastir.",
+   "note": "Les nids de tortues sont balisés sur la plage : restez hors des zones protégées. Emportez crème solaire et chapeau, il y a peu d'ombre.",
+   "photo": {
+    "auteur": "Habib M'henni",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATourisme_aux_Kuriats%2C_juillet_2020.jpg",
+    "src": "img/activites/MIR/kuriat.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "cheval",
+   "nom": "Balade à cheval sur la plage",
+   "emoji": "🐎",
+   "type": "nature",
+   "quartier": "Skanes",
+   "lat": 35.7615,
+   "lng": 10.728,
+   "prix": 35,
+   "prix_detail": [
+    [
+     "Balade de 1 h à 1 h 30 au coucher du soleil",
+     "≈ 35 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 35,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille, transfert depuis l'hôtel souvent compris",
+   "duree": "1 h 30",
+   "moment": "En fin de journée",
+   "enfants": true,
+   "texte": "Longer la mer au pas puis au trot, les sabots dans l'écume, pendant que le ciel vire à l'orange : une balade accessible aux débutants, accompagnée par un guide, sur les grandes plages de Skanes.",
+   "photo": {
+    "auteur": "Balkislaabidi",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMonastir_beach_2.jpg",
+    "src": "img/activites/MIR/cheval.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "quad",
+   "nom": "Quad autour du lac salé",
+   "emoji": "🏍️",
+   "type": "nature",
+   "quartier": "Sebkha de Sahline",
+   "lat": 35.747,
+   "lng": 10.735,
+   "prix": 34,
+   "prix_detail": [
+    [
+     "Sortie guidée de 2 h (quad pour 1 ou 2 personnes)",
+     "≈ 30 à 35 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 34,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "duree": "2 h",
+   "moment": "Le matin ou en fin de journée, hors des grosses chaleurs",
+   "enfants": false,
+   "texte": "Des pistes de terre entre oliviers, forêt et sebkha, le grand lac salé de Sahline qui prend des teintes roses selon la saison : une virée poussiéreuse et joyeuse à quelques minutes des hôtels de Skanes.",
+   "note": "Permis non demandé pour les sorties guidées ; casque fourni. Interdit en général aux moins de 16 ans comme pilote.",
+   "photo": {
+    "auteur": "Skander zarrad",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASaline_de_Sahline_vue_du_ciel.jpg",
+    "src": "img/activites/MIR/quad.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "golf",
+   "nom": "Golf Flamingo",
+   "emoji": "⛳",
+   "type": "sport",
+   "quartier": "Monastir sud",
+   "lat": 35.7479,
+   "lng": 10.8058,
+   "prix": 40,
+   "prix_detail": [
+    [
+     "Parcours de 18 trous",
+     "≈ 130 à 150 dinars (≈ 40 €)"
+    ],
+    [
+     "9 trous",
+     "≈ 70 dinars (≈ 21 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 40,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant (handicap de 36 au plus demandé)",
+   "duree": "4 h 30",
+   "moment": "D'octobre à mai, quand il fait doux",
+   "enfants": false,
+   "texte": "Un 18 trous dessiné entre oliviers, lacs et sebkha, à cinq minutes du centre, avec la mer en toile de fond : Monastir compte deux parcours (Flamingo et Palm Links), un vrai luxe pour jouer en plein hiver sous le soleil.",
+   "photo": {
+    "auteur": "R-E-AL",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3A2008-11-25-Monastir-Flamingo-73.JPG",
+    "src": "img/activites/MIR/golf.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "thalasso",
+   "nom": "Hammam et thalasso",
+   "emoji": "🧖",
+   "type": "sortir",
+   "quartier": "Skanes",
+   "lat": 35.7645,
+   "lng": 10.758,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Hammam de quartier (entrée + gommage au gant)",
+     "≈ 15 à 25 dinars (≈ 5 à 8 €)"
+    ],
+    [
+     "Hammam et soins dans un centre de thalasso d'hôtel",
+     "≈ 80 à 150 dinars (≈ 25 à 45 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour les soins de thalasso",
+   "duree": "2 h",
+   "moment": "L'après-midi, après la plage",
+   "enfants": false,
+   "texte": "Monastir est l'une des capitales tunisiennes de la thalassothérapie : bains d'eau de mer chauffée, enveloppements et massages dans les grands centres des hôtels de Skanes. Pour l'expérience locale, le hammam de quartier et son gommage énergique au gant noir laissent une peau de bébé.",
+   "photo": {
+    "auteur": "م ض",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hammam_Tunis.jpg",
+    "src": "img/activites/MIR/thalasso.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "match-usm",
+   "nom": "Match de l'US Monastir",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Stade Mustapha-Ben-Jannet",
+   "lat": 35.7763,
+   "lng": 10.82,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Place en virage",
+     "≈ 10 à 15 dinars (≈ 3 à 5 €)"
+    ],
+    [
+     "Tribune",
+     "≈ 20 à 40 dinars (≈ 6 à 12 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant, sur la billetterie en ligne indiquée par le club",
+   "duree": "2 h 30",
+   "moment": "Le week-end, d'août à mai",
+   "enfants": true,
+   "club": "US Monastir",
+   "texte": "Le club bleu et blanc, habitué du haut du championnat tunisien, joue dans son stade de 20 000 places, à deux pas du centre : chants, drapeaux et ambiance familiale. Et l'hiver, la salle Mohamed-Mzali vibre pour l'équipe de basket du même club, championne d'Afrique en 2022.",
+   "note": "Billets vendus en ligne, avec pièce d'identité. Certains matchs se jouent à huis clos sur décision de la fédération : vérifiez avant. Préférez la tribune au virage.",
+   "photo": {
+    "auteur": "Bahbouhe",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStade_Mustapha-Ben-Jennet.jpg",
+    "src": "img/activites/MIR/match-usm.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "el-jem",
+   "nom": "Amphithéâtre d'El Jem",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "El Jem (1 h de route)",
+   "lat": 35.2964,
+   "lng": 10.7069,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Entrée (amphithéâtre et musée)",
+     "30 dinars (≈ 9 €) à partir de janvier 2027, 20 dinars en 2026"
+    ],
+    [
+     "Métro du Sahel jusqu'à Sousse puis train",
+     "≈ 10 dinars aller-retour (≈ 3 €)"
+    ],
+    [
+     "Excursion guidée avec transfert",
+     "≈ 40 à 60 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "Tous les jours de 7 h 30 à 17 h 30 (18 h 30 l'été) ; tôt le matin pour avoir l'arène presque pour soi",
+   "enfants": true,
+   "texte": "Au milieu d'une petite ville de la plaine surgit le troisième plus grand amphithéâtre du monde romain : 35 000 spectateurs, des gradins où l'on grimpe librement et des souterrains où attendaient fauves et gladiateurs. Classé à l'Unesco, mieux conservé par endroits que le Colisée, et sans la foule de Rome.",
+   "note": "Le billet donne aussi accès au musée et à ses superbes mosaïques, à 500 m. L'été, un festival de musique symphonique s'y tient le soir.",
+   "site_officiel": "https://www.patrimoinedetunisie.com.tn/fr/monuments/lamphitheatre-de-thysdrus-el-jem/apercu/",
+   "photo": {
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAnfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_55-66_HDR_PAN.jpg",
+    "src": "img/activites/MIR/el-jem.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "sousse",
+   "nom": "Médina de Sousse",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Sousse (30 min en train)",
+   "lat": 35.8278,
+   "lng": 10.639,
+   "prix": 6,
+   "prix_detail": [
+    [
+     "Métro du Sahel aller-retour",
+     "≈ 4 dinars (≈ 1,20 €)"
+    ],
+    [
+     "Ribat de Sousse",
+     "8 dinars (≈ 2,50 €)"
+    ],
+    [
+     "Musée archéologique (kasbah)",
+     "10 dinars (≈ 3 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 6,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "Le matin ; musée fermé le lundi",
+   "enfants": true,
+   "texte": "La grande voisine, à une demi-heure par le petit train du Sahel : une médina classée à l'Unesco ceinturée de remparts, des souks animés, un ribat jumeau de celui de Monastir et, dans la kasbah, l'un des plus beaux musées de mosaïques romaines du pays.",
+   "note": "Dans les souks, les rabatteurs sont insistants : un « non merci » souriant suffit.",
+   "photo": {
+    "auteur": "Sharon Hahn Darlin",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMedina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Fortress_against_the_sky.jpg",
+    "src": "img/activites/MIR/sousse.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "port-el-kantaoui",
+   "nom": "Port El Kantaoui",
+   "emoji": "⚓",
+   "type": "balade",
+   "quartier": "Port El Kantaoui (35 min en taxi)",
+   "lat": 35.892,
+   "lng": 10.598,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Taxi depuis Monastir",
+     "≈ 25 à 35 dinars (≈ 8 à 10 €)"
+    ],
+    [
+     "Balade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "3 h",
+   "moment": "En fin de journée et le soir",
+   "enfants": true,
+   "texte": "Un port de plaisance construit comme un village andalou tout blanc, au nord de Sousse : quais fleuris, yachts, boutiques, glaciers et restaurants en terrasse. Le rendez-vous chic des soirées du Sahel, avec bateaux pirates pour les enfants.",
+   "photo": {
+    "auteur": "Tony Hisgett",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APort_El_Kantaoui_Marina%2C_Sousse.jpg",
+    "src": "img/activites/MIR/port-el-kantaoui.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "mahdia",
+   "nom": "Mahdia, la presqu'île",
+   "emoji": "🌊",
+   "type": "balade",
+   "quartier": "Mahdia (1 h 15 en train)",
+   "lat": 35.5045,
+   "lng": 11.065,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Métro du Sahel aller-retour",
+     "≈ 8 dinars (≈ 2,50 €)"
+    ],
+    [
+     "Borj el Kebir (fort)",
+     "8 dinars (≈ 2,50 €)"
+    ],
+    [
+     "Musée de Mahdia",
+     "8 dinars (≈ 2,50 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Journée",
+   "moment": "Le vendredi pour le marché ; musée fermé le lundi",
+   "enfants": true,
+   "texte": "Au bout de la ligne du petit train, une vieille ville blanche posée sur une presqu'île : on entre par la Skifa el Kahla, porte fortifiée du Xe siècle, on traverse la place du Caire et ses cafés, puis on file jusqu'au cap Afrique, au fort et au cimetière marin qui descend vers les vagues. Plages superbes de part et d'autre.",
+   "photo": {
+    "auteur": "IssamBarhoumi",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASkifa_ElKahla_12.jpg",
+    "src": "img/activites/MIR/mahdia.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "kairouan",
+   "nom": "Kairouan, la ville sainte",
+   "emoji": "🕌",
+   "type": "culture",
+   "quartier": "Kairouan (1 h 15 de route)",
+   "lat": 35.6812,
+   "lng": 10.1036,
+   "prix": 15,
+   "prix_detail": [
+    [
+     "Billet combiné des monuments (Grande Mosquée, bassins des Aghlabides…)",
+     "30 dinars (≈ 9 €) à partir de janvier 2027, 20 dinars en 2026"
+    ],
+    [
+     "Louage (taxi collectif) aller-retour",
+     "≈ 20 dinars (≈ 6 €)"
+    ],
+    [
+     "Excursion avec El Jem, transferts compris",
+     "≈ 60 à 85 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 15,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "Journée",
+   "moment": "Le matin : la Grande Mosquée ferme à 14 h, et dès midi le vendredi",
+   "enfants": true,
+   "texte": "Quatrième ville sainte de l'islam, Kairouan garde sa Grande Mosquée du IXe siècle, immense cour de marbre et forêt de colonnes antiques, sa médina ocre classée à l'Unesco, ses tapis et ses makrouds, ces gâteaux de semoule aux dattes qu'on achète tout chauds.",
+   "note": "Tenue couvrant bras et jambes ; foulard pour les femmes dans les lieux saints.",
+   "site_officiel": "https://www.patrimoinedetunisie.com.tn/fr/monuments/la-grande-mosquee-de-kairouan/apercu/",
+   "photo": {
+    "auteur": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGreat_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg",
+    "src": "img/activites/MIR/kairouan.jpg"
+   },
+   "a_verifier": false
+  },
+  {
+   "id": "desert",
+   "nom": "Excursion de 2 jours au Sahara",
+   "emoji": "🐪",
+   "type": "nature",
+   "quartier": "Douz et le Sud (5 h de route)",
+   "lat": 33.4571,
+   "lng": 9.0203,
+   "prix": 150,
+   "prix_detail": [
+    [
+     "2 jours en 4x4 ou en car, nuit en hôtel ou sous tente, repas compris",
+     "≈ 130 à 180 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 150,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "2 à 3 jours avant, auprès d'une agence ou de votre hôtel",
+   "duree": "2 jours",
+   "moment": "D'octobre à avril (trop chaud l'été)",
+   "enfants": true,
+   "texte": "Le grand classique au départ du Sahel : El Jem en chemin, les maisons troglodytes de Matmata, une balade à dromadaire dans les dunes de Douz au coucher du soleil, puis le chott el-Jérid, immense lac de sel, au lever du jour. Deux jours intenses pour voir une autre Tunisie.",
+   "note": "Longues heures de route : comparez les programmes et préférez les petits groupes.",
+   "photo": {
+    "auteur": "Dennis Jarvis",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATunisia-3658_-_Here_come_the_rides......_%287847620450%29.jpg",
+    "src": "img/activites/MIR/desert.jpg"
+   },
+   "a_verifier": false
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "medina",
+   "nom": "Médina et ribat",
+   "lat": 35.7745,
+   "lng": 10.83,
+   "texte": "Le cœur historique : ribat, mausolée, souks et marina à pied, avec quelques maisons d'hôtes de charme dans les ruelles. Plage du centre à 10 minutes à pied."
+  },
+  {
+   "id": "marina",
+   "nom": "Marina Cap Monastir",
+   "lat": 35.7795,
+   "lng": 10.8325,
+   "texte": "Des appart-hôtels au bord du port de plaisance, les restaurants en terrasse en bas de chez soi et le ribat juste à côté. Animé le soir en été."
+  },
+  {
+   "id": "corniche",
+   "nom": "Corniche et plage du centre",
+   "lat": 35.7705,
+   "lng": 10.839,
+   "texte": "Des hôtels en bord de plage en pleine ville, autour de la place du 3-Août : la mer devant, cafés et restaurants à deux pas, la médina à 10 minutes à pied."
+  },
+  {
+   "id": "falaise",
+   "nom": "Route de la Falaise",
+   "lat": 35.7785,
+   "lng": 10.795,
+   "texte": "Entre la ville et Skanes, des hôtels plus calmes face aux criques et aux couchers de soleil. À 10 minutes en taxi du centre comme de l'aéroport."
+  },
+  {
+   "id": "skanes",
+   "nom": "Zone touristique de Skanes",
+   "lat": 35.764,
+   "lng": 10.74,
+   "texte": "Les grands hôtels-clubs les pieds dans le sable, avec piscines, thalasso et golf tout près. Idéal pour se reposer ; le centre-ville est à 15 minutes en taxi ou en petit train du Sahel."
+  }
+ ],
+ "hotel_petit_prix_max": 60,
+ "prix_match": 5,
+ "restaurants": [
+  {
+   "id": "my-cocoon",
+   "nom": "My Cocoon",
+   "emoji": "🥐",
+   "gamme": "petit",
+   "genre": "Petit-déjeuner et brunch",
+   "quartier": "Médina",
+   "adresse": "Avenue Habib-Bourguiba, face au ribat",
+   "lat": 35.77475,
+   "lng": 10.83162,
+   "prix": "4 à 10 €",
+   "prix_min": 4,
+   "texte": "Le petit café cosy où tout Monastir vient prendre son petit-déjeuner, à deux pas du ribat : petits-déjeuners variés, jus frais et café, en salle ou en terrasse. Assiettes généreuses, prix doux et service souriant : l'adresse idéale pour démarrer une journée de visites.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert du matin jusqu'à minuit",
+   "photo": {
+    "auteur": "Japanexperterna.se",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APlatt_brunch.jpg",
+    "src": "img/restos/MIR/my-cocoon.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "el-koojina",
+   "nom": "El Koojina",
+   "emoji": "🍲",
+   "gamme": "petit",
+   "genre": "Plats du jour faits maison",
+   "quartier": "Médina",
+   "adresse": "6, Bab El Kram",
+   "lat": 35.7746,
+   "lng": 10.82951,
+   "prix": "4 à 8 €",
+   "prix_min": 4,
+   "texte": "Une petite cantine tunisienne pleine d'habitués, avec une terrasse dans les ruelles : couscous, plats mijotés aux épices fraîches et thé à la menthe, selon ce que la cuisinière a préparé le matin. La carte est courte, les plats du jour partent vite, et c'est très bon marché.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; venez avant 13 h, ouvert de 9 h à 18 h, fermé le dimanche",
+   "photo": {
+    "auteur": "Alcyone15",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACouscous_Tunisien_au_poulet_%28_Tunisian_chiken_couscous_%29.jpg",
+    "src": "img/restos/MIR/el-koojina.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "soprano",
+   "nom": "Soprano",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Pizzeria",
+   "quartier": "Centre-ville",
+   "adresse": "29, avenue Habib-Bourguiba",
+   "lat": 35.76565,
+   "lng": 10.82685,
+   "prix": "3 à 8 €",
+   "prix_min": 3,
+   "texte": "La pizzeria chérie des étudiants de Monastir, sur l'avenue principale : des dizaines de pizzas bien garnies, à manger en salle, en terrasse ou à emporter vers la plage. Simple, chaleureux et imbattable pour le prix.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; de 8 h à 23 h, fermé le dimanche",
+   "photo": {
+    "auteur": "Fabryx98",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APizza-napoletana.jpg",
+    "src": "img/restos/MIR/soprano.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "el-bahri",
+   "nom": "Pâtisserie El Bahri",
+   "emoji": "🍯",
+   "gamme": "petit",
+   "genre": "Pâtisseries tunisiennes",
+   "quartier": "Médina",
+   "adresse": "Bab El Kram, à côté de la mosquée Bourguiba",
+   "lat": 35.77436,
+   "lng": 10.8298,
+   "prix": "1 à 5 €",
+   "prix_min": 1,
+   "texte": "Une vitrine de douceurs tunisiennes au pied de la mosquée Bourguiba : gâteaux au miel, aux amandes et aux dattes, à choisir à la pièce ou à emporter en boîte. Parfait avec un thé ou à rapporter en souvenir.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; jusqu'à 20 h",
+   "photo": {
+    "auteur": "Dan from Brussels, Europe",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baklava,_Istanbul_(2251578144).jpg",
+    "src": "img/restos/MIR/el-bahri.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "mlawi-ramzi",
+   "nom": "Mlawi Ramzi",
+   "emoji": "🫓",
+   "gamme": "petit",
+   "genre": "Mlawi, la galette du Sahel",
+   "quartier": "Médina",
+   "adresse": "Médina, près de la place de l'Indépendance",
+   "lat": 35.77344,
+   "lng": 10.82889,
+   "prix": "1 à 3 €",
+   "prix_min": 1,
+   "texte": "Le casse-croûte des Monastiriens : le mlawi, une galette feuilletée cuite minute sur la plaque, garnie de thon, d'œuf, de harissa et d'olives, puis roulée encore brûlante. Quelques dinars pour l'un des meilleurs en-cas de Tunisie.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; à emporter",
+   "photo": {
+    "auteur": "Touzrimounir",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMlawi_3.JPG",
+    "src": "img/restos/MIR/mlawi-ramzi.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "chilos",
+   "nom": "Chilo's",
+   "emoji": "🥙",
+   "gamme": "petit",
+   "genre": "Kebab, chawarma et chich taouk",
+   "quartier": "Centre-ville",
+   "adresse": "49, avenue Moufida-Bourguiba",
+   "lat": 35.7689,
+   "lng": 10.83068,
+   "prix": "4 à 10 €",
+   "prix_min": 4,
+   "texte": "Le comptoir de grillades orientales le mieux noté de la ville : chawarma, kebab et brochettes de poulet mariné, en sandwich bien garni ou en assiette avec frites et sauces maison. Rapide, copieux et ouvert tard.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; jusqu'à minuit",
+   "photo": {
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shawarma-Kebab_stand_in_central_Aleppo,_Syria.jpg",
+    "src": "img/restos/MIR/chilos.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "dar-bibi",
+   "nom": "Dar Bibi",
+   "emoji": "🫕",
+   "gamme": "moyen",
+   "genre": "Cuisine tunisienne en musique",
+   "quartier": "Médina",
+   "adresse": "Avenue Abdessalem-Trimech",
+   "lat": 35.77358,
+   "lng": 10.83185,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "texte": "Dans une ruelle juste derrière l'avenue, une salle pleine d'habitués et de vieux airs tunisiens : briks croustillantes, ojjas, kafteji, couscous à la viande et poissons grillés. Pain, épices et petits amuse-bouches arrivent sans qu'on les demande : la vraie cuisine de maison, à prix d'ami.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; idéal au déjeuner après le ribat",
+   "photo": {
+    "auteur": "Souad Anane Lesina",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATunisian_Briks.JPG",
+    "src": "img/restos/MIR/dar-bibi.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "sekifa",
+   "nom": "Sekifa Resto",
+   "emoji": "🍳",
+   "gamme": "moyen",
+   "genre": "Ojjas et kamounia",
+   "quartier": "Centre-ville",
+   "adresse": "Avenue Moufida-Bourguiba",
+   "lat": 35.76896,
+   "lng": 10.83077,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "texte": "L'adresse des ojjas : ce ragoût de tomate, poivrons et œufs pochés se décline aux fruits de mer, aux crevettes ou aux merguez, à côté de la kamounia au cumin et de belles grillades. Une table de quartier soignée, parmi les mieux notées par ses clients.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; jusqu'à 21 h 30",
+   "photo": {
+    "auteur": "Una723",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATunisian_Ojja.jpg",
+    "src": "img/restos/MIR/sekifa.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "la-cucina",
+   "nom": "La Cucina",
+   "emoji": "🍝",
+   "gamme": "moyen",
+   "genre": "Italien face à la plage",
+   "quartier": "Corniche",
+   "adresse": "Place du 3-Août",
+   "lat": 35.77047,
+   "lng": 10.8394,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "texte": "Sur la place qui ouvre sur la plage du centre, une trattoria très appréciée des familles monastiriennes : pizzas, pâtes et plats du jour, en terrasse face à la mer. L'adresse sûre pour un dîner après la baignade.",
+   "reservation": "conseille",
+   "reservation_delai": "le jour même pour une terrasse le week-end",
+   "photo": {
+    "auteur": "Erik Möller",
+    "licence": "Domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASpaghetti-prepared.jpg",
+    "src": "img/restos/MIR/la-cucina.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "roi-du-couscous",
+   "nom": "Le Roi du Couscous",
+   "emoji": "🍲",
+   "gamme": "moyen",
+   "genre": "Couscous",
+   "quartier": "Médina",
+   "adresse": "Immeuble Bab Essour",
+   "lat": 35.77396,
+   "lng": 10.83336,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "texte": "Comme son nom l'annonce : des couscous à la viande ou au poisson, la grande spécialité de Monastir, servis dans un cadre calme au pied des remparts. Un service attentionné qui prend le temps d'expliquer les plats.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; jusqu'à 22 h",
+   "photo": {
+    "auteur": "Habib M'henni",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APlat_couscous_au_poisson_%28dorade%29%2C_Tunisie.JPG",
+    "src": "img/restos/MIR/roi-du-couscous.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "the-blues",
+   "nom": "The Blues Café-Resto",
+   "emoji": "🥩",
+   "gamme": "moyen",
+   "genre": "Café et grillades",
+   "quartier": "Corniche",
+   "adresse": "Près de la place du 3-Août",
+   "lat": 35.76924,
+   "lng": 10.83759,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "texte": "Un café-restaurant animé à deux rues de la plage, où l'on vient pour les grillades de viande et où l'on s'attarde pour un café ou un jus frais. Ambiance détendue jusqu'à minuit.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_steak_on_black_slate_with_herbs_ready_for_serving.jpg",
+    "src": "img/restos/MIR/the-blues.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "buns-n-cheese",
+   "nom": "Bun's n Cheese",
+   "emoji": "🍔",
+   "gamme": "moyen",
+   "genre": "Burgers",
+   "quartier": "Centre-ville",
+   "adresse": "Avenue du Maroc, angle rue de Libye",
+   "lat": 35.775,
+   "lng": 10.824,
+   "prix": "6 à 12 €",
+   "prix_min": 6,
+   "texte": "Les burgers les plus gourmands de Monastir : pain brioché, double steak, fromage fondant, oignons caramélisés et frites maison, jusqu'au « Monster » à quatre étages pour les grands appétits. La pause préférée des jeunes de la ville.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation",
+   "photo": {
+    "auteur": "Kurtkaiser",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACheeseburger_and_fries_2.jpg",
+    "src": "img/restos/MIR/buns-n-cheese.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "le-pirate",
+   "nom": "Le Pirate",
+   "emoji": "🦐",
+   "gamme": "haut",
+   "genre": "Festin de la mer en menu",
+   "quartier": "Port de pêche",
+   "adresse": "Port de pêche, El Ghedir",
+   "lat": 35.76017,
+   "lng": 10.83859,
+   "prix": "12 à 40 €",
+   "prix_min": 12,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Depuis 1991, le temple du poisson à Monastir, au bord du port de pêche dans un décor de vieux galion. On choisit sa formule et une douzaine de plats défilent : soupe de poisson, salades, poulpe à la kamounia, beignets, poisson du jour grillé, thé à la menthe et dessert. À goûter : le couscous aux cherkaou, la spécialité de la ville.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, sur son site ou par téléphone ; fermé le lundi, sans alcool",
+   "photo": {
+    "auteur": "Arnaud 25",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APlateau_de_fruits_de_mer_001.jpg",
+    "src": "img/restos/MIR/le-pirate.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "la-luce",
+   "nom": "La Luce",
+   "emoji": "🍕",
+   "gamme": "haut",
+   "genre": "Italien d'un hôtel 5 étoiles",
+   "quartier": "Zone touristique (Skanes)",
+   "adresse": "Hilton Skanes Monastir Beach Resort, zone touristique Dkhila",
+   "lat": 35.76453,
+   "lng": 10.73257,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "texte": "Le restaurant à la carte du Hilton de Skanes, ouvert aussi aux clients extérieurs : pizzas napolitaines à la pâte bien croustillante, pâtes aux fruits de mer et service aux petits soins, dans le cadre feutré d'un grand hôtel face à la mer.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, auprès de l'hôtel",
+   "photo": {
+    "auteur": "Thomas",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizza_Napoletana_(33247617972).jpg",
+    "src": "img/restos/MIR/la-luce.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "marina-captain",
+   "nom": "Marina The Captain",
+   "emoji": "⚓",
+   "gamme": "haut",
+   "genre": "Terrasse sur le port de plaisance",
+   "quartier": "Marina",
+   "adresse": "Cap Marina",
+   "lat": 35.77978,
+   "lng": 10.83134,
+   "prix": "12 à 30 €",
+   "prix_min": 12,
+   "texte": "La terrasse la plus vivante du port de plaisance, au milieu des bateaux : plateaux de fruits de mer, poisson grillé et steak saisi sur pierre chaude, servis jusque tard dans une ambiance qui mêle Monastiriens et visiteurs.",
+   "reservation": "conseille",
+   "reservation_delai": "le jour même pour une table en terrasse en été",
+   "photo": {
+    "auteur": "Jihed M'hamed",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMarina_7_Monastir.jpg",
+    "src": "img/restos/MIR/marina-captain.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "darjeeling",
+   "nom": "Darjeeling",
+   "emoji": "🍣",
+   "gamme": "haut",
+   "genre": "Sushis et cuisine raffinée",
+   "quartier": "Centre-ville",
+   "adresse": "Rue du stade, Sawani, face à Tunisie Télécom",
+   "lat": 35.77544,
+   "lng": 10.81526,
+   "prix": "12 à 30 €",
+   "prix_min": 12,
+   "texte": "La table la plus soignée de Monastir pour ses fidèles : sushis et makis, assiettes travaillées et accueil chaleureux du patron. Une belle surprise pour changer du poisson grillé.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ; ouvert tous les jours de 12 h à 23 h",
+   "photo": {
+    "auteur": "chidorian from Japan",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASushi_platter.jpg",
+    "src": "img/restos/MIR/darjeeling.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "dar-el-hout",
+   "nom": "Dar El Hout",
+   "emoji": "🐟",
+   "gamme": "haut",
+   "genre": "Menu du pêcheur à Sayada",
+   "quartier": "Sayada (20 min en voiture)",
+   "adresse": "Rue du Port, Sayada",
+   "lat": 35.67006,
+   "lng": 10.90286,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "texte": "Dans le petit port de pêche de Sayada, au sud de Monastir, une maison qui sert ce que les bateaux ont rapporté le matin : poisson et crevettes simplement grillés, en menu fixe à la tunisienne. L'escapade gourmande loin des zones touristiques.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille par téléphone ; demandez le prix du menu en réservant",
+   "photo": {
+    "auteur": "Habib M'henni",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APort_de_p%C3%AAche_de_Sayada%2C_Tunisie%2C_%C3%A9t%C3%A9_2026%2C_ZVE01184.jpg",
+    "src": "img/restos/MIR/dar-el-hout.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "la-plage",
+   "nom": "Restaurant La Plage",
+   "emoji": "🌊",
+   "gamme": "haut",
+   "genre": "Poisson face à la mer",
+   "quartier": "Corniche",
+   "adresse": "Corniche, place du 3-Août",
+   "lat": 35.77057,
+   "lng": 10.84018,
+   "prix": "12 à 25 €",
+   "prix_min": 12,
+   "texte": "Une salle ouverte sur la mer au bout de la corniche, pour un déjeuner de poisson et de fruits de mer avec vue panoramique sur le golfe : poisson du jour, fruits de mer et cuisine tunisienne joliment présentée.",
+   "reservation": "conseille",
+   "reservation_delai": "le jour même ; ouvert surtout le midi (fermeture vers 16 h)",
+   "photo": {
+    "auteur": "Wael Ghabara",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARestaurant_sur_la_plage_de_Monastir%2C_2012.jpg",
+    "src": "img/restos/MIR/la-plage.jpg",
+    "illustration": true
+   }
+  }
+ ]
+}
