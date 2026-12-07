@@ -424,3 +424,7 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
 - tourisme64.com (Pyrénées-Atlantiques) se lit par `curl` : prix, horaires et positions GPS de presque tous les lieux (château, Bétharram, train d'Artouste, eaux vives…). Tarifs du château : chateau-pau.fr/musees-napoleonien-africain/tarifs. Musée des Beaux-Arts fermé jusqu'au 16/12/2026, musée Bernadotte fermé temporairement.
 - Wanderlog : départ `geoCategory/208149` (+ 199011), C = 4,336. Michelin refusé d'ici (403 / 202 vide) : Bib Gourmand 2026 du Béarn (Jumo & Co, Omnivore) lus dans la presse (presselib, 10/02/2026).
 - Commons : API en « 429 », recherche HTML (`ns6=1`) + `thumb.php`. Sur la page `File:`, remplacer `&#95;` par `_` avant de lire l'auteur et la licence. Pas de photo libre du petit train : activité retirée. Pas d'Apify (petite ville).
+
+## Oujda (OUD, 07/12/2026)
+- Wanderlog vide (geo 79802) : notes lues sur Google Maps en vue limitée (cookie SOCS + navigateur Chrome), 90 points × 4 mots-clés ≈ 790 lieux, C ≈ 3,95 (moyenne basse : garde-fou ≈ 4,0-4,1).
+- Prix des cartes : pages Glovo (lire le texte visible). Recherche HTML de Commons fiable (photos « Iznassen », « Brahim FARAJI »). Grotte du Chameau fermée depuis 2020 ; frontière algérienne fermée. Pas de vol en ce moment : champ `ville` rempli.
