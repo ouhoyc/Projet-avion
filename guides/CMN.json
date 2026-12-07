@@ -1,0 +1,1168 @@
+{
+  "city_code": "CMN",
+  "statut": "préparé en autonomie, prix relevés le 07/12/2026 (1 € ≈ 10,7 dirhams)",
+  "verifie_le": "2026-12-07",
+  "avant_de_partir": "Passeport obligatoire, valable pendant tout le séjour, y compris pour les enfants : la carte d'identité ne suffit pas. Pas de visa jusqu'à 3 mois. À l'arrivée, vérifiez que la police a bien tamponné votre passeport.",
+  "prix_match": 6,
+  "transport": "le tramway",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "activites": [
+    {
+      "id": "hassan-ii",
+      "nom": "Visiter la mosquée Hassan II",
+      "emoji": "🕌",
+      "type": "culture",
+      "quartier": "Front de mer",
+      "lat": 33.6082229,
+      "lng": -7.632668,
+      "prix": 13,
+      "prix_detail": [
+        [
+          "Visite guidée (environ 45 min, en français)",
+          "140 dirhams (≈ 13 €)"
+        ],
+        [
+          "Enfants de 6 ans et plus, étudiants",
+          "30 dirhams (≈ 3 €)"
+        ],
+        [
+          "Enfants de moins de 6 ans",
+          "gratuit"
+        ],
+        [
+          "Musée de la mosquée (en plus)",
+          "30 dirhams (≈ 3 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 13,
+        "enfants": [
+          [
+            5,
+            0
+          ],
+          [
+            17,
+            3
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille en période de vacances ; sinon au guichet, 30 min avant la visite",
+      "duree": "1 h 30",
+      "moment": "De mi-septembre à mi-mars : visites à 9 h, 10 h, 11 h, 12 h et 15 h (le vendredi à 9 h, 10 h et 15 h) ; une visite de plus à 16 h l'été ; horaires différents pendant le ramadan",
+      "enfants": true,
+      "texte": "L'une des rares mosquées du Maroc ouvertes aux non-musulmans, et quelle mosquée : posée sur l'océan, avec un minaret de 210 m, le plus haut du monde, et une salle de prière où tiennent 25 000 fidèles sous un toit qui s'ouvre. Marbre, bois de cèdre sculpté, zelliges : dix mille artisans y ont travaillé. Au coucher du soleil, l'esplanade face aux vagues est magique.",
+      "site_officiel": "https://www.fmh2.ma",
+      "a_verifier": false,
+      "note": "Tenue correcte exigée : épaules et genoux couverts, chaussures retirées dans la salle (un sac est fourni). Achetez le billet au guichet officiel ou sur le site de la fondation, pas auprès des rabatteurs.",
+      "badges": [
+        "tendance"
+      ],
+      "photo": {
+        "auteur": "Milamber's portfolio",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+        "src": "img/activites/CMN/hassan-ii.jpg"
+      }
+    },
+    {
+      "id": "corniche",
+      "nom": "Se promener sur la corniche d'Aïn Diab",
+      "emoji": "🌊",
+      "type": "balade",
+      "quartier": "Aïn Diab",
+      "lat": 33.5945,
+      "lng": -7.669,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Promenade",
+          "gratuit"
+        ],
+        [
+          "Transat et parasol dans un club de plage",
+          "≈ 100 à 200 dirhams la journée (≈ 9 à 19 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "En fin d'après-midi, à l'heure de la promenade ; coucher du soleil sur l'océan",
+      "enfants": true,
+      "texte": "Quatre kilomètres de promenade face à l'Atlantique, du phare d'El Hank jusqu'au marabout de Sidi Abderrahmane : joggeurs, familles, vendeurs de maïs grillé et surfeurs dans les rouleaux. On y voit la mosquée Hassan II au loin, on s'arrête dans un café avec vue, et le soir les terrasses et les clubs prennent le relais.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/A%C3%AFn_Diab",
+      "a_verifier": false,
+      "note": "Les vagues et les courants sont forts : baignez-vous seulement sur les plages surveillées, l'été.",
+      "photo": {
+        "auteur": "Walaadari",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maroc,_Mosqu%C3%A9e_Hassan_2,_Grand_Casablanca_2.jpg",
+        "src": "img/activites/CMN/corniche.jpg"
+      }
+    },
+    {
+      "id": "sidi-abderrahmane",
+      "nom": "Rejoindre l'îlot de Sidi Abderrahmane",
+      "emoji": "🏝️",
+      "type": "balade",
+      "quartier": "Aïn Diab",
+      "lat": 33.5825,
+      "lng": -7.704167,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès à l'îlot",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Du mardi au dimanche, de 9 h à 18 h ; à la fin de la journée pour le coucher du soleil",
+      "enfants": true,
+      "texte": "Un petit village blanc posé sur un rocher, au bout de la corniche, autour du tombeau d'un saint du XVIe siècle. Longtemps accessible seulement à marée basse, il a été restauré et se rejoint depuis 2024 par une passerelle en arc. Ruelles chaulées, vagues qui se brisent tout autour : l'une des plus belles vues de Casablanca.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Sidi_Abderrahmane_(Casablanca)",
+      "a_verifier": false,
+      "note": "Fermé le lundi. Le site est un lieu de pèlerinage : tenue correcte et discrétion.",
+      "photo": {
+        "auteur": "Rais67",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sidi_Abderrahmane_6.JPG",
+        "src": "img/activites/CMN/sidi-abderrahmane.jpg"
+      }
+    },
+    {
+      "id": "medina",
+      "nom": "Flâner dans l'ancienne médina",
+      "emoji": "🧭",
+      "type": "balade",
+      "quartier": "Ancienne médina",
+      "lat": 33.6005,
+      "lng": -7.62,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "En fin de matinée, quand les échoppes ouvrent ; à combiner avec la Sqala et Rick's Café",
+      "enfants": true,
+      "texte": "Passez Bab Marrakech, la grande porte de la place des Nations unies, et vous voilà dans le Casablanca d'avant les gratte-ciel : ruelles étroites, marchands de babouches et d'épices, mosquées de quartier, jusqu'au bastion de la Sqala et ses canons tournés vers l'océan. Moins touristique qu'à Marrakech ou Fès, et d'autant plus vraie.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Ancienne_m%C3%A9dina_de_Casablanca",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Maher27777",
+        "licence": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Old_Medina,_Casablanca,_a_view_from_United_Nations_square.JPG",
+        "src": "img/activites/CMN/medina.jpg"
+      }
+    },
+    {
+      "id": "musee-photo",
+      "nom": "Musée de la Photographie et des Arts visuels",
+      "emoji": "📷",
+      "type": "culture",
+      "quartier": "Ancienne médina",
+      "lat": 33.6021304,
+      "lng": -7.6199174,
+      "prix": 5,
+      "prix_detail": [
+        [
+          "Entrée",
+          "50 dirhams (≈ 5 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5,
+        "enfants": []
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "De 10 h à 18 h ; fermé le mardi",
+      "enfants": false,
+      "texte": "Le seul bâtiment d'Afrique signé Tadao Ando, l'architecte japonais du béton et de la lumière, ouvert en juin 2026 au cœur de la médina. Volumes épurés, jeux d'ombres, et des expositions de photographies sur le Maroc et Casablanca : la nouvelle adresse dont toute la ville parle.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Tadao_And%C5%8D",
+      "a_verifier": false,
+      "note": "Ouvert depuis peu : les horaires peuvent encore changer, regardez la veille sur les réseaux du musée.",
+      "photo": {
+        "auteur": "Omalihy",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:A_photos_of_some_street_cute_street_in_the_old_medina_of_Habous_district_casablanca.jpg",
+        "illustration": true,
+        "src": "img/activites/CMN/musee-photo.jpg"
+      }
+    },
+    {
+      "id": "habous",
+      "nom": "Le quartier des Habous",
+      "emoji": "🏺",
+      "type": "balade",
+      "quartier": "Habous",
+      "lat": 33.578,
+      "lng": -7.606,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "En journée, quand les boutiques sont ouvertes ; vendredi midi plus calme",
+      "enfants": true,
+      "texte": "Une « nouvelle médina » construite par les Français dans les années 1930, plus propre et plus aérée que l'ancienne : arcades, placettes, mosquées, souks de dinanderie, d'olives et de livres. C'est le quartier où l'on fait ses achats d'artisanat sans se faire bousculer, avant un thé et des cornes de gazelle chez Bennis.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Quartier_des_Habous",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Omalihy",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:A_photos_of_shop_for_souvenirs_in_Habous_district_market.jpg",
+        "src": "img/activites/CMN/habous.jpg"
+      }
+    },
+    {
+      "id": "art-deco",
+      "nom": "Balade Art déco dans le centre",
+      "emoji": "🏛️",
+      "type": "balade",
+      "quartier": "Centre-ville",
+      "lat": 33.594,
+      "lng": -7.615,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade libre",
+          "gratuit"
+        ],
+        [
+          "Visite guidée (association Casamémoire)",
+          "≈ 100 à 200 dirhams (≈ 9 à 19 €), sur réservation"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "Le matin, avec une belle lumière sur les façades ; à finir au Marché central",
+      "enfants": true,
+      "texte": "Casablanca est l'une des grandes villes Art déco du monde. Le long du boulevard Mohammed V, levez les yeux : immeubles blancs aux balcons arrondis, ferronneries, mosaïques, l'hôtel Lincoln, le cinéma Rialto, le Marché central, jusqu'à la place Mohammed V et ses bâtiments officiels mauresques. Un musée à ciel ouvert, gratuit.",
+      "site_officiel": "https://casamemoire.org",
+      "a_verifier": false,
+      "note": "Chaque printemps, les Journées du patrimoine de Casamémoire ouvrent des immeubles d'ordinaire fermés.",
+      "photo": {
+        "auteur": "Sandra Cohen-Rose et Colin Rose",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Casablanca_Art_Deco_(5625266818).jpg",
+        "src": "img/activites/CMN/art-deco.jpg"
+      }
+    },
+    {
+      "id": "sacre-coeur",
+      "nom": "L'ancienne cathédrale du Sacré-Cœur",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Parc de la Ligue arabe",
+      "lat": 33.5911582,
+      "lng": -7.6244078,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit (certaines expositions payantes)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "En journée, pendant les expositions ; à combiner avec le parc de la Ligue arabe",
+      "enfants": true,
+      "texte": "Une cathédrale blanche de 1930 aux allures de grande mosquée, avec ses tours en forme de minarets, devenue centre culturel en 2023 : expositions, concerts, et une nef immense baignée de lumière. Juste à côté, le parc de la Ligue arabe, rénové, avec ses allées de palmiers, est le poumon du centre.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_du_Sacr%C3%A9-C%C5%93ur_de_Casablanca",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Sandra Cohen-Rose et Colin Rose",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_du_Sacr%C3%A9-Coeur,_Casablanca_(5507016000).jpg",
+        "src": "img/activites/CMN/sacre-coeur.jpg"
+      }
+    },
+    {
+      "id": "notre-dame",
+      "nom": "Les vitraux de Notre-Dame-de-Lourdes",
+      "emoji": "🌈",
+      "type": "culture",
+      "quartier": "Centre-ville",
+      "lat": 33.5827842,
+      "lng": -7.6156722,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit (un don est apprécié)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "En journée à partir de 8 h 30, en dehors des messes ; le matin, quand le soleil traverse les vitraux",
+      "enfants": true,
+      "texte": "De l'extérieur, une église de béton des années 1950 ; à l'intérieur, un choc : 800 m² de vitraux du maître verrier Gabriel Loire, qui mêlent bleus profonds et motifs inspirés des tapis marocains. Peu de visiteurs, beaucoup d'émotion.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-de-Lourdes_de_Casablanca",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Grantmcunningham",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Stained_glass,_Notre_Dame_of_Lourdes_Church_(Casablanca).jpg",
+        "src": "img/activites/CMN/notre-dame.jpg"
+      }
+    },
+    {
+      "id": "anfa-park",
+      "nom": "Anfa Park et le quartier de Casa Finance City",
+      "emoji": "🌳",
+      "type": "nature",
+      "quartier": "Anfa",
+      "lat": 33.5636222,
+      "lng": -7.6572424,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès au parc",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "En fin de journée, quand les familles sortent ; jeux d'eau et aires de jeux pour les enfants",
+      "enfants": true,
+      "texte": "Sur l'ancien aéroport d'Anfa, un grand parc de 18 hectares (50 à terme) : pelouses, bosquets, jardins et aires de jeux, au pied des tours de verre de Casa Finance City. Le Casablanca de demain, où les familles viennent pique-niquer le week-end.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Casa_Anfa",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Turdyfirst",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:CFC_Casa_Tower.jpg",
+        "illustration": true,
+        "src": "img/activites/CMN/anfa-park.jpg"
+      }
+    },
+    {
+      "id": "zoo",
+      "nom": "Le zoo d'Aïn Sebaâ",
+      "emoji": "🦁",
+      "type": "nature",
+      "quartier": "Aïn Sebaâ",
+      "lat": 33.6038802,
+      "lng": -7.5303856,
+      "prix": 8,
+      "prix_detail": [
+        [
+          "Adulte (12 ans et plus)",
+          "80 dirhams (≈ 7,50 €)"
+        ],
+        [
+          "Enfant de moins de 12 ans",
+          "50 dirhams (≈ 4,70 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7.5,
+        "enfants": [
+          [
+            11,
+            4.7
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "une demi-journée",
+      "moment": "L'hiver de 10 h à 18 h, l'été jusqu'à 20 h ; de 10 h à 17 h pendant le ramadan",
+      "enfants": true,
+      "texte": "Fermé pendant des années, entièrement refait et rouvert fin 2025 : un zoo moderne, sans cages apparentes, organisé en zones Afrique, Asie et Amérique du Sud, avec lions, girafes, éléphants et une centaine d'espèces. La sortie idéale avec des enfants.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Zoo_d%27A%C3%AFn_Seba%C3%A2",
+      "a_verifier": false,
+      "note": "À l'est de la ville : comptez 30 min de taxi depuis le centre.",
+      "photo": {
+        "auteur": "mustapha ennaimi",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ceratotherium_simum,_Rabat_Zoo_2061_(6713615525).jpg",
+        "illustration": true,
+        "src": "img/activites/CMN/zoo.jpg"
+      }
+    },
+    {
+      "id": "morocco-mall",
+      "nom": "Le Morocco Mall et son aquarium",
+      "emoji": "🐠",
+      "type": "sortir",
+      "quartier": "Aïn Diab",
+      "lat": 33.5759105,
+      "lng": -7.7068217,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée du centre commercial",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "De 11 h à 22 h (23 h le week-end) ; le soir pour la fontaine musicale",
+      "enfants": true,
+      "texte": "L'un des plus grands centres commerciaux d'Afrique, face à l'océan : grandes marques, souk d'artisanat climatisé, et surtout un aquarium cylindrique géant au milieu des boutiques, avec raies et poissons tropicaux. Le soir, une fontaine musicale anime le parvis.",
+      "site_officiel": "https://www.moroccomall.ma",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Turdyfirst",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Morocco_Mall.jpg",
+        "src": "img/activites/CMN/morocco-mall.jpg"
+      }
+    },
+    {
+      "id": "hammam",
+      "nom": "Un vrai hammam marocain",
+      "emoji": "🧖",
+      "type": "bains",
+      "quartier": "Centre-ville",
+      "lat": 33.5861938,
+      "lng": -7.6125789,
+      "prix": 35,
+      "prix_detail": [
+        [
+          "Hammam + gommage au savon noir",
+          "≈ 300 à 450 dirhams (≈ 30 à 40 €)"
+        ],
+        [
+          "Avec massage",
+          "plus cher, selon la formule"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 35,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille, surtout le week-end",
+      "duree": "2 h",
+      "moment": "De 7 h à 21 h 30 ; en fin d'après-midi, après une journée de marche",
+      "enfants": false,
+      "texte": "Vapeur, savon noir, gommage au gant de kessa jusqu'à la peau de bébé : le rituel préféré des Casablancais. Le Hammam Ziani, propre et bien tenu, en centre-ville, accueille très bien les voyageurs, avec des formules toutes prêtes.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Hammam",
+      "a_verifier": false,
+      "note": "Prévoyez un maillot de bain ou un sous-vêtement de rechange ; tout le reste est fourni.",
+      "photo": {
+        "auteur": "R Prazeres",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hammam_Saffarin_20260705_114039.jpg",
+        "illustration": true,
+        "src": "img/activites/CMN/hammam.jpg"
+      }
+    },
+    {
+      "id": "surf",
+      "nom": "Cours de surf à Aïn Diab",
+      "emoji": "🏄",
+      "type": "plage",
+      "quartier": "Aïn Diab",
+      "lat": 33.5991182,
+      "lng": -7.6669193,
+      "prix": 30,
+      "prix_detail": [
+        [
+          "Cours collectif de 2 h (planche et combinaison comprises)",
+          "≈ 250 à 350 dirhams (≈ 25 à 33 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 30,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille",
+      "duree": "2 h",
+      "moment": "Toute l'année (l'eau est fraîche, la combinaison est fournie) ; le matin, quand la mer est la plus calme",
+      "enfants": true,
+      "texte": "Les vagues de l'Atlantique déroulent juste devant la corniche : parfait pour une première fois. Les écoles de surf d'Aïn Diab fournissent planche et combinaison, et les moniteurs parlent français. Une autre façon de voir la ville, depuis l'eau.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/A%C3%AFn_Diab",
+      "a_verifier": false,
+      "note": "À partir de 8 ans environ, si l'enfant sait nager.",
+      "photo": {
+        "auteur": "Elgaard",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:CasablancaSurf.jpg",
+        "src": "img/activites/CMN/surf.jpg"
+      }
+    },
+    {
+      "id": "match",
+      "nom": "Match du Raja ou du Wydad",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Stade Mohammed V",
+      "lat": 33.5825272,
+      "lng": -7.6470165,
+      "prix": 6,
+      "prix_detail": [
+        [
+          "Billet de championnat (Botola)",
+          "≈ 50 à 100 dirhams (≈ 5 à 10 €)"
+        ],
+        [
+          "Derby Raja-Wydad",
+          "60 à 2 000 dirhams selon la tribune, complet très vite"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, billets électroniques uniquement",
+      "duree": "3 h",
+      "moment": "Soir de match ; taxi depuis le centre (≈ 20 à 30 dirhams)",
+      "enfants": true,
+      "club": "Raja Casablanca",
+      "texte": "Casablanca vit pour ses deux clubs, le Raja (vert) et le Wydad (rouge), qui partagent le stade Mohammed V, rouvert en 2025 après travaux. Les tifos des virages sont parmi les plus spectaculaires du monde : même pour un match ordinaire, l'ambiance donne des frissons.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Stade_Mohammed-V",
+      "a_verifier": false,
+      "note": "Billets électroniques nominatifs, sur la billetterie officielle (Guichet.ma) : n'achetez rien devant le stade. Évitez les virages avec des enfants.",
+      "photo": {
+        "auteur": "DRONE PROD-CINE MAROC",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mohammed_V_stadium.jpg",
+        "src": "img/activites/CMN/match.jpg"
+      }
+    },
+    {
+      "id": "rabat",
+      "nom": "Journée à Rabat",
+      "emoji": "🚆",
+      "type": "balade",
+      "quartier": "Rabat",
+      "lat": 34.0241,
+      "lng": -6.8228,
+      "prix": 9,
+      "prix_detail": [
+        [
+          "Train aller-retour Casa-Port ou Casa-Voyageurs – Rabat Ville (2e classe)",
+          "≈ 90 dirhams (≈ 9 €)"
+        ],
+        [
+          "Kasbah des Oudayas, tour Hassan, mausolée Mohammed V",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 9,
+        "enfants": [
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      "reservation": "libre",
+      "duree": "une journée",
+      "moment": "Trains toutes les 30 min environ, 1 h de trajet ; partir le matin",
+      "enfants": true,
+      "texte": "La capitale est à une heure de train : la kasbah des Oudayas et ses ruelles bleues et blanches au-dessus de l'océan, la tour Hassan et le mausolée Mohammed V gardé par sa garde royale, la médina paisible. Le contraste parfait avec l'énergie de Casablanca.",
+      "site_officiel": "https://www.oncf.ma",
+      "a_verifier": false,
+      "note": "Achetez le billet en gare ou sur l'application de l'ONCF ; prenez le train jusqu'à Rabat Ville (pas Rabat Agdal) pour arriver en plein centre.",
+      "photo": {
+        "auteur": "Nawalbennani",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kasbah_des_Oudaya.JPG",
+        "src": "img/activites/CMN/rabat.jpg"
+      }
+    },
+    {
+      "id": "el-jadida",
+      "nom": "Journée à El Jadida",
+      "emoji": "🏰",
+      "type": "balade",
+      "quartier": "El Jadida",
+      "lat": 33.2569555,
+      "lng": -8.5024269,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "Train ou car aller-retour",
+          "≈ 100 dirhams (≈ 10 €)"
+        ],
+        [
+          "Cité portugaise et remparts",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      "reservation": "libre",
+      "duree": "une journée",
+      "moment": "Départ le matin ; 1 h 30 de trajet",
+      "enfants": true,
+      "texte": "À 100 km au sud, la cité portugaise de Mazagan, classée à l'Unesco : remparts en pierre dorée face à l'océan, ruelles, église et minaret, et des plages immenses. Une escapade à la journée, simple et dépaysante.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Cit%C3%A9_portugaise_d%27El_Jadida",
+      "a_verifier": false,
+      "note": "La célèbre citerne portugaise est fermée pour travaux depuis juillet 2026 (environ 18 mois) ; le reste de la cité se visite.",
+      "photo": {
+        "auteur": "Sharon Hahn Darlin",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:El_Jadida,_Morocco_%F0%9F%87%B2%F0%9F%87%A6_Cit%C3%A9_Portugaise_16_Oct_2023_-_1.jpg",
+        "src": "img/activites/CMN/el-jadida.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "centre",
+      "nom": "Centre Art déco",
+      "lat": 33.5935,
+      "lng": -7.615,
+      "texte": "Le cœur historique du XXe siècle, autour du boulevard Mohammed V et du Marché central : immeubles Art déco, tramway, et la médina à dix minutes à pied. Pratique et vivant, un peu bruyant."
+    },
+    {
+      "id": "gauthier",
+      "nom": "Gauthier",
+      "lat": 33.589,
+      "lng": -7.632,
+      "texte": "Le quartier chic et branché : cafés, brunchs, restaurants, boutiques, rues calmes bordées d'arbres. Le meilleur choix pour sortir à pied le soir."
+    },
+    {
+      "id": "medina",
+      "nom": "Ancienne médina et Casa-Port",
+      "lat": 33.602,
+      "lng": -7.619,
+      "texte": "Près de la gare de Casa-Port et de la marina, entre la médina et la mosquée Hassan II : idéal pour partir en train vers Rabat et pour les visites à pied."
+    },
+    {
+      "id": "ain-diab",
+      "nom": "Corniche d'Aïn Diab",
+      "lat": 33.595,
+      "lng": -7.67,
+      "texte": "Face à l'océan, avec la plage, les clubs, les restaurants de la corniche et le Morocco Mall. Les vacances au bord de la mer, mais à 20 min de taxi du centre."
+    },
+    {
+      "id": "maarif",
+      "nom": "Maârif",
+      "lat": 33.583,
+      "lng": -7.638,
+      "texte": "Le quartier commerçant autour du Twin Center : rues animées, boutiques, hôtels d'affaires à bons prix, et le tramway pour rejoindre le centre et la corniche."
+    }
+  ],
+  "hotel_petit_prix_max": 60,
+  "restaurants": [
+    {
+      "id": "bennis",
+      "nom": "Pâtisserie Bennis",
+      "emoji": "🥐",
+      "gamme": "petit",
+      "genre": "Gâteaux marocains traditionnels",
+      "quartier": "Habous",
+      "adresse": "2 rue Fkih El Gabbas, Habous",
+      "lat": 33.5780213,
+      "lng": -7.6054739,
+      "prix": "1 à 6 €",
+      "prix_min": 1,
+      "badges": [
+        "institution"
+      ],
+      "texte": "La pâtisserie la plus célèbre de Casablanca, une institution du quartier des Habous. Cornes de gazelle, fekkas, ghriba, chebakia au miel : tout est fait sur place, à acheter au poids pour un thé ou à rapporter en France.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation ; on achète au comptoir",
+      "photo": {
+        "auteur": "الحمازي",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kaab_el_ghazal_Moroccan_almond_crescent_pastries_on_baking_tray.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/bennis.jpg"
+      }
+    },
+    {
+      "id": "sqala",
+      "nom": "La Sqala",
+      "emoji": "🫖",
+      "gamme": "petit",
+      "genre": "Café-restaurant marocain dans un jardin",
+      "quartier": "Ancienne médina",
+      "adresse": "Boulevard des Almohades, bastion de la Sqala",
+      "lat": 33.6029941,
+      "lng": -7.6190219,
+      "prix": "12 à 25 €",
+      "prix_min": 12,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Un café-restaurant installé dans le bastion du XVIIIe siècle de la médina, avec un jardin fleuri entre les remparts et les canons. On y vient pour le grand petit-déjeuner marocain (msemen, baghrir, œufs au khlii), puis pour les tajines du midi. Le cadre le plus charmant de la ville pour ce prix.",
+      "reservation": "conseille",
+      "reservation_delai": "conseillé le week-end, pour le petit-déjeuner et le déjeuner",
+      "photo": {
+        "auteur": "mustapha ennaimi",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Canon_%C3%A0_la_Sqala_Casablanca.jpg",
+        "src": "img/restos/CMN/sqala.jpg"
+      }
+    },
+    {
+      "id": "chez-michel",
+      "nom": "Chez Michel et Hafida (Marché central)",
+      "emoji": "🐟",
+      "gamme": "petit",
+      "genre": "Poisson grillé du marché",
+      "quartier": "Centre-ville",
+      "adresse": "Stand 192, Marché central, boulevard Mohammed V",
+      "lat": 33.5948427,
+      "lng": -7.6122382,
+      "prix": "15 à 25 €",
+      "prix_min": 15,
+      "badges": [],
+      "texte": "Au cœur du Marché central Art déco, vous choisissez votre poisson à l'étal d'à côté et il arrive grillé, avec salade et frites, sur une table en plastique. Crevettes, soles, oursins, huîtres d'Oualidia : l'adresse simple et ultra-fraîche des Casablancais à midi.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation ; le midi seulement ; fermé le lundi",
+      "photo": {
+        "auteur": "Dr. Didier Hinz",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Casa_didier55_004.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/chez-michel.jpg"
+      }
+    },
+    {
+      "id": "holy-brunch",
+      "nom": "Holy Brunch",
+      "emoji": "🍳",
+      "gamme": "petit",
+      "genre": "Brunch",
+      "quartier": "Gauthier",
+      "adresse": "Quartier Gauthier",
+      "lat": 33.5884611,
+      "lng": -7.6316774,
+      "prix": "10 à 18 €",
+      "prix_min": 10,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le brunch qui remplit les fils Instagram de Casablanca : œufs Bénédicte, pancakes, avocado toast et jus frais dans une salle lumineuse et végétale. Copieux, soigné, et une file d'attente le week-end qui en dit long.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation ; arrivez avant 11 h le week-end",
+      "photo": {
+        "auteur": "Jon Mountjoy",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Eggs_Benedict-01-cropped.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/holy-brunch.jpg"
+      }
+    },
+    {
+      "id": "maison-carvi",
+      "nom": "Maison Carvi",
+      "emoji": "🥐",
+      "gamme": "petit",
+      "genre": "Pâtisserie d'auteur et salon de thé",
+      "quartier": "Racine",
+      "adresse": "16 avenue du Docteur Sijilmassi",
+      "lat": 33.5931745,
+      "lng": -7.643087,
+      "prix": "3 à 10 €",
+      "prix_min": 3,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Meilleur pâtissier du Maroc, Gault&Millau 2026",
+      "texte": "La nouvelle pâtisserie de Mehdi Tobrouki, élu meilleur pâtissier du Maroc par le Gault&Millau 2026. Viennoiseries feuilletées à la perfection, entremets délicats aux saveurs marocaines : l'adresse sucrée du moment.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation",
+      "photo": {
+        "auteur": "Andy Li",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Almond_croissant_-_Milfey_Patisserie_2026-07-11.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/maison-carvi.jpg"
+      }
+    },
+    {
+      "id": "niya",
+      "nom": "NIYA",
+      "emoji": "🥗",
+      "gamme": "petit",
+      "genre": "Cuisine végétale",
+      "quartier": "Gauthier",
+      "adresse": "34 rue Sebou, Gauthier",
+      "lat": 33.5888478,
+      "lng": -7.6323284,
+      "prix": "12 à 22 €",
+      "prix_min": 12,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Repéré par 50 Best Discovery",
+      "texte": "Un restaurant 100 % végétal, lumineux et créatif, qui revisite les produits marocains : bowls colorés, burgers maison, desserts sans lactose. Même les plus carnivores en ressortent conquis.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation, sauf le soir en groupe",
+      "photo": {
+        "auteur": "PizzaMan",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:BuddhaBowlLot.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/niya.jpg"
+      }
+    },
+    {
+      "id": "dar-dada",
+      "nom": "Dar Dada",
+      "emoji": "🍲",
+      "gamme": "moyen",
+      "genre": "Cuisine marocaine traditionnelle",
+      "quartier": "Ancienne médina",
+      "adresse": "31 rue El Arsa, ancienne médina",
+      "lat": 33.6039639,
+      "lng": -7.6213916,
+      "prix": "25 à 40 €",
+      "prix_min": 25,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Une maison de la médina aux salons ornés de zelliges et de lanternes, où l'on dîne de pastilla, de tajines et de couscous au son de musiciens gnaoua et andalous. Le dîner marocain qui fait le plus parler de lui à Casablanca.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, surtout le week-end",
+      "photo": {
+        "auteur": "Zouhir",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%B3%D8%B7%D9%8A%D9%84%D8%A9_%D8%A8%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9.JPG",
+        "illustration": true,
+        "src": "img/restos/CMN/dar-dada.jpg"
+      }
+    },
+    {
+      "id": "taverne-dauphin",
+      "nom": "La Taverne du Dauphin",
+      "emoji": "🦐",
+      "gamme": "moyen",
+      "genre": "Fruits de mer et friture",
+      "quartier": "Centre-ville",
+      "adresse": "115 boulevard Félix Houphouët-Boigny",
+      "lat": 33.5986421,
+      "lng": -7.6150223,
+      "prix": "15 à 30 €",
+      "prix_min": 15,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Une maison familiale depuis 1958, près du port : friture de calamars, crevettes à l'ail, poisson du jour, dans une salle de bistrot qui n'a pas bougé. Les habitués y reviennent depuis trois générations.",
+      "reservation": "conseille",
+      "reservation_delai": "le jour même pour le soir",
+      "photo": {
+        "auteur": "الحمازي",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Fried_squid_rings_calamari_served_with_lemon_wedges_and_dipping_sauce.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/taverne-dauphin.jpg"
+      }
+    },
+    {
+      "id": "bavaroise",
+      "nom": "La Brasserie Bavaroise",
+      "emoji": "🥩",
+      "gamme": "moyen",
+      "genre": "Brasserie française",
+      "quartier": "Centre-ville",
+      "adresse": "131 rue Allal Ben Abdellah",
+      "lat": 33.5951267,
+      "lng": -7.6114291,
+      "prix": "25 à 45 €",
+      "prix_min": 25,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Une brasserie de quartier Art déco, nappes blanches et boiseries, qui sert depuis des décennies côte de bœuf, steak frites, huîtres et profiteroles. Le Casablanca francophone, élégant et sans chichis.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le soir",
+      "photo": {
+        "auteur": "Davidwbaker",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Steak_Frites_with_Bordelaise,_July_2020.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/bavaroise.jpg"
+      }
+    },
+    {
+      "id": "ashokai",
+      "nom": "Ashokai",
+      "emoji": "🍣",
+      "gamme": "moyen",
+      "genre": "Sushis",
+      "quartier": "Gauthier",
+      "adresse": "10 rue d'Oran, Gauthier",
+      "lat": 33.5898638,
+      "lng": -7.6333492,
+      "prix": "20 à 40 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Le comptoir à sushis préféré de Casablanca : poisson de l'Atlantique d'une grande fraîcheur, makis créatifs, service rapide. Une adresse plébiscitée par des milliers d'habitués.",
+      "reservation": "conseille",
+      "reservation_delai": "le jour même pour le soir",
+      "photo": {
+        "auteur": "Mojmir Churavy",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sushi_Plate_in_Organic_Sushi_Prague_4.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/ashokai.jpg"
+      }
+    },
+    {
+      "id": "skies",
+      "nom": "Skies, au 28e étage",
+      "emoji": "🌆",
+      "gamme": "moyen",
+      "genre": "Rooftop au sommet d'une tour",
+      "quartier": "Maârif",
+      "adresse": "Kenzi Tower, Twin Center, boulevard Zerktouni",
+      "lat": 33.5866876,
+      "lng": -7.6321146,
+      "prix": "20 à 45 €",
+      "prix_min": 20,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Au 28e étage d'une des tours jumelles du Twin Center, la plus belle vue de la ville : la mosquée Hassan II, l'océan et les lumières de Casablanca à 360°. Sushis, burgers et cocktails, à l'heure du coucher du soleil.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour une table près des baies ; ouvert de 15 h à 1 h",
+      "photo": {
+        "auteur": "HombreDHojalata",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Twin_Center,_Boulevard_Mohamed_Zerktouni,_Casablanca.JPG",
+        "src": "img/restos/CMN/skies.jpg"
+      }
+    },
+    {
+      "id": "clay-oven",
+      "nom": "Clay Oven",
+      "emoji": "🍛",
+      "gamme": "moyen",
+      "genre": "Cuisine indienne",
+      "quartier": "Anfa",
+      "adresse": "245 boulevard Ghandi",
+      "lat": 33.568991,
+      "lng": -7.6431637,
+      "prix": "20 à 35 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Le meilleur indien de Casablanca, et l'un des restaurants les mieux notés de la ville : butter chicken fondant, naans sortis du four tandoor, biryanis parfumés, dans une salle chaleureuse.",
+      "reservation": "conseille",
+      "reservation_delai": "le jour même pour le soir",
+      "photo": {
+        "auteur": "Vis M",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken,_City_Grill_Kottayam.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/clay-oven.jpg"
+      }
+    },
+    {
+      "id": "table-3",
+      "nom": "Table III",
+      "emoji": "🍽️",
+      "gamme": "haut",
+      "genre": "Gastronomie marocaine d'auteur",
+      "quartier": "Aïn Diab",
+      "adresse": "4 avenue de la Côte d'Émeraude, Aïn Diab",
+      "lat": 33.5905088,
+      "lng": -7.677453,
+      "prix": "80 à 120 €",
+      "prix_min": 80,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "N° 11 du MENA's 50 Best 2026 et meilleur restaurant du Maroc ; chef de l'année Gault&Millau (3 toques)",
+      "texte": "Treize tables seulement, et la meilleure table du Maroc selon le classement MENA's 50 Best 2026. Le chef réinvente les produits du terroir marocain dans un menu dégustation inventif et précis. Une expérience rare, qu'il faut réserver bien à l'avance.",
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs semaines à l'avance",
+      "photo": {
+        "auteur": "Wiki.cullin",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pan_seared_scallops_with_grilled_asparagus_fine_dining_appetizer.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/table-3.jpg"
+      }
+    },
+    {
+      "id": "grande-table-marocaine",
+      "nom": "La Grande Table Marocaine (Royal Mansour)",
+      "emoji": "🍽️",
+      "gamme": "haut",
+      "genre": "Grande cuisine marocaine de palace",
+      "quartier": "Centre-ville",
+      "adresse": "Royal Mansour Casablanca, 27 avenue des FAR",
+      "lat": 33.5969402,
+      "lng": -7.6143345,
+      "prix": "80 à 160 €",
+      "prix_min": 80,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Gault&Millau Maroc, « Table de chef »",
+      "texte": "La table marocaine du palace Royal Mansour : couscous, pastilla, méchoui et pâtisseries revisités avec une finesse de haute couture, dans un décor somptueux. Le grand dîner marocain, version luxe.",
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant",
+      "photo": {
+        "auteur": "Solima arizo",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Couscous_marocain_avec_des_legumes.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/grande-table-marocaine.jpg"
+      }
+    },
+    {
+      "id": "cabestan",
+      "nom": "Cabestan Ocean View",
+      "emoji": "🌊",
+      "gamme": "haut",
+      "genre": "Poisson et cuisine méditerranéenne face à l'océan",
+      "quartier": "El Hank",
+      "adresse": "90 boulevard de la Corniche, près du phare d'El Hank",
+      "lat": 33.6081836,
+      "lng": -7.6554723,
+      "prix": "40 à 70 €",
+      "prix_min": 40,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Une institution née en 1926, perchée sur les rochers au pied du phare d'El Hank : les vagues viennent se briser sous les baies vitrées. Poissons, fruits de mer et coucher de soleil sur l'Atlantique, pour un dîner qu'on n'oublie pas.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, et demandez une table près des baies",
+      "photo": {
+        "auteur": "Remi Jouan",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Casablanca_Phare_d%27El_Hank_(2).jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/cabestan.jpg"
+      }
+    },
+    {
+      "id": "iloli",
+      "nom": "Iloli",
+      "emoji": "🍣",
+      "gamme": "haut",
+      "genre": "Cuisine japonaise d'auteur",
+      "quartier": "Gauthier",
+      "adresse": "33 rue Najib Mahfoud, Gauthier",
+      "lat": 33.5905093,
+      "lng": -7.6344999,
+      "prix": "45 à 110 €",
+      "prix_min": 45,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "MENA's 50 Best Restaurants 2023 (n° 37)",
+      "texte": "Un japonais confidentiel et raffiné, entré dans le classement MENA's 50 Best : poissons de l'Atlantique travaillés à la japonaise, menu dégustation, saké choisi. L'une des tables les plus pointues de la ville.",
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant ; ouvert du mardi au samedi",
+      "photo": {
+        "auteur": "East West - Sushi, Grill, Lounge",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:East_West_sushi_01.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/iloli.jpg"
+      }
+    },
+    {
+      "id": "ricks",
+      "nom": "Rick's Café",
+      "emoji": "🎹",
+      "gamme": "haut",
+      "genre": "Bistrot américain du film « Casablanca »",
+      "quartier": "Ancienne médina",
+      "adresse": "248 boulevard Sour Jdid",
+      "lat": 33.6050488,
+      "lng": -7.6204046,
+      "prix": "35 à 60 €",
+      "prix_min": 35,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le café du film « Casablanca », recréé dans une maison de la médina : arcades blanches, palmiers, piano où l'on joue « As Time Goes By » chaque soir. Cuisine franco-marocaine soignée et une atmosphère années 1940 irrésistible.",
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant pour le dîner",
+      "photo": {
+        "auteur": "Quintin Soloviev",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Rick%E2%80%99s_Caf%C3%A9_in_Casablanca.jpg",
+        "src": "img/restos/CMN/ricks.jpg"
+      }
+    },
+    {
+      "id": "lilys",
+      "nom": "Lily's",
+      "emoji": "🥟",
+      "gamme": "haut",
+      "genre": "Cuisine asiatique face à la mer",
+      "quartier": "El Hank",
+      "adresse": "92 boulevard de la Corniche",
+      "lat": 33.6080436,
+      "lng": -7.6555925,
+      "prix": "50 à 70 €",
+      "prix_min": 50,
+      "badges": [],
+      "texte": "Une salle élégante au-dessus des rochers de la corniche, pour une cuisine panasiatique soignée : dim sum, poissons laqués, wok. Chic et animé le soir, avec vue sur l'océan.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le soir",
+      "photo": {
+        "auteur": "afterdog",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dim_Sum_Breakfast.jpg",
+        "illustration": true,
+        "src": "img/restos/CMN/lilys.jpg"
+      }
+    }
+  ]
+}
