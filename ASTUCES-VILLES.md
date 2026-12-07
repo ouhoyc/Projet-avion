@@ -428,3 +428,8 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
 ## Oujda (OUD, 07/12/2026)
 - Wanderlog vide (geo 79802) : notes lues sur Google Maps en vue limitée (cookie SOCS + navigateur Chrome), 90 points × 4 mots-clés ≈ 790 lieux, C ≈ 3,95 (moyenne basse : garde-fou ≈ 4,0-4,1).
 - Prix des cartes : pages Glovo (lire le texte visible). Recherche HTML de Commons fiable (photos « Iznassen », « Brahim FARAJI »). Grotte du Chameau fermée depuis 2020 ; frontière algérienne fermée. Pas de vol en ce moment : champ `ville` rempli.
+
+## Casablanca (CMN, 07/12/2026)
+- Wanderlog : restos `geoCategory/75334` (250 listes, ≈ 630 lieux), activités `geoCategory/105762` ; C ≈ 4,16 (garde-fou ≈ 4,1-4,2). Google Maps (cookie SOCS) pour vérifier note, adresse et fermetures : NKOA, Ostrea, Le Petit Rocher, La Closerie, Boccaccio, restaurant du Port de pêche et Mahkama du Pacha fermés définitivement ; Sky 28 renommé « Skies » ; Grand Théâtre jamais ouvert ; Sindibad en travaux ; citerne d'El Jadida fermée (travaux depuis juillet 2026).
+- Prix de la mosquée Hassan II : page anglaise de fmh2.ma (la française répond 403). Musée de la photographie (Tadao Ando, juin 2026) : pas de photo libre, image d'illustration. Pas d'Apify (destination moyenne) : badges Tendance via presse et blogs.
+- Commons : après ~60 requêtes, l'API et les pages `File:` répondent « 429 » pendant plusieurs minutes ; lancer la récupération des crédits (API `extmetadata`, 10 titres par requête) en arrière-plan avec des attentes.
