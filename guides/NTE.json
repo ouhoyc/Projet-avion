@@ -1,0 +1,1629 @@
+{
+  "city_code": "NTE",
+  "statut": "préparé en autonomie, prix relevés le 07/12/2026",
+  "verifie_le": "2026-12-07",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "transport": "le tram",
+  "activites": [
+    {
+      "id": "chateau",
+      "nom": "Château des ducs de Bretagne",
+      "emoji": "🏰",
+      "type": "culture",
+      "quartier": "Château – Cathédrale",
+      "lat": 47.216117,
+      "lng": -1.549313,
+      "prix": 9,
+      "prix_detail": [
+        [
+          "Cour, remparts et jardin des douves",
+          "gratuit"
+        ],
+        [
+          "Musée d'histoire de Nantes",
+          "9 €"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 9,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "un créneau horaire à réserver en ligne, gratuit aussi pour les moins de 18 ans",
+      "duree": "2 h",
+      "moment": "Musée du mardi au dimanche de 10 h à 18 h (tous les jours de 10 h à 19 h en juillet-août) ; cour et remparts tous les jours de 8 h 30 à 20 h ; musée gratuit le 1er dimanche du mois (sauf juillet-août)",
+      "enfants": true,
+      "texte": "La forteresse des derniers ducs de Bretagne, où naquit Anne de Bretagne, deux fois reine de France : des douves en eau, des remparts que l'on parcourt librement pour la vue sur la ville, et une cour de tuffeau blanc d'une élégance de château de la Loire. À l'intérieur, 32 salles racontent l'histoire de Nantes, des ducs au port négrier jusqu'aux grands chantiers navals.",
+      "site_officiel": "https://www.chateaunantes.fr/",
+      "note": "Valises et grands sacs interdits. Fermé les 1er janvier, 1er mai, 1er novembre et 25 décembre.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Fab5669",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_ch%C3%A2teau_des_ducs_%28081%29.JPG",
+        "src": "img/activites/NTE/chateau.jpg"
+      }
+    },
+    {
+      "id": "elephant",
+      "nom": "Voyage en Grand Éléphant",
+      "emoji": "🐘",
+      "type": "sortir",
+      "quartier": "Île de Nantes",
+      "lat": 47.203762,
+      "lng": -1.563001,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Voyage de 45 minutes",
+          "12 €"
+        ],
+        [
+          "13-17 ans, étudiants",
+          "10 €"
+        ],
+        [
+          "4-12 ans",
+          "8 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant en ligne, surtout le week-end et pendant les vacances (billets aussi sur place le jour même, selon les places)",
+      "duree": "45 min",
+      "moment": "Aucun voyage du 2 novembre 2026 au 26 février 2027 (grande révision) ; ensuite selon le calendrier des Machines, plusieurs départs par jour",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Monter sur le dos d'un éléphant mécanique de 12 mètres de haut, qui barrit, bat des oreilles et arrose les passants : la création la plus célèbre des Machines de l'île promène ses passagers le long des anciens chantiers navals. Un spectacle autant pour ceux qui sont à bord que pour ceux qui le regardent passer.",
+      "site_officiel": "https://www.lesmachines-nantes.fr/",
+      "note": "Grande révision décennale : pas de voyage du 2 novembre 2026 au 26 février 2027 inclus. Billet valable aussi pour les terrasses de l'Atelier. Le pack 2 activités coûte 20 € (14 € de 4 à 12 ans), le pack 3 activités 29 € (21 €). Espaces ni chauffés ni climatisés : fermeture possible par grand vent, forte pluie ou canicule.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "MHM55",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Grand_%C3%A9l%C3%A9phant%2C_Nantes-21.jpg",
+        "src": "img/activites/NTE/elephant.jpg"
+      }
+    },
+    {
+      "id": "galerie-machines",
+      "nom": "Galerie des Machines",
+      "emoji": "🦀",
+      "type": "sortir",
+      "quartier": "Île de Nantes",
+      "lat": 47.205885,
+      "lng": -1.564014,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Visite animée",
+          "12 €"
+        ],
+        [
+          "13-17 ans, étudiants",
+          "10 €"
+        ],
+        [
+          "4-12 ans",
+          "8 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant en ligne le week-end et pendant les vacances",
+      "duree": "1 h",
+      "moment": "Horaires selon la saison (souvent l'après-midi en semaine hors vacances, toute la journée le week-end et pendant les vacances) : vérifiez le calendrier sur le site",
+      "enfants": true,
+      "texte": "Sous les halles d'un ancien chantier naval, les machinistes font vivre devant vous un bestiaire mécanique géant : araignée, fourmi, héron, poisson-pirate… et invitent quelques visiteurs à prendre les commandes. Un atelier unique au monde, entre les mondes de Jules Verne et de Léonard de Vinci.",
+      "site_officiel": "https://www.lesmachines-nantes.fr/",
+      "note": "Billet valable aussi pour les terrasses de l'Atelier. Le pack 2 activités coûte 20 € (14 € de 4 à 12 ans), le pack 3 activités 29 € (21 €). Espaces ni chauffés ni climatisés : fermeture possible par grand vent, forte pluie ou canicule.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Erwan Corre",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:La_galerie_des_Machines_de_l%27%C3%AEIe_%C3%A0_Nantes.jpg",
+        "src": "img/activites/NTE/galerie-machines.jpg"
+      }
+    },
+    {
+      "id": "carrousel",
+      "nom": "Carrousel des Mondes Marins",
+      "emoji": "🎠",
+      "type": "sortir",
+      "quartier": "Île de Nantes",
+      "lat": 47.205903,
+      "lng": -1.567784,
+      "prix": 12,
+      "prix_detail": [
+        [
+          "Entrée + 1 tour (mercredi, week-end, vacances)",
+          "12 €"
+        ],
+        [
+          "Tour supplémentaire",
+          "3 €"
+        ],
+        [
+          "Visite commentée (mardi, jeudi, vendredi hors vacances)",
+          "12 €"
+        ],
+        [
+          "4-12 ans",
+          "8 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 12,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "duree": "1 h",
+      "moment": "Mode manège le mercredi, le week-end et pendant les vacances ; visite commentée les mardis, jeudis et vendredis en période scolaire",
+      "enfants": true,
+      "texte": "Un manège de 25 mètres de haut sur trois étages, peuplé de créatures marines géantes que l'on pilote soi-même : calamar à rétropropulsion, raie manta, crabe géant… Des abysses jusqu'à la surface des mers, l'un des manèges les plus extraordinaires d'Europe, posé au bord de la Loire.",
+      "site_officiel": "https://www.lesmachines-nantes.fr/",
+      "note": "Billet valable aussi pour les terrasses de l'Atelier. Le pack 2 activités coûte 20 € (14 € de 4 à 12 ans), le pack 3 activités 29 € (21 €). Espaces ni chauffés ni climatisés : fermeture possible par grand vent, forte pluie ou canicule.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Fab5669",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_carrousel_des_mondes_marins_%2803%29.JPG",
+        "src": "img/activites/NTE/carrousel.jpg"
+      }
+    },
+    {
+      "id": "passage-pommeraye",
+      "nom": "Passage Pommeraye",
+      "emoji": "🛍️",
+      "type": "balade",
+      "quartier": "Commerce – Graslin",
+      "lat": 47.213465,
+      "lng": -1.559444,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Passage et galeries",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "Aux heures d'ouverture des boutiques ; magnifique pendant les fêtes de fin d'année, quand il est décoré",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Un passage couvert de 1843 sur trois niveaux, avec ses escaliers de bois, ses statues et sa grande verrière : l'une des plus belles galeries marchandes du XIXe siècle en France, classée monument historique. Jacques Demy y a tourné Lola ; aujourd'hui, on y vient autant pour la photo que pour les boutiques.",
+      "site_officiel": "https://www.passagepommeraye.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "John Samuel",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Passage_Pommeraye_in_Winter_%28December%29_03.jpg",
+        "src": "img/activites/NTE/passage-pommeraye.jpg"
+      }
+    },
+    {
+      "id": "cathedrale",
+      "nom": "Cathédrale Saint-Pierre-et-Saint-Paul",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Château – Cathédrale",
+      "lat": 47.218373,
+      "lng": -1.550175,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Visite libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "Tous les jours en journée, en dehors des offices",
+      "enfants": true,
+      "texte": "Rouverte en septembre 2025 après l'incendie de 2020, la cathédrale de Nantes impressionne par sa nef gothique de 37 mètres sous voûte, l'une des plus hautes de France, et la blancheur retrouvée de sa pierre de tuffeau. Une application gratuite (« Cathédrale de Nantes ») guide la visite.",
+      "site_officiel": "https://nantes.catholique.fr/",
+      "note": "La fin des travaux de restauration peut fermer certaines parties ; le grand orgue, détruit en 2020, n'est pas encore remplacé.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Eusebius",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_cath%C3%A9drale_vue_du_ch%C3%A2teau.jpg",
+        "src": "img/activites/NTE/cathedrale.jpg"
+      }
+    },
+    {
+      "id": "musee-arts",
+      "nom": "Musée d'arts de Nantes",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Richebourg",
+      "lat": 47.219278,
+      "lng": -1.547083,
+      "prix": 8,
+      "prix_detail": [
+        [
+          "Collections",
+          "8 €"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 8,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "2 h",
+      "moment": "Tous les jours sauf le mardi, nocturne le jeudi jusqu'à 21 h ; gratuit le 1er dimanche du mois (sauf juillet-août)",
+      "enfants": true,
+      "texte": "Un palais Belle Époque prolongé d'un cube de verre contemporain : de la Renaissance à l'art d'aujourd'hui, le musée aligne Georges de La Tour, Ingres, Courbet, Monet, Kandinsky ou Soulages dans des salles baignées de lumière. L'un des plus beaux musées des beaux-arts de France, entièrement rénové en 2017.",
+      "site_officiel": "https://museedartsdenantes.nantesmetropole.fr/",
+      "note": "Le prix monte avec les grandes expositions temporaires.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Vincent Valentin",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%E2%80%99arts_de_Nantes.jpg",
+        "src": "img/activites/NTE/musee-arts.jpg"
+      }
+    },
+    {
+      "id": "memorial",
+      "nom": "Mémorial de l'abolition de l'esclavage",
+      "emoji": "🕊️",
+      "type": "culture",
+      "quartier": "Quai de la Fosse",
+      "lat": 47.20948,
+      "lng": -1.56453,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Visite libre",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "Tous les jours de 9 h à 18 h (jusqu'à 20 h du 15 mai au 15 septembre) ; fermé pour entretien du 18 au 31 janvier 2027",
+      "enfants": true,
+      "texte": "Nantes fut le premier port négrier de France. Au bord de la Loire, ce mémorial sobre et saisissant regarde cette histoire en face : 2 000 plaques de verre incrustées dans le quai rappellent les expéditions, puis un long passage sous le quai fait défiler les textes de la lutte contre l'esclavage venus du monde entier. Un lieu fort.",
+      "site_officiel": "https://memorial.nantes.fr/",
+      "note": "Fermé aussi les 1er janvier, 1er mai, 1er novembre, 25 décembre et en cas de crue de la Loire.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jean-Marc Ayrault",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9morial_de_l%27abolition_de_l%27esclavage.jpg",
+        "src": "img/activites/NTE/memorial.jpg"
+      }
+    },
+    {
+      "id": "jardin-plantes",
+      "nom": "Jardin des Plantes",
+      "emoji": "🌳",
+      "type": "nature",
+      "quartier": "Gare – Jardin des Plantes",
+      "lat": 47.219766,
+      "lng": -1.542945,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Jardin et serres",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Tous les jours dès 8 h 30, jusqu'à la tombée de la nuit (vers 17 h 30 en hiver, 20 h en été)",
+      "enfants": true,
+      "texte": "Face à la gare, l'un des grands jardins botaniques de France : magnolias centenaires, serres, camélias (Nantes en est la capitale) et les drôles d'installations de l'illustrateur Claude Ponti, bancs géants et créatures cachées, qui enchantent les enfants. La pause verte idéale en arrivant ou avant de repartir.",
+      "site_officiel": "https://jardins.nantes.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "stefi123",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:P1040794_Jardin_des_plantes_Nantes.JPG",
+        "src": "img/activites/NTE/jardin-plantes.jpg"
+      }
+    },
+    {
+      "id": "ile-versailles",
+      "nom": "Île de Versailles et son jardin japonais",
+      "emoji": "🎋",
+      "type": "nature",
+      "quartier": "Erdre – Talensac",
+      "lat": 47.225944,
+      "lng": -1.554481,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Jardin",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "Tous les jours, en journée",
+      "enfants": true,
+      "texte": "Sur une petite île de l'Erdre, un jardin japonais inattendu : cascades, rocailles, pins taillés en nuage et galerie couverte, à dix minutes à pied du centre. Le départ idéal d'une balade le long de l'Erdre, que François Ier aurait appelée « la plus belle rivière de France ».",
+      "site_officiel": "https://jardins.nantes.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Balise42",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardin_Japonais_de_l%27%C3%AEle_de_Versailles_%C3%A0_Nantes_04.jpg",
+        "src": "img/activites/NTE/ile-versailles.jpg"
+      }
+    },
+    {
+      "id": "jardin-extraordinaire",
+      "nom": "Le Jardin extraordinaire",
+      "emoji": "💧",
+      "type": "nature",
+      "quartier": "Chantenay – Sainte-Anne",
+      "lat": 47.20002,
+      "lng": -1.580058,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Jardin et promenade des belvédères",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Tous les jours dès 8 h 30, jusqu'à la tombée de la nuit (20 h en été) ; fermé en cas de tempête",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Dans une ancienne carrière au pied de la butte Sainte-Anne, une cascade de 25 mètres tombe au milieu d'une jungle de bananiers et de fougères géantes. Agrandi en 2025, avec une via ferrata et un bassin de baignade l'été, c'est devenu l'un des lieux les plus photographiés de Nantes. Remontez par la promenade des belvédères pour la vue sur la Loire.",
+      "site_officiel": "https://metropole.nantes.fr/",
+      "note": "Via ferrata sur réservation d'un créneau. À deux pas du musée Jules-Verne : combinez les deux.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "François de Dijon",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_Jardin_Extraordinaire_-_05.jpg",
+        "src": "img/activites/NTE/jardin-extraordinaire.jpg"
+      }
+    },
+    {
+      "id": "trentemoult",
+      "nom": "Trentemoult en navette fluviale",
+      "emoji": "⛴️",
+      "type": "balade",
+      "quartier": "Trentemoult (Rezé)",
+      "lat": 47.194316,
+      "lng": -1.582349,
+      "prix": 1.8,
+      "prix_detail": [
+        [
+          "Navibus (ticket Naolib 1 heure)",
+          "1,80 €"
+        ],
+        [
+          "Le week-end",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 1.8,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "Navette toutes les 12 minutes environ depuis la Gare maritime (quai de la Fosse) ; la fin d'après-midi est idéale, pour l'apéritif au soleil couchant",
+      "enfants": true,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Huit minutes de traversée et l'on débarque dans un ancien village de pêcheurs aux maisons peintes de toutes les couleurs. Ruelles étroites, jardinets fleuris et terrasses face à la Loire : Trentemoult est la carte postale de Nantes, et l'endroit rêvé pour un verre au bord de l'eau.",
+      "site_officiel": "https://naolib.fr/",
+      "note": "L'embarcadère « Gare maritime » est sur le quai de la Fosse, pas à la gare SNCF. Les transports Naolib sont gratuits le week-end.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Claire POUTEAU, Clairette",
+        "licence": "CC BY-SA 2.0 fr",
+        "page": "https://commons.wikimedia.org/wiki/File:Trentemoult4.jpg",
+        "src": "img/activites/NTE/trentemoult.jpg"
+      }
+    },
+    {
+      "id": "anneaux",
+      "nom": "Les Anneaux et le Hangar à Bananes",
+      "emoji": "⭕",
+      "type": "vue",
+      "quartier": "Île de Nantes (pointe ouest)",
+      "lat": 47.199909,
+      "lng": -1.572855,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Quai et œuvres",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "Au coucher du soleil, puis à la nuit tombée quand les anneaux s'allument",
+      "enfants": true,
+      "texte": "À la pointe de l'île de Nantes, les 18 anneaux de Daniel Buren et Patrick Bouchain cadrent la Loire et s'illuminent de couleurs la nuit. Le quai des Antilles et le Hangar à Bananes, ancien entrepôt de mûrissement devenu une suite de bars et de terrasses, en font le meilleur endroit de la ville pour voir le soleil se coucher.",
+      "site_officiel": "https://www.levoyageanantes.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Guilhem Vellut from Annecy, France",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Les_Anneaux_%40_Nantes_%287936127454%29.jpg",
+        "src": "img/activites/NTE/anneaux.jpg"
+      }
+    },
+    {
+      "id": "bouffay",
+      "nom": "Le Bouffay, quartier médiéval",
+      "emoji": "🏘️",
+      "type": "balade",
+      "quartier": "Bouffay",
+      "lat": 47.214768,
+      "lng": -1.553421,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "En journée pour les maisons à pans de bois, le soir pour l'ambiance des terrasses",
+      "enfants": true,
+      "texte": "Ruelles pavées, maisons à colombages un peu de travers, place du Bouffay et église Sainte-Croix coiffée d'anges sonnant de la trompette : le cœur médiéval de Nantes, entre château et cathédrale, est aussi son quartier le plus animé le soir, avec ses crêperies et ses bars.",
+      "site_officiel": "https://www.levoyageanantes.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Selbymay",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maison_rue_de_la_Juiverie_%28fa%C3%A7ade_2%29_-_Nantes.jpg",
+        "src": "img/activites/NTE/bouffay.jpg"
+      }
+    },
+    {
+      "id": "ile-feydeau",
+      "nom": "Île Feydeau et ses façades d'armateurs",
+      "emoji": "⚓",
+      "type": "balade",
+      "quartier": "Feydeau",
+      "lat": 47.210932,
+      "lng": -1.557745,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "30 min",
+      "moment": "En journée",
+      "enfants": true,
+      "texte": "Une ancienne île de la Loire, comblée dans les années 1930, où les riches armateurs du XVIIIe siècle ont bâti des hôtels particuliers aux balcons de fer forgé et aux mascarons sculptés. Le sol ayant bougé, certaines façades penchent nettement : levez les yeux rue Kervégan.",
+      "site_officiel": "https://www.levoyageanantes.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jibi44",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Feydeau_Nantes_2.JPG",
+        "src": "img/activites/NTE/ile-feydeau.jpg"
+      }
+    },
+    {
+      "id": "graslin",
+      "nom": "Place Graslin et cours Cambronne",
+      "emoji": "🎭",
+      "type": "balade",
+      "quartier": "Graslin",
+      "lat": 47.213064,
+      "lng": -1.562241,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "En journée, puis un verre en terrasse place Graslin",
+      "enfants": true,
+      "texte": "Le Nantes élégant du siècle des Lumières : le théâtre Graslin et ses colonnes corinthiennes, la façade de La Cigale, puis le cours Cambronne, un jardin à l'anglaise bordé d'immeubles néoclassiques, l'un des plus beaux ensembles architecturaux de la ville.",
+      "site_officiel": "https://www.levoyageanantes.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Selbymay",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Graslin_-_Place_Graslin%2C_Nantes.jpg",
+        "src": "img/activites/NTE/graslin.jpg"
+      }
+    },
+    {
+      "id": "tour-lu",
+      "nom": "Tour LU et le Lieu Unique",
+      "emoji": "🍪",
+      "type": "vue",
+      "quartier": "Gare – Lieu Unique",
+      "lat": 47.215466,
+      "lng": -1.546197,
+      "prix": 3,
+      "prix_detail": [
+        [
+          "Montée à la tour",
+          "3 €"
+        ],
+        [
+          "Moins de 13 ans",
+          "gratuit"
+        ],
+        [
+          "Le Lieu Unique (bar, librairie, expositions)",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 3,
+        "enfants": [
+          [
+            12,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation : billet sur place, 19 personnes à la fois",
+      "duree": "45 min",
+      "moment": "Tour : le samedi de 14 h à 19 h et le dimanche de 15 h à 19 h ; du mercredi au dimanche pendant les vacances scolaires",
+      "enfants": true,
+      "texte": "L'ancienne biscuiterie LU, berceau du Petit Beurre, est devenue une scène culturelle bouillonnante : bar, librairie, expositions et concerts. Sa tour, rescapée de l'usine de 1909, se visite : une plateforme tournante de son et lumière mène au dôme, d'où la vue embrasse le château et la Loire.",
+      "site_officiel": "https://www.lelieuunique.com/",
+      "note": "Tour fermée pendant les grands festivals du Lieu Unique, le 25 décembre et le 1er janvier.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Fab5669",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_Tour_LU_%2801%29.JPG",
+        "src": "img/activites/NTE/tour-lu.jpg"
+      }
+    },
+    {
+      "id": "jules-verne",
+      "nom": "Musée Jules-Verne",
+      "emoji": "🚀",
+      "type": "culture",
+      "quartier": "Chantenay – Sainte-Anne",
+      "lat": 47.201656,
+      "lng": -1.577479,
+      "prix": 4,
+      "prix_detail": [
+        [
+          "Entrée",
+          "4 €"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 4,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "1 h",
+      "moment": "Tous les jours sauf le mardi (tous les jours de 10 h à 19 h en juillet-août) ; gratuit le 1er dimanche du mois (sauf juillet-août)",
+      "enfants": true,
+      "texte": "Jules Verne est né à Nantes, et c'est en regardant les navires sur la Loire qu'il a rêvé ses voyages extraordinaires. Dans une maison bourgeoise perchée sur la butte Sainte-Anne, le musée rassemble éditions illustrées, maquettes et souvenirs de l'écrivain. En sortant, la statue du jeune Jules et la vue sur le fleuve valent à elles seules la montée.",
+      "site_officiel": "https://julesverne.nantesmetropole.fr/",
+      "note": "Juste au-dessus du Jardin extraordinaire : combinez les deux.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Chabe01",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Jules_Verne_-_Nantes_%28FR44%29_-_2022-09-18_-_6.jpg",
+        "src": "img/activites/NTE/jules-verne.jpg"
+      }
+    },
+    {
+      "id": "dobree",
+      "nom": "Musée Dobrée",
+      "emoji": "👑",
+      "type": "culture",
+      "quartier": "Dobrée",
+      "lat": 47.212343,
+      "lng": -1.566471,
+      "prix": 9,
+      "prix_detail": [
+        [
+          "Collections",
+          "≈ 9 €"
+        ],
+        [
+          "Moins de 18 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 9,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "Du mercredi au dimanche, de 10 h à 18 h (jusqu'à 19 h en juillet-août)",
+      "enfants": true,
+      "texte": "Un palais néogothique coiffé d'une tour de 30 mètres et un manoir épiscopal du XVe siècle, rouverts après de longues années de travaux : le musée Dobrée expose le reliquaire en or du cœur d'Anne de Bretagne, trésor emblématique de la Bretagne, au milieu d'antiquités, d'armures et d'objets d'art.",
+      "site_officiel": "https://musee-dobree.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jibi44",
+        "licence": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Dobr%C3%A9e.JPG",
+        "src": "img/activites/NTE/dobree.jpg"
+      }
+    },
+    {
+      "id": "erdre",
+      "nom": "Croisière sur l'Erdre",
+      "emoji": "🚤",
+      "type": "balade",
+      "quartier": "Erdre – gare fluviale",
+      "lat": 47.228195,
+      "lng": -1.551839,
+      "prix": 17,
+      "prix_detail": [
+        [
+          "Promenade commentée",
+          "≈ 17 €"
+        ],
+        [
+          "3-12 ans",
+          "≈ 10 €"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 17,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, en ligne",
+      "duree": "1 h 30",
+      "moment": "Toute l'année selon le calendrier, avec plus de départs d'avril à octobre",
+      "enfants": true,
+      "texte": "Une heure et demie au fil de l'Erdre : châteaux, manoirs et « folies » nantaises défilent sur des rives boisées, à quelques minutes seulement du centre-ville. La croisière la plus paisible de Nantes, à faire aussi en version déjeuner ou dîner à bord.",
+      "site_officiel": "https://www.bateaux-nantais.fr/",
+      "note": "Départ de la gare fluviale, quai de la Motte-Rouge (embarquement 30 minutes avant).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "BN&Cie",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Passeur_La_Mouette_1.jpg",
+        "src": "img/activites/NTE/erdre.jpg"
+      }
+    },
+    {
+      "id": "fc-nantes",
+      "nom": "Match du FC Nantes",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Stade de la Beaujoire",
+      "lat": 47.256005,
+      "lng": -1.524755,
+      "prix": 20,
+      "prix_detail": [
+        [
+          "Billet de Ligue 2 (selon le match et la tribune)",
+          "≈ 12 à 40 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 20,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "duree": "3 h",
+      "moment": "Soir de match : tram 1, arrêt Beaujoire, puis 10 minutes à pied",
+      "enfants": true,
+      "texte": "Huit fois champion de France, le FC Nantes et son « jeu à la nantaise » ont marqué l'histoire du football français. Redescendu en Ligue 2 en 2026, le club joue toujours à la Beaujoire devant un public fervent, tout de jaune et vert : des places faciles à trouver et une vraie ambiance de foot populaire.",
+      "site_officiel": "https://www.fcnantes.com/",
+      "note": "Achetez uniquement sur la billetterie officielle du club.",
+      "club": "FC Nantes",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Manuel from Nantes | Paris, France",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:LaBeaujoireNantesvsASSE11nov2006.jpg",
+        "src": "img/activites/NTE/fc-nantes.jpg"
+      }
+    },
+    {
+      "id": "hbc-nantes",
+      "nom": "Match du HBC Nantes (handball)",
+      "emoji": "🤾",
+      "type": "sport",
+      "quartier": "H Arena (Beaulieu)",
+      "lat": 47.209582,
+      "lng": -1.53653,
+      "prix": 30,
+      "prix_detail": [
+        [
+          "Match de championnat ou de Ligue des champions",
+          "≈ 20 à 60 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 30,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "dès la mise en vente : les grandes affiches sont vite complètes",
+      "duree": "2 h 30",
+      "moment": "Soirs de match, de septembre à juin",
+      "enfants": true,
+      "texte": "Nantes est une capitale du handball : le HBC Nantes, habitué de la Ligue des champions, fait vibrer sa salle dans une ambiance survoltée, tambours et chants compris. Un sport rapide et spectaculaire, qui se découvre très bien même sans jamais avoir vu un match.",
+      "site_officiel": "https://hbcnantes.com/",
+      "note": "Achetez sur la billetterie officielle du club.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Wenflou",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Coupe_de_France_2016-17_Nantes_vainqueur_2017-05-27_2.jpg",
+        "src": "img/activites/NTE/hbc-nantes.jpg"
+      }
+    },
+    {
+      "id": "saint-nazaire",
+      "nom": "Escal'Atlantic à Saint-Nazaire",
+      "emoji": "🛳️",
+      "type": "culture",
+      "quartier": "Saint-Nazaire (à 40 min en train)",
+      "lat": 47.276228,
+      "lng": -2.203009,
+      "prix": 15,
+      "prix_detail": [
+        [
+          "Escal'Atlantic",
+          "≈ 15 €"
+        ],
+        [
+          "4-17 ans",
+          "≈ 7,50 €"
+        ],
+        [
+          "Train TER Nantes – Saint-Nazaire",
+          "à part"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 15,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            17,
+            7.5
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "duree": "Une journée",
+      "moment": "Selon le calendrier d'ouverture (fermé une partie de l'hiver) ; prévoir la journée avec le train",
+      "enfants": true,
+      "texte": "Dans l'ancienne base sous-marine allemande, Escal'Atlantic fait revivre l'âge d'or des paquebots transatlantiques : ponts promenade, cabines, salons et salle à manger de première classe. Depuis le toit de la base, vue sur les chantiers où naissent les plus grands navires de croisière du monde ; juste à côté, le sous-marin Espadon se visite aussi.",
+      "site_officiel": "https://www.saint-nazaire-tourisme.com/",
+      "note": "Le sous-marin Espadon (≈ 11 €) se combine facilement. La base est à 15 minutes à pied de la gare.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Altair78, d'après Vick the Viking",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Normandie_color.jpg",
+        "src": "img/activites/NTE/saint-nazaire.jpg"
+      }
+    },
+    {
+      "id": "clisson",
+      "nom": "Clisson, l'Italie au bord de la Sèvre",
+      "emoji": "🌉",
+      "type": "balade",
+      "quartier": "Clisson (à 30 min en train)",
+      "lat": 47.086554,
+      "lng": -1.2811,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Ville, ponts et bords de la Sèvre",
+          "gratuit"
+        ],
+        [
+          "Train TER depuis Nantes",
+          "à part"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "Par beau temps, toute l'année",
+      "enfants": true,
+      "texte": "À une demi-heure de train, une petite ville qui semble venue de Toscane : toits de tuiles romaines, campaniles, pont médiéval sur la Sèvre et ruines spectaculaires d'un château fort. Clisson a été rebâtie à l'italienne au XIXe siècle par des artistes amoureux de l'Italie. Une escapade dépaysante au cœur du vignoble du muscadet.",
+      "site_officiel": "https://www.levoyageanantes.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "MOSSOT",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Clisson_-_Ch%C3%A2teau_et_pont_de_la_Vall%C3%A9e.JPG",
+        "src": "img/activites/NTE/clisson.jpg"
+      }
+    },
+    {
+      "id": "puy-du-fou",
+      "nom": "Le Puy du Fou",
+      "emoji": "⚔️",
+      "type": "sortir",
+      "quartier": "Les Épesses (à 1 h 15 en voiture)",
+      "lat": 46.888833,
+      "lng": -0.93044,
+      "prix": 55,
+      "prix_detail": [
+        [
+          "Billet 1 jour adulte (selon la date)",
+          "≈ 47 à 65 €"
+        ],
+        [
+          "3-13 ans",
+          "≈ 35 à 50 €"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 55,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            13,
+            42
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "plusieurs semaines avant pour l'été et les week-ends : les billets sont datés",
+      "duree": "Une journée",
+      "moment": "D'avril à début novembre, plus quelques dates à Noël",
+      "enfants": true,
+      "texte": "Plusieurs fois élu meilleur parc du monde, le Puy du Fou enchaîne les grands spectacles historiques : jeux du cirque, Vikings, chevaliers, mousquetaires et ballets de rapaces, dans des décors à couper le souffle. À une heure et quart de Nantes, une journée inoubliable, surtout en famille.",
+      "site_officiel": "https://www.puydufou.com/",
+      "note": "Prévoyez une voiture de location (des navettes partent de Nantes en saison). La Cinéscénie du soir se réserve à part.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Midx1004 at English Wikipedia",
+        "licence": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Puy-du-Fou-4.JPG",
+        "src": "img/activites/NTE/puy-du-fou.jpg"
+      }
+    },
+    {
+      "id": "pornic",
+      "nom": "Pornic et la côte de Jade",
+      "emoji": "🏖️",
+      "type": "balade",
+      "quartier": "Pornic (à 1 h en train)",
+      "lat": 47.113962,
+      "lng": -2.105634,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Port, château et sentier côtier",
+          "gratuit"
+        ],
+        [
+          "Train TER depuis Nantes",
+          "à part"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une journée",
+      "moment": "D'avril à septembre pour la plage, toute l'année pour la balade",
+      "enfants": true,
+      "texte": "Le bord de mer le plus proche de Nantes : un petit port aux maisons blanches, un château médiéval posé au-dessus de l'eau, des criques et un sentier des douaniers le long de la côte de Jade. On y déguste des huîtres face à la mer avant de reprendre le train du soir.",
+      "site_officiel": "https://www.pornic.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Kev22",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pornic_-_Port_02.jpg",
+        "src": "img/activites/NTE/pornic.jpg"
+      }
+    },
+    {
+      "id": "ligne-verte",
+      "nom": "La ligne verte du Voyage à Nantes",
+      "emoji": "🟢",
+      "type": "balade",
+      "quartier": "Centre-ville",
+      "lat": 47.213346,
+      "lng": -1.557852,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Parcours à pied",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 à 4 h",
+      "moment": "Toute l'année ; en juillet-août, le festival Le Voyage à Nantes ajoute des œuvres éphémères tout au long du parcours",
+      "enfants": true,
+      "texte": "Une ligne verte peinte au sol relie à pied, sur une vingtaine de kilomètres, les incontournables de Nantes et une centaine d'œuvres d'art installées dans la ville. Il suffit de la suivre : la ville se découvre comme une exposition à ciel ouvert, du château aux Machines de l'île.",
+      "site_officiel": "https://www.levoyageanantes.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jean-Pierre Dalbéra",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dans_les_douves_du_ch%C3%A2teau_%28Le_Voyage_%C3%A0_Nantes_2014%29.jpg",
+        "src": "img/activites/NTE/ligne-verte.jpg",
+        "illustration": true
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "bouffay",
+      "nom": "Bouffay – Château",
+      "lat": 47.2155,
+      "lng": -1.5525,
+      "texte": "Le cœur historique, entre le château, la cathédrale et les ruelles médiévales : tout se fait à pied, et le tram passe tout près. Le meilleur choix pour un premier séjour, un peu bruyant le soir près des bars."
+    },
+    {
+      "id": "graslin",
+      "nom": "Graslin – Commerce",
+      "lat": 47.2132,
+      "lng": -1.56,
+      "texte": "Le Nantes élégant du XVIIIe et du XIXe siècle : place Graslin, passage Pommeraye, boutiques et brasseries. Central, chic et bien desservi par le tram, à quelques minutes à pied de la Loire."
+    },
+    {
+      "id": "ile-de-nantes",
+      "nom": "Île de Nantes",
+      "lat": 47.2065,
+      "lng": -1.56,
+      "texte": "Les anciens chantiers navals devenus le quartier créatif de la ville : Machines de l'île, Hangar à Bananes, hôtels récents et calmes. Idéal en famille, à 10-15 minutes à pied du centre par les ponts."
+    },
+    {
+      "id": "gare",
+      "nom": "Gare – Lieu Unique",
+      "lat": 47.2165,
+      "lng": -1.544,
+      "texte": "Pratique pour arriver et repartir : la navette de l'aéroport s'arrête à la gare, le Jardin des Plantes est en face et le château à cinq minutes à pied. Beaucoup d'hôtels à prix doux."
+    },
+    {
+      "id": "erdre",
+      "nom": "Erdre – Talensac",
+      "lat": 47.223,
+      "lng": -1.556,
+      "texte": "Un quartier résidentiel et paisible au bord de l'Erdre, avec le marché de Talensac et l'île de Versailles. Pour un séjour plus calme, à dix minutes à pied du centre."
+    }
+  ],
+  "hotel_petit_prix_max": 80,
+  "restaurants": [
+    {
+      "id": "vieux-quimper",
+      "nom": "Au Vieux Quimper",
+      "emoji": "🥞",
+      "gamme": "petit",
+      "genre": "Crêperie bretonne",
+      "quartier": "Bouffay",
+      "adresse": "10 rue de la Baclerie, 44000 Nantes",
+      "lat": 47.215263,
+      "lng": -1.553329,
+      "prix": "12 à 22 €",
+      "prix_min": 12,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Nantes est bretonne de cœur, et cette crêperie du Bouffay en est l'institution : galettes de sarrasin croustillantes, crêpes au caramel au beurre salé et bolée de cidre, dans une salle toujours pleine. La valeur sûre du quartier médiéval, midi et soir.",
+      "reservation": "conseille",
+      "reservation_delai": "réserver le soir et le week-end, sinon un peu d'attente",
+      "photo": {
+        "auteur": "Arnaud 25",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Galette_de_sarrasin_compl%C3%A8te_bretonne.jpg",
+        "src": "img/restos/NTE/vieux-quimper.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "ramen-ya",
+      "nom": "Ramen Ya",
+      "emoji": "🍜",
+      "gamme": "petit",
+      "genre": "Ramen japonais",
+      "quartier": "Commerce",
+      "adresse": "26 rue de la Fosse, 44000 Nantes",
+      "lat": 47.213049,
+      "lng": -1.559098,
+      "prix": "11 à 18 €",
+      "prix_min": 11,
+      "texte": "Le temple du ramen à Nantes : de grands bols de bouillon mijoté des heures, nouilles fermes, porc chashu et œuf mariné, servis sans chichis. Une adresse simple et très courue, à deux pas du passage Pommeraye.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas de réservation : file d'attente fréquente à 12 h 30 et 20 h",
+      "photo": {
+        "auteur": "Valenzuela400",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Umami_Tonkotsu_ramen_bowlB.jpg",
+        "src": "img/restos/NTE/ramen-ya.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "voyage-damas",
+      "nom": "Le Voyage à Damas",
+      "emoji": "🧆",
+      "gamme": "petit",
+      "genre": "Cuisine syrienne",
+      "quartier": "Richebourg",
+      "adresse": "49 rue Maréchal-Joffre, 44000 Nantes",
+      "lat": 47.221105,
+      "lng": -1.548024,
+      "prix": "10 à 16 €",
+      "prix_min": 10,
+      "texte": "Une petite salle chaleureuse aux saveurs de Damas : falafels, houmous, chawarma et taboulé, préparés minute. L'une des adresses les mieux notées de la ville, pour un repas généreux et vraiment pas cher, près du Jardin des Plantes.",
+      "reservation": "sur_place",
+      "reservation_delai": "pas besoin de réserver ; ouvert midi et soir sauf le dimanche",
+      "photo": {
+        "auteur": "Anagoria",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:20240815_Falafel_Plate_Restaurant_The_Hummusapiens_Berlin_anagoria.jpg",
+        "src": "img/restos/NTE/voyage-damas.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "vincenzo",
+      "nom": "Vincenzo",
+      "emoji": "🍕",
+      "gamme": "petit",
+      "genre": "Pizzeria napolitaine",
+      "quartier": "Bouffay",
+      "adresse": "13 place du Pilori, 44000 Nantes",
+      "lat": 47.216098,
+      "lng": -1.552923,
+      "prix": "13 à 22 €",
+      "prix_min": 13,
+      "texte": "Des pizzas napolitaines à la pâte bien gonflée, sur l'une des plus jolies places du Bouffay : la pizzeria que les Nantais conseillent, ouverte tous les jours en continu, avec sa terrasse prise d'assaut aux beaux jours.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation : venez tôt le soir",
+      "photo": {
+        "auteur": "bryan... from Taipei, Taiwan",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Food_%E7%91%AA%E6%A0%BC%E9%BA%97%E7%89%B9%2C_Margherita_Extra%2C_Solo_Pizza_Napoletana%2C_%E5%8F%B0%E5%8C%97_%2822264169190%29.jpg",
+        "src": "img/restos/NTE/vincenzo.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "billies",
+      "nom": "Billie's",
+      "emoji": "🥞",
+      "gamme": "petit",
+      "genre": "Brunch et café",
+      "quartier": "Île de Nantes",
+      "adresse": "25 quai François-Mitterrand, 44200 Nantes",
+      "lat": 47.20824,
+      "lng": -1.563056,
+      "prix": "15 à 28 €",
+      "prix_min": 15,
+      "texte": "Pancakes, œufs et bons cafés dans une salle lumineuse au bord de la Loire : l'adresse brunch de l'île de Nantes, idéale avant de partir à la rencontre du Grand Éléphant, à cinq minutes à pied.",
+      "reservation": "conseille",
+      "reservation_delai": "réservation nécessaire pour le brunch du week-end",
+      "photo": {
+        "auteur": "Nightcrafter",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pancakes_with_fruit.jpg",
+        "src": "img/restos/NTE/billies.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "little-atlantique",
+      "nom": "Little Atlantique Brewery",
+      "emoji": "🍺",
+      "gamme": "petit",
+      "genre": "Brasserie artisanale",
+      "quartier": "Chantenay",
+      "adresse": "23 boulevard de Chantenay, 44100 Nantes",
+      "lat": 47.196917,
+      "lng": -1.589358,
+      "prix": "14 à 25 €",
+      "prix_min": 14,
+      "texte": "Une microbrasserie dans un ancien bâtiment industriel près de la Loire : bières brassées sur place, burgers, frites maison et planches à partager, avec concerts certains soirs. Parfait après le Jardin extraordinaire, à un quart d'heure à pied.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation en général ; réservez pour un groupe",
+      "photo": {
+        "auteur": "Armineaghayan",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dargett_Craft_Beer_%281%29.jpg",
+        "src": "img/restos/NTE/little-atlantique.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "cigale",
+      "nom": "La Cigale",
+      "emoji": "🦗",
+      "gamme": "moyen",
+      "genre": "Brasserie Belle Époque",
+      "quartier": "Graslin",
+      "adresse": "4 place Graslin, 44000 Nantes",
+      "lat": 47.212805,
+      "lng": -1.562074,
+      "prix": "26 à 50 €",
+      "prix_min": 26,
+      "badges": [
+        "institution",
+        "tendance"
+      ],
+      "texte": "Ouverte en 1895 face au théâtre Graslin, La Cigale est l'une des plus belles brasseries de France : mosaïques, céramiques peintes, boiseries et plafonds ornés, classés monument historique. Jacques Demy y a tourné Lola. On y vient pour le décor autant que pour les huîtres et les grands classiques de brasserie, servis du petit-déjeuner au dernier service.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant le week-end ; sans réservation, tentez en dehors des heures de pointe",
+      "photo": {
+        "auteur": "Jean-Pierre Dalbéra from Paris, France",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:La_brasserie_La_Cigale_%28Nantes%29_%289219594960%29.jpg",
+        "src": "img/restos/NTE/cigale.jpg"
+      }
+    },
+    {
+      "id": "pickles",
+      "nom": "Pickles",
+      "emoji": "🥧",
+      "gamme": "moyen",
+      "genre": "Bistronomie anglo-nantaise",
+      "quartier": "Bouffay",
+      "adresse": "2 rue du Marais, 44000 Nantes",
+      "lat": 47.218085,
+      "lng": -1.55581,
+      "prix": "25 à 60 €",
+      "prix_min": 25,
+      "texte": "Dominic Quirke, chef anglais installé à Nantes, y marie produits des maraîchers du coin et souvenirs d'Asie et de Grande-Bretagne : sa tourte au poulet et vin jaune est devenue culte. Une salle lumineuse au style industriel, l'une des tables les plus aimées des Nantais depuis plus de dix ans.",
+      "reservation": "conseille",
+      "reservation_delai": "une semaine avant pour le dîner du vendredi et du samedi",
+      "photo": {
+        "auteur": "Elsie Hui",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:191-365_Chicken_Pot_Pie.jpg",
+        "src": "img/restos/NTE/pickles.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "ptite-pomme",
+      "nom": "P'tite Pomme",
+      "emoji": "🍎",
+      "gamme": "moyen",
+      "genre": "Cuisine du marché",
+      "quartier": "Champ de Mars",
+      "adresse": "18 rue de Mayence, 44000 Nantes",
+      "lat": 47.211352,
+      "lng": -1.545351,
+      "prix": "22 à 45 €",
+      "prix_min": 22,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Bib Gourmand Michelin 2026",
+      "texte": "Récompensée par un Bib Gourmand en 2026, la seule nouvelle distinction Michelin de Nantes cette année-là : une cuisine du marché fine et généreuse, une petite salle chaleureuse près de la Cité des Congrès et une addition qui reste douce, surtout au déjeuner.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, la salle est petite ; fermé le dimanche et le lundi",
+      "photo": {
+        "auteur": "Gzen92",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Menu_gastronomique_-_Plat_%281%29.jpg",
+        "src": "img/restos/NTE/ptite-pomme.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "reflet",
+      "nom": "Le Reflet",
+      "emoji": "💛",
+      "gamme": "moyen",
+      "genre": "Bistrot solidaire",
+      "quartier": "Bouffay",
+      "adresse": "4 rue des Trois-Croissants, 44000 Nantes",
+      "lat": 47.216828,
+      "lng": -1.554825,
+      "prix": "22 à 37 €",
+      "prix_min": 22,
+      "texte": "Le restaurant « ordinaire extraordinaire » : la plupart des membres de l'équipe, en salle comme en cuisine, sont porteurs de trisomie 21. Cuisine de bistrot maison, service plein de sourires et une ambiance qui fait du bien. L'une des adresses les mieux notées de Nantes, au cœur du Bouffay.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, surtout le week-end",
+      "photo": {
+        "auteur": "ManuRoquette",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Le_Reflet.jpg",
+        "src": "img/restos/NTE/reflet.jpg"
+      }
+    },
+    {
+      "id": "civelle",
+      "nom": "La Civelle",
+      "emoji": "🐟",
+      "gamme": "moyen",
+      "genre": "Bistrot de Loire",
+      "quartier": "Trentemoult (Rezé)",
+      "adresse": "21 quai Marcel-Boissard, 44400 Rezé",
+      "lat": 47.194888,
+      "lng": -1.583001,
+      "prix": "35 à 55 €",
+      "prix_min": 35,
+      "texte": "Sur le quai de Trentemoult, une grande terrasse face à la Loire et une cuisine de bistrot soignée : huîtres, poissons de l'estuaire, profiteroles maison et une cave de quelque 300 vins. Le plus beau déjeuner au bord de l'eau de Nantes, à huit minutes de navette du centre.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour la terrasse aux beaux jours",
+      "photo": {
+        "auteur": "Chabe01",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maison_10_Quai_Marcel_Boissard_-_Rez%C3%A9_%28FR44%29_-_2022-09-18_-_1.jpg",
+        "src": "img/restos/NTE/civelle.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "lion-agneau",
+      "nom": "Le Lion et l'Agneau",
+      "emoji": "🍷",
+      "gamme": "moyen",
+      "genre": "Cuisine du Sud-Ouest",
+      "quartier": "Champ de Mars",
+      "adresse": "40 rue Fouré, 44000 Nantes",
+      "lat": 47.21163,
+      "lng": -1.546933,
+      "prix": "35 à 50 €",
+      "prix_min": 35,
+      "texte": "Un bistrot chic aux accents du Sud-Ouest, où l'on compose librement son repas à la carte autour de 43 € : poisson en gravlax, saint-jacques au magret fumé, desserts de saison. Service attentif et salle intime : l'une des tables les mieux notées de la ville.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, surtout en fin de semaine",
+      "photo": {
+        "auteur": "stu_spivack",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Magret_de_canard_de_Haute-Provence_et_sa_verdure.jpg",
+        "src": "img/restos/NTE/lion-agneau.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "atlantide",
+      "nom": "L'Atlantide 1874 – Maison Guého",
+      "emoji": "🌊",
+      "gamme": "haut",
+      "genre": "Grande table marine",
+      "quartier": "Butte Sainte-Anne",
+      "adresse": "5 rue de l'Hermitage, 44100 Nantes",
+      "lat": 47.201305,
+      "lng": -1.577947,
+      "prix": "55 à 130 €",
+      "prix_min": 55,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile Michelin",
+      "texte": "Étoilé sans interruption depuis 1999, Jean-Yves Guého, figure de la gastronomie nantaise, cuisine poissons et produits de la mer dans une maison de maître perchée sur la butte Sainte-Anne. Les grandes baies vitrées offrent une vue spectaculaire sur la Loire : la table la plus élégante de Nantes.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant, davantage pour le week-end",
+      "photo": {
+        "auteur": "GO69",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nantes_%2844%29_La_ville_vue_de_la_butte_Sainte-Anne_-_02.jpg",
+        "src": "img/restos/NTE/atlantide.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "lulurouget",
+      "nom": "LuluRouget",
+      "emoji": "🎲",
+      "gamme": "haut",
+      "genre": "Menus surprise",
+      "quartier": "Île de Nantes",
+      "adresse": "4 place Albert-Camus, 44200 Nantes",
+      "lat": 47.204821,
+      "lng": -1.561913,
+      "prix": "60 à 135 €",
+      "prix_min": 60,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile Michelin",
+      "texte": "Au pied de la tour Zéro Newton, sur l'île de Nantes, Ludovic Pouzelgues sert des menus à l'aveugle qui changent au fil du marché : on se laisse guider, plat après plat, par une cuisine créative et précise. L'une des tables les plus demandées de la ville, à deux pas des Machines.",
+      "reservation": "indispensable",
+      "reservation_delai": "deux à trois semaines avant",
+      "photo": {
+        "auteur": "Gzen92",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Menu_gastronomique_-_Plat_%282%29.jpg",
+        "src": "img/restos/NTE/lulurouget.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "manoir-regate",
+      "nom": "Le Manoir de la Régate",
+      "emoji": "🌿",
+      "gamme": "haut",
+      "genre": "Gastronomie au bord de l'Erdre",
+      "quartier": "Erdre (nord de Nantes)",
+      "adresse": "155 route de Gachet, 44300 Nantes",
+      "lat": 47.29366,
+      "lng": -1.526236,
+      "prix": "55 à 160 €",
+      "prix_min": 55,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile Michelin et étoile verte",
+      "texte": "Dans le manoir familial au bord de l'Erdre, le chef Mathieu Pérou (et sa sœur Anne-Charlotte en salle) cuisine les légumes du potager et les produits de la région, ce qui lui vaut aussi l'étoile verte du Michelin pour la gastronomie durable. Terrasse au bord de l'eau aux beaux jours : un déjeuner au vert à vingt minutes du centre.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant",
+      "photo": {
+        "auteur": "BN&Cie",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Passe_Partout_Gachet.jpg",
+        "src": "img/restos/NTE/manoir-regate.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "cadets",
+      "nom": "Les Cadets",
+      "emoji": "👨‍🍳",
+      "gamme": "haut",
+      "genre": "Cuisine d'auteur de deux frères",
+      "quartier": "Hauts-Pavés",
+      "adresse": "15 rue des Hauts-Pavés, 44000 Nantes",
+      "lat": 47.222658,
+      "lng": -1.563257,
+      "prix": "36 à 105 €",
+      "prix_min": 36,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile Michelin",
+      "texte": "Les frères Charles et Tristan Bernabé, l'un en cuisine, l'autre en salle, ont décroché leur étoile en 2023 avec une cuisine de saison précise et inventive. Menu de quatre plats à 36 € le midi en semaine, menus dégustation à 85 et 105 € le soir : l'étoile la plus abordable de Nantes au déjeuner.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant ; fermé du samedi au lundi",
+      "photo": {
+        "auteur": "PierreSelim",
+        "licence": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Magret_de_canard_et_foie_gras.jpg",
+        "src": "img/restos/NTE/cadets.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "omija",
+      "nom": "Omija",
+      "emoji": "🫚",
+      "gamme": "haut",
+      "genre": "Cuisine créative aux saveurs d'Asie",
+      "quartier": "Champ de Mars",
+      "adresse": "54 rue Fouré, 44000 Nantes",
+      "lat": 47.210383,
+      "lng": -1.547227,
+      "prix": "27 à 86 €",
+      "prix_min": 27,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "1 étoile Michelin",
+      "texte": "Le nom vient d'une baie coréenne aux cinq saveurs, et c'est tout l'esprit de la cuisine de Romain Bonnet : des menus à l'aveugle où les produits bio de la région rencontrent épices, fermentations et parfums d'Asie. Une petite salle intime pour une étoile pleine de surprises.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant ; ouvert du mardi au vendredi",
+      "photo": {
+        "auteur": "stuart spivack (a flickr user)",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Banchans.jpg",
+        "src": "img/restos/NTE/omija.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "freia",
+      "nom": "Freia",
+      "emoji": "🪴",
+      "gamme": "haut",
+      "genre": "Cuisine végétale et marine sous une serre",
+      "quartier": "Malakoff",
+      "adresse": "22 boulevard de Berlin, 44000 Nantes",
+      "lat": 47.216755,
+      "lng": -1.536179,
+      "prix": "50 à 120 €",
+      "prix_min": 50,
+      "badges": [
+        "recompense",
+        "tendance"
+      ],
+      "recompense": "1 étoile Michelin",
+      "texte": "Sarah Mainguy, finaliste de Top Chef, a décroché son étoile en 2025 dans un restaurant-serre baigné de lumière : légumes, herbes et produits de la mer y composent une cuisine vive et colorée, très locale. La nouvelle table qui fait parler d'elle à Nantes.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant",
+      "photo": {
+        "auteur": "Syced",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Grilled_fish_at_restaurant_in_Tokyo.jpg",
+        "src": "img/restos/NTE/freia.jpg",
+        "illustration": true
+      }
+    }
+  ]
+}
