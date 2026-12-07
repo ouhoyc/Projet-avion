@@ -1,0 +1,1305 @@
+{
+  "city_code": "PUF",
+  "ville": "Pau",
+  "statut": "préparé en autonomie, prix relevés le 07/12/2026",
+  "verifie_le": "2026-12-07",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "transport": "le bus",
+  "activites": [
+    {
+      "id": "chateau",
+      "nom": "Château de Pau",
+      "emoji": "🏰",
+      "type": "culture",
+      "quartier": "Quartier du Château",
+      "lat": 43.29498,
+      "lng": -0.37617,
+      "prix": 10,
+      "prix_detail": [
+        [
+          "Visite guidée (1 h)",
+          "10 €"
+        ],
+        [
+          "Moins de 18 ans, 18-25 ans (UE)",
+          "gratuit"
+        ],
+        [
+          "1er dimanche du mois",
+          "gratuit pour tous"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 10,
+        "enfants": [
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h",
+      "moment": "Le matin en semaine ; parc et jardins en accès libre de 8 h à 18 h 15",
+      "enfants": true,
+      "texte": "Le château natal d'Henri IV, perché au-dessus du gave, avec la carapace de tortue qui lui servit de berceau. Les appartements meublés au XIXe siècle par Louis-Philippe et Napoléon III abritent une collection de tapisseries parmi les plus belles d'Europe : une visite guidée vivante, pleine d'anecdotes sur le « bon roi Henri ».",
+      "site_officiel": "https://chateau-pau.fr/",
+      "note": "Toutes les visites sont guidées et partent régulièrement, sans réservation : billets uniquement sur place.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Tony Hisgett",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APau_Castle_Interior_01.jpg",
+        "src": "img/activites/PUF/chateau.jpg"
+      }
+    },
+    {
+      "id": "boulevard-pyrenees",
+      "nom": "Boulevard des Pyrénées",
+      "emoji": "🏔️",
+      "type": "vue",
+      "quartier": "Centre-ville",
+      "lat": 43.29315,
+      "lng": -0.3692,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "Par temps clair, le matin ou au coucher du soleil, quand les sommets rosissent",
+      "enfants": true,
+      "texte": "« La plus belle vue de terre au monde », disait Lamartine. Sur près de 2 km, entre le château et le parc Beaumont, ce balcon suspendu au-dessus du gave déroule tout le panorama des Pyrénées, du pic du Midi d'Ossau au pic du Midi de Bigorre. Une table d'orientation vous aide à nommer chaque sommet.",
+      "site_officiel": "https://www.tourismepau.com/",
+      "note": "Les jours de vent du sud, le ciel est si limpide que la chaîne semble à portée de main.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Daniel Villafruela",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APau-Panorama_des_Pyr%C3%A9n%C3%A9es-19660515.jpg",
+        "src": "img/activites/PUF/boulevard-pyrenees.jpg"
+      }
+    },
+    {
+      "id": "funiculaire",
+      "nom": "Funiculaire de Pau",
+      "emoji": "🚡",
+      "type": "balade",
+      "quartier": "Boulevard des Pyrénées – gare",
+      "lat": 43.2933,
+      "lng": -0.37076,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Trajet",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "5 min",
+      "moment": "Toute la journée, en arrivant à la gare ou pour remonter du gave",
+      "enfants": true,
+      "texte": "Depuis 1908, ce petit funiculaire relie la gare au boulevard des Pyrénées en une minute à peine. Gratuit, il fait partie du charme palois : on monte dans la cabine en bois, la vue sur les montagnes s'ouvre peu à peu, et l'on débarque en plein cœur de la ville.",
+      "site_officiel": "https://www.tourismepau.com/decouvrir/ici-et-nulle-part-ailleurs/lesprit-villegiature-en-heritage/le-funiculaire/",
+      "note": "Fonctionne tous les jours, du matin tôt à la fin de soirée (courte pause vers 14 h).",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Flo641",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFuniculaire_-_Pau.JPG",
+        "src": "img/activites/PUF/funiculaire.jpg"
+      }
+    },
+    {
+      "id": "quartier-chateau",
+      "nom": "Quartier du Château",
+      "emoji": "🏘️",
+      "type": "balade",
+      "quartier": "Quartier du Château",
+      "lat": 43.2951,
+      "lng": -0.37403,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "En fin de journée, avant de dîner dans le quartier",
+      "enfants": true,
+      "texte": "Autour du château, le vieux Pau garde ses rues pavées, ses façades colorées et ses petites places : la rue du Château, la place Royale et sa statue d'Henri IV, le parlement de Navarre et l'église Saint-Martin. Le quartier le plus charmant pour flâner, entre boutiques d'artisans et terrasses.",
+      "site_officiel": "https://www.tourismepau.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Flo641",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APlace_Royale_Pau_2.JPG",
+        "src": "img/activites/PUF/quartier-chateau.jpg"
+      }
+    },
+    {
+      "id": "hedas",
+      "nom": "Quartier du Hédas",
+      "emoji": "🌿",
+      "type": "balade",
+      "quartier": "Hédas",
+      "lat": 43.29625,
+      "lng": -0.3717,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "Le soir, quand les restaurants s'allument au fond du ravin",
+      "enfants": true,
+      "texte": "Un ravin caché sous la ville : le Hédas, ancien quartier populaire construit au bord d'un ruisseau, se découvre par des escaliers et des passages secrets. Rénové, il aligne aujourd'hui maisons de pierre, jardins suspendus et tables parmi les plus courues de Pau : un Pau intime que beaucoup de visiteurs ne trouvent jamais.",
+      "site_officiel": "https://www.tourismepau.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Flo641",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AH%C3%A9das_Pau_2.JPG",
+        "src": "img/activites/PUF/hedas.jpg"
+      }
+    },
+    {
+      "id": "basse-plante",
+      "nom": "Parc du château et Basse-Plante",
+      "emoji": "🐑",
+      "type": "nature",
+      "quartier": "Quartier du Château",
+      "lat": 43.2947,
+      "lng": -0.3775,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "Toute la journée (ouvert de 8 h à 18 h 15) ; idéal avec des enfants",
+      "enfants": true,
+      "texte": "Sous le château, les jardins descendent vers le gave jusqu'à la Basse-Plante, une grande allée d'arbres taillés en rideaux. Les enfants y cherchent les moutons qui tondent parfois les pelouses, se perdent dans le labyrinthe végétal et admirent un platane deux fois centenaire, classé arbre remarquable.",
+      "site_officiel": "https://chateau-pau.fr/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Capbourrut",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABasse-Plante_Pau.jpg",
+        "src": "img/activites/PUF/basse-plante.jpg"
+      }
+    },
+    {
+      "id": "parc-beaumont",
+      "nom": "Parc et palais Beaumont",
+      "emoji": "🌳",
+      "type": "nature",
+      "quartier": "Parc Beaumont",
+      "lat": 43.2947,
+      "lng": -0.36217,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Au printemps et en automne, pour les couleurs ; l'été pour l'ombre",
+      "enfants": true,
+      "texte": "À l'autre bout du boulevard, le grand parc à l'anglaise rappelle l'âge d'or de Pau, quand les Britanniques venaient y passer l'hiver : arbres rares, lac, cascade, kiosque et vue sur les montagnes. Au centre, le palais Beaumont, ancien palais d'hiver Belle Époque, accueille congrès, concerts à la bougie et casino.",
+      "site_officiel": "https://www.tourismepau.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Florent Pécassou",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APalais_Beaumont.JPG",
+        "src": "img/activites/PUF/parc-beaumont.jpg"
+      }
+    },
+    {
+      "id": "beaux-arts",
+      "nom": "Musée des Beaux-Arts",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Centre – rue Mathieu-Lalanne",
+      "lat": 43.2974,
+      "lng": -0.36415,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit"
+        ],
+        [
+          "Visite guidée",
+          "5 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Du mardi au dimanche ; un bon refuge les jours de pluie",
+      "enfants": true,
+      "texte": "Un musée gratuit qui réserve une vraie surprise : « Le Bureau de coton à La Nouvelle-Orléans » de Degas, seul tableau du peintre acheté par un musée de son vivant. Autour, Rubens, Greco, Zurbarán, peintres anglais et paysages des Pyrénées racontent le Pau cosmopolite du XIXe siècle.",
+      "site_officiel": "https://www.musee.pau.fr/",
+      "note": "Fermé pour travaux jusqu'au 16 décembre 2026 : réouverture le 17 décembre.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Edgar Degas",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEdgar_Germain_Hilaire_Degas_016.jpg",
+        "src": "img/activites/PUF/beaux-arts.jpg"
+      }
+    },
+    {
+      "id": "trespoey",
+      "nom": "Villas anglaises de la « ville d'hiver »",
+      "emoji": "🏡",
+      "type": "balade",
+      "quartier": "Trespoey et parc Lawrance",
+      "lat": 43.3003,
+      "lng": -0.352,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit (vue depuis la rue)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "À pied ou à vélo, par une belle après-midi",
+      "enfants": true,
+      "texte": "Au XIXe siècle, Pau devient la « ville d'hiver » préférée des Anglais : on y crée le premier golf du continent, des clubs de chasse et des dizaines de villas extravagantes. Le parc Lawrance et le quartier de Trespoey en gardent une collection étonnante, entre manoirs néo-gothiques, chalets et palais mauresques, cachés dans de grands jardins.",
+      "site_officiel": "https://www.tourismepau.com/",
+      "note": "Les villas sont privées : elles se regardent depuis la rue.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Nono64",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AVillaLawrence.jpg",
+        "src": "img/activites/PUF/trespoey.jpg"
+      }
+    },
+    {
+      "id": "section-paloise",
+      "nom": "Match de la Section Paloise (rugby)",
+      "emoji": "🏉",
+      "type": "sport",
+      "quartier": "Stade du Hameau",
+      "lat": 43.3051,
+      "lng": -0.32182,
+      "prix": 30,
+      "prix_detail": [
+        [
+          "Billet de Top 14 (selon le match et la tribune)",
+          "≈ 20 à 60 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 30,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "dès la mise en vente pour les grandes affiches (Toulouse, Bayonne)",
+      "duree": "3 h",
+      "moment": "Soirs et week-ends de match, d'août à juin ; navettes Ovaligne et ligne T2 du bus les jours de match",
+      "enfants": true,
+      "texte": "Pau vit au rythme de la Section, l'un des plus anciens clubs de rugby de France, en vert et blanc. Au stade du Hameau, resté invaincu toute la saison régulière 2025-2026, l'ambiance du Top 14 est chaleureuse et familiale : bandas, chants béarnais et troisième mi-temps en ville.",
+      "site_officiel": "https://www.section-paloise.com/",
+      "note": "Achetez uniquement sur la billetterie officielle du club.",
+      "club": "Section Paloise",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Marcel Roblin",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AStade_du_Hameau_Pau.jpg",
+        "src": "img/activites/PUF/section-paloise.jpg"
+      }
+    },
+    {
+      "id": "elan-bearnais",
+      "nom": "Match de l'Élan Béarnais (basket)",
+      "emoji": "🏀",
+      "type": "sport",
+      "quartier": "Palais des sports",
+      "lat": 43.3338,
+      "lng": -0.36754,
+      "prix": 20,
+      "prix_detail": [
+        [
+          "Billet de Betclic Élite (selon le match et la tribune)",
+          "≈ 12 à 40 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 20,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "duree": "2 h 30",
+      "moment": "Soirs de match, d'octobre à mai",
+      "enfants": true,
+      "texte": "Neuf fois champion de France, l'Élan Béarnais a révélé Tony Parker et Boris Diaw. Remonté en première division en 2026, le club joue au Palais des sports devant un public parmi les plus bruyants du basket français : un spectacle rapide et accessible, même sans connaître les règles.",
+      "site_officiel": "https://www.elan-bearnais.fr/",
+      "note": "Achetez sur la billetterie officielle du club.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Daxipedia",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A%C3%89lan_b%C3%A9arnais-Nanterre_92_2017-09-26.jpg",
+        "src": "img/activites/PUF/elan-bearnais.jpg"
+      }
+    },
+    {
+      "id": "eaux-vives",
+      "nom": "Rafting au stade d'eaux vives",
+      "emoji": "🚣",
+      "type": "sport",
+      "quartier": "Stade d'eaux vives (Bizanos)",
+      "lat": 43.2869,
+      "lng": -0.35902,
+      "prix": 25,
+      "prix_detail": [
+        [
+          "Descente en rafting ou hydrospeed",
+          "25 €"
+        ],
+        [
+          "Tarif réduit",
+          "22 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 25,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant, davantage l'été",
+      "duree": "2 h",
+      "moment": "De préférence d'avril à octobre ; réservez un créneau",
+      "enfants": false,
+      "texte": "À 5 minutes du centre, le stade d'eaux vives construit pour les grandes compétitions internationales de canoë-kayak offre des sensations de torrent de montagne sans quitter la ville : rafting, hydrospeed ou kayak, encadrés par des moniteurs, au pied du boulevard des Pyrénées.",
+      "site_officiel": "https://www.paupyrenees-stadeeauxvives.fr/",
+      "note": "Savoir nager est obligatoire ; un âge minimum s'applique selon l'activité.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "C1972",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AStade_d%27Eaux_Vives_Pau_Pyr%C3%A9n%C3%A9es.JPG",
+        "src": "img/activites/PUF/eaux-vives.jpg"
+      }
+    },
+    {
+      "id": "hippodrome",
+      "nom": "Courses à l'hippodrome",
+      "emoji": "🐎",
+      "type": "sortir",
+      "quartier": "Hippodrome du Pont-Long",
+      "lat": 43.3387,
+      "lng": -0.37981,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée et animations",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "3 h",
+      "moment": "Les jours de courses du meeting d'hiver, de décembre à février (midi et après-midi)",
+      "enfants": true,
+      "texte": "Depuis le XIXe siècle, l'hippodrome du Pont-Long est la capitale des courses d'obstacles en hiver : steeple-chases, haies et cross-country, les plus beaux sauts de France entre décembre et février. L'entrée est gratuite les jours de courses : on s'approche des chevaux au rond de présentation, on parie quelques euros et on vibre au passage des haies.",
+      "site_officiel": "https://www.hippodrome-pau.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Carte postale ancienne (Gallica, BnF)",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File%3APau_-_Hippodrome_-_Avant_la_Course_-_btv1b10562616z.jpg",
+        "src": "img/activites/PUF/hippodrome.jpg"
+      }
+    },
+    {
+      "id": "jurancon",
+      "nom": "Vignoble du Jurançon",
+      "emoji": "🍇",
+      "type": "balade",
+      "quartier": "Gan (à 15 min en voiture)",
+      "lat": 43.2376,
+      "lng": -0.38993,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Visite et dégustation à la cave des producteurs",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "sur_place",
+      "duree": "2 h",
+      "moment": "Du lundi au samedi, l'après-midi ; en octobre et novembre pour les vendanges tardives",
+      "enfants": false,
+      "texte": "Henri IV aurait été baptisé avec une goutte de Jurançon sur les lèvres. Sur les coteaux face aux Pyrénées, ce vignoble produit de grands blancs secs et moelleux. À Gan, la cave des producteurs propose visite et dégustation gratuites ; les domaines des alentours ouvrent aussi leurs chais.",
+      "site_officiel": "https://www.cavedejurancon.com/",
+      "note": "L'abus d'alcool est dangereux pour la santé : prévoyez un conducteur qui ne boit pas.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Capbourrut",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AVignoble_Juran%C3%A7on.jpg",
+        "src": "img/activites/PUF/jurancon.jpg"
+      }
+    },
+    {
+      "id": "lescar",
+      "nom": "Cité médiévale de Lescar",
+      "emoji": "⛪",
+      "type": "culture",
+      "quartier": "Lescar (à 15 min)",
+      "lat": 43.3331,
+      "lng": -0.4338,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Cathédrale et cité",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Tous les jours de 9 h à 18 h (cathédrale)",
+      "enfants": true,
+      "texte": "Première capitale du Béarn, Lescar domine la plaine depuis sa colline fortifiée. Sa cathédrale romane du XIIe siècle, la plus imposante du Béarn, cache une étonnante mosaïque où un chasseur unijambiste poursuit un sanglier, et les tombeaux des rois et reines de Navarre, ancêtres d'Henri IV.",
+      "site_officiel": "https://www.lescar.fr/",
+      "note": "Bus Idelis lignes 8 ou 12 depuis Pau, arrêt Jacques Monod.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Flo641",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACath%C3%A9drale_Notre-Dame_de_Lescar_3.JPG",
+        "src": "img/activites/PUF/lescar.jpg"
+      }
+    },
+    {
+      "id": "lourdes",
+      "nom": "Sanctuaires de Lourdes",
+      "emoji": "🕯️",
+      "type": "culture",
+      "quartier": "Lourdes (à 30 min en train)",
+      "lat": 43.0975,
+      "lng": -0.0583,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Sanctuaires",
+          "gratuit"
+        ],
+        [
+          "Train TER Pau – Lourdes",
+          "à part"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "Toute l'année ; la procession aux flambeaux a lieu chaque soir d'avril à octobre",
+      "enfants": true,
+      "texte": "À une demi-heure de train, l'un des plus grands lieux de pèlerinage du monde : la grotte de Massabielle, les basiliques superposées au bord du gave et, à la belle saison, la procession aux flambeaux qui illumine l'esplanade. Que l'on soit croyant ou non, l'atmosphère est saisissante.",
+      "site_officiel": "https://www.lourdes-france.com/",
+      "note": "La gare de Lourdes est à 15 minutes à pied des sanctuaires.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Roland Darré",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALourdes_Basilique_et_gave.jpg",
+        "src": "img/activites/PUF/lourdes.jpg"
+      }
+    },
+    {
+      "id": "betharram",
+      "nom": "Grottes de Bétharram",
+      "emoji": "🦇",
+      "type": "nature",
+      "quartier": "Lestelle-Bétharram (à 35 min en voiture)",
+      "lat": 43.1251,
+      "lng": -0.21263,
+      "prix": 17,
+      "prix_detail": [
+        [
+          "Adulte",
+          "17 €"
+        ],
+        [
+          "Enfant 4-12 ans",
+          "12 €"
+        ],
+        [
+          "Moins de 4 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 17,
+        "enfants": [
+          [
+            3,
+            0
+          ],
+          [
+            12,
+            12
+          ]
+        ]
+      },
+      "reservation": "conseille",
+      "duree": "1 h 30",
+      "moment": "De février à octobre (fermées en hiver) ; arrivez tôt l'été",
+      "enfants": true,
+      "texte": "Une descente au cœur de la montagne sur cinq étages de galeries : stalactites géantes, salles immenses, puis une traversée en barque sur une rivière souterraine et la sortie en petit train. Une visite spectaculaire et ludique, adorée des enfants.",
+      "site_officiel": "https://www.grottes-de-betharram.com/",
+      "note": "Fermées de novembre au début de février. Prévoyez une petite laine : il fait 13 °C sous terre.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Père Igor",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AGrottes_B%C3%A9tharram_2012-05-20_%2819%29.JPG",
+        "src": "img/activites/PUF/betharram.jpg"
+      }
+    },
+    {
+      "id": "artouste",
+      "nom": "Train d'Artouste",
+      "emoji": "🚞",
+      "type": "nature",
+      "quartier": "Vallée d'Ossau (à 1 h 15 en voiture)",
+      "lat": 42.8806,
+      "lng": -0.3915,
+      "prix": 34,
+      "prix_detail": [
+        [
+          "Télécabine + train aller-retour",
+          "30 à 38 € selon la formule"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 34,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant, une à deux semaines en juillet-août",
+      "duree": "Une demi-journée",
+      "moment": "De mai à début octobre, selon la neige ; partez le matin par beau temps",
+      "enfants": true,
+      "texte": "Le plus haut train touristique d'Europe : après une télécabine, un petit train serpente pendant 10 km à flanc de montagne, à près de 2 000 m d'altitude, jusqu'au lac d'Artouste. Vues vertigineuses sur la vallée d'Ossau, marmottes et isards : une sortie inoubliable en famille.",
+      "site_officiel": "https://www.artouste.fr/",
+      "note": "Réservez en ligne l'été : les places partent vite. Fermé de mi-octobre à mai.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Selmoval",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APetit_train_d%27Artouste_4.jpg",
+        "src": "img/activites/PUF/artouste.jpg"
+      }
+    },
+    {
+      "id": "bious-artigues",
+      "nom": "Lac de Bious-Artigues et pic du Midi d'Ossau",
+      "emoji": "⛰️",
+      "type": "nature",
+      "quartier": "Gabas, vallée d'Ossau (à 1 h 15 en voiture)",
+      "lat": 42.8772,
+      "lng": -0.4567,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Accès",
+          "gratuit"
+        ],
+        [
+          "Parking au bord du lac (été)",
+          "8 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "De mai à octobre, quand la route est ouverte ; le matin pour les reflets",
+      "enfants": true,
+      "texte": "Le pic du Midi d'Ossau, emblème du Béarn, se reflète dans les eaux turquoise du lac de Bious-Artigues. Depuis le parking, une balade facile fait le tour du lac ; les plus courageux montent aux lacs d'Ayous, l'une des randonnées les plus célèbres des Pyrénées.",
+      "site_officiel": "https://www.valleedossau-tourisme.com/",
+      "note": "La route n'est accessible qu'à la belle saison ; voiture indispensable.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Emmanuel Douze",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALac_de_Bious_Artigues-Ayous-Laruns-2358~2013_07_22.JPG",
+        "src": "img/activites/PUF/bious-artigues.jpg"
+      }
+    },
+    {
+      "id": "gourette",
+      "nom": "Ski à Gourette",
+      "emoji": "⛷️",
+      "type": "sport",
+      "quartier": "Gourette (à 1 h en voiture)",
+      "lat": 42.9605,
+      "lng": -0.3366,
+      "prix": 44,
+      "prix_detail": [
+        [
+          "Forfait journée adulte",
+          "≈ 44 €"
+        ],
+        [
+          "Forfait journée 5-17 ans",
+          "≈ 39 €"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 44,
+        "enfants": [
+          [
+            4,
+            0
+          ],
+          [
+            17,
+            39
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "Une journée",
+      "moment": "De décembre à fin mars, selon l'enneigement",
+      "enfants": true,
+      "texte": "À une heure de Pau, Gourette est la grande station de ski du Béarn : une trentaine de pistes entre 1 400 et 2 400 m, face au cirque de montagnes du col d'Aubisque. Ski, luge ou simple balade dans la neige : on peut déjeuner au soleil et être de retour en ville pour dîner.",
+      "site_officiel": "https://www.gourette.com/",
+      "note": "Forfaits moins chers en ligne ; location de matériel sur place.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Jerome Bon",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AStation_de_Gourette.jpg",
+        "src": "img/activites/PUF/gourette.jpg"
+      }
+    },
+    {
+      "id": "salies",
+      "nom": "Salies-de-Béarn",
+      "emoji": "🧂",
+      "type": "balade",
+      "quartier": "Salies-de-Béarn (à 50 min en voiture)",
+      "lat": 43.4733,
+      "lng": -0.9293,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Village",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "Une demi-journée",
+      "moment": "Toute l'année ; le marché a lieu le jeudi matin",
+      "enfants": true,
+      "texte": "La cité du sel : un village de maisons à colombages penchées sur le Saleys, des thermes Belle Époque et une source d'eau huit fois plus salée que la mer, qui fait la renommée du jambon de Bayonne. On flâne dans les ruelles avant de se baigner dans l'eau salée des thermes.",
+      "site_officiel": "https://www.tourisme-bearn-gaves.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "gael (Flickr)",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASalies-de-B%C3%A9arn_1.jpg",
+        "src": "img/activites/PUF/salies.jpg"
+      }
+    },
+    {
+      "id": "parachutistes",
+      "nom": "Musée des Parachutistes",
+      "emoji": "🪂",
+      "type": "culture",
+      "quartier": "Lons (nord de Pau)",
+      "lat": 43.3464,
+      "lng": -0.38701,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Entrée",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "L'après-midi en semaine, matin et après-midi le week-end",
+      "enfants": true,
+      "texte": "Pau est le berceau des parachutistes français. Ce musée gratuit, à l'entrée de l'École des troupes aéroportées, retrace leur histoire depuis 1945 : uniformes, avions, parachutes et récits de soldats, dans une mise en scène soignée qui passionne petits et grands.",
+      "site_officiel": "https://museedesparachutistes.com/",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Numéro 1963",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AJeep_mus%C3%A9e_pau.JPG",
+        "src": "img/activites/PUF/parachutistes.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "chateau",
+      "nom": "Quartier du Château – Hédas",
+      "lat": 43.2955,
+      "lng": -0.373,
+      "texte": "Le vieux Pau, autour du château et du ravin du Hédas : rues pavées, petites places et beaucoup des meilleures tables de la ville, tout à pied. Le meilleur choix pour un premier séjour, avec surtout des chambres d'hôtes et petits hôtels de charme."
+    },
+    {
+      "id": "centre",
+      "nom": "Centre – place Clemenceau",
+      "lat": 43.2958,
+      "lng": -0.3682,
+      "texte": "Le cœur commerçant, entre la place Clemenceau, les rues piétonnes et le boulevard des Pyrénées : le plus grand choix d'hôtels, à cinq minutes à pied du château, et le bus Fébus à la porte."
+    },
+    {
+      "id": "beaumont",
+      "nom": "Parc Beaumont",
+      "lat": 43.295,
+      "lng": -0.3615,
+      "texte": "Le Pau élégant de la Belle Époque, au bout du boulevard des Pyrénées : le parc, le palais Beaumont et le casino, avec les hôtels les plus chics de la ville. Calme, verdoyant et à quinze minutes à pied du château."
+    },
+    {
+      "id": "halles",
+      "nom": "Les Halles – Triangle",
+      "lat": 43.2988,
+      "lng": -0.37,
+      "texte": "Autour des Halles et de la place de la République, un quartier vivant et moins touristique, plein de bars et de petits restaurants. Hébergements souvent moins chers, à dix minutes à pied du château."
+    },
+    {
+      "id": "gare",
+      "nom": "Gare – bord du gave",
+      "lat": 43.2918,
+      "lng": -0.37,
+      "texte": "Juste sous le boulevard des Pyrénées, relié au centre par le funiculaire gratuit : pratique si vous arrivez en train ou si vous partez en excursion vers Lourdes et la montagne. Quelques hôtels simples et bon marché."
+    }
+  ],
+  "hotel_petit_prix_max": 80,
+  "restaurants": [
+    {
+      "id": "poulet-3-pattes",
+      "nom": "Le Poulet à 3 Pattes",
+      "emoji": "🐔",
+      "gamme": "petit",
+      "genre": "Brasserie avec vue sur les Pyrénées",
+      "quartier": "Boulevard des Pyrénées",
+      "adresse": "26 boulevard des Pyrénées, 64000 Pau",
+      "lat": 43.2936,
+      "lng": -0.371892,
+      "prix": "23 à 35 €",
+      "prix_min": 23,
+      "texte": "La terrasse la plus prisée de Pau, posée sur le boulevard face à la chaîne des Pyrénées. Courte carte maison qui change au fil des saisons et menu du jour à 23 € midi et soir, même le dimanche : la bonne affaire avec la plus belle vue de la ville.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, quelques jours avant pour la terrasse aux beaux jours",
+      "photo": {
+        "auteur": "Flo641",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABoulevard_des_Pyr%C3%A9n%C3%A9es_Pau_1.JPG",
+        "src": "img/restos/PUF/poulet-3-pattes.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "fiancee-desert",
+      "nom": "La Fiancée du Désert",
+      "emoji": "🧆",
+      "gamme": "petit",
+      "genre": "Cuisine libanaise et arménienne",
+      "quartier": "Quartier du Château",
+      "adresse": "21 rue Tran, 64000 Pau",
+      "lat": 43.2969,
+      "lng": -0.373215,
+      "prix": "15 à 25 €",
+      "prix_min": 15,
+      "texte": "Une adresse colorée et chaleureuse à deux pas du Hédas : falafels, mezzés, grillades, baklavas et loukoums faits maison, à déguster sur la terrasse couverte au milieu des plantes. Généreux et pas cher, très apprécié des Palois.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille pour le soir",
+      "photo": {
+        "auteur": "Tatakdh",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ANourriture_terreste_dans_un_restaurant_libanais%2C_quartie_des_Grottes_%C3%A0_Gen%C3%AAve_%28cropped%29.jpg",
+        "src": "img/restos/PUF/fiancee-desert.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "po-nouilles",
+      "nom": "Po-Nouilles",
+      "emoji": "🍜",
+      "gamme": "petit",
+      "genre": "Nouilles chinoises maison",
+      "quartier": "Centre – Bosquet",
+      "adresse": "24 rue Lamothe, 64000 Pau",
+      "lat": 43.2972,
+      "lng": -0.365625,
+      "prix": "16 à 24 €",
+      "prix_min": 16,
+      "texte": "Une petite salle de 14 couverts où l'on vient pour les nouilles tirées et les raviolis préparés sous vos yeux, avec des produits frais des Halles. Menu du midi à 15,90 € : simple, authentique et souvent complet.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille : très peu de places",
+      "photo": {
+        "auteur": "PenPineapplePinniped",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALamian_Noodle_Soup.jpg",
+        "src": "img/restos/PUF/po-nouilles.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "garage",
+      "nom": "Le Garage",
+      "emoji": "🍔",
+      "gamme": "petit",
+      "genre": "Pub et burgers maison",
+      "quartier": "Centre – Triangle",
+      "adresse": "47 rue Émile-Garet, 64000 Pau",
+      "lat": 43.2994,
+      "lng": -0.362989,
+      "prix": "17 à 30 €",
+      "prix_min": 17,
+      "texte": "Un ancien atelier mécanique devenu le pub le plus animé de Pau : néons, déco industrielle, musique rock, burgers maison généreux, fish and chips et bières pression. Formule plat-dessert-café à 17 € le midi, ambiance jusqu'à 2 h du matin.",
+      "reservation": "sur_place",
+      "reservation_delai": "réservation conseillée le week-end ; ouvert l'après-midi seulement le samedi et le dimanche",
+      "photo": {
+        "auteur": "Benoît Prieur",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADargett_Craft_Beer_-_hamburger_et_frites.JPG",
+        "src": "img/restos/PUF/garage.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "blend",
+      "nom": "Blend Café",
+      "emoji": "🥞",
+      "gamme": "petit",
+      "genre": "Brunch et café healthy",
+      "quartier": "Centre – Clemenceau",
+      "adresse": "8 rue Gambetta, 64000 Pau",
+      "lat": 43.2964,
+      "lng": -0.366054,
+      "prix": "12 à 23 €",
+      "prix_min": 12,
+      "texte": "Le repaire des amateurs de brunch en plein centre : bols d'açaï, pancakes, œufs pochés, avocado toasts et cafés de spécialité, avec des options sans gluten et vegan. Formules du midi de 12,50 à 20 €, brunch complet à 23 €.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation ; venez tôt le samedi",
+      "photo": {
+        "auteur": "Japanexperterna.se",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APlatt_brunch.jpg",
+        "src": "img/restos/PUF/blend.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "bistrot-halles",
+      "nom": "Le Bistrot des Halles",
+      "emoji": "🥘",
+      "gamme": "petit",
+      "genre": "Cuisine du marché",
+      "quartier": "Les Halles",
+      "adresse": "11 rue de la République, 64000 Pau",
+      "lat": 43.2981,
+      "lng": -0.3704,
+      "prix": "12 à 25 €",
+      "prix_min": 12,
+      "texte": "Face aux Halles de Pau, un mini-bistrot de 16 couverts qui cuisine ce que le marché offre le matin : croque-monsieur au confit de canard, côte de veau, tatin aux épices. Plat du jour à 12 €, menus jusqu'à 20 €, et tapas en musique le samedi midi.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille : ouvert le midi seulement, du mardi au samedi",
+      "photo": {
+        "auteur": "Ruth Hartnup",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACroque_Monsieur_and_salad_at_Paris_Bakery.jpg",
+        "src": "img/restos/PUF/bistrot-halles.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "omnivore",
+      "nom": "Omnivore",
+      "emoji": "🥗",
+      "gamme": "moyen",
+      "genre": "Bistronomie créative",
+      "quartier": "Place Gramont",
+      "adresse": "1 place Gramont, 64000 Pau",
+      "lat": 43.2965,
+      "lng": -0.373936,
+      "prix": "25 à 50 €",
+      "prix_min": 25,
+      "texte": "La table bistronomique la plus appréciée du centre, à deux minutes du château : une cuisine de saison inventive et très belle dans l'assiette, faite avec les producteurs du coin, et une jolie carte de vins bio et nature. Plats autour de 22 à 26 €.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, une semaine pour le samedi soir",
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Bib Gourmand Michelin 2026",
+      "photo": {
+        "auteur": "Flo641",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AArcades_de_la_Place_Gramont_Pau.JPG",
+        "src": "img/restos/PUF/omnivore.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "jumo",
+      "nom": "Jumo & Co",
+      "emoji": "🍰",
+      "gamme": "moyen",
+      "genre": "Bistrot-pâtisserie",
+      "quartier": "Quartier du Château",
+      "adresse": "6 rue Henri-IV, 64000 Pau",
+      "lat": 43.2947,
+      "lng": -0.371764,
+      "prix": "24 à 35 €",
+      "prix_min": 24,
+      "texte": "Pierre en cuisine, Carole en pâtisserie : un bistrot élégant près du château, où l'on vient pour le menu du jour à 24 € le midi, le menu du soir à 35 € le vendredi et le samedi, et un brunch gourmand le dimanche. Les desserts sont à la hauteur de la réputation de la maison.",
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant, par téléphone (6 personnes au plus)",
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Bib Gourmand Michelin 2026",
+      "photo": {
+        "auteur": "traaf",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATarte_Bourdaloue.jpg",
+        "src": "img/restos/PUF/jumo.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "pipelettes",
+      "nom": "Les Pipelettes",
+      "emoji": "🍽️",
+      "gamme": "moyen",
+      "genre": "Menus surprise du marché",
+      "quartier": "Centre – Clemenceau",
+      "adresse": "3 rue Valéry-Meunier, 64000 Pau",
+      "lat": 43.2961,
+      "lng": -0.366476,
+      "prix": "28 à 48 €",
+      "prix_min": 28,
+      "texte": "Une salle de 22 couverts dans une rue calme près de la place Clemenceau : la carte change chaque jour selon le marché, avec des associations originales et colorées. Menu à 28 € le midi, menu dégustation en quatre assiettes à 48 € le soir.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant pour le soir",
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin",
+      "photo": {
+        "auteur": "Snoopy 31",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFontaines_Place_Clemenceau_de_Pau.jpg",
+        "src": "img/restos/PUF/pipelettes.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "resto-dit-vin",
+      "nom": "Resto Dit Vin",
+      "emoji": "🍷",
+      "gamme": "moyen",
+      "genre": "Cuisine du terroir et vins de vignerons",
+      "quartier": "Quartier du Château",
+      "adresse": "8 rue de Foix, 64000 Pau",
+      "lat": 43.2949,
+      "lng": -0.372086,
+      "prix": "25 à 55 €",
+      "prix_min": 25,
+      "texte": "Une petite ruelle face à l'église Saint-Martin et 25 couverts : cuisine du terroir faite maison, servie avec des vins de producteurs choisis un à un (et vendus à emporter). Menu du midi en semaine à 25 €, carte de 16 à 55 €.",
+      "reservation": "indispensable",
+      "reservation_delai": "quelques jours avant",
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin",
+      "photo": {
+        "auteur": "Poudou99",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APau_-_2011-08-21_-_IMG_9074.jpg",
+        "src": "img/restos/PUF/resto-dit-vin.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "ossau",
+      "nom": "L'Ossau",
+      "emoji": "🍲",
+      "gamme": "moyen",
+      "genre": "Poule au pot et cuisine française",
+      "quartier": "Place Gramont",
+      "adresse": "32 rue Tran, 64000 Pau",
+      "lat": 43.2968,
+      "lng": -0.37406,
+      "prix": "30 à 60 €",
+      "prix_min": 30,
+      "texte": "Deux anciens du Mandarin Oriental Paris ont posé leurs couteaux près de la place Gramont. Leur poule au pot, le plat d'Henri IV, est devenue la spécialité qu'on vient goûter à Pau. Entrées de 14 à 17 €, plats de 18 à 45 €.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant ; ouvert du lundi au vendredi seulement",
+      "photo": {
+        "auteur": "Benjamí Villoslada Gil",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APoule_au_pot.jpg",
+        "src": "img/restos/PUF/ossau.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "canard-royal",
+      "nom": "Le Canard Royal",
+      "emoji": "🦆",
+      "gamme": "moyen",
+      "genre": "Recettes de canard du Sud-Ouest",
+      "quartier": "Quartier du Château",
+      "adresse": "13 rue du Moulin, 64000 Pau",
+      "lat": 43.2949,
+      "lng": -0.374104,
+      "prix": "25 à 46 €",
+      "prix_min": 25,
+      "texte": "Le canard sous toutes ses formes, comme on l'aime dans le Sud-Ouest : foie gras, magret, confit, recettes plus créatives et un plateau royal à partager (un demi-canard par personne). Une table chaleureuse du quartier du château, ouverte le soir.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille ; ouvert le soir du lundi au samedi",
+      "photo": {
+        "auteur": "Pierre LANNES",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMagret_de_canard_dans_un_restaurant_de_Castera-Verduzan.jpg",
+        "src": "img/restos/PUF/canard-royal.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "maynats",
+      "nom": "Maynats",
+      "emoji": "🍽️",
+      "gamme": "haut",
+      "genre": "Gastronomie au pied du funiculaire",
+      "quartier": "Gare – funiculaire",
+      "adresse": "24 avenue Gaston-Lacoste, 64000 Pau",
+      "lat": 43.2923,
+      "lng": -0.36873,
+      "prix": "45 à 95 €",
+      "prix_min": 45,
+      "texte": "La grande table de Pau, face à la gare et au pied du funiculaire : Gautier Alvarez y signe une cuisine précise et pleine de contrastes, avec des produits choisis chez les meilleurs producteurs. Menu du midi à 45 €, menus de cinq à sept services de 79 à 95 €.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines avant",
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin et le Gault&Millau",
+      "photo": {
+        "auteur": "MOSSOT",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APau_-_Funiculaire_-2.jpg",
+        "src": "img/restos/PUF/maynats.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "interprete",
+      "nom": "L'Interprète",
+      "emoji": "🍷",
+      "gamme": "haut",
+      "genre": "Bistronomie de sauces et condiments",
+      "quartier": "Centre – Clemenceau",
+      "adresse": "8 rue des Orphelines, 64000 Pau",
+      "lat": 43.2951,
+      "lng": -0.366726,
+      "prix": "30 à 68 €",
+      "prix_min": 30,
+      "texte": "Une cuisine brute mais très gourmande, qui se distingue par ses sauces, ses condiments et ses présentations, dans un décor chic en bois de manguier. Menu du marché à 30 € le midi, menu en quatre temps à 49 €, menus du soir à 58 et 68 €.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant",
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin",
+      "photo": {
+        "auteur": "Gzen92",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMenu_gastronomique_-_Plat_%281%29.jpg",
+        "src": "img/restos/PUF/interprete.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "paute",
+      "nom": "Paute",
+      "emoji": "🍴",
+      "gamme": "haut",
+      "genre": "Cuisine canaille au Hédas",
+      "quartier": "Hédas",
+      "adresse": "1 rue du Hédas, 64000 Pau",
+      "lat": 43.2966,
+      "lng": -0.37157,
+      "prix": "28 à 63 €",
+      "prix_min": 28,
+      "texte": "26 couverts nichés au fond du Hédas, à 100 m du château : une cuisine « canaille », gourmande et sans chichis, uniquement avec des produits de saison. Menu à 28 € le midi ; le soir, quatre plats à 49 € ou six plats à 63 €.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant ; fermé le week-end",
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Sélectionné par le guide Michelin",
+      "photo": {
+        "auteur": "Flo641",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AH%C3%A9das_Pau_6.JPG",
+        "src": "img/restos/PUF/paute.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "jeu-de-paume",
+      "nom": "Le Jeu de Paume",
+      "emoji": "🎾",
+      "gamme": "haut",
+      "genre": "Grande table d'hôtel face au parc Beaumont",
+      "quartier": "Parc Beaumont",
+      "adresse": "1 avenue Édouard-VII, 64000 Pau",
+      "lat": 43.2973,
+      "lng": -0.359362,
+      "prix": "74 à 104 €",
+      "prix_min": 74,
+      "texte": "Le restaurant de l'hôtel Parc Beaumont, palace contemporain face au parc : Alexandre Paget, maître restaurateur, y met en scène les produits du terroir béarnais. Menu « Jeu, set et match » à 74 €, menu découverte « Grand Chelem » à 104 €, terrasse aux beaux jours.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant ; ouvert le soir et le dimanche midi",
+      "photo": {
+        "auteur": "Flo641",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AH%C3%B4tel_Parc_Beaumont_Pau.JPG",
+        "src": "img/restos/PUF/jeu-de-paume.jpg"
+      }
+    },
+    {
+      "id": "ardoise",
+      "nom": "L'Ardoise",
+      "emoji": "🍽️",
+      "gamme": "haut",
+      "genre": "Cuisine moderne de saison",
+      "quartier": "Centre – Lawrance",
+      "adresse": "3 rue Viard, 64000 Pau",
+      "lat": 43.3024,
+      "lng": -0.373526,
+      "prix": "34 à 70 €",
+      "prix_min": 34,
+      "texte": "Une petite salle de 25 couverts où tout est fait maison, des pains aux pâtisseries : une cuisine moderne, soignée et de saison, qui privilégie les produits locaux. Menu à 34 €, carte de 45 à 70 €.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant ; fermé le lundi et le mardi",
+      "photo": {
+        "auteur": "Gzen92",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMenu_gastronomique_-_Dessert_%281%29.jpg",
+        "src": "img/restos/PUF/ardoise.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "arraditz",
+      "nom": "Arraditz",
+      "emoji": "🏰",
+      "gamme": "haut",
+      "genre": "Gastronomie au pied des remparts",
+      "quartier": "Lescar (à 15 min)",
+      "adresse": "2 rue Cachau, 64230 Lescar",
+      "lat": 43.3325,
+      "lng": -0.436936,
+      "prix": "49 à 96 €",
+      "prix_min": 49,
+      "texte": "Au pied des remparts de la cité médiévale de Lescar, Olivier Nicolau (en cuisine) et Karine (en pâtisserie), formés chez de grands chefs, marient cuisine moderne et produits du Béarn. Menus de 49 à 86 € en trois, quatre ou six services : une belle sortie à 15 minutes de Pau.",
+      "reservation": "indispensable",
+      "reservation_delai": "une semaine avant, par téléphone ou en ligne",
+      "photo": {
+        "auteur": "Capbourrut",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AVue_depuis_les_remparts_de_Lescar.jpg",
+        "src": "img/restos/PUF/arraditz.jpg",
+        "illustration": true
+      }
+    }
+  ]
+}

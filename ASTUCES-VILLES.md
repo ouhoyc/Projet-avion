@@ -419,3 +419,8 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
 ## Monastir (MIR, 07/12/2026)
 - Wanderlog maigre (`geoCategory/79488`, 94 lieux) et Google Maps en vue limitée (notes sans nombre d'avis) ; Restaurant Guru, TripAdvisor et le site Hilton bloqués (403/captcha). Ce qui marche : pages Glovo (`glovoapp.com/tn/fr/monastir/<nom>-mst`, lien « Commander » de la fiche Google) pour menus et prix, pages restaurants d'ArrivalGuides, lepiratemonastir.com (menus 40/69/130 DT, fermé le lundi). Pas d'Apify (destination moyenne). Haut de gamme calibré local (12-40 €), comme Djerba.
 - Musées tunisiens : nouvelle grille au 01/04/2026 (catégorie A 30 DT, B 20 DT puis 30 DT au 01/01/2027 : El Jem, Kairouan, Carthage ; C 10 ; D 8 ; E 5). Palais de Skanes (Beït Bourguiba) en travaux (appel d'offres avril 2026) : pas mis. usmonastir.com ne répond pas.
+
+## Pau (PUF, 07/12/2026)
+- tourisme64.com (Pyrénées-Atlantiques) se lit par `curl` : prix, horaires et positions GPS de presque tous les lieux (château, Bétharram, train d'Artouste, eaux vives…). Tarifs du château : chateau-pau.fr/musees-napoleonien-africain/tarifs. Musée des Beaux-Arts fermé jusqu'au 16/12/2026, musée Bernadotte fermé temporairement.
+- Wanderlog : départ `geoCategory/208149` (+ 199011), C = 4,336. Michelin refusé d'ici (403 / 202 vide) : Bib Gourmand 2026 du Béarn (Jumo & Co, Omnivore) lus dans la presse (presselib, 10/02/2026).
+- Commons : API en « 429 », recherche HTML (`ns6=1`) + `thumb.php`. Sur la page `File:`, remplacer `&#95;` par `_` avant de lire l'auteur et la licence. Pas de photo libre du petit train : activité retirée. Pas d'Apify (petite ville).
