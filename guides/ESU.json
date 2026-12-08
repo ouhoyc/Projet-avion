@@ -1,0 +1,1203 @@
+{
+ "city_code": "ESU",
+ "ville": "Essaouira",
+ "statut": "préparé en autonomie, prix relevés le 08/12/2026 (1 € ≈ 10,8 dirhams)",
+ "verifie_le": "2026-12-08",
+ "avant_de_partir": "Passeport obligatoire, valable pendant tout le séjour, y compris pour les enfants : la carte d'identité ne suffit pas. Pas de visa jusqu'à 3 mois. À l'arrivée, vérifiez que la police a bien tamponné votre passeport.",
+ "transport": "le petit taxi",
+ "transport_loin": "un grand taxi depuis Bab Doukkala ou une excursion organisée",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "activites": [
+  {
+   "id": "skala-ville",
+   "nom": "Les remparts de la Skala de la Ville",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Médina",
+   "lat": 31.514803,
+   "lng": -9.772269,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Chemin de ronde et canons",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "En fin de journée : le soleil se couche dans l'océan, juste en face des canons",
+   "enfants": true,
+   "texte": "Une longue terrasse fortifiée posée sur les rochers, avec sa rangée de canons de bronze pointés vers l'Atlantique et les vagues qui explosent en contrebas. Le décor a servi de ville d'Astapor dans Game of Thrones, et c'est le meilleur endroit de la ville pour regarder le soleil plonger dans l'océan.",
+   "site_officiel": "https://whc.unesco.org/fr/list/753",
+   "badges": [
+    "tendance"
+   ],
+   "note": "Sous la Skala, dans les arcades, les ébénistes travaillent le thuya, le bois parfumé de la région : boîtes et plateaux à rapporter, à négocier sans gêne.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Asina Aurea",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Essaouira_-_Skala_de_la_ville_-_Chemin_de_ronde.jpg",
+    "src": "img/activites/ESU/skala-ville.jpg"
+   }
+  },
+  {
+   "id": "skala-port",
+   "nom": "La Skala du Port et la vue sur l'île de Mogador",
+   "emoji": "⚓",
+   "type": "culture",
+   "quartier": "Port",
+   "lat": 31.510048,
+   "lng": -9.77436,
+   "prix": 6,
+   "prix_detail": [
+    [
+     "Entrée (adulte étranger)",
+     "60 dirhams (≈ 6 €)"
+    ],
+    [
+     "Enfant de 7 à 13 ans",
+     "30 dirhams (≈ 3 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 6,
+    "enfants": [
+     [
+      6,
+      0
+     ],
+     [
+      13,
+      3
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "30 min",
+   "moment": "Le matin, quand les barques rentrent, ou au coucher du soleil",
+   "enfants": true,
+   "texte": "Le bastion du XVIIIe siècle qui garde l'entrée du port. On monte sur la plateforme crénelée pour une vue d'un côté sur la médina blanche, de l'autre sur des centaines de barques bleues et, au large, l'île de Mogador. Le cadrage le plus photographié d'Essaouira.",
+   "site_officiel": "https://e-services.minculture.gov.ma/fr/tickets/la-sqala-du-port",
+   "badges": [
+    "tendance"
+   ],
+   "note": "C'est le seul monument payant de la ville (tarifs du ministère de la Culture, octobre 2026) ; les remparts, portes et la kasbah sont gratuits.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Sarah ibtissam",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skala_du_Port,_Essaouira_in_2016.jpg",
+    "src": "img/activites/ESU/skala-port.jpg"
+   }
+  },
+  {
+   "id": "port",
+   "nom": "Le port de pêche et ses barques bleues",
+   "emoji": "🚤",
+   "type": "balade",
+   "quartier": "Port",
+   "lat": 31.509423,
+   "lng": -9.772801,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade sur le port",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Le matin vers 10-11 h, au retour des bateaux et pendant la criée",
+   "enfants": true,
+   "texte": "Le spectacle le plus vivant de la ville : des dizaines de barques bleu vif serrées les unes contre les autres, les filets qu'on répare sur les quais, les mouettes et la criée où se vendent sardines, dorades et araignées de mer. Un port qui travaille vraiment, à deux pas de la médina.",
+   "badges": [
+    "tendance"
+   ],
+   "note": "Aux stands de grillades du port, le poisson se choisit cru et se paie au poids : faites annoncer le prix au kilo avant la cuisson, c'est le seul piège.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "DimiTalen",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fishing_boats_in_the_port_of_Essaouira,_2008.jpg",
+    "src": "img/activites/ESU/port.jpg"
+   }
+  },
+  {
+   "id": "medina",
+   "nom": "Flâner dans la médina et ses souks",
+   "emoji": "🛍️",
+   "type": "balade",
+   "quartier": "Médina",
+   "lat": 31.514159,
+   "lng": -9.768566,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Médina classée UNESCO",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "2 à 3 h",
+   "moment": "Le matin pour les ruelles calmes, l'après-midi pour l'animation des souks",
+   "enfants": true,
+   "texte": "Une médina bâtie au cordeau au XVIIIe siècle, classée par l'UNESCO : murs blanchis à la chaux, volets bleus, arcades des souks aux épices et aux tapis, ateliers de bijoutiers et de marqueterie. Plus aérée et bien plus détendue que celle de Marrakech : ici, personne ne vous presse.",
+   "site_officiel": "https://whc.unesco.org/fr/list/753",
+   "note": "Les rabatteurs qui proposent de vous « guider » vers un restaurant ou une boutique touchent une commission : un « non merci » souriant suffit.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Bibobhj",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Souk_Essaouira.jpg",
+    "src": "img/activites/ESU/medina.jpg"
+   }
+  },
+  {
+   "id": "mellah",
+   "nom": "Le Mellah et ses synagogues",
+   "emoji": "🕍",
+   "type": "culture",
+   "quartier": "Mellah",
+   "lat": 31.51572,
+   "lng": -9.768006,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Quartier et synagogues Slat Lkahal et Haïm Pinto",
+     "gratuit (don apprécié)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "En semaine (le samedi, jour du chabbat, les synagogues reçoivent rarement les visiteurs)",
+   "enfants": true,
+   "texte": "L'ancien quartier juif, au nord de la médina : au XIXe siècle, la moitié de la ville était juive. On y découvre la synagogue Slat Lkahal, restaurée avec l'appui de l'UNESCO, et la maison-synagogue du rabbin Haïm Pinto, lieu de pèlerinage. Un quartier encore un peu abîmé, mais chargé d'histoire.",
+   "site_officiel": "https://whc.unesco.org/fr/list/753",
+   "note": "Aucun horaire n'est publié : frappez à la porte en semaine, un gardien ouvre souvent.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "TomiValny",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mellah_square_Essaouira.jpg",
+    "src": "img/activites/ESU/mellah.jpg"
+   }
+  },
+  {
+   "id": "bayt-dakira",
+   "nom": "Bayt Dakira, la Maison de la mémoire",
+   "emoji": "🕯️",
+   "type": "culture",
+   "quartier": "Médina",
+   "lat": 31.513408,
+   "lng": -9.771027,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "En semaine, en journée",
+   "enfants": true,
+   "texte": "Une ancienne synagogue restaurée et inaugurée par le roi en 2020, qui raconte la longue histoire commune des juifs et des musulmans d'Essaouira : photos de familles, costumes, musique et la salle de prière Slat Attia. Un lieu émouvant et unique au Maroc, plus de 120 000 visiteurs en 2025.",
+   "site_officiel": "https://www.essaouiramogador.org/",
+   "note": "Horaires non publiés (souvent fermé le samedi) : l'Association Essaouira-Mogador répond au +212 524 475 268.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Nassima Chahboun",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bayt_Dakira_Essaouira_07.jpg",
+    "src": "img/activites/ESU/bayt-dakira.jpg"
+   }
+  },
+  {
+   "id": "galeries",
+   "nom": "Les galeries d'art de la médina",
+   "emoji": "🎨",
+   "type": "culture",
+   "quartier": "Médina",
+   "lat": 31.513165,
+   "lng": -9.769447,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée des galeries",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "L'après-midi, entre deux balades",
+   "enfants": true,
+   "texte": "Essaouira est la ville des peintres : une école de peinture naïve et colorée y est née, portée par des artistes autodidactes. Les galeries de la médina, autour de la place Moulay Hassan et de la rue Skala, exposent toiles, sculptures et photos, et l'on y croise souvent les artistes eux-mêmes.",
+   "note": "Entrée libre ; les prix des œuvres se discutent comme ailleurs.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Belbaraka",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Une_galerie.JPG",
+    "src": "img/activites/ESU/galeries.jpg"
+   }
+  },
+  {
+   "id": "plage",
+   "nom": "La grande plage de la baie",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "Front de mer",
+   "lat": 31.507619,
+   "lng": -9.767197,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Plage et promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "2 h",
+   "moment": "À marée basse, quand le sable est immense ; l'été, le vent souffle fort l'après-midi",
+   "enfants": true,
+   "texte": "Une plage de sable de plusieurs kilomètres qui part des remparts et file vers les dunes de Diabat, longée par une promenade. On y marche, on y joue au foot avec les gamins du coin, on regarde les cerfs-volants des kitesurfeurs : la mer est fraîche toute l'année, mais le spectacle vaut le détour.",
+   "note": "Le vent (l'alizé) peut être très fort d'avril à août : prévoyez un coupe-vent, même en été.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Konuzelmann Thomas",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_Essaouira_finish.jpg",
+    "src": "img/activites/ESU/plage.jpg"
+   }
+  },
+  {
+   "id": "ile-mogador",
+   "nom": "Regarder l'île de Mogador et ses faucons",
+   "emoji": "🦅",
+   "type": "nature",
+   "quartier": "Front de mer",
+   "lat": 31.50089,
+   "lng": -9.766474,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Vue depuis la plage et la Skala",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "30 min",
+   "moment": "De mai à octobre pour les faucons d'Éléonore ; au coucher du soleil pour la lumière",
+   "enfants": true,
+   "texte": "Face à la ville, l'archipel de Mogador est une réserve naturelle fermée au public depuis 1980 : environ 1 500 couples de faucons d'Éléonore y nichent l'été. On l'admire depuis la plage, avec ses ruines et son phare, souvent dans la même image que les dromadaires qui longent l'eau.",
+   "site_officiel": "https://rsis.ramsar.org/ris/1469",
+   "note": "Le débarquement est interdit : refusez toute barque qui propose de vous y déposer.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Uploadalt",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mogador_island_from_Essaouira_beach.jpg",
+    "src": "img/activites/ESU/ile-mogador.jpg"
+   }
+  },
+  {
+   "id": "kitesurf",
+   "nom": "Cours de kitesurf dans la baie",
+   "emoji": "🪁",
+   "type": "sport",
+   "quartier": "Front de mer",
+   "lat": 31.497004,
+   "lng": -9.763216,
+   "prix": 61,
+   "prix_detail": [
+    [
+     "Cours collectif de 2 h (Explora)",
+     "660 dirhams (≈ 61 €)"
+    ],
+    [
+     "Cours particulier de 2 h",
+     "1 320 dirhams (≈ 122 €)"
+    ],
+    [
+     "Location pour les confirmés (demi-journée)",
+     "440 dirhams (≈ 41 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 61,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant, surtout l'été",
+   "duree": "2 h",
+   "moment": "D'avril à août, le matin pour débuter (le vent forcit l'après-midi)",
+   "enfants": false,
+   "texte": "Essaouira est la capitale africaine du vent : on compte 147 jours par an à plus de 15 nœuds. La baie, au fond de sable et sans rochers, est idéale pour apprendre avec un moniteur, et les confirmés filent vers les vagues de Sidi Kaouki ou de Moulay Bouzerktoune.",
+   "site_officiel": "https://explorawatersports.com/",
+   "note": "Tarifs relevés en octobre 2026 ; acompte de la moitié du prix à la réservation. Le windsurf et le wingfoil se pratiquent aux mêmes endroits.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Goldfinchshuffle",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kite_surfing,_Essaouira,_Morocco.jpg",
+    "src": "img/activites/ESU/kitesurf.jpg"
+   }
+  },
+  {
+   "id": "surf",
+   "nom": "Cours de surf",
+   "emoji": "🏄",
+   "type": "sport",
+   "quartier": "Front de mer",
+   "lat": 31.4985,
+   "lng": -9.764,
+   "prix": 30,
+   "prix_detail": [
+    [
+     "Cours collectif de 2 h, planche et combinaison comprises",
+     "330 dirhams (≈ 30 €)"
+    ],
+    [
+     "Enfant de 4 à 10 ans (2 h)",
+     "≈ 20 à 40 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 30,
+    "enfants": [
+     [
+      3,
+      0
+     ],
+     [
+      10,
+      20
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "duree": "2 h",
+   "moment": "D'octobre à avril, quand la houle est là et le vent retombé",
+   "enfants": true,
+   "texte": "Les vagues courtes de la baie sont parfaites pour tenir debout sur sa première planche, et les écoles sont installées directement sur la plage. Ceux qui progressent vont à Sidi Kaouki, à 25 min, ou à Imsouane, la vague la plus longue du Maroc.",
+   "site_officiel": "https://explorawatersports.com/",
+   "note": "L'eau reste fraîche (17 à 21 °C) : la combinaison est fournie avec le cours.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Goldfinchshuffle",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Surf_lesson,_Essaouira,_Morocco.jpg",
+    "src": "img/activites/ESU/surf.jpg"
+   }
+  },
+  {
+   "id": "cheval",
+   "nom": "Balade à cheval ou à dromadaire sur la plage",
+   "emoji": "🐎",
+   "type": "nature",
+   "quartier": "Diabat",
+   "lat": 31.4817,
+   "lng": -9.765319,
+   "prix": 23,
+   "prix_detail": [
+    [
+     "Cheval, 1 h avec guide",
+     "20 à 35 € (≈ 23 € en moyenne)"
+    ],
+    [
+     "Dromadaire, 1 h",
+     "200 dirhams (≈ 19 €)"
+    ],
+    [
+     "Supplément coucher de soleil",
+     "5 à 10 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 23,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "duree": "1 à 2 h",
+   "moment": "Le matin, ou 2 h avant le coucher du soleil (17 h 40 en décembre, 19 h 50 fin juin)",
+   "enfants": true,
+   "texte": "Galoper sur une plage sans fin, entre les dunes de Diabat, la forêt d'eucalyptus et l'océan, avec l'île de Mogador en toile de fond : la sortie la plus magique d'Essaouira. Les écuries de Diabat viennent vous chercher à l'hôtel, et l'on peut aussi choisir le pas tranquille d'un dromadaire.",
+   "site_officiel": "https://essaouira.org/activites/cheval-dromadaire",
+   "note": "Faites écrire le prix et la durée avant de partir. Les débutants sont acceptés, avec un guide à côté.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Viault",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Essaouira_690.JPG",
+    "src": "img/activites/ESU/cheval.jpg"
+   }
+  },
+  {
+   "id": "diabat",
+   "nom": "Diabat, le fortin englouti et la légende de Jimi Hendrix",
+   "emoji": "🏚️",
+   "type": "balade",
+   "quartier": "Diabat",
+   "lat": 31.489015,
+   "lng": -9.7757,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Plage et ruines",
+     "gratuit"
+    ],
+    [
+     "Petit taxi depuis la médina",
+     "≈ 30 à 50 dirhams (3 à 5 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "À marée basse, et avant le coucher du soleil",
+   "enfants": true,
+   "texte": "Au bout de la plage, les ruines du Bordj El Berod, un fortin du XVIIIe siècle à moitié avalé par le sable et les vagues : une image irréelle. Derrière, le village de Diabat entretient la légende du passage de Jimi Hendrix en 1969, et ses dunes offrent la plus belle vue sur la baie.",
+   "note": "On y va à pied par la plage (1 h) à marée basse, ou en petit taxi (7 min). Le passage de l'oued Ksob est impossible à marée haute.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "MyName (Nick Barnes)",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordj_el_Berod.jpg",
+    "src": "img/activites/ESU/diabat.jpg"
+   }
+  },
+  {
+   "id": "hammam",
+   "nom": "Hammam et gommage",
+   "emoji": "🧖",
+   "type": "bains",
+   "quartier": "Médina",
+   "lat": 31.5149835,
+   "lng": -9.7700835,
+   "prix": 28,
+   "prix_detail": [
+    [
+     "Hammam dans un spa de riad",
+     "250 à 450 dirhams (≈ 23 à 42 €)"
+    ],
+    [
+     "Gommage de 40 min à l'Heure Bleue Palais",
+     "450 dirhams (≈ 42 €)"
+    ],
+    [
+     "Hammam de quartier (sans soins)",
+     "quelques dirhams, gommage en plus"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 28,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "duree": "1 h à 1 h 30",
+   "moment": "En fin de journée, surtout quand le vent souffle",
+   "enfants": false,
+   "texte": "Le rituel marocain : bain de vapeur, savon noir, gommage énergique au gant kessa, puis enveloppement au rhassoul ou massage à l'huile d'argan. Dans les spas des riads de la médina, la salle est chauffée pour vous seuls ; un vrai moment de calme après une journée de vent.",
+   "site_officiel": "https://essaouira.org/activites/hammam-spa",
+   "note": "Dans un hammam de quartier, apportez savon noir, gant et serviette ; hommes et femmes ont des horaires ou des portes séparés.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "R Prazeres",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hammam_Saffarin_20260705_114042.jpg",
+    "src": "img/activites/ESU/hammam.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "sidi-kaouki",
+   "nom": "Journée à Sidi Kaouki",
+   "emoji": "🌊",
+   "type": "plage",
+   "quartier": "Sidi Kaouki",
+   "lat": 31.3492461,
+   "lng": -9.7977507,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Grand taxi collectif aller-retour depuis Bab Doukkala",
+     "≈ 40 à 50 dirhams (≈ 4 €)"
+    ],
+    [
+     "Grand taxi entier (aller)",
+     "≈ 150 dirhams (≈ 14 €)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "une journée",
+   "moment": "Toute l'année ; d'octobre à avril pour les vagues",
+   "enfants": true,
+   "texte": "Un village de surfeurs à 26 km au sud : une plage sauvage de plus de 2 km, le marabout blanc posé sur les rochers, quelques cafés et des écoles de surf. On y vient pour les vagues, une balade à cheval ou simplement pour un après-midi loin de tout.",
+   "note": "Baignade déconseillée (courants, pas de poste de secours). Prix du grand taxi estimé : il n'existe pas de tarif officiel, mettez-vous d'accord avant de monter.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Goldfinchshuffle",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sidi_Kaouki,_Morocco.jpg",
+    "src": "img/activites/ESU/sidi-kaouki.jpg"
+   }
+  },
+  {
+   "id": "imsouane",
+   "nom": "Excursion à Imsouane, la vague la plus longue du Maroc",
+   "emoji": "🏄‍♂️",
+   "type": "nature",
+   "quartier": "Imsouane",
+   "lat": 30.841899,
+   "lng": -9.819964,
+   "prix": 80,
+   "prix_detail": [
+    [
+     "Journée surf avec cours de 2 h et transport (Ocean Vibes, 2 personnes min.)",
+     "≈ 80 €"
+    ],
+    [
+     "En voiture de location",
+     "1 h 35 de route"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 80,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant",
+   "duree": "une journée",
+   "moment": "De novembre à mars pour la houle ; octobre pour débuter",
+   "enfants": false,
+   "texte": "À 99 km au sud, un petit port de pêche posé au bord d'une baie où déroule une vague qui semble ne jamais finir : les surfeurs y glissent plusieurs centaines de mètres. Même sans surfer, le village, ses barques et ses couchers de soleil valent la route.",
+   "site_officiel": "https://essaouira.org/visiter/plages/imsouane-baie",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Cravengo",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Imsouane_-_Imsouane_Bay_-_20220325184122.jpg",
+    "src": "img/activites/ESU/imsouane.jpg"
+   }
+  },
+  {
+   "id": "argan",
+   "nom": "Les coopératives d'huile d'argan",
+   "emoji": "🌳",
+   "type": "culture",
+   "quartier": "Ounagha",
+   "lat": 31.532276,
+   "lng": -9.5933253,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Visite et dégustation",
+     "gratuit"
+    ],
+    [
+     "Taxi à la course depuis Essaouira",
+     "à négocier (≈ 20 km)"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "En matinée, sur la route de Marrakech",
+   "enfants": true,
+   "texte": "L'arganier ne pousse qu'ici, dans le sud-ouest du Maroc. Sur la route d'Ounagha, des femmes concassent encore les noix à la main avant de presser l'huile, alimentaire ou cosmétique, et l'amlou, la pâte d'amande, d'argan et de miel. On repart avec la vraie huile, labellisée IGP « Argane ».",
+   "site_officiel": "https://essaouira.org/visiter/artisanat-shopping/cooperatives-argan-ounagha",
+   "note": "Beaucoup de « coopératives » de bord de route sont des boutiques : demandez à voir l'atelier. Les chèvres perchées dans les arbres sont souvent installées là pour les photos payantes.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Catalin Dordea",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Argan_Oil_Cooperative_02.jpg",
+    "src": "img/activites/ESU/argan.jpg"
+   }
+  },
+  {
+   "id": "gnaoua",
+   "nom": "Le Festival Gnaoua et Musiques du Monde",
+   "emoji": "🥁",
+   "type": "sortir",
+   "quartier": "Médina",
+   "lat": 31.511608,
+   "lng": -9.771877,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Grandes scènes en plein air",
+     "gratuit"
+    ],
+    [
+     "Concerts intimistes (Dar Souiri, Borj Bab Marrakech)",
+     "250 à 600 dirhams (≈ 23 à 55 €) en 2026"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "des mois à l'avance pour l'hôtel ; quelques semaines pour les concerts payants",
+   "duree": "1 à 3 soirées",
+   "moment": "Du 24 au 26 juin 2027 seulement",
+   "enfants": true,
+   "texte": "Chaque fin juin, Essaouira devient la capitale mondiale de la musique gnaoua, ces chants transe des descendants d'esclaves d'Afrique de l'Ouest, mêlés au jazz et aux musiques du monde : 460 artistes, des scènes gratuites sur la place Moulay Hassan et sur la plage, et toute la ville qui danse jusqu'au bout de la nuit.",
+   "site_officiel": "https://www.festival-gnaoua.net/",
+   "note": "Hors festival, on entend des maâlems gnaoua dans certains cafés et riads de la médina le soir.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Magharebia",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_festival_gnaoui_favorise_louverture_et_la_tol%C3%A9rance_(7851916574).jpg",
+    "src": "img/activites/ESU/gnaoua.jpg"
+   }
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "medina",
+   "nom": "Médina et kasbah",
+   "lat": 31.5128,
+   "lng": -9.7705,
+   "texte": "Le cœur de la ville, entre la place Moulay Hassan et les remparts : riads de charme avec terrasse sur les toits, tout se fait à pied, du port aux souks. Les ruelles sont piétonnes : on vous aidera à porter les bagages depuis la porte."
+  },
+  {
+   "id": "mellah",
+   "nom": "Mellah et Bab Doukkala",
+   "lat": 31.5158,
+   "lng": -9.7685,
+   "texte": "Le nord de la médina, plus authentique et plus calme, près de la gare des grands taxis : riads souvent moins chers et maisons avec vue sur l'océan, à 10 min à pied de la place."
+  },
+  {
+   "id": "front-de-mer",
+   "nom": "Front de mer et baie",
+   "lat": 31.5035,
+   "lng": -9.7625,
+   "texte": "Le long de l'avenue Mohammed V, face à la plage : grands hôtels avec piscine, écoles de kite et de surf au pied de l'hôtel, et la médina à 15-20 min à pied par la promenade."
+  },
+  {
+   "id": "nouvelle-ville",
+   "nom": "Nouvelle ville",
+   "lat": 31.5065,
+   "lng": -9.757,
+   "texte": "Les quartiers modernes derrière la plage, où vivent les Souiris : appartements et hôtels récents à petits prix, cafés et boulangeries de quartier, à 10 min de petit taxi de la médina."
+  },
+  {
+   "id": "diabat",
+   "nom": "Diabat",
+   "lat": 31.4817,
+   "lng": -9.7653,
+   "texte": "Le village au sud de la baie, entre dunes, forêt et golf : maisons d'hôtes et hôtels au calme, idéals pour les cavaliers et les kitesurfeurs, mais il faut un petit taxi (7 min) pour rejoindre la médina."
+  }
+ ],
+ "hotel_petit_prix_max": 60,
+ "restaurants": [
+  {
+   "id": "fishburger",
+   "nom": "Fishburger Essaouira",
+   "emoji": "🍔",
+   "gamme": "petit",
+   "genre": "Burger de poisson du port",
+   "quartier": "Médina",
+   "adresse": "1 rue de Tanger",
+   "lat": 31.5141683,
+   "lng": -9.7683327,
+   "prix": "5 à 10 €",
+   "prix_min": 5,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le snack le plus couru de la médina : un burger au filet de poisson pêché le matin, pané minute, avec frites ou patatas bravas. Simple, frais et pas cher, avec plus de 2 800 avis enthousiastes : l'adresse que tous les voyageurs se refilent.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; un peu d'attente aux heures de pointe",
+   "photo": {
+    "auteur": "Kurtkaiser",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACheeseburger_and_fries_2.jpg",
+    "src": "img/restos/ESU/fishburger.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "triskala",
+   "nom": "Triskala",
+   "emoji": "🥗",
+   "gamme": "petit",
+   "genre": "Cuisine du marché végétarienne et poisson",
+   "quartier": "Médina",
+   "adresse": "58 rue Touahen",
+   "lat": 31.5149259,
+   "lng": -9.7715653,
+   "prix": "8 à 14 €",
+   "prix_min": 8,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un café-restaurant bohème caché dans une ruelle près des remparts : bougies, portraits de légendes du rock aux murs, musique douce et une carte qui change chaque jour, avec beaucoup de légumes, du poisson, du pain maison et des cocktails bio. Le repaire des voyageurs et des artistes de passage.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; le soir à partir de 18 h 30",
+   "photo": {
+    "auteur": "PizzaMan",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BuddhaBowlLot.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/triskala.jpg"
+   }
+  },
+  {
+   "id": "mandala",
+   "nom": "Mandala Society",
+   "emoji": "🥑",
+   "gamme": "petit",
+   "genre": "Brunch et cuisine saine",
+   "quartier": "Médina",
+   "adresse": "Avenue de l'Istiqlal",
+   "lat": 31.5134268,
+   "lng": -9.7690048,
+   "prix": "9 à 15 €",
+   "prix_min": 9,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le brunch d'Essaouira : bols colorés, jus frais, pancakes, avocado toasts et bon café dans une grande salle lumineuse au décor bohème. Ouvert du matin au soir, c'est aussi l'adresse la plus photographiée de la médina.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; arriver avant 11 h le week-end",
+   "photo": {
+    "auteur": "Jon Mountjoy",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eggs_Benedict-01-cropped.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/mandala.jpg"
+   }
+  },
+  {
+   "id": "dolcefreddo",
+   "nom": "Dolcefreddo",
+   "emoji": "🍨",
+   "gamme": "petit",
+   "genre": "Glaces artisanales et cuisine italienne",
+   "quartier": "Nouvelle ville",
+   "adresse": "812 Lotissement, près de la plage",
+   "lat": 31.5040625,
+   "lng": -9.7578125,
+   "prix": "3 à 12 €",
+   "prix_min": 3,
+   "badges": [],
+   "texte": "Une cuisinière italienne aux fourneaux : gnocchis et pâtes maison de midi à 17 h, puis place aux glaces artisanales et aux cafés jusqu'au soir. La pause gourmande parfaite en revenant de la plage.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; cuisine de 12 h à 17 h",
+   "photo": {
+    "auteur": "Juan Emilio Prades Bel",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helado_de_turr%C3%B3n.jpg",
+    "src": "img/restos/ESU/dolcefreddo.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "khmissa",
+   "nom": "Khmissa",
+   "emoji": "🍲",
+   "gamme": "petit",
+   "genre": "Couscous et cuisine marocaine familiale",
+   "quartier": "Médina",
+   "adresse": "1 rue Zayan",
+   "lat": 31.5139815,
+   "lng": -9.7705381,
+   "prix": "7 à 12 €",
+   "prix_min": 7,
+   "badges": [],
+   "texte": "Une petite salle où des cuisinières préparent couscous, tajines, soupe de poisson et samoussas comme à la maison. L'une des adresses les mieux notées de la ville, pour des prix restés très doux : arrivez tôt, les tables partent vite.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation ; arriver à l'ouverture (18 h 30) le soir",
+   "photo": {
+    "auteur": "Ifni95",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tajine_Djaj_zitoune_maroc.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/khmissa.jpg"
+   }
+  },
+  {
+   "id": "cafe-esprit",
+   "nom": "Café L'Esprit",
+   "emoji": "☕",
+   "gamme": "petit",
+   "genre": "Café et terrasse face à la zaouïa",
+   "quartier": "Médina",
+   "adresse": "32 rue Touahen",
+   "lat": 31.5153709,
+   "lng": -9.7707029,
+   "prix": "3 à 8 €",
+   "prix_min": 3,
+   "badges": [],
+   "texte": "Un petit café chaleureux face à la zaouïa Sidna Bilal, le sanctuaire des Gnaouas : bon café, thé à la menthe, jus frais et avocado toasts, sur une terrasse où les chats de la médina viennent faire la sieste. Le bon endroit pour une pause en regardant la ville vivre.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation",
+   "photo": {
+    "auteur": "Adam Harangozó",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mint_tea%2C_Marrakesh.jpg",
+    "src": "img/restos/ESU/cafe-esprit.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "dar-baba",
+   "nom": "Dar Baba Restaurant & More",
+   "emoji": "🍷",
+   "gamme": "moyen",
+   "genre": "Tapas méditerranéennes et cocktails",
+   "quartier": "Médina",
+   "adresse": "2 rue de Marrakech",
+   "lat": 31.5132208,
+   "lng": -9.770812,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Une maison de la médina transformée en restaurant festif : petites assiettes à partager (croquettes au citron confit, camembert rôti, poissons), plats italo-marocains et de vrais cocktails, chose rare dans la ville. Ambiance chaleureuse jusqu'à une heure du matin.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, surtout le week-end",
+   "photo": {
+    "auteur": "Tamorlan",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tapas_%28Tortilla-Pimiento%29.jpg",
+    "src": "img/restos/ESU/dar-baba.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "the-loft",
+   "nom": "The Loft",
+   "emoji": "🛋️",
+   "gamme": "moyen",
+   "genre": "Cuisine marocaine revisitée dans un décor vintage",
+   "quartier": "Médina",
+   "adresse": "5 rue Hajjali",
+   "lat": 31.5125088,
+   "lng": -9.7712172,
+   "prix": "14 à 20 €",
+   "prix_min": 14,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Meubles chinés, carreaux de ciment et lumière douce : le Loft revisite la cuisine marocaine avec finesse, avec une mention spéciale pour le poulpe et les encornets de la pêche locale. Une valeur sûre, citée par tous les guides, à deux pas de la place Moulay Hassan.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ; fermé le mardi",
+   "photo": {
+    "auteur": "Jon Lean",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moroccan_Tajine_with_peas_and_olives.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/the-loft.jpg"
+   }
+  },
+  {
+   "id": "ocean-vagabond",
+   "nom": "Ocean Vagabond",
+   "emoji": "🏄",
+   "gamme": "moyen",
+   "genre": "Cuisine méditerranéenne les pieds dans le sable",
+   "quartier": "Front de mer",
+   "adresse": "Boulevard Mohammed V, sur la plage",
+   "lat": 31.496628,
+   "lng": -9.763478,
+   "prix": "12 à 30 €",
+   "prix_min": 12,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Le QG des kitesurfeurs depuis des années : une grande terrasse sur la plage, des transats, des burgers de poisson, des salades et des pizzas, avec la baie et les voiles colorées en spectacle. Parfait pour un déjeuner après la balade sur le sable.",
+   "reservation": "sur_place",
+   "reservation_delai": "sans réservation le midi",
+   "photo": {
+    "auteur": "Simohnt",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Achakar_Sunset.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/ocean-vagabond.jpg"
+   }
+  },
+  {
+   "id": "seafood-corner",
+   "nom": "Seafood Corner",
+   "emoji": "🦐",
+   "gamme": "moyen",
+   "genre": "Poissons et fruits de mer",
+   "quartier": "Médina",
+   "adresse": "39 avenue de l'Istiqlal (1er étage)",
+   "lat": 31.5132668,
+   "lng": -9.7694199,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "badges": [],
+   "texte": "Une petite salle épurée à l'étage où le poisson du port arrive directement en cuisine : saint-pierre, lotte au safran, crevettes, avec une présentation très soignée. Une alternative plus calme et plus fine aux stands du port, à prix honnêtes.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Arnaud 25",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADorade_royale_grill%C3%A9e.jpg",
+    "src": "img/restos/ESU/seafood-corner.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "taverna-bolognese",
+   "nom": "Taverna Bolognese da Maurizio",
+   "emoji": "🍝",
+   "gamme": "moyen",
+   "genre": "Cuisine italienne",
+   "quartier": "Médina",
+   "adresse": "7 rue Youssef Ibn Tachfine",
+   "lat": 31.5142681,
+   "lng": -9.7693805,
+   "prix": "12 à 25 €",
+   "prix_min": 12,
+   "badges": [],
+   "texte": "Un vrai Italien de Bologne installé dans la médina : tagliatelles au ragù, lasagnes, pizzas et un verre de vin marocain. La pause idéale après quelques jours de tajines, dans une salle toujours pleine.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "CristianoMay",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APaccheri_rigati_al_rag%C3%B9_Napoletano.jpg",
+    "src": "img/restos/ESU/taverna-bolognese.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "la-licorne",
+   "nom": "La Licorne",
+   "emoji": "🥧",
+   "gamme": "moyen",
+   "genre": "Cuisine marocaine et française dans un décor cosy",
+   "quartier": "Médina",
+   "adresse": "26 rue Skala",
+   "lat": 31.5145018,
+   "lng": -9.7722021,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "badges": [],
+   "texte": "Une salle intime et chaleureuse de la rue Skala, tenue par une Française : mobilier en bois sculpté, tableaux aux murs et une cuisine qui marie recettes marocaines et françaises, légumes farcis, poissons et tajines. Une soirée douce, comme chez des amis.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ; le soir à partir de 19 h",
+   "photo": {
+    "auteur": "kochtopf",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pastilla_marocaine_recouverte_de_sucre_glace.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/la-licorne.jpg"
+   }
+  },
+  {
+   "id": "heure-bleue",
+   "nom": "Heure Bleue Palais",
+   "emoji": "👑",
+   "gamme": "haut",
+   "genre": "Gastronomie marocaine dans un palais",
+   "quartier": "Médina",
+   "adresse": "2 rue Ibn Batouta",
+   "lat": 31.5121132,
+   "lng": -9.765887,
+   "prix": "≈ 50 à 85 €",
+   "prix_min": 50,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Table d'un hôtel Relais & Châteaux",
+   "texte": "Le palace de la médina, un ancien palais à patio, colonnades et fontaines, reçoit aussi les non-résidents : cuisine marocaine raffinée au salon oriental, menu dégustation au homard, grill sur le toit-terrasse avec vue sur la ville. La table des grandes occasions.",
+   "reservation": "indispensable",
+   "reservation_delai": "la veille au moins (obligatoire pour les non-résidents)",
+   "photo": {
+    "auteur": "Solima arizo",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Couscous_marocain_avec_des_legumes.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/heure-bleue.jpg"
+   }
+  },
+  {
+   "id": "umia",
+   "nom": "Umia",
+   "emoji": "🍽️",
+   "gamme": "haut",
+   "genre": "Cuisine d'auteur",
+   "quartier": "Médina",
+   "adresse": "22 rue Skala",
+   "lat": 31.5132136,
+   "lng": -9.7725231,
+   "prix": "≈ 40 à 55 €",
+   "prix_min": 40,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La table la plus pointue d'Essaouira : une petite salle élégante rue Skala, une cuisine du marché précise (poisson du jour, bœuf Wellington devenu sa signature) et une belle carte de vins marocains. Il faut réserver, les tables sont rares.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant ; le soir seulement, fermé le mardi",
+   "photo": {
+    "auteur": "Wiki.cullin",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pan_seared_scallops_with_grilled_asparagus_fine_dining_appetizer.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/umia.jpg"
+   }
+  },
+  {
+   "id": "cle-de-voute",
+   "nom": "La Clé de Voûte",
+   "emoji": "🏛️",
+   "gamme": "haut",
+   "genre": "Cuisine créative franco-marocaine sous les voûtes",
+   "quartier": "Médina",
+   "adresse": "Rue Laâlouj",
+   "lat": 31.514375,
+   "lng": -9.7717584,
+   "prix": "≈ 20 à 35 €",
+   "prix_min": 20,
+   "badges": [],
+   "texte": "Une belle salle voûtée en pierre au cœur de la médina, où la cuisine marocaine rencontre la technique française : lotte du port, ravioles au crabe, burrata, desserts soignés. Une adresse chic sans être guindée, ouverte midi et soir.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ; paiement en espèces",
+   "photo": {
+    "auteur": "Askeja",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThana_Fine_Dining_plate.jpg",
+    "src": "img/restos/ESU/cle-de-voute.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "sirocco",
+   "nom": "Le Sirocco",
+   "emoji": "🎶",
+   "gamme": "haut",
+   "genre": "Franco-marocain et musique live",
+   "quartier": "Médina",
+   "adresse": "15 rue Ibn Rochd",
+   "lat": 31.5134547,
+   "lng": -9.7720044,
+   "prix": "≈ 25 à 35 €",
+   "prix_min": 25,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une institution de la médina, fidèle aux habitués comme aux voyageurs : cuisine franco-marocaine généreuse (tajine de la mer, pastilla, poissons, fondant au chocolat) et concerts dans une salle feutrée. On y passe la soirée entière.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Marco Almbauer",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moroccan_tajine_with_meat.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/sirocco.jpg"
+   }
+  },
+  {
+   "id": "caravane",
+   "nom": "Caravane Café",
+   "emoji": "🎭",
+   "gamme": "haut",
+   "genre": "Dîner dans une galerie d'art",
+   "quartier": "Médina",
+   "adresse": "2 bis rue Qadi Ayad",
+   "lat": 31.5133882,
+   "lng": -9.7687351,
+   "prix": "≈ 20 à 40 €",
+   "prix_min": 20,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "Un riad devenu galerie et restaurant, où chaque salle déborde d'œuvres d'art, de miroirs et de couleurs, avec des musiciens qui animent les soirées. La cuisine voyage du Maroc au reste du monde, accompagnée de bons cocktails ; le cadre, lui, est inoubliable.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, surtout les soirs de spectacle",
+   "photo": {
+    "auteur": "Petar Milošević",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oriental_hanging_lanterns._Souk_Haddadine%2C_Marrakech_Medina_%28%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF%D9%8A%D9%86_%D9%85%D8%B1%D8%A7%D9%83%D8%B4%29.jpg",
+    "src": "img/restos/ESU/caravane.jpg",
+    "illustration": true
+   }
+  },
+  {
+   "id": "zahras",
+   "nom": "Zahra's Grill Gastrobar",
+   "emoji": "🦞",
+   "gamme": "haut",
+   "genre": "Poissons grillés et cuisine espagnole",
+   "quartier": "Front de mer",
+   "adresse": "Rue Amira Lalla Meryem, Hôtel Riad Zahra",
+   "lat": 31.4990577,
+   "lng": -9.7616076,
+   "prix": "≈ 20 à 35 €",
+   "prix_min": 20,
+   "badges": [],
+   "texte": "La table d'un hôtel près de la plage, tenue par un patron espagnol : poissons et coquillages très frais à la plancha, paella de la mer et belle carte de vins marocains, autour de la piscine. Plus calme que la médina, idéal après une journée sur le sable.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille",
+   "photo": {
+    "auteur": "Makbula Nassar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A7%D9%8A%D9%8A%D8%A7_Paella.jpg",
+    "illustration": true,
+    "src": "img/restos/ESU/zahras.jpg"
+   }
+  }
+ ]
+}

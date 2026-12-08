@@ -450,3 +450,9 @@ Notes de terrain sorties de `CLAUDE.md` pour qu'il reste court. À lire seulemen
 - Pas de vol depuis Lyon ce jour-là (champ `ville`). Wanderlog géo 9720, départ `geoCategory/74305` (+ 104733, 20756) : 52 listes, 696 lieux, C ≈ 4,30. Google Maps (cookie SOCS) : Acqualavica, Gambero Pazzo et Munnu Arancinu fermés temporairement.
 - Prix : cathédrale sur `artecclesiae.it/catania/orari-tariffe` ; téléphérique sur `funiviaetna.com/es/2500m` ; parcs régionaux (théâtre antique, amphithéâtre) dans les articles de lasicilia.it. Beaucoup de sites italiens coupent la connexion avec `curl` : passer par WebFetch ou Playwright.
 - Commons : API en « 429 », mais la recherche HTML (`Special:Search&ns6=1`) et les vignettes 960 px de `thumb.wikimedia.org` passent. Apify lancé (grosse destination sicilienne, 0,48 $) ; Reddit en échec.
+
+## Essaouira (ESU, 08/12/2026)
+- **essaouira.org** (site local, pages datées et sourcées, lisible par `curl`) : prix des activités (kite, surf, cheval, hammam, Skala du Port), fermetures (musée Sidi Mohammed Ben Abdallah fermé), festivals. Pages listées dans `/visiter`, `/activites`, `/manger-sortir`.
+- Wanderlog géo 79319, départ `list/geoCategory/75341/restaurants` (+ 105769 activités) ; les listes traduites partagent le même numéro : dédoublonner par numéro, sinon des milliers de pages. 142 restaurants, C ≈ 4,38. Google Maps (cookie SOCS) : La Table by Madada, Retro Corner et La Coupole fermés temporairement. Pas de Michelin ni de Gault&Millau (le « Essaouira » de Gault&Millau est un restaurant parisien).
+- Prix des restaurants : restaurantguru.com via WebFetch (« Price range per person », un sur deux en 503). Commons : recherche HTML (`ns6=1`) sans souci ; l'API `extmetadata` répond « 429 » par vagues (attendre 30 s).
+

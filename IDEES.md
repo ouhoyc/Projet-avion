@@ -287,6 +287,17 @@ visibles via ?da=… (barre d'essai seulement dans ce cas) ; à supprimer une fo
 
 ## Fait
 
+- ✅ (08/12/2026) **Page guide d'Essaouira** (`guides/ESU.json`, `transport` = « le petit taxi », `transport_loin` = grand taxi), préparée en autonomie :
+  18 activités (Skala de la Ville, Skala du Port 60 DH, port et barques bleues, médina et souks, Mellah et synagogues, Bayt Dakira (gratuit), galeries,
+  grande plage, île de Mogador (vue seulement, réserve fermée), kitesurf (Explora 660 DH les 2 h), surf (330 DH), cheval ou dromadaire à Diabat (≈ 23 €),
+  Bordj El Berod et Diabat, hammam en riad (250 à 450 DH), Sidi Kaouki, Imsouane (journée surf ≈ 80 €), coopératives d'argan d'Ounagha, Festival Gnaoua
+  (24-26 juin 2027)), 18 restaurants (note pondérée, C = 4,38, 142 restaurants via ~36 listes Wanderlog ; Heure Bleue Palais = Relais & Châteaux ; pas
+  de Michelin ni de Gault&Millau à Essaouira), 5 quartiers, passeport (Maroc). Source principale des prix : **essaouira.org** (pages datées d'oct.-nov. 2026).
+  **Pas d'Apify** (destination moyenne) : badges Tendance d'après les blogs et le nombre de listes Wanderlog. Écartés : musée Sidi Mohammed Ben Abdallah
+  (fermé, sans date de réouverture), La Table by Madada, Retro Corner et La Coupole (fermés temporairement), quad et buggy (interdits par la loi sur les
+  plages et dunes), Taros, Il Mare, Salut Maroc, Chez Sam (notes ≤ 3,9), stands du port (4,0 : cités dans l'activité du port), golf, souk de Had Draa et
+  ateliers de thuya (pas de photo libre). Prix estimés : grand taxi pour Sidi Kaouki, petit taxi pour Diabat, Seafood Corner, Taverna Bolognese,
+  La Licorne, Zahra's Grill, Heure Bleue Palais (d'après le menu homard à 900 DH). Photos des restaurants : toutes d'illustration, reprises d'autres villes.
 - ✅ (08/12/2026) **Page guide de Catane** (`guides/CTA.json`, `ville` = « Catane » : pas de vol en ce moment, ligne saisonnière ; `transport` = « le métro ou le bus » ; `prix_match` = 16 €), préparée en autonomie :
   24 activités (piazza Duomo, cathédrale Sant'Agata (12 € le parcours complet), coupole de la Badia, Pescheria, monastère des Bénédictins (10 €),
   San Nicolò, théâtre antique (8 €), amphithéâtre, via Crociferi, via Etnea et jardin Bellini, foire du marché, palais Biscari, Aci Trezza,
