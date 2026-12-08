@@ -1,0 +1,1274 @@
+{
+  "city_code": "RBA",
+  "ville": "Rabat",
+  "statut": "préparé en autonomie, prix relevés le 08/12/2026 (1 € ≈ 10,7 dirhams)",
+  "verifie_le": "2026-12-08",
+  "avant_de_partir": "Passeport obligatoire, valable pendant tout le séjour, y compris pour les enfants : la carte d'identité ne suffit pas. Pas de visa jusqu'à 3 mois. À l'arrivée, vérifiez que la police a bien tamponné votre passeport.",
+  "prix_match": 6,
+  "transport": "le tramway",
+  "reservation_legende": {
+    "indispensable": "Réserver à l'avance (souvent complet sur place)",
+    "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+    "sur_place": "Sur place possible",
+    "libre": "Accès libre"
+  },
+  "activites": [
+    {
+      "id": "oudayas",
+      "nom": "Se perdre dans la kasbah des Oudayas",
+      "emoji": "🏰",
+      "type": "balade",
+      "quartier": "Oudayas",
+      "lat": 34.0318725,
+      "lng": -6.8361483,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Kasbah et ruelles",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Tôt le matin pour les ruelles vides, ou en fin d'après-midi pour la lumière dorée sur l'estuaire",
+      "enfants": true,
+      "texte": "Une porte almohade monumentale, puis des ruelles peintes en blanc et bleu, des chats au soleil, des portes cloutées et des bougainvilliers : la kasbah des Oudayas est le plus beau coin de Rabat. Tout au bout, la plateforme du sémaphore domine l'océan et l'embouchure du Bouregreg, avec Salé en face. Une carte postale vivante, sans la foule de Chefchaouen.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Kasbah_des_Oudayas",
+      "badges": [
+        "tendance"
+      ],
+      "note": "Des « guides » proposent leurs services à l'entrée : ils ne sont pas nécessaires, la kasbah est petite et se visite seul. Un « non merci » ferme suffit.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Nawalbennani",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kasbah_des_Oudaya.JPG",
+        "src": "img/activites/RBA/oudayas.jpg"
+      }
+    },
+    {
+      "id": "jardin-andalou",
+      "nom": "Le jardin andalou des Oudayas",
+      "emoji": "🌿",
+      "type": "nature",
+      "quartier": "Oudayas",
+      "lat": 34.0300583,
+      "lng": -6.8353361,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Jardin",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "45 min",
+      "moment": "De 10 h à 18 h, fermé le mardi ; à enchaîner avec le café des Oudayas, juste à côté",
+      "enfants": true,
+      "texte": "Un jardin secret au pied des remparts de la kasbah : allées en contrebas, orangers, bananiers, rosiers et fontaines en zellige, dans le calme absolu. Les Rbatis viennent y lire ou y bavarder à l'ombre. Le meilleur endroit pour souffler après la balade dans les ruelles.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Kasbah_des_Oudayas",
+      "a_verifier": false
+    },
+    {
+      "id": "musee-parure",
+      "nom": "Musée national de la parure",
+      "emoji": "💍",
+      "type": "culture",
+      "quartier": "Oudayas",
+      "lat": 34.0306121,
+      "lng": -6.8356632,
+      "prix": 6,
+      "prix_detail": [
+        [
+          "Adulte",
+          "60 dirhams (≈ 5,61 €)"
+        ],
+        [
+          "Moins de 18 ans",
+          "15 dirhams (≈ 1,4 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5.6,
+        "enfants": [
+          [
+            17,
+            1.4
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h",
+      "moment": "De 10 h à 18 h, fermé le mardi",
+      "enfants": true,
+      "texte": "Dans l'ancien palais du sultan Moulay Ismaïl, au cœur de la kasbah, des centaines de bijoux berbères, fibules en argent, diadèmes de mariée et caftans brodés racontent l'art de se parer au Maroc, de la préhistoire à aujourd'hui. Les salles donnent sur le jardin andalou : un écrin pour un trésor.",
+      "site_officiel": "https://www.fnm.ma/museums/39",
+      "a_verifier": false
+    },
+    {
+      "id": "tour-hassan",
+      "nom": "Tour Hassan et mausolée Mohammed V",
+      "emoji": "🕌",
+      "type": "culture",
+      "quartier": "Hassan",
+      "lat": 34.0241065,
+      "lng": -6.8228256,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Esplanade et mausolée",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Tous les jours de 9 h à 18 h environ ; la relève de la garde royale à cheval se voit à l'entrée",
+      "enfants": true,
+      "texte": "Le symbole de Rabat : un minaret inachevé du XIIe siècle qui devait être le plus haut du monde musulman, entouré d'une forêt de colonnes. En face, le mausolée de Mohammed V, toit vert et marbre blanc, gardé par des cavaliers de la garde royale en uniforme d'apparat. À l'intérieur, plafond en cèdre doré et lustre monumental : on retient son souffle.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Tour_Hassan",
+      "badges": [
+        "tendance"
+      ],
+      "note": "Tenue correcte dans le mausolée (épaules et genoux couverts). Les gardes se laissent photographier, mais sans les toucher.",
+      "a_verifier": false
+    },
+    {
+      "id": "chellah",
+      "nom": "Les ruines du Chellah",
+      "emoji": "🏛️",
+      "type": "culture",
+      "quartier": "Chellah",
+      "lat": 34.0065948,
+      "lng": -6.8204602,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Adulte",
+          "70 dirhams (≈ 6,54 €)"
+        ],
+        [
+          "Visite avec audioguide",
+          "120 dirhams (≈ 11 €)"
+        ],
+        [
+          "Enfant de 7 ans et plus",
+          "30 dirhams (≈ 2,8 €)"
+        ],
+        [
+          "Moins de 7 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6.5,
+        "enfants": [
+          [
+            6,
+            0
+          ],
+          [
+            17,
+            2.8
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "reservation_delai": "billet en ligne possible, mais on achète sans souci sur place",
+      "duree": "1 h 30",
+      "moment": "Tous les jours de 8 h 30 à 18 h 30 ; au printemps, les cigognes nichent sur les ruines",
+      "enfants": true,
+      "texte": "Une cité romaine, puis une nécropole mérinide, cachées derrière de hautes murailles ocre : colonnes, minaret en zellige, bassin aux anguilles et jardins sauvages, avec des dizaines de cigognes perchées partout. Rouvert en 2024 après trois ans de restauration, avec de belles passerelles, c'est le lieu le plus envoûtant de Rabat.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Chellah",
+      "badges": [
+        "tendance"
+      ],
+      "a_verifier": false
+    },
+    {
+      "id": "mmvi",
+      "nom": "Musée Mohammed VI d'art moderne",
+      "emoji": "🖼️",
+      "type": "culture",
+      "quartier": "Hassan",
+      "lat": 34.0150939,
+      "lng": -6.8327243,
+      "prix": 6,
+      "prix_detail": [
+        [
+          "Adulte",
+          "60 dirhams (≈ 5,61 €)"
+        ],
+        [
+          "Moins de 18 ans",
+          "15 dirhams (≈ 1,4 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 5.6,
+        "enfants": [
+          [
+            17,
+            1.4
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h 30",
+      "moment": "De 10 h à 18 h, fermé le mardi",
+      "enfants": true,
+      "texte": "Le grand musée d'art moderne et contemporain du Maroc, dans un bâtiment blanc à moucharabiehs en plein centre. Les peintres marocains du XXe siècle, de Chaïbia à Gharbaoui, et de grandes expositions internationales (Picasso, Giacometti y sont passés). Un musée à taille humaine, lumineux, qui surprend.",
+      "site_officiel": "https://www.fnm.ma/museums/31",
+      "a_verifier": false
+    },
+    {
+      "id": "medina",
+      "nom": "Flâner dans la médina et la rue des Consuls",
+      "emoji": "🧭",
+      "type": "balade",
+      "quartier": "Médina",
+      "lat": 34.0271543,
+      "lng": -6.8331646,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "2 h",
+      "moment": "En fin de matinée, quand les échoppes ouvrent ; plus calme le vendredi après-midi",
+      "enfants": true,
+      "texte": "La médina la plus tranquille du Maroc : on s'y promène sans être harcelé. Rue Souika, épices, babouches et pâtisseries ; rue des Consuls, où vivaient les ambassadeurs européens, tapis, cuivre et bijoux. Elle mène tout droit à la kasbah des Oudayas.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/M%C3%A9dina_de_Rabat",
+      "a_verifier": false
+    },
+    {
+      "id": "musee-histoire",
+      "nom": "Musée de l'histoire et des civilisations",
+      "emoji": "🏺",
+      "type": "culture",
+      "quartier": "Hassan",
+      "lat": 34.0138719,
+      "lng": -6.8315545,
+      "prix": 2,
+      "prix_detail": [
+        [
+          "Adulte",
+          "20 dirhams (≈ 1,87 €)"
+        ],
+        [
+          "À partir de 12 ans",
+          "10 dirhams (≈ 0,93 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "5 dirhams (≈ 0,47 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 1.9,
+        "enfants": [
+          [
+            11,
+            0.5
+          ],
+          [
+            17,
+            0.9
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h",
+      "moment": "De 10 h à 18 h, fermé le mardi",
+      "enfants": true,
+      "texte": "L'ancien musée archéologique, refait à neuf : le plus beau trésor de bronzes romains du Maroc, trouvé à Volubilis, dont la célèbre tête de Juba II et le « chien de Volubilis ». De la préhistoire à l'islam, toute l'histoire du pays en quelques salles, pour presque rien.",
+      "site_officiel": "https://www.fnm.ma/museums/27",
+      "a_verifier": false
+    },
+    {
+      "id": "ville-nouvelle",
+      "nom": "La ville nouvelle Art déco",
+      "emoji": "🏙️",
+      "type": "balade",
+      "quartier": "Centre-ville",
+      "lat": 34.0179818,
+      "lng": -6.8310647,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "En fin d'après-midi, quand les cafés de l'avenue Mohammed V se remplissent",
+      "enfants": true,
+      "texte": "La ville bâtie dans les années 1920-1930, classée à l'Unesco avec la médina : l'avenue Mohammed V et ses palmiers, la gare, la poste, le Parlement, et la cathédrale Saint-Pierre, toute blanche avec ses deux tours. Le tramway glisse au milieu : Rabat a des airs de Nice marocaine.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Pierre_de_Rabat",
+      "a_verifier": false
+    },
+    {
+      "id": "bouregreg",
+      "nom": "Les rives du Bouregreg et le Théâtre royal",
+      "emoji": "🎭",
+      "type": "balade",
+      "quartier": "Bouregreg",
+      "lat": 34.0258874,
+      "lng": -6.8150908,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ],
+        [
+          "Spectacle au Théâtre royal",
+          "selon la programmation"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h 30",
+      "moment": "Au coucher du soleil, quand la tour Mohammed VI et le théâtre s'illuminent",
+      "enfants": true,
+      "texte": "Le nouveau visage de Rabat : le Théâtre royal, vague blanche dessinée par Zaha Hadid et inauguré en 2026, la tour Mohammed VI, plus haut gratte-ciel d'Afrique, et la marina de Salé de l'autre côté du fleuve. Une promenade le long de l'eau, entre minaret du XIIe siècle et architecture du XXIe.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_royal_de_Rabat",
+      "badges": [
+        "tendance"
+      ],
+      "a_verifier": false
+    },
+    {
+      "id": "sale",
+      "nom": "Salé, sa médina et la médersa mérinide",
+      "emoji": "🛶",
+      "type": "culture",
+      "quartier": "Salé",
+      "lat": 34.0398419,
+      "lng": -6.8272938,
+      "prix": 8,
+      "prix_detail": [
+        [
+          "Médersa des Mérinides, adulte",
+          "80 dirhams (≈ 7,48 €)"
+        ],
+        [
+          "Enfant de 7 à 13 ans",
+          "40 dirhams (≈ 3,74 €)"
+        ],
+        [
+          "Traversée du fleuve en barque",
+          "quelques dirhams"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 7.5,
+        "enfants": [
+          [
+            6,
+            0
+          ],
+          [
+            13,
+            3.7
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "une demi-journée",
+      "moment": "Médersa ouverte de 9 h 30 à 17 h ; on traverse en barque depuis le quai sous la kasbah des Oudayas",
+      "enfants": true,
+      "texte": "De l'autre côté du fleuve, la ville jumelle et rivale, ancien repaire de corsaires. On y passe en barque à rames, comme autrefois. Dans la médina, très authentique, la médersa du XIVe siècle est un bijou : stucs ciselés, bois de cèdre et zelliges autour d'une cour, et une vue sur les toits depuis la terrasse.",
+      "site_officiel": "https://e-services.minculture.gov.ma/fr/tickets/medersa-des-merinides",
+      "note": "Billets de la médersa aussi en vente sur le site du ministère de la Culture (lien ci-dessus).",
+      "a_verifier": false
+    },
+    {
+      "id": "surf",
+      "nom": "Cours de surf à la plage des Oudayas",
+      "emoji": "🏄",
+      "type": "plage",
+      "quartier": "Oudayas",
+      "lat": 34.0328668,
+      "lng": -6.8377222,
+      "prix": 23,
+      "prix_detail": [
+        [
+          "Session de 1 h 30 (planche et combinaison)",
+          "150 dirhams (≈ 14 €)"
+        ],
+        [
+          "Avec moniteur",
+          "+ 100 dirhams (≈ 9 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 23,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille",
+      "duree": "1 h 30",
+      "moment": "Toute l'année, combinaison fournie ; le matin, quand la mer est la plus calme",
+      "enfants": true,
+      "texte": "Surfer au pied d'une kasbah du XIIe siècle : c'est possible à Rabat. La petite plage sous les Oudayas a des vagues douces, parfaites pour débuter, et les clubs fournissent planche, combinaison et moniteur francophone. Le souvenir le plus original de votre séjour.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Kasbah_des_Oudayas",
+      "note": "À partir de 8 ans environ, si l'enfant sait nager.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Elgaard",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:CasablancaSurf.jpg",
+        "src": "img/activites/RBA/surf.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "hammam",
+      "nom": "Un vrai hammam marocain",
+      "emoji": "🧖",
+      "type": "bains",
+      "quartier": "Centre-ville",
+      "lat": 34.0249853,
+      "lng": -6.8422372,
+      "prix": 35,
+      "prix_detail": [
+        [
+          "Hammam, gommage et massage (1 h)",
+          "≈ 350 à 400 dirhams (≈ 33 à 37 €)"
+        ],
+        [
+          "Hammam public, entrée seule",
+          "≈ 20 dirhams (≈ 2 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 35,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "conseille",
+      "reservation_delai": "la veille, surtout le week-end",
+      "duree": "1 h 30",
+      "moment": "Jusqu'à 23 h ; en fin de journée, après la marche",
+      "enfants": false,
+      "texte": "Vapeur, savon noir, gommage au gant de kessa et massage à l'huile d'argan : le rituel marocain par excellence. Le hammam Marassa, propre et bien tenu, près de la médina, accueille très bien les voyageurs, avec des espaces séparés pour les hommes et les femmes.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Hammam",
+      "note": "Prévoyez un maillot de bain ou un sous-vêtement de rechange.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "R Prazeres",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hammam_Saffarin_20260705_114039.jpg",
+        "src": "img/activites/RBA/hammam.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "corniche",
+      "nom": "La corniche et le phare",
+      "emoji": "🌊",
+      "type": "balade",
+      "quartier": "Corniche",
+      "lat": 34.0315238,
+      "lng": -6.8443782,
+      "prix": 0,
+      "prix_detail": [
+        [
+          "Balade",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 0,
+        "enfants": []
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Au coucher du soleil, avec les Rbatis qui viennent regarder l'océan",
+      "enfants": true,
+      "texte": "Des Oudayas au phare, la promenade longe les remparts et le cimetière marin tout blanc, face aux rouleaux de l'Atlantique. Pêcheurs à la ligne sur les rochers, familles et marchands de maïs grillé : au coucher du soleil, toute la ville est là.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Rabat",
+      "a_verifier": false
+    },
+    {
+      "id": "jardin-essais",
+      "nom": "Le jardin d'essais botaniques",
+      "emoji": "🌴",
+      "type": "nature",
+      "quartier": "Agdal",
+      "lat": 34.008468,
+      "lng": -6.8467643,
+      "prix": 1,
+      "prix_detail": [
+        [
+          "Entrée",
+          "≈ 10 dirhams (≈ 1 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 1,
+        "enfants": [],
+        "estimation": true
+      },
+      "reservation": "libre",
+      "duree": "1 h",
+      "moment": "Tous les jours jusqu'à 19 h ; en semaine le matin, c'est le plus calme",
+      "enfants": true,
+      "texte": "Dix-sept hectares de verdure créés en 1914 : allées de palmiers géants, bambouseraie, jardin andalou et bassins. Restauré par la Fondation Mohammed VI pour l'environnement, c'est le poumon vert de Rabat, idéal avec des enfants.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Jardin_d%27essais_botaniques_de_Rabat",
+      "a_verifier": false
+    },
+    {
+      "id": "bouknadel",
+      "nom": "Les jardins exotiques de Bouknadel",
+      "emoji": "🦜",
+      "type": "nature",
+      "quartier": "Bouknadel",
+      "lat": 34.0939173,
+      "lng": -6.7649643,
+      "prix": 3,
+      "prix_detail": [
+        [
+          "Adulte",
+          "≈ 20 à 30 dirhams (≈ 2 à 3 €)"
+        ],
+        [
+          "Enfant",
+          "≈ 10 à 15 dirhams (≈ 1 €)"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 2.8,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            12,
+            1.4
+          ]
+        ],
+        "estimation": true
+      },
+      "reservation": "sur_place",
+      "duree": "2 h",
+      "moment": "Tous les jours à partir de 9 h 30 ; à 20 min en taxi au nord de Salé",
+      "enfants": true,
+      "texte": "Un jardin extravagant créé dans les années 1950 par un ingénieur français : ponts de singe, forêt tropicale, jardin japonais, bassins de lotus et quelque 500 espèces de plantes du monde entier, avec perroquets et tortues. Une aventure pour les enfants, une parenthèse pour les grands.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Jardins_exotiques_de_Bouknadel",
+      "a_verifier": false
+    },
+    {
+      "id": "zoo",
+      "nom": "Le jardin zoologique de Rabat",
+      "emoji": "🦁",
+      "type": "nature",
+      "quartier": "Yacoub El Mansour",
+      "lat": 33.955304,
+      "lng": -6.89435,
+      "prix": 7,
+      "prix_detail": [
+        [
+          "Adulte",
+          "70 dirhams (≈ 6,54 €)"
+        ],
+        [
+          "Enfant de 3 à 12 ans",
+          "50 dirhams (≈ 4,67 €)"
+        ],
+        [
+          "Moins de 3 ans",
+          "gratuit"
+        ],
+        [
+          "Famille (2 adultes, 2 enfants)",
+          "200 dirhams (≈ 19 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6.5,
+        "enfants": [
+          [
+            2,
+            0
+          ],
+          [
+            12,
+            4.7
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "une demi-journée",
+      "moment": "Tous les jours à partir de 10 h",
+      "enfants": true,
+      "texte": "L'un des plus beaux zoos d'Afrique, sur cinquante hectares, organisé par grands paysages : savane, désert, forêt de l'Atlas. On y voit les célèbres lions de l'Atlas, descendants des lions des sultans, éteints à l'état sauvage, avec girafes, éléphants et singes magots. La sortie idéale avec des enfants.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Jardin_zoologique_national_de_Rabat",
+      "note": "Au sud-ouest de la ville : comptez 20 min de taxi depuis le centre.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "mustapha ennaimi",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ceratotherium_simum,_Rabat_Zoo_2061_(6713615525).jpg",
+        "src": "img/activites/RBA/zoo.jpg"
+      }
+    },
+    {
+      "id": "musee-photo",
+      "nom": "Musée national de la photographie",
+      "emoji": "📷",
+      "type": "culture",
+      "quartier": "Corniche",
+      "lat": 34.0248198,
+      "lng": -6.8509606,
+      "prix": 2,
+      "prix_detail": [
+        [
+          "Adulte",
+          "20 dirhams (≈ 1,87 €)"
+        ],
+        [
+          "Moins de 12 ans",
+          "10 dirhams (≈ 0,93 €)"
+        ],
+        [
+          "Moins de 10 ans",
+          "gratuit"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 1.9,
+        "enfants": [
+          [
+            9,
+            0
+          ],
+          [
+            11,
+            0.9
+          ]
+        ]
+      },
+      "reservation": "sur_place",
+      "duree": "1 h",
+      "moment": "De 10 h à 18 h, fermé le mardi ; à combiner avec la corniche",
+      "enfants": true,
+      "texte": "Dans le fort Rottembourg, une forteresse de la fin du XIXe siècle face à l'océan, des expositions de photographie marocaine et internationale. Le lieu vaut à lui seul la visite : remparts, canons et vue spectaculaire sur l'Atlantique depuis le chemin de ronde.",
+      "site_officiel": "https://www.fnm.ma/museums/36",
+      "a_verifier": false
+    },
+    {
+      "id": "match",
+      "nom": "Match de l'AS FAR",
+      "emoji": "⚽",
+      "type": "sport",
+      "quartier": "Complexe Prince Moulay Abdellah",
+      "lat": 33.9599189,
+      "lng": -6.8890188,
+      "prix": 6,
+      "prix_detail": [
+        [
+          "Billet de championnat (Botola)",
+          "≈ 50 à 100 dirhams (≈ 5 à 10 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 6,
+        "enfants": []
+      },
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant, billets électroniques uniquement",
+      "duree": "3 h",
+      "moment": "Soir de match, de septembre à juin ; taxi depuis le centre (≈ 30 dirhams)",
+      "enfants": true,
+      "club": "AS FAR",
+      "texte": "L'AS FAR, le club de l'armée, est l'un des plus titrés du Maroc, avec des supporters parmi les plus fervents du pays. Ses matchs se jouent au complexe Prince Moulay Abdellah, entièrement reconstruit pour la Coupe d'Afrique 2025 : tifos, chants et fumigènes, une ambiance à vivre au moins une fois.",
+      "site_officiel": "https://fr.wikipedia.org/wiki/Association_sportive_des_Forces_arm%C3%A9es_royales",
+      "note": "Billets électroniques nominatifs, sur la billetterie officielle (Guichet.ma) : n'achetez rien devant le stade. Évitez les virages avec des enfants.",
+      "a_verifier": false
+    },
+    {
+      "id": "casablanca",
+      "nom": "Journée à Casablanca",
+      "emoji": "🚆",
+      "type": "balade",
+      "quartier": "Casablanca",
+      "lat": 34.0164635,
+      "lng": -6.8356942,
+      "prix": 22,
+      "prix_detail": [
+        [
+          "Train aller-retour Rabat Ville – Casa-Port (2e classe)",
+          "≈ 90 dirhams (≈ 9 €)"
+        ],
+        [
+          "Visite de la mosquée Hassan II",
+          "140 dirhams (≈ 13 €)"
+        ]
+      ],
+      "tarifs": {
+        "adulte": 22,
+        "enfants": [
+          [
+            5,
+            0
+          ],
+          [
+            17,
+            6
+          ]
+        ]
+      },
+      "reservation": "libre",
+      "duree": "une journée",
+      "moment": "Trains toutes les 30 min environ, 1 h de trajet ; partir le matin",
+      "enfants": true,
+      "texte": "La grande ville est à une heure de train : la mosquée Hassan II posée sur l'océan, avec son minaret de 210 m, les immeubles Art déco du centre et la corniche d'Aïn Diab. Le contraste parfait avec le calme de Rabat.",
+      "site_officiel": "https://www.oncf.ma",
+      "note": "Achetez le billet en gare ou sur l'application de l'ONCF ; descendez à Casa-Port, le plus près du centre et de la mosquée.",
+      "a_verifier": false,
+      "photo": {
+        "auteur": "Milamber's portfolio",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+        "src": "img/activites/RBA/casablanca.jpg"
+      }
+    }
+  ],
+  "quartiers": [
+    {
+      "id": "medina",
+      "nom": "Médina et Oudayas",
+      "lat": 34.0275,
+      "lng": -6.8365,
+      "texte": "Au cœur de la vieille ville, entre la rue des Consuls et la kasbah : riads de charme, tout se fait à pied. Ruelles calmes le soir, mais pas de voiture jusqu'à la porte."
+    },
+    {
+      "id": "centre",
+      "nom": "Hassan et centre-ville",
+      "lat": 34.019,
+      "lng": -6.834,
+      "texte": "La ville nouvelle Art déco autour de l'avenue Mohammed V : gare, tramway, musées et restaurants à deux pas. Le plus pratique pour un premier séjour."
+    },
+    {
+      "id": "agdal",
+      "nom": "Agdal",
+      "lat": 34.002,
+      "lng": -6.851,
+      "texte": "Le quartier animé des étudiants et des cafés, avec la gare Rabat Agdal (trains pour Casablanca et Tanger) : hôtels modernes et moins chers, à 10 min de tramway du centre."
+    },
+    {
+      "id": "souissi",
+      "nom": "Souissi",
+      "lat": 33.97,
+      "lng": -6.845,
+      "texte": "Le quartier des ambassades et des villas, vert et très calme : hôtels de charme dans des jardins, mais il faut un taxi pour tout."
+    },
+    {
+      "id": "bouregreg",
+      "nom": "Bouregreg et marina",
+      "lat": 34.029,
+      "lng": -6.822,
+      "texte": "Les rives du fleuve, entre le Théâtre royal, la tour Mohammed VI et la marina de Salé : grands hôtels récents avec vue sur l'eau, à 15 min à pied de la médina."
+    }
+  ],
+  "hotel_petit_prix_max": 60,
+  "restaurants": [
+    {
+      "id": "cafe-maure",
+      "nom": "Café des Oudayas",
+      "emoji": "🫖",
+      "gamme": "petit",
+      "genre": "Salon de thé face à l'estuaire",
+      "quartier": "Oudayas",
+      "adresse": "Kasbah des Oudayas, jardin andalou",
+      "lat": 34.0304543,
+      "lng": -6.8349148,
+      "prix": "2 à 5 €",
+      "prix_min": 2,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le café le plus célèbre de Rabat, une terrasse en gradins accrochée aux remparts de la kasbah, face au fleuve et à Salé. Thé à la menthe servi de haut et cornes de gazelle sur un plateau : rien n'a changé depuis des décennies, et c'est tant mieux.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation",
+      "photo": {
+        "auteur": "Munfarid1",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Moroccan_mint_tea_on_a_traditional_tray.jpg",
+        "illustration": true,
+        "src": "img/restos/RBA/cafe-maure.jpg"
+      }
+    },
+    {
+      "id": "chez-lhaja",
+      "nom": "Chez Lhaja",
+      "emoji": "🍲",
+      "gamme": "petit",
+      "genre": "Cuisine marocaine familiale",
+      "quartier": "Médina",
+      "adresse": "7 derb Cherkaoui, rue Lalla Oum Kanabech, médina",
+      "lat": 34.02384,
+      "lng": -6.8358672,
+      "prix": "5 à 10 €",
+      "prix_min": 5,
+      "badges": [],
+      "texte": "Une petite salle cachée dans une ruelle de la médina, où une cuisinière prépare chaque jour quelques plats comme à la maison : tajine de poulet aux olives, harira, et le couscous du vendredi. Une adresse de quartier, pas chère et d'une sincérité rare.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation ; le midi seulement, fermé le dimanche",
+      "photo": {
+        "auteur": "Ifni95",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Tajine_Djaj_zitoune_maroc.jpg",
+        "illustration": true,
+        "src": "img/restos/RBA/chez-lhaja.jpg"
+      }
+    },
+    {
+      "id": "boho-cafe",
+      "nom": "Boho Café",
+      "emoji": "🥑",
+      "gamme": "petit",
+      "genre": "Brunch et café",
+      "quartier": "Hassan",
+      "adresse": "10 rue El Yamama, Hassan",
+      "lat": 34.0151083,
+      "lng": -6.8369706,
+      "prix": "8 à 15 €",
+      "prix_min": 8,
+      "badges": [
+        "tendance"
+      ],
+      "texte": "Le brunch dont tout Rabat parle : déco bohème, plantes et rotin, pancakes, œufs Benedict, avocado toasts et jus frais, à quelques pas du musée d'art moderne. Une adresse adorée des jeunes Rbatis, toujours pleine le week-end.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation ; arriver avant 11 h le week-end",
+      "photo": {
+        "src": "img/restos/RBA/boho-cafe.jpg",
+        "auteur": "Herson Rodriguez",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pancakes_with_Berries_%28Unsplash%29.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "lamjarred",
+      "nom": "Lamjarred Boutique",
+      "emoji": "🥐",
+      "gamme": "petit",
+      "genre": "Pâtisserie et salon de thé",
+      "quartier": "Hay Riad",
+      "adresse": "Prestigia, Hay Riad",
+      "lat": 33.9513306,
+      "lng": -6.8854404,
+      "prix": "5 à 20 €",
+      "prix_min": 5,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Gault&Millau Maroc 2026 (1 toque)",
+      "texte": "La pâtisserie du chef Yassine Lamjarred, récompensée par Gault&Millau : entremets, viennoiseries et tartes d'une précision toute française, à déguster en terrasse ou face au laboratoire vitré. Un détour par le quartier moderne de Hay Riad qui vaut le coup pour les gourmands.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation",
+      "photo": {
+        "auteur": "Thomon",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%C3%89clairs_au_caramel_et_au_beurre_sal%C3%A9.jpg",
+        "src": "img/restos/RBA/lamjarred.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "ty-potes",
+      "nom": "Ty Potes",
+      "emoji": "🥞",
+      "gamme": "petit",
+      "genre": "Crêperie bretonne",
+      "quartier": "Hassan",
+      "adresse": "11 rue Ghafsa, Hassan",
+      "lat": 34.0172328,
+      "lng": -6.8318761,
+      "prix": "10 à 20 €",
+      "prix_min": 10,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Une petite maison avec jardin, cachée dans le centre, où l'on sert depuis des années galettes de sarrasin et crêpes comme en Bretagne. L'adresse préférée des expatriés et des Rbatis, pour un déjeuner simple et chaleureux.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation",
+      "photo": {
+        "auteur": "Arnaud 25",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Galette_de_sarrasin_compl%C3%A8te_bretonne.jpg",
+        "src": "img/restos/RBA/ty-potes.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "yamal-acham",
+      "nom": "Yamal Acham",
+      "emoji": "🌯",
+      "gamme": "petit",
+      "genre": "Chawarma et mezzés syriens",
+      "quartier": "Hassan",
+      "adresse": "5 bis avenue Al Maghrib Al Arabi",
+      "lat": 34.0204786,
+      "lng": -6.8431649,
+      "prix": "4 à 10 €",
+      "prix_min": 4,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Le temple du chawarma à Rabat : broches qui tournent sans arrêt, falafels, houmous et pâtisseries syriennes, dans une salle toujours bondée. Une institution de la ville, parfaite pour un repas rapide et généreux.",
+      "reservation": "sur_place",
+      "reservation_delai": "sans réservation",
+      "photo": {
+        "auteur": "Vyacheslav Argenberg",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Shawarma-Kebab_stand_in_central_Aleppo,_Syria.jpg",
+        "src": "img/restos/RBA/yamal-acham.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "dar-rbatia",
+      "nom": "Dar Rbatia",
+      "emoji": "🏮",
+      "gamme": "moyen",
+      "genre": "Cuisine marocaine dans une maison de la médina",
+      "quartier": "Médina",
+      "adresse": "6 rue Farane Khachane, médina",
+      "lat": 34.026978,
+      "lng": -6.839644,
+      "prix": "25 à 35 €",
+      "prix_min": 25,
+      "badges": [],
+      "texte": "Une maison traditionnelle de la médina, patio, zelliges et lanternes, où l'on sert les grands classiques de la cuisine de Rabat : tajines mijotés, couscous, pastilla, et la kefta à la mode rbatie. Le cadre des riads de Fès, à un prix raisonnable.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille",
+      "photo": {
+        "auteur": "الحمازي",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Moroccan_couscous_with_chicken_chickpeas_and_vegetables_in_a_large_dish.jpg",
+        "illustration": true,
+        "src": "img/restos/RBA/dar-rbatia.jpg"
+      }
+    },
+    {
+      "id": "marea",
+      "nom": "Restaurant Marea",
+      "emoji": "🐟",
+      "gamme": "moyen",
+      "genre": "Poissons et fruits de mer",
+      "quartier": "Hassan",
+      "adresse": "9 rue Al Marinyine, Hassan",
+      "lat": 34.0209399,
+      "lng": -6.8281629,
+      "prix": "25 à 45 €",
+      "prix_min": 25,
+      "badges": [],
+      "texte": "La meilleure adresse de poisson de Rabat selon les habitants : la pêche du jour de l'Atlantique, grillée ou en tajine, crevettes et calamars, dans une salle claire et soignée près de la tour Hassan.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille, surtout le week-end",
+      "photo": {
+        "auteur": "Arnaud 25",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADorade_royale_grill%C3%A9e.jpg",
+        "src": "img/restos/RBA/marea.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "clay-oven",
+      "nom": "Clay Oven",
+      "emoji": "🍛",
+      "gamme": "moyen",
+      "genre": "Cuisine indienne",
+      "quartier": "Hay Riad",
+      "adresse": "6 rue Al Arz, Mahaj Riad",
+      "lat": 33.961913,
+      "lng": -6.864368,
+      "prix": "20 à 35 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Le restaurant indien que tout Rabat recommande : tandoori sortis du four en terre, naans au fromage, currys parfumés et biryanis, préparés par des cuisiniers indiens. Une valeur sûre quand on a envie de changer de la cuisine marocaine.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille",
+      "photo": {
+        "auteur": "Vis M",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken,_City_Grill_Kottayam.jpg",
+        "illustration": true,
+        "src": "img/restos/RBA/clay-oven.jpg"
+      }
+    },
+    {
+      "id": "sufra",
+      "nom": "Sufra",
+      "emoji": "🧆",
+      "gamme": "moyen",
+      "genre": "Cuisine libanaise",
+      "quartier": "Hassan",
+      "adresse": "19 avenue Moulay Rachid",
+      "lat": 34.0206602,
+      "lng": -6.8305296,
+      "prix": "20 à 35 €",
+      "prix_min": 20,
+      "badges": [],
+      "texte": "Une table libanaise élégante : mezzés à partager, taboulé, moutabal, fatayers, grillades au charbon et pâtisseries à la pistache. Une cuisine fraîche et généreuse, à deux pas de la médina.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille",
+      "photo": {
+        "auteur": "Tatakdh",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nourriture_terreste_dans_un_restaurant_libanais%2C_quartie_des_Grottes_%C3%A0_Gen%C3%AAve_%28cropped%29.jpg",
+        "src": "img/restos/RBA/sufra.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "99-sushi",
+      "nom": "99 Sushi Bar",
+      "emoji": "🍣",
+      "gamme": "moyen",
+      "genre": "Japonais sur la plage",
+      "quartier": "Val d'Or",
+      "adresse": "Plage du Petit Val d'Or, Conrad Rabat Arzana",
+      "lat": 33.9011534,
+      "lng": -6.999842,
+      "prix": "30 à 50 €",
+      "prix_min": 30,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Gault&Millau Maroc 2026, « Table de chef » (13,5/20)",
+      "texte": "La branche marocaine de la célèbre adresse madrilène, les pieds dans le sable au bord de l'Atlantique. Sushis, sashimis et tatakis d'une grande finesse, salués par Gault&Millau comme l'une des meilleures tables de la région. À 25 min de taxi du centre, pour un dîner face au coucher du soleil.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant pour une table en terrasse",
+      "photo": {
+        "auteur": "Alpha from Melbourne, Australia",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sushi_Sashimi_Medium_Platter_-_Yama-ya_(2570349350).jpg",
+        "src": "img/restos/RBA/99-sushi.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "dom-petiscos",
+      "nom": "Dom Petiscos",
+      "emoji": "🍤",
+      "gamme": "moyen",
+      "genre": "Cuisine portugaise",
+      "quartier": "Souissi",
+      "adresse": "Megamall, avenue Mohammed VI, Souissi",
+      "lat": 33.96772,
+      "lng": -6.8294022,
+      "prix": "35 à 50 €",
+      "prix_min": 35,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Gault&Millau Maroc 2026 (1 toque)",
+      "texte": "Une petite table portugaise saluée par Gault&Millau : petiscos à partager, morue, poulpe grillé, pasteis de nata et vins du Portugal, dans une ambiance chaleureuse. Une jolie surprise dans le quartier chic de Souissi.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille",
+      "photo": {
+        "auteur": "August Dominus",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APolvo_%C3%A0_Lagareiro_u_Portu.jpg",
+        "src": "img/restos/RBA/dom-petiscos.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "aldabaran",
+      "nom": "Aldabaran Alain Ducasse",
+      "emoji": "🌃",
+      "gamme": "haut",
+      "genre": "Gastronomie méditerranéenne en haut d'une tour",
+      "quartier": "Bouregreg",
+      "adresse": "Tour Mohammed VI, Waldorf Astoria Rabat-Salé",
+      "lat": 34.0190856,
+      "lng": -6.8052216,
+      "prix": "85 à 115 €",
+      "prix_min": 85,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Gault&Millau Maroc 2026, « Table de chef » (2 toques)",
+      "texte": "Le restaurant d'Alain Ducasse tout en haut de la tour Mohammed VI, le plus haut gratte-ciel d'Afrique : Rabat, le fleuve et l'océan à vos pieds, et une cuisine méditerranéenne raffinée, à base de produits marocains. Le dîner le plus spectaculaire du pays.",
+      "reservation": "indispensable",
+      "reservation_delai": "une à deux semaines à l'avance ; le soir seulement",
+      "photo": {
+        "auteur": "Wiki.cullin",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pan_seared_scallops_with_grilled_asparagus_fine_dining_appetizer.jpg",
+        "illustration": true,
+        "src": "img/restos/RBA/aldabaran.jpg"
+      }
+    },
+    {
+      "id": "magnolia",
+      "nom": "Brasserie Magnolia",
+      "emoji": "🍽️",
+      "gamme": "haut",
+      "genre": "Brasserie d'auteur, du Maroc au Levant",
+      "quartier": "Bouregreg",
+      "adresse": "Tour Mohammed VI, Waldorf Astoria Rabat-Salé",
+      "lat": 34.0193,
+      "lng": -6.8049,
+      "prix": "40 à 60 €",
+      "prix_min": 40,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Gault&Millau Maroc 2026, 2e meilleure note du guide (14,5/20, 2 toques)",
+      "texte": "Au pied de la tour Mohammed VI, la brasserie imaginée par le chef Lahcen Hafid a décroché la deuxième meilleure note du premier guide Gault&Millau du Maroc. Grandes tables à partager, poissons et saveurs du Maroc au Levant, dans un décor somptueux.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant",
+      "photo": {
+        "auteur": "Askeja",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AThana_Fine_Dining_plate.jpg",
+        "src": "img/restos/RBA/magnolia.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "dinarjat",
+      "nom": "Dinarjat",
+      "emoji": "🕯️",
+      "gamme": "haut",
+      "genre": "Gastronomie marocaine dans un palais",
+      "quartier": "Médina",
+      "adresse": "6 rue Belgnaoui, médina",
+      "lat": 34.0282415,
+      "lng": -6.8380566,
+      "prix": "40 à 55 €",
+      "prix_min": 40,
+      "badges": [
+        "institution"
+      ],
+      "texte": "Une demeure andalouse du XVIIe siècle au fond de la médina, où l'on vient vous chercher à la porte avec une lanterne. Patio sous coupole, musiciens, et les grands plats de fête marocains : pastilla, tajine d'agneau aux amandes, couscous royal. Le dîner « Mille et une nuits » de Rabat.",
+      "reservation": "indispensable",
+      "reservation_delai": "la veille au moins",
+      "photo": {
+        "auteur": "kochtopf",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pastilla_marocaine_recouverte_de_sucre_glace.jpg",
+        "illustration": true,
+        "src": "img/restos/RBA/dinarjat.jpg"
+      }
+    },
+    {
+      "id": "cosmopolitan",
+      "nom": "Le Cosmopolitan",
+      "emoji": "🥂",
+      "gamme": "haut",
+      "genre": "Cuisine française dans une villa Art déco",
+      "quartier": "Centre-ville",
+      "adresse": "Avenue Ibn Toumart",
+      "lat": 34.0159891,
+      "lng": -6.8391473,
+      "prix": "40 à 70 €",
+      "prix_min": 40,
+      "badges": [],
+      "texte": "Une villa Art déco des années 1930, restaurée avec goût, et sa terrasse sous les arbres : on y sert une cuisine française classique et soignée, gnocchis à la truffe, viandes et desserts remarquables. Le rendez-vous chic des diplomates de la capitale.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille",
+      "photo": {
+        "auteur": "Pierre So",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Cuisine_Fran%C3%A7aise.jpg",
+        "src": "img/restos/RBA/cosmopolitan.jpg",
+        "illustration": true
+      }
+    },
+    {
+      "id": "villa-mandarine",
+      "nom": "Villa Mandarine",
+      "emoji": "🍊",
+      "gamme": "haut",
+      "genre": "Table méditerranéenne dans une orangeraie",
+      "quartier": "Souissi",
+      "adresse": "19 rue Oulad Bou Sbaa, Souissi",
+      "lat": 33.9650052,
+      "lng": -6.84783,
+      "prix": "35 à 50 €",
+      "prix_min": 35,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Gault&Millau Maroc 2026 (1 toque)",
+      "texte": "Un hôtel de charme caché dans une orangeraie du quartier des ambassades, et sa table saluée par Gault&Millau : cuisine méditerranéenne et française raffinée, servie au bord de la piscine ou sous les arbres. L'adresse romantique de Rabat.",
+      "reservation": "conseille",
+      "reservation_delai": "la veille",
+      "photo": {
+        "auteur": "Rkarimiy",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Persian_grilled_kebab_with_saffron_rice_and_assorted_side_dishes.jpg",
+        "illustration": true,
+        "src": "img/restos/RBA/villa-mandarine.jpg"
+      }
+    },
+    {
+      "id": "rihla",
+      "nom": "Rihla",
+      "emoji": "🧭",
+      "gamme": "haut",
+      "genre": "Cuisine de voyage, des routes de la soie au Maroc",
+      "quartier": "Dar Es Salam",
+      "adresse": "The Ritz-Carlton Rabat, Dar Es Salam, km 9 avenue Mohammed VI",
+      "lat": 33.9202062,
+      "lng": -6.840899,
+      "prix": "50 à 80 €",
+      "prix_min": 50,
+      "badges": [
+        "recompense"
+      ],
+      "recompense": "Gault&Millau Maroc 2026 (1 toque)",
+      "texte": "La table du Ritz-Carlton, au milieu du domaine verdoyant de Dar Es Salam, rend hommage au voyageur Ibn Battûta : saveurs marocaines, levantines et asiatiques dans un décor Art déco intime. Un vrai voyage dans l'assiette.",
+      "reservation": "conseille",
+      "reservation_delai": "quelques jours avant ; le soir",
+      "photo": {
+        "auteur": "Rkarimiy",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Persian_grilled_kebab_with_saffron_rice_and_assorted_side_dishes.jpg",
+        "illustration": true,
+        "src": "img/restos/RBA/rihla.jpg"
+      }
+    }
+  ]
+}
