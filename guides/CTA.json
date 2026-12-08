@@ -1,0 +1,1500 @@
+{
+ "city_code": "CTA",
+ "ville": "Catane",
+ "statut": "préparé en autonomie, prix relevés le 08/12/2026",
+ "verifie_le": "2026-12-08",
+ "prix_match": 16,
+ "transport": "le métro ou le bus",
+ "transport_loin": "le car AST ou le train, au départ de la gare centrale",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "hotel_petit_prix_max": 80,
+ "activites": [
+  {
+   "id": "piazza-duomo",
+   "nom": "Piazza del Duomo et fontaine de l'Éléphant",
+   "emoji": "🐘",
+   "type": "balade",
+   "quartier": "Centre historique",
+   "lat": 37.50266,
+   "lng": 15.0872,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Place et fontaine",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "30 min",
+   "moment": "À toute heure ; le soir, quand la place s'illumine",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le cœur de Catane bat autour d'un éléphant de lave noire, « u Liotru », qui porte un obélisque égyptien sur son dos depuis 1736. Autour, la cathédrale, l'hôtel de ville et les palais baroques en pierre de lave et calcaire blanc composent l'une des plus belles places de Sicile, inscrite à l'Unesco.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Luca Aless",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACatania_-_Fontana_dell%27Elefante%2C_dettaglio.jpg",
+    "src": "img/activites/CTA/piazza-duomo.jpg"
+   }
+  },
+  {
+   "id": "cathedrale",
+   "nom": "Cathédrale Sant'Agata et thermes achilléens",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 37.50241,
+   "lng": 15.08772,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Cathédrale seule",
+     "7 €"
+    ],
+    [
+     "Cathédrale, thermes achilléens et musée d'art sacré",
+     "12 €"
+    ],
+    [
+     "Tarif réduit (même formule)",
+     "10 €"
+    ],
+    [
+     "Billet famille (même formule)",
+     "25 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Tous les jours de 9 h à 18 h de novembre à mars, jusqu'à 21 h d'avril à octobre",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Reconstruite après le séisme de 1693 sur les restes d'une église normande, la cathédrale de la patronne de la ville abrite le tombeau du compositeur Bellini et la chapelle de sainte Agathe. Sous le parvis, une surprise : les thermes achilléens, des bains romains voûtés où coule encore l'eau souterraine.",
+   "site_officiel": "https://www.artecclesiae.it/catania/orari-tariffe/",
+   "note": "Épaules et genoux couverts. Début février (3 au 5), la fête de sainte Agathe attire près d'un million de personnes : la ville entière défile derrière ses reliques.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Pymouss",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACatania_-_Cattedrale_di_Sant%27Agata_20240104-19.jpg",
+    "src": "img/activites/CTA/cathedrale.jpg"
+   }
+  },
+  {
+   "id": "badia",
+   "nom": "Coupole de la Badia di Sant'Agata",
+   "emoji": "🔭",
+   "type": "vue",
+   "quartier": "Centre historique",
+   "lat": 37.50302,
+   "lng": 15.08811,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Montée à la coupole et terrasse",
+     "≈ 4 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "En fin d'après-midi, quand la lumière dore les toits",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La plus belle vue de Catane : un escalier et un ascenseur mènent au balcon qui fait le tour de la coupole, juste au-dessus de la place du Duomo. D'un côté la cathédrale et la mer, de l'autre les toits baroques et, par temps clair, l'Etna enneigé qui fume au loin.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "note": "Prix et horaires affichés à l'entrée de l'église (via Vittorio Emanuele 182) ; fermé le lundi.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "giggel",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACatania_-_Chiesa_della_Badia_di_Sant%27Agata_-_Cupola_-_panoramio.jpg",
+    "src": "img/activites/CTA/badia.jpg"
+   }
+  },
+  {
+   "id": "pescheria",
+   "nom": "Marché aux poissons « A Piscaria »",
+   "emoji": "🐟",
+   "type": "balade",
+   "quartier": "Pescheria",
+   "lat": 37.50149,
+   "lng": 15.08707,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "Du lundi au samedi, de 7 h à 13 h ; le plus animé vers 9 h-10 h",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Derrière la fontaine de l'Amenano, les poissonniers crient leurs prix sous les parasols rouges : espadons entiers, thons, oursins et poulpes encore vivants, au pied des remparts de Charles Quint. Un spectacle bruyant et joyeux, le vrai Catane, à suivre d'un « panino » ou d'une friture dans les ruelles voisines.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "note": "Sol mouillé et glissant : chaussures fermées conseillées. Fermé le dimanche.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Effems",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APescheria_%28Catania%29_10_11_2025_03.jpg",
+    "src": "img/activites/CTA/pescheria.jpg"
+   }
+  },
+  {
+   "id": "benedettini",
+   "nom": "Monastère des Bénédictins (visite guidée)",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 37.50369,
+   "lng": 15.08001,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Visite guidée",
+     "10 €"
+    ],
+    [
+     "Plus de 65 ans",
+     "7,50 €"
+    ],
+    [
+     "Moins de 19 ans",
+     "3 €"
+    ],
+    [
+     "Moins de 7 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      6,
+      0
+     ],
+     [
+      18,
+      3
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou le matin même, sur le site (groupes limités)",
+   "duree": "1 h 15",
+   "moment": "Visites tous les jours de 10 h à 17 h",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'un des plus grands monastères d'Europe, bâti sur une coulée de lave de 1669 : deux cloîtres en marbre, un jardin suspendu, des cuisines immenses et une bibliothèque baroque. Devenu université, il se visite avec un guide qui vous emmène jusque dans les vestiges de maisons romaines retrouvées sous les fondations.",
+   "site_officiel": "https://www.monasterodeibenedettini.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Petergenner",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMonastero_dei_Benedettini_Catania_Chiostro_dei_marmi_con_cupola_della_chiesa.jpg",
+    "src": "img/activites/CTA/benedettini.jpg"
+   }
+  },
+  {
+   "id": "san-nicolo",
+   "nom": "Église San Nicolò l'Arena et son toit",
+   "emoji": "⛪",
+   "type": "vue",
+   "quartier": "Centre historique",
+   "lat": 37.50424,
+   "lng": 15.08048,
+   "prix": 3,
+   "prix_detail": [
+    [
+     "Église",
+     "gratuit"
+    ],
+    [
+     "Chemin sur le toit (percorso di gronda)",
+     "3 €"
+    ],
+    [
+     "De 11 à 18 ans",
+     "1 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3,
+    "enfants": [
+     [
+      10,
+      0
+     ],
+     [
+      18,
+      1
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "45 min",
+   "moment": "En journée (9 h à 18 h)",
+   "enfants": true,
+   "texte": "La plus grande église de Sicile n'a jamais reçu sa façade : ses colonnes tronquées lui donnent un air de ruine antique. Dedans, un méridien de 40 m traverse le sol en marbre. Le meilleur est en haut : un chemin longe la base de la coupole avec Catane, la mer et l'Etna à 360°.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "note": "Juste à côté du monastère des Bénédictins : les deux visites s'enchaînent.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Florent Abel",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVista_di_Catania_dalla_chiesa_di_San_Nicol%C3%B2_l%E2%80%99Arena.jpg",
+    "src": "img/activites/CTA/san-nicolo.jpg"
+   }
+  },
+  {
+   "id": "teatro-antico",
+   "nom": "Théâtre antique, odéon et thermes romains",
+   "emoji": "🏟️",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 37.50266,
+   "lng": 15.08387,
+   "prix": 8,
+   "prix_detail": [
+    [
+     "Théâtre antique et odéon",
+     "8 €"
+    ],
+    [
+     "Itinéraire archéologique (théâtre + thermes de la Rotonda et de l'Indirizzo)",
+     "10 €"
+    ],
+    [
+     "Tarif réduit (18-25 ans)",
+     "4 € / 5 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 8,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "Tous les jours de 9 h à 19 h",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un théâtre romain de 7 000 places caché entre les maisons de la via Vittorio Emanuele : les immeubles ont été construits sur ses gradins de lave, et un ruisseau souterrain inonde encore l'orchestre. Des passerelles permettent d'en faire le tour, jusqu'au petit odéon voisin.",
+   "site_officiel": "https://www.ticketzeta.com/biglietti-parchiarcheologici-regione-sicilia/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Cayambe",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATeatro_Romano_di_Catania_2024e.jpg",
+    "src": "img/activites/CTA/teatro-antico.jpg"
+   }
+  },
+  {
+   "id": "anfiteatro",
+   "nom": "Amphithéâtre romain de la piazza Stesicoro",
+   "emoji": "🏛️",
+   "type": "culture",
+   "quartier": "Via Etnea",
+   "lat": 37.50739,
+   "lng": 15.08544,
+   "prix": 4,
+   "prix_detail": [
+    [
+     "Entrée",
+     "4 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 4,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "30 min",
+   "moment": "Tous les jours de 9 h à 19 h",
+   "enfants": true,
+   "texte": "Le « Colisée noir » : un amphithéâtre de lave du IIe siècle, l'un des plus grands de l'Empire, dont on ne voit qu'un morceau au fond de la place Stesicoro. On descend dans ses galeries voûtées, à quelques mètres sous la rue la plus commerçante de la ville.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Triquetra",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACatania_anfiteatro_romano2423.jpg",
+    "src": "img/activites/CTA/anfiteatro.jpg"
+   }
+  },
+  {
+   "id": "crociferi",
+   "nom": "Via Crociferi et église San Benedetto",
+   "emoji": "🏘️",
+   "type": "balade",
+   "quartier": "Centre historique",
+   "lat": 37.50444,
+   "lng": 15.08482,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "En fin d'après-midi, puis le soir pour l'apéritif",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La rue la plus baroque de Sicile : en 300 mètres, quatre églises, des couvents et des palais se font face, avec l'arc de San Benedetto qui enjambe la rue. Montez l'« escalier des Anges » de l'église San Benedetto, puis prenez un verre dans l'un des cafés de la rue, l'un des décors de cinéma préférés de Catane.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Derbrauni",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVia_dei_Crociferi_%28Catania%29.jpg",
+    "src": "img/activites/CTA/crociferi.jpg"
+   }
+  },
+  {
+   "id": "via-etnea",
+   "nom": "Via Etnea et jardin Bellini",
+   "emoji": "🌳",
+   "type": "balade",
+   "quartier": "Via Etnea",
+   "lat": 37.51068,
+   "lng": 15.08496,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin d'après-midi, à l'heure de la « passeggiata »",
+   "enfants": true,
+   "texte": "Trois kilomètres en ligne droite vers l'Etna, qui ferme la perspective : la grande rue de Catane aligne boutiques, églises baroques et pâtisseries historiques. À mi-chemin, le jardin Bellini offre ses palmiers, son kiosque à musique et ses ficus géants, le salon préféré des Catanais le dimanche.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "SNappa2006",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMount_Etna_seen_from_Catania_in_Sicily_-_2012-10-30.jpg",
+    "src": "img/activites/CTA/via-etnea.jpg"
+   }
+  },
+  {
+   "id": "biscari",
+   "nom": "Palais Biscari",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Centre historique",
+   "lat": 37.50237,
+   "lng": 15.09065,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Visite guidée",
+     "10 €"
+    ],
+    [
+     "Tarif réduit (étudiants, enseignants)",
+     "6 €"
+    ],
+    [
+     "Moins de 12 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      11,
+      0
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant, par le site ou par téléphone",
+   "duree": "30 min",
+   "moment": "Visites guidées toute l'année ; réserver un créneau",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le plus fastueux palais de Catane, toujours habité par la famille Biscari : façade de putti et de feuillages sur les remparts, puis un salon de bal rococo aux stucs pastel, avec sa galerie suspendue pour les musiciens. Goethe y est passé en 1787, émerveillé.",
+   "site_officiel": "https://www.palazzobiscari.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Edgar El",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACatania_-_Palazzo_Biscari_-_panoramio.jpg",
+    "src": "img/activites/CTA/biscari.jpg"
+   }
+  },
+  {
+   "id": "fera",
+   "nom": "Marché de la Fera 'o Luni",
+   "emoji": "🍋",
+   "type": "balade",
+   "quartier": "Via Etnea",
+   "lat": 37.50964,
+   "lng": 15.08828,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Entrée",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "Du lundi au samedi le matin ; le samedi est le plus animé",
+   "enfants": true,
+   "texte": "Le grand marché populaire de la piazza Carlo Alberto : agrumes de l'Etna, pistaches de Bronte, fromages, olives et étals de vêtements à petits prix. Une foule bruyante et des marchands qui chantent leurs prix, à deux pas de la via Etnea.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "note": "Gardez un œil sur vos affaires dans la foule.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Vic15",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACatania-market.jpg",
+    "src": "img/activites/CTA/fera.jpg"
+   }
+  },
+  {
+   "id": "soiree",
+   "nom": "Soirée autour du Teatro Massimo",
+   "emoji": "🍸",
+   "type": "sortir",
+   "quartier": "Teatro Massimo",
+   "lat": 37.50454,
+   "lng": 15.09067,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès",
+     "gratuit"
+    ],
+    [
+     "Verre en terrasse",
+     "≈ 5 à 10 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Soirée",
+   "moment": "Du jeudi au samedi, à partir de 21 h",
+   "enfants": false,
+   "texte": "La nuit, la vie de Catane se joue entre la place du Teatro Massimo, la via Gemmellaro et les ruelles de la Pescheria : bars à vin, terrasses sur les pavés de lave et apéritifs qui s'étirent jusqu'à minuit. L'opéra lui-même, joyau de la fin du XIXe siècle, rouvre en février 2027 après des travaux.",
+   "site_officiel": "https://www.teatromassimobellini.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "TeKappa",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACatania_-_Comune_di_Catania%2C_notte.jpg",
+    "src": "img/activites/CTA/soiree.jpg"
+   }
+  },
+  {
+   "id": "lungomare",
+   "nom": "Bord de mer d'Ognina",
+   "emoji": "🌊",
+   "type": "balade",
+   "quartier": "Ognina",
+   "lat": 37.52099,
+   "lng": 15.11137,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "Au coucher du soleil, ou le dimanche matin",
+   "enfants": true,
+   "texte": "Une promenade de plusieurs kilomètres sur les rochers de lave noire, face à la mer Ionienne : des Catanais qui font leur jogging, des pêcheurs, des kiosques à granita et le petit port d'Ognina, ses barques colorées et ses restaurants de poisson.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "andrea",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALungomare_Ognina_205-001_%288144589981%29.jpg",
+    "src": "img/activites/CTA/lungomare.jpg"
+   }
+  },
+  {
+   "id": "aci-trezza",
+   "nom": "Aci Castello et les rochers des Cyclopes",
+   "emoji": "🪨",
+   "type": "nature",
+   "quartier": "Aci Trezza",
+   "lat": 37.56137,
+   "lng": 15.16624,
+   "prix": 3.5,
+   "prix_detail": [
+    [
+     "Château normand d'Aci Castello",
+     "≈ 3,50 €"
+    ],
+    [
+     "Bus AMTS depuis le centre (≈ 30 min)",
+     "≈ 1,50 €"
+    ],
+    [
+     "Rochers d'Aci Trezza",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3.5,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "Toute l'année ; de juin à septembre pour se baigner depuis les rochers",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "À 10 km au nord, un château normand perché sur un rocher de lave noire, puis les « faraglioni » d'Aci Trezza : ces pitons surgis de la mer seraient les rochers que le cyclope Polyphème lança sur Ulysse. Un village de pêcheurs, des criques pour se baigner et du poisson grillé face aux îles.",
+   "site_officiel": "https://www.comune.acicastello.ct.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Dispe",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACosta_e_faraglioni_di_Aci_Trezza_%28CT%29_Italy.JPG",
+    "src": "img/activites/CTA/aci-trezza.jpg"
+   }
+  },
+  {
+   "id": "plage",
+   "nom": "Plage de la Playa",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "La Playa",
+   "lat": 37.475,
+   "lng": 15.085,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Plage publique",
+     "gratuit"
+    ],
+    [
+     "Transat et parasol (plages privées, été)",
+     "≈ 15 à 25 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "De juin à septembre",
+   "enfants": true,
+   "texte": "Dix-huit kilomètres de sable doré au sud du port, à 15 minutes de bus du centre : l'été, toute la ville s'y retrouve, entre « lidi » équipés (parasols, bars, musique) et portions de plage libre, avec l'Etna en toile de fond.",
+   "site_officiel": "https://www.comune.catania.it/",
+   "note": "Plages privées fermées hors saison (d'octobre à mai).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "andrea",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APlaia-Catania_%2817046552825%29.jpg",
+    "src": "img/activites/CTA/plage.jpg"
+   }
+  },
+  {
+   "id": "catania-fc",
+   "nom": "Match du Catania au stade Angelo Massimino",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Cibali",
+   "lat": 37.51528,
+   "lng": 15.07213,
+   "prix": 16,
+   "prix_detail": [
+    [
+     "Virages (curve)",
+     "16 €"
+    ],
+    [
+     "Tribune B",
+     "30 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 16,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "dès la mise en vente, quelques jours avant le match (les grandes affiches affichent complet)",
+   "duree": "3 h",
+   "moment": "Les soirs de match (championnat de Serie C, d'août à mai) ; arrivez 1 h avant",
+   "enfants": true,
+   "club": "Catania",
+   "texte": "Même en troisième division, le Catania remplit son stade comme un club de Serie A : plus de 15 000 spectateurs, des virages rouges et bleus qui chantent tout le match et une ferveur qui fait vibrer le quartier de Cibali. Une soirée inoubliable, à 15 minutes du centre.",
+   "site_officiel": "https://www.cataniafc.it/",
+   "note": "Billets nominatifs : pièce d'identité demandée à l'achat et à l'entrée.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Roberto Quartarone",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACurva_Nord_di_Catania.jpg",
+    "src": "img/activites/CTA/catania-fc.jpg"
+   }
+  },
+  {
+   "id": "etna-funivia",
+   "nom": "Etna : téléphérique jusqu'à 2 500 m",
+   "emoji": "🌋",
+   "type": "nature",
+   "quartier": "Etna",
+   "lat": 37.70076,
+   "lng": 14.99905,
+   "prix": 54,
+   "prix_detail": [
+    [
+     "Téléphérique aller-retour (2 500 m)",
+     "54 €"
+    ],
+    [
+     "Tour 3 000 m (téléphérique, minibus 4x4 et guide volcanologue)",
+     "82 €"
+    ],
+    [
+     "Bus AST depuis la gare de Catane (≈ 2 h)",
+     "≈ 7 € l'aller-retour"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 54,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille, en ligne (accès prioritaire)",
+   "duree": "Journée",
+   "moment": "Tous les jours selon la météo et l'activité du volcan ; départ du bus AST vers 8 h, retour vers 16 h 30",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Le plus haut volcan actif d'Europe, à une heure de Catane : depuis le refuge Sapienza, le téléphérique monte jusqu'à 2 500 m au milieu des coulées noires. Avec le tour à 3 000 m, un guide vous conduit au bord des cratères récents, entre fumerolles et vue sur toute la Sicile.",
+   "site_officiel": "https://www.funiviaetna.com/",
+   "note": "Au sommet il fait 15 à 20 °C de moins qu'en ville : veste chaude et chaussures fermées. L'accès aux cratères peut fermer du jour au lendemain en cas d'éruption.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Rept0n1x",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMount_Etna_-_scan01.jpg",
+    "src": "img/activites/CTA/etna-funivia.jpg"
+   }
+  },
+  {
+   "id": "etna-silvestri",
+   "nom": "Etna : cratères Silvestri",
+   "emoji": "⛰️",
+   "type": "nature",
+   "quartier": "Etna",
+   "lat": 37.69778,
+   "lng": 15.00498,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Sentier des cratères",
+     "5 €"
+    ],
+    [
+     "Bus AST depuis la gare de Catane (≈ 2 h)",
+     "≈ 7 € l'aller-retour"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "Toute l'année, par beau temps",
+   "enfants": true,
+   "texte": "L'Etna sans téléphérique : à 1 900 m, au pied du refuge Sapienza, deux cratères nés de l'éruption de 1892 se parcourent en 30 minutes. On marche sur le bord, dans la pouzzolane rouge et noire, avec la mer d'un côté et le sommet fumant de l'autre.",
+   "site_officiel": "https://www.funiviaetna.com/",
+   "note": "Sentier facile, adapté aux enfants ; vent souvent fort.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Walter Isack (isiwal)",
+    "licence": "CC BY-SA 3.0 AT",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEtna_Crateri_Silvestri_2012.JPG",
+    "src": "img/activites/CTA/etna-silvestri.jpg"
+   }
+  },
+  {
+   "id": "etna-vins",
+   "nom": "Dégustation de vins de l'Etna",
+   "emoji": "🍷",
+   "type": "nature",
+   "quartier": "Etna",
+   "lat": 37.62289,
+   "lng": 15.07526,
+   "prix": 30,
+   "prix_detail": [
+    [
+     "Visite et dégustation (selon les domaines)",
+     "≈ 25 à 45 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 30,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant, directement auprès du domaine",
+   "duree": "2 h",
+   "moment": "Toute l'année ; les vendanges en octobre",
+   "enfants": false,
+   "texte": "Sur les pentes du volcan, la vigne pousse en terrasses de pierre noire jusqu'à 1 000 m : les vins de l'Etna, nerello mascalese en rouge et carricante en blanc, sont parmi les plus recherchés d'Italie. Les domaines de Trecastagni, à 30 minutes de Catane, ouvrent leurs caves pour une dégustation face à la mer.",
+   "site_officiel": "https://www.cantinenicosia.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Neil Weightman",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEtna_Wine_Agriturismo%2C_Passopisciaro%2C_Sicily%2C_Italy._Field_blend.jpg",
+    "src": "img/activites/CTA/etna-vins.jpg"
+   }
+  },
+  {
+   "id": "taormina",
+   "nom": "Taormina et son théâtre antique (excursion)",
+   "emoji": "🏛️",
+   "type": "nature",
+   "quartier": "Taormina",
+   "lat": 37.85232,
+   "lng": 15.29213,
+   "prix": 14,
+   "prix_detail": [
+    [
+     "Théâtre antique",
+     "14 €"
+    ],
+    [
+     "Audioguide",
+     "5 €"
+    ],
+    [
+     "Train Catane-Taormina (≈ 45 min)",
+     "≈ 6 € l'aller"
+    ],
+    [
+     "Moins de 18 ans (théâtre)",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 14,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "Journée",
+   "moment": "Toute l'année ; tôt le matin pour éviter la foule de l'été",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La perle de la Sicile, accrochée à la falaise : un théâtre grec qui a l'Etna et la mer pour décor, le corso Umberto et ses boutiques, puis la descente vers Isola Bella, un îlot relié à la plage par un banc de galets. Un classique, à 45 minutes de train.",
+   "site_officiel": "https://www.parconaxostaormina.com/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Nicolas Chadeville",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAncient_theatre_of_Taormina_-_Teatro_Antico_di_Taormina.jpg",
+    "src": "img/activites/CTA/taormina.jpg"
+   }
+  },
+  {
+   "id": "siracusa",
+   "nom": "Syracuse et Ortigia (excursion)",
+   "emoji": "🏝️",
+   "type": "nature",
+   "quartier": "Syracuse",
+   "lat": 37.06,
+   "lng": 15.293,
+   "prix": 14,
+   "prix_detail": [
+    [
+     "Parc archéologique de Néapolis (théâtre grec, oreille de Denys)",
+     "14 €"
+    ],
+    [
+     "Train Catane-Syracuse (≈ 1 h 15)",
+     "≈ 7 € l'aller"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 14,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "Journée",
+   "moment": "Toute l'année",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "La rivale d'Athènes : un immense théâtre grec taillé dans la roche, la grotte de l'« oreille de Denys », puis l'île d'Ortigia, sa cathédrale bâtie dans un temple grec, sa fontaine aux papyrus et ses ruelles qui finissent dans la mer.",
+   "site_officiel": "https://www.siracusaparcoarcheologico.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Rosaria Privitera Saggio",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASiracusa%2C_Ortigia%2C_Piazza_Duomo.jpg",
+    "src": "img/activites/CTA/siracusa.jpg"
+   }
+  },
+  {
+   "id": "noto",
+   "nom": "Noto, capitale du baroque (excursion)",
+   "emoji": "⛪",
+   "type": "nature",
+   "quartier": "Noto",
+   "lat": 36.8918,
+   "lng": 15.0696,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Promenade et cathédrale",
+     "gratuit"
+    ],
+    [
+     "Car Interbus depuis Catane (≈ 1 h 30)",
+     "≈ 9 € l'aller"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Journée",
+   "moment": "Toute l'année ; en fin de journée, la pierre devient dorée",
+   "enfants": true,
+   "texte": "Une ville entière reconstruite d'un seul coup après le séisme de 1693, dans une pierre couleur de miel : escaliers, balcons sculptés de chevaux et de sirènes, cathédrale grandiose. Inscrite à l'Unesco, c'est le décor sicilien le plus photographié après Taormina.",
+   "site_officiel": "https://www.comune.noto.sr.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANoto_Cathedral_BW_2025-04-26_11-08-40.jpg",
+    "src": "img/activites/CTA/noto.jpg"
+   }
+  },
+  {
+   "id": "alcantara",
+   "nom": "Gorges de l'Alcantara",
+   "emoji": "🏞️",
+   "type": "nature",
+   "quartier": "Alcantara",
+   "lat": 37.89008,
+   "lng": 15.16361,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Parc botanique et géologique (accès aux gorges)",
+     "≈ 10 €"
+    ],
+    [
+     "Descente municipale de Motta Camastra",
+     "2 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": []
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "D'avril à octobre (accès fermés l'hiver)",
+   "enfants": true,
+   "texte": "Une rivière glacée qui coule entre deux murs d'orgues basaltiques, nés d'une coulée de l'Etna refroidie au contact de l'eau. On descend au fond des gorges pour marcher dans l'eau ou simplement admirer les colonnes de lave, à une heure de route de Catane.",
+   "site_officiel": "https://www.parcoalcantara.it/",
+   "note": "Accès conseillé en voiture ou en excursion ; eau à 10-12 °C même en été.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Michal Osmenda from Brussels, Belgium",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGole_dellAlcantara%2C_Sicily%2C_Italy_%284894710224%29.jpg",
+    "src": "img/activites/CTA/alcantara.jpg"
+   }
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "savia",
+   "nom": "Pasticceria Savia",
+   "emoji": "🍊",
+   "gamme": "petit",
+   "genre": "Arancini, granita et pâtisserie",
+   "quartier": "Via Etnea",
+   "adresse": "Via Etnea 300-304, 95131 Catania",
+   "lat": 37.51085,
+   "lng": 15.08559,
+   "prix": "2 à 8 €",
+   "prix_min": 2,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "L'adresse que tous les Catanais citent depuis 1897, face au jardin Bellini : l'« arancino » au ragù en forme de cône (on dit arancino à Catane, et il est pointu comme l'Etna), puis la granita à l'amande servie avec sa brioche. Au comptoir, debout, comme les habitués.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; dès 7 h pour la granita du petit-déjeuner",
+   "photo": {
+    "auteur": "Stella",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGranita_alla_mandorla_con_brioche_e_caff%C3%A8.jpg",
+    "src": "img/restos/CTA/savia.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "scirocco",
+   "nom": "Scirocco Sicilian Fish Lab",
+   "emoji": "🍤",
+   "gamme": "petit",
+   "genre": "Friture de poisson à emporter",
+   "quartier": "Pescheria",
+   "adresse": "Piazza Alonzo di Benedetto 7, 95121 Catania",
+   "lat": 37.50185,
+   "lng": 15.08683,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Au bord du marché aux poissons, la friture se sert dans un cornet de papier : calamars, crevettes, anchois et petits poissons du jour, à manger sur les marches de la place. La meilleure façon de goûter la Pescheria, pour quelques euros.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; file d'attente à midi",
+   "photo": {
+    "auteur": "SimonePascuzzi",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFritto_misto.JPG",
+    "src": "img/restos/CTA/scirocco.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "fud",
+   "nom": "Fud Bottega Sicula",
+   "emoji": "🍔",
+   "gamme": "petit",
+   "genre": "Burgers et produits siciliens",
+   "quartier": "Via Etnea",
+   "adresse": "Via Santa Filomena 35, 95129 Catania",
+   "lat": 37.51035,
+   "lng": 15.08644,
+   "prix": "12 à 25 €",
+   "prix_min": 12,
+   "badges": [],
+   "texte": "Le burger revu à la sicilienne : pain au sésame, bœuf de la région, caciocavallo, pistaches de Bronte ou caponata, sur la via Santa Filomena, la rue des restaurants. Ambiance de copains et longues tablées en terrasse.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; attente le soir à partir de 21 h",
+   "photo": {
+    "auteur": "Kurtkaiser",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACheeseburger_and_fries_2.jpg",
+    "src": "img/restos/CTA/fud.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "vermut",
+   "nom": "Vermut",
+   "emoji": "🍸",
+   "gamme": "petit",
+   "genre": "Bar à vermouth et charcuterie",
+   "quartier": "Teatro Massimo",
+   "adresse": "Via Gemmellaro 39, 95131 Catania",
+   "lat": 37.50897,
+   "lng": 15.08676,
+   "prix": "10 à 20 €",
+   "prix_min": 10,
+   "badges": [],
+   "texte": "Le rendez-vous de l'apéritif catanais : vermouth à la pression, planches de charcuterie et de fromages siciliens, tartines grillées, dans une petite salle tapissée de bouteilles. Le soir, la foule déborde dans la rue.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; arrivez avant 20 h",
+   "photo": {
+    "auteur": "ProtoplasmaKid",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vermut_rojo.jpg",
+    "src": "img/restos/CTA/vermut.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "eat-pizzeria",
+   "nom": "Eat Pizzeria",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Pizza au feu de bois",
+   "quartier": "Teatro Massimo",
+   "adresse": "Via Pietro Antonio Coppola 49-51, 95131 Catania",
+   "lat": 37.506,
+   "lng": 15.08877,
+   "prix": "10 à 20 €",
+   "prix_min": 10,
+   "badges": [],
+   "texte": "Plus de cinquante pizzas au feu de bois, dont celles aux produits de l'Etna (pistache, champignons, saucisse au fenouil), une pâte légère et des versions sans gluten. Une adresse simple et animée, à deux pas du Teatro Massimo.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation nécessaire en semaine ; réserver conseillé le samedi",
+   "photo": {
+    "auteur": "CDibisceglia",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AForno_a_legna_pizza_napoletana.jpg",
+    "src": "img/restos/CTA/eat-pizzeria.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "da-mario",
+   "nom": "Trattoria da Mario",
+   "emoji": "🍝",
+   "gamme": "petit",
+   "genre": "Trattoria familiale",
+   "quartier": "Centre historique",
+   "adresse": "Via Crociferi 29, 95125 Catania",
+   "lat": 37.50464,
+   "lng": 15.08468,
+   "prix": "15 à 25 €",
+   "prix_min": 15,
+   "badges": [],
+   "texte": "Une petite trattoria de quartier sur la via Crociferi : pâtes alla Norma (aubergines frites, tomate et ricotta salée, le plat de Catane), boulettes à la sauce et poisson du jour, à prix doux. Cuisine de grand-mère, nappes à carreaux, service en famille.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; venez tôt à midi",
+   "photo": {
+    "auteur": "Paoletta S.",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APasta_alla_Norma_%282563876877%29.jpg",
+    "src": "img/restos/CTA/da-mario.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "turiddu",
+   "nom": "Me Cumpari Turiddu",
+   "emoji": "🧀",
+   "gamme": "moyen",
+   "genre": "Cuisine sicilienne d'aujourd'hui",
+   "quartier": "Teatro Massimo",
+   "adresse": "Piazza Turi Ferro 36-38, 95131 Catania",
+   "lat": 37.50638,
+   "lng": 15.0884,
+   "prix": "35 à 50 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Bib Gourmand du guide Michelin",
+   "texte": "Mi-épicerie, mi-trattoria, dans un décor de cave et de vieilles affiches : les recettes de la campagne sicilienne (pâtes au pistache, boulettes, fromages de l'Etna) revisitées avec légèreté, et plus de 200 vins siciliens. Le guide Michelin salue son rapport qualité-prix.",
+   "reservation": "indispensable",
+   "reservation_delai": "2 à 3 jours avant, davantage le week-end",
+   "photo": {
+    "auteur": "Sameledignoti",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APiazza_Turi_Ferro.jpg",
+    "src": "img/restos/CTA/turiddu.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "antica-marina",
+   "nom": "Osteria Antica Marina",
+   "emoji": "🐟",
+   "gamme": "moyen",
+   "genre": "Poisson du marché",
+   "quartier": "Pescheria",
+   "adresse": "Via Pardo 29, 95121 Catania",
+   "lat": 37.5016,
+   "lng": 15.08684,
+   "prix": "35 à 55 €",
+   "prix_min": 35,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Au milieu des étals de la Pescheria, l'osteria cuisine le poisson acheté le matin même à ses voisins : crus marinés, spaghettis aux oursins, espadon grillé. Une salle de pierre et de bois, toujours pleine depuis des années, au cœur du marché.",
+   "reservation": "indispensable",
+   "reservation_delai": "2 à 3 jours avant (petite salle)",
+   "photo": {
+    "auteur": "Lucarelli",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APesce_al_mercato_1.JPG",
+    "src": "img/restos/CTA/antica-marina.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "uzeta",
+   "nom": "Bistro Uzeta",
+   "emoji": "🍷",
+   "gamme": "moyen",
+   "genre": "Bistrot sicilien",
+   "quartier": "Centre historique",
+   "adresse": "Via Penninello 41, 95124 Catania",
+   "lat": 37.50645,
+   "lng": 15.08518,
+   "prix": "30 à 45 €",
+   "prix_min": 30,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un petit bistrot dans une ruelle derrière la via Crociferi : produits de petits producteurs siciliens, assiettes à partager (caponata, sardes, fromages), pâtes du jour et une belle carte de vins de l'Etna. Cuisine soignée, accueil chaleureux.",
+   "reservation": "conseille",
+   "reservation_delai": "1 à 2 jours avant, surtout le week-end",
+   "photo": {
+    "auteur": "Muesse",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APasta_Norma_Villa_Principe_di_Belmonte_Ispica_2017.jpg",
+    "src": "img/restos/CTA/uzeta.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "u-fucularu",
+   "nom": "Trattoria U Fucularu",
+   "emoji": "🍖",
+   "gamme": "moyen",
+   "genre": "Trattoria catanaise",
+   "quartier": "Centre historique",
+   "adresse": "Via Euplio Reina 20, 95131 Catania",
+   "lat": 37.50404,
+   "lng": 15.08831,
+   "prix": "25 à 35 €",
+   "prix_min": 25,
+   "badges": [],
+   "texte": "« Le foyer » en sicilien : une trattoria à l'ancienne entre le Duomo et le Teatro Massimo, réputée pour ses antipasti siciliens, ses pâtes fraîches et ses viandes grillées, avec des cannoli remplis à la commande pour finir.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou le jour même",
+   "photo": {
+    "auteur": "Paolo Piscolla",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACannoli_siciliani_on_a_plate.jpg",
+    "src": "img/restos/CTA/u-fucularu.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "razmataz",
+   "nom": "Razmataz",
+   "emoji": "🥂",
+   "gamme": "moyen",
+   "genre": "Bar à vin et cuisine",
+   "quartier": "Teatro Massimo",
+   "adresse": "Via Montesano 17-19, 95131 Catania",
+   "lat": 37.50647,
+   "lng": 15.08719,
+   "prix": "25 à 40 €",
+   "prix_min": 25,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Le bar à vin le plus connu de Catane, avec sa terrasse sur une petite place près de la via Etnea : un verre d'Etna rosso, des planches et des plats siciliens simples, puis on reste pour l'ambiance. Le point de départ de bien des soirées.",
+   "reservation": "conseille",
+   "reservation_delai": "le jour même, surtout le week-end",
+   "photo": {
+    "auteur": "A.Savin",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_and_white_wine_12-2015.jpg",
+    "src": "img/restos/CTA/razmataz.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "etnea-roof",
+   "nom": "Etnea Roof Bar & Restaurant",
+   "emoji": "🌆",
+   "gamme": "moyen",
+   "genre": "Cuisine sicilienne sur un toit-terrasse",
+   "quartier": "Via Etnea",
+   "adresse": "Via Etnea 218, 95131 Catania",
+   "lat": 37.50905,
+   "lng": 15.08599,
+   "prix": "40 à 60 €",
+   "prix_min": 40,
+   "badges": [],
+   "texte": "Au 7e étage d'un hôtel de la via Etnea, une terrasse face au volcan : cuisine sicilienne moderne, poisson et cocktails, avec l'Etna qui rougit au coucher du soleil et les coupoles baroques à vos pieds.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant pour une table au bord de la terrasse au coucher du soleil",
+   "photo": {
+    "auteur": "gnuckx",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMount_Etna_Volcano_Dawn_at_Patern%C3%B2_Sicilia_Italy_-_Creative_Commons_by_gnuckx_%284773785162%29.jpg",
+    "src": "img/restos/CTA/etnea-roof.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "sapio",
+   "nom": "Sapio",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Grande cuisine sicilienne",
+   "quartier": "Teatro Massimo",
+   "adresse": "Piazza Antonino Gandolfo 11, 95131 Catania",
+   "lat": 37.50532,
+   "lng": 15.09483,
+   "prix": "130 à 180 € (menus)",
+   "prix_min": 130,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile au guide Michelin 2027",
+   "texte": "La première étoile de Catane, décrochée à 25 ans par le chef Alessandro Ingiulla : une cuisine qui raconte la Sicile de la mer à l'Etna, avec des produits de petits producteurs et des desserts salués par le guide. Trois menus dégustation dans une salle intime et lumineuse.",
+   "reservation": "indispensable",
+   "reservation_delai": "1 à 2 semaines avant",
+   "photo": {
+    "auteur": "Bex Walton from London, England",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seven-course_tasting_menu_at_Monstera_Bistro,_Ljubljana_(48701367492).jpg",
+    "src": "img/restos/CTA/sapio.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "coria",
+   "nom": "Coria",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Cuisine sicilienne contemporaine",
+   "quartier": "Centre historique",
+   "adresse": "Via Prefettura 21, 95124 Catania",
+   "lat": 37.50532,
+   "lng": 15.08605,
+   "prix": "90 à 130 €",
+   "prix_min": 90,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile au guide Michelin 2027",
+   "texte": "Venue de Caltagirone en 2024, la table étoilée de Domenico Colonnetta et Francesco Patti revisite les recettes siciliennes de toujours avec finesse, dans une salle élégante à deux pas de la via Etnea. Menus dégustation et une carte de vins de l'Etna remarquable.",
+   "reservation": "indispensable",
+   "reservation_delai": "1 à 2 semaines avant",
+   "photo": {
+    "auteur": "Bex Walton from London, England",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seven-course_tasting_menu_at_Monstera_Bistro,_Ljubljana_(48701551773).jpg",
+    "src": "img/restos/CTA/coria.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "zash",
+   "nom": "Zash",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Grande cuisine dans les vignes de l'Etna",
+   "quartier": "Riposto",
+   "adresse": "SP2/I-II 60, 95018 Archi (Riposto)",
+   "lat": 37.70689,
+   "lng": 15.20399,
+   "prix": "140 à 160 € (menus)",
+   "prix_min": 140,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "1 étoile au guide Michelin 2027",
+   "texte": "Un ancien palmento (pressoir à vin) au milieu des citronniers, entre l'Etna et la mer, à 40 minutes de Catane : le chef Giuseppe Raciti y signe des menus dégustation pleins de saveurs volcaniques. Une soirée à part, à combiner avec une nuit dans l'hôtel de charme.",
+   "reservation": "indispensable",
+   "reservation_delai": "1 à 2 semaines avant ; prévoir un taxi ou une voiture",
+   "photo": {
+    "auteur": "Neil Weightman",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEtna_Wine%2C_Passopisciaro%2C_Sicily%2C_Italy.jpg",
+    "src": "img/restos/CTA/zash.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "materia",
+   "nom": "Materia Spazio Cucina",
+   "emoji": "🍽️",
+   "gamme": "haut",
+   "genre": "Cuisine créative",
+   "quartier": "Teatro Massimo",
+   "adresse": "Via Teatro Massimo 29, 95131 Catania",
+   "lat": 37.50402,
+   "lng": 15.09154,
+   "prix": "50 à 80 €",
+   "prix_min": 50,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Sélectionné par le guide Michelin",
+   "texte": "Le restaurant d'un hôtel-boutique face au Teatro Massimo : poisson cru mariné, pâtes et viandes revisités, menu dégustation de la mer en quatre plats, et une table d'hôte avec vue sur la cuisine pour un menu surprise. Décor épuré, service attentif.",
+   "reservation": "indispensable",
+   "reservation_delai": "quelques jours avant",
+   "photo": {
+    "auteur": "Bex Walton from London, England",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seven-course_tasting_menu_at_Monstera_Bistro,_Ljubljana_(48702049837).jpg",
+    "src": "img/restos/CTA/materia.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "sikulo",
+   "nom": "Sikulo",
+   "emoji": "🦐",
+   "gamme": "haut",
+   "genre": "Crus et poisson",
+   "quartier": "Teatro Massimo",
+   "adresse": "Via Antonino di Sangiuliano 83, 95131 Catania",
+   "lat": 37.50508,
+   "lng": 15.09297,
+   "prix": "50 à 70 €",
+   "prix_min": 50,
+   "badges": [],
+   "texte": "Le spécialiste des crus de Catane : crevettes rouges, oursins, huîtres et tartares de thon, puis poisson entier du jour cuit au four. Une salle élégante à deux pas du Teatro Massimo, idéale pour un dîner de fête autour de la mer.",
+   "reservation": "conseille",
+   "reservation_delai": "1 à 2 jours avant, davantage le week-end",
+   "photo": {
+    "auteur": "Italo Greco",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AIl_crudo_di_mare_%2815902301060%29.jpg",
+    "src": "img/restos/CTA/sikulo.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "napoleon",
+   "nom": "Le Bistrot Napoleon",
+   "emoji": "🦪",
+   "gamme": "haut",
+   "genre": "Huîtres et champagne",
+   "quartier": "Via Etnea",
+   "adresse": "Viale Mario Rapisardi 18, 95123 Catania",
+   "lat": 37.51218,
+   "lng": 15.0771,
+   "prix": "50 à 80 €",
+   "prix_min": 50,
+   "badges": [],
+   "texte": "Un bar à huîtres à la française, rare en Sicile : huîtres, oursins et crus de la mer, une très belle carte de champagnes et de vins de l'Etna, servis dans une salle feutrée. L'adresse des Catanais pour une soirée raffinée.",
+   "reservation": "conseille",
+   "reservation_delai": "1 à 2 jours avant ; fermé le dimanche",
+   "photo": {
+    "auteur": "David Monniaux",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oysters_p1040741.jpg",
+    "src": "img/restos/CTA/napoleon.jpg"
+   },
+   "illustration": true
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "centre",
+   "nom": "Centre historique (Duomo)",
+   "lat": 37.503,
+   "lng": 15.0865,
+   "texte": "Entre la place du Duomo, la Pescheria et la via Crociferi : toutes les grandes visites à pied. Chambres d'hôtes dans de vieux palais de lave, parfois sans ascenseur ; quartier animé le soir."
+  },
+  {
+   "id": "teatro-massimo",
+   "nom": "Teatro Massimo et via Gemmellaro",
+   "lat": 37.505,
+   "lng": 15.0895,
+   "texte": "Le quartier de la vie nocturne : bars, restaurants et terrasses autour de l'opéra. Parfait pour sortir, moins pour les sommeils légers le week-end."
+  },
+  {
+   "id": "via-etnea",
+   "nom": "Via Etnea et jardin Bellini",
+   "lat": 37.5095,
+   "lng": 15.086,
+   "texte": "Le long de la grande rue commerçante, près du jardin Bellini et de la station de métro Stesicoro : hôtels plus classiques, pâtisseries historiques et accès direct au centre."
+  },
+  {
+   "id": "corso-italia",
+   "nom": "Piazza Europa et corso Italia",
+   "lat": 37.5165,
+   "lng": 15.104,
+   "texte": "Le Catane élégant et résidentiel, près de la mer : boutiques, cafés réputés pour la granita et hôtels calmes, à 20 minutes à pied ou 10 minutes de bus du Duomo."
+  },
+  {
+   "id": "ognina",
+   "nom": "Ognina et le bord de mer",
+   "lat": 37.528,
+   "lng": 15.118,
+   "texte": "Au bord de la côte de lave, avec son petit port et ses restaurants de poisson : idéal pour un séjour plus tranquille face à la mer, mais il faut prendre le bus pour le centre historique."
+  }
+ ]
+}
