@@ -1,0 +1,1548 @@
+{
+ "city_code": "BRI",
+ "ville": "Bari",
+ "statut": "préparé en autonomie, prix relevés le 08/12/2026",
+ "verifie_le": "2026-12-08",
+ "prix_match": 12,
+ "transport": "le bus",
+ "transport_loin": "le train régional, au départ de la gare centrale",
+ "reservation_legende": {
+  "indispensable": "Réserver à l'avance (souvent complet sur place)",
+  "conseille": "Réserver conseillé (moins cher ou moins d'attente)",
+  "sur_place": "Sur place possible",
+  "libre": "Accès libre"
+ },
+ "hotel_petit_prix_max": 80,
+ "activites": [
+  {
+   "id": "basilique",
+   "nom": "Basilique Saint-Nicolas",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Bari Vecchia",
+   "lat": 41.13031,
+   "lng": 16.87014,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Basilique et crypte",
+     "gratuit"
+    ],
+    [
+     "Musée nicolaïen (à côté)",
+     "payant"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h",
+   "moment": "Tôt le matin ou en fin d'après-midi (ouverte de 7 h à 20 h 30, jusqu'à 22 h le dimanche) ; le 9 mai, grande fête de la translation des reliques",
+   "enfants": true,
+   "texte": "Si Bari est connue dans le monde entier, c'est pour lui : saint Nicolas, le futur Père Noël, repose ici depuis que des marins barois ont rapporté ses reliques de Myre en 1087. La basilique romane, toute de pierre blanche, a servi de modèle à toutes les églises des Pouilles. Descendez dans la crypte aux 26 colonnes : pèlerins catholiques et orthodoxes russes y prient côte à côte devant le tombeau.",
+   "site_officiel": "https://www.basilicasannicola.it/",
+   "note": "Épaules et genoux couverts ; pas de visite pendant les messes.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Bernard Gagnon",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABasilica_di_San_Nicola_01.jpg",
+    "src": "img/activites/BRI/basilique.jpg"
+   }
+  },
+  {
+   "id": "cathedrale",
+   "nom": "Cathédrale San Sabino et ses souterrains",
+   "emoji": "⛪",
+   "type": "culture",
+   "quartier": "Bari Vecchia",
+   "lat": 41.12858,
+   "lng": 16.86879,
+   "prix": 7,
+   "prix_detail": [
+    [
+     "Cathédrale, crypte et zone archéologique",
+     "7 €"
+    ],
+    [
+     "Avec le musée des Exultet",
+     "9 €"
+    ],
+    [
+     "De 11 à 17 ans",
+     "5 €"
+    ],
+    [
+     "Jusqu'à 10 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 7,
+    "enfants": [
+     [
+      10,
+      0
+     ],
+     [
+      17,
+      5
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "En journée (9 h à 19 h d'octobre à mars, 21 h d'avril à septembre) ; le 21 juin vers 17 h, le soleil traverse la rosace et se pose pile sur la rose du sol",
+   "enfants": true,
+   "texte": "Moins célèbre que Saint-Nicolas mais plus pure encore : une cathédrale romane du XIIe siècle à la façade claire et à la rosace ornée de monstres grimaçants. Sous vos pieds, la visite descend dans les fondations : mosaïques d'une église byzantine, rues et maisons de la Bari antique, mises au jour par les fouilles.",
+   "site_officiel": "https://www.artecclesiae.it/bari-bitonto/cattedrale-bari/",
+   "note": "Le musée des Exultet expose de rares rouleaux enluminés du Moyen Âge, lus pendant la nuit de Pâques.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Fabrizio Garrisi",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMensole_a_figure_grottesche_sul_rosone_in_facciata%2C_prevalentemente_di_restauro._Cattedrale_di_Bari_-FG1.jpg",
+    "src": "img/activites/BRI/cathedrale.jpg"
+   }
+  },
+  {
+   "id": "chateau",
+   "nom": "Château normand-souabe",
+   "emoji": "🏰",
+   "type": "culture",
+   "quartier": "Bari Vecchia",
+   "lat": 41.1279,
+   "lng": 16.8664,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Plein tarif",
+     "10 €"
+    ],
+    [
+     "De 18 à 25 ans (Union européenne)",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ],
+    [
+     "Premier dimanche du mois",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Du mardi au samedi de 9 h à 19 h ; le dimanche le matin seulement (sauf le premier du mois) ; fermé le lundi",
+   "enfants": true,
+   "texte": "La forteresse de Frédéric II, l'empereur « stupeur du monde », garde l'entrée de la vieille ville derrière ses douves et ses tours carrées. On visite la cour Renaissance, les salles voûtées et la gypsothèque, étonnante collection de moulages des plus beaux décors romans des Pouilles : toute la région en une salle.",
+   "site_officiel": "https://museipuglia.cultura.gov.it/musei/castello-svevo-di-bari/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "GattoCeliaco",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACastello_normanno-svevo%2C_Bari_04.jpg",
+    "src": "img/activites/BRI/chateau.jpg"
+   }
+  },
+  {
+   "id": "bari-vecchia",
+   "nom": "Bari Vecchia et l'Arco Basso",
+   "emoji": "🍝",
+   "type": "balade",
+   "quartier": "Bari Vecchia",
+   "lat": 41.12731,
+   "lng": 16.86711,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "2 h",
+   "moment": "Le matin, de 9 h à midi, quand les « signore » façonnent les orecchiette devant leur porte ; le soir pour l'ambiance des ruelles",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un labyrinthe de ruelles blanches, d'arches et de petites places où le linge sèche entre deux chapelles. Sous l'Arco Basso, les dames de Bari Vecchia roulent les orecchiette sur leurs tables de bois, à la vue de tous, comme leurs grands-mères : la scène la plus filmée de la ville. Un quartier qui vit encore pour ses habitants, pas seulement pour les visiteurs.",
+   "site_officiel": "https://www.comune.bari.it/",
+   "note": "Les pâtes vendues sous l'arche sont faites main ; préférez les paquets étiquetés, et méfiez-vous des photos sans demander.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "GiovanniPen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AItWikiCon_2023_-_via_delle_orecchiette.jpg",
+    "src": "img/activites/BRI/bari-vecchia.jpg"
+   }
+  },
+  {
+   "id": "muraglia",
+   "nom": "La Muraglia et le fortin Saint-Antoine",
+   "emoji": "🧱",
+   "type": "vue",
+   "quartier": "Bari Vecchia",
+   "lat": 41.12825,
+   "lng": 16.87378,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "45 min",
+   "moment": "Au coucher du soleil, quand la pierre devient dorée et que les familles sortent se promener",
+   "enfants": true,
+   "texte": "Les anciens remparts face à la mer sont devenus la promenade préférée des Barois : une terrasse en hauteur au-dessus de l'Adriatique, des bancs, des enfants qui jouent au ballon. Au bout, le fortin Saint-Antoine domine le vieux port et le front de mer ; il accueille souvent des expositions gratuites.",
+   "site_officiel": "https://www.comune.bari.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Diana Cimino Cocco",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALa_Muraglia_di_Bari.jpg",
+    "src": "img/activites/BRI/muraglia.jpg"
+   }
+  },
+  {
+   "id": "lungomare",
+   "nom": "Le lungomare de Bari",
+   "emoji": "🌊",
+   "type": "balade",
+   "quartier": "Madonnella",
+   "lat": 41.12077,
+   "lng": 16.88441,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "Le matin pour la lumière, ou le dimanche en fin de journée pour la « passeggiata » de tout Bari",
+   "enfants": true,
+   "texte": "Le plus long front de mer d'Italie : plusieurs kilomètres de promenade bordée de lampadaires, de palmiers et d'édifices des années 1930 aux tons ocre. On longe la mer turquoise de la vieille ville jusqu'à la plage de Pane e Pomodoro, en croisant pêcheurs, joggeurs et le théâtre Margherita posé sur pilotis.",
+   "site_officiel": "https://www.comune.bari.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Bernard Gagnon",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALungomare_%28Bari%29_03.jpg",
+    "src": "img/activites/BRI/lungomare.jpg"
+   }
+  },
+  {
+   "id": "petruzzelli",
+   "nom": "Théâtre Petruzzelli",
+   "emoji": "🎭",
+   "type": "culture",
+   "quartier": "Murat",
+   "lat": 41.12357,
+   "lng": 16.87284,
+   "prix": 7,
+   "prix_detail": [
+    [
+     "Visite guidée (30 min)",
+     "7 €"
+    ],
+    [
+     "Enfants et étudiants",
+     "2 €"
+    ],
+    [
+     "Opéra ou concert",
+     "selon le spectacle"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 7,
+    "enfants": [
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "30 min (visite) ou une soirée",
+   "moment": "Visites certains matins et débuts d'après-midi, dates variables selon les spectacles ; opéras et concerts le soir",
+   "enfants": true,
+   "texte": "Le quatrième théâtre d'Italie, tout de rouge et d'or, a une histoire digne d'un opéra : détruit par un incendie criminel en 1991, il a rouvert en 2009 après des années de reconstruction. La visite montre le foyer et la salle à l'italienne ; le mieux reste une soirée d'opéra, le cœur de la vie mondaine baroise.",
+   "site_officiel": "https://www.fondazionepetruzzelli.it/",
+   "note": "Billets de visite au guichet, 30 min avant le départ, dans la limite des places ; calendrier sur le site du théâtre.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Vob85 (Wikipédia en italien)",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABari_Teatro_Petruzzelli_2008_Interno.jpg",
+    "src": "img/activites/BRI/petruzzelli.jpg"
+   }
+  },
+  {
+   "id": "pinacoteca",
+   "nom": "Pinacothèque Corrado Giaquinto",
+   "emoji": "🖼️",
+   "type": "culture",
+   "quartier": "Madonnella",
+   "lat": 41.12133,
+   "lng": 16.88166,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Plein tarif",
+     "5 €"
+    ],
+    [
+     "Avec le musée de Santa Scolastica (2 jours)",
+     "8 €"
+    ],
+    [
+     "De 18 à 25 ans",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h 30",
+   "moment": "Du mardi au samedi de 9 h à 19 h, le dimanche de 9 h à 13 h ; fermée le lundi",
+   "enfants": true,
+   "texte": "Au dernier étage d'un palais du lungomare, une collection qui surprend : Bellini, Véronèse, Tintoret, Giordano, puis les impressionnistes italiens. Et, cadeau, de grandes fenêtres ouvertes sur la mer entre deux tableaux. Rarement bondée.",
+   "site_officiel": "https://www.cittametropolitana.ba.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Sailko",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACorrado_giaquinto%2C_trionfo_di_giuseppe_01.jpg",
+    "src": "img/activites/BRI/pinacoteca.jpg"
+   }
+  },
+  {
+   "id": "santa-scolastica",
+   "nom": "Musée archéologique de Santa Scolastica",
+   "emoji": "🏺",
+   "type": "culture",
+   "quartier": "Bari Vecchia",
+   "lat": 41.13211,
+   "lng": 16.87103,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Plein tarif",
+     "5 €"
+    ],
+    [
+     "Avec la pinacothèque (2 jours)",
+     "8 €"
+    ],
+    [
+     "De 18 à 25 ans",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "1 h",
+   "moment": "Du mardi au samedi de 9 h à 19 h, le dimanche de 9 h à 13 h ; fermé le lundi",
+   "enfants": true,
+   "texte": "Tout au bout de la vieille ville, sur le bastion face au large, un ancien monastère bénédictin raconte 3 000 ans de Bari : vases peints des Pouilles antiques, vestiges d'églises et fouilles visibles sous les verrières. Le cadre, entre pierre et mer, vaut à lui seul le détour.",
+   "site_officiel": "http://www.museoarcheologicosantascolastica.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Enric",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3A163_Muralla_de_Bari%2C_Lungomare_Imperatore_Augusto%2C_basti%C3%B3_de_Santa_Scolastica.jpg",
+    "src": "img/activites/BRI/santa-scolastica.jpg"
+   }
+  },
+  {
+   "id": "murat",
+   "nom": "Quartier Murat et via Sparano",
+   "emoji": "🛍️",
+   "type": "balade",
+   "quartier": "Murat",
+   "lat": 41.12258,
+   "lng": 16.86962,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "1 h 30",
+   "moment": "En fin d'après-midi, quand les Barois font leur shopping avant l'apéritif",
+   "enfants": true,
+   "texte": "La ville neuve dessinée sous Joachim Murat, beau-frère de Napoléon : des rues droites en damier, des palais Art nouveau et la via Sparano, grande rue piétonne des boutiques. Arrêtez-vous piazza Umberto, devant le palais de l'université, puis rejoignez le corso Vittorio Emanuele qui marque la frontière avec la vieille ville.",
+   "site_officiel": "https://www.comune.bari.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Daniele Napolitano",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalazzo_Mincuzzi%2C_via_Sparano%2C_Bari%2C_Italy.jpg",
+    "src": "img/activites/BRI/murat.jpg"
+   }
+  },
+  {
+   "id": "mercantile",
+   "nom": "Piazza Mercantile le soir",
+   "emoji": "🍹",
+   "type": "sortir",
+   "quartier": "Bari Vecchia",
+   "lat": 41.12832,
+   "lng": 16.87221,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Accès libre",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "2 h",
+   "moment": "Le soir à partir de 19 h, surtout le vendredi et le samedi",
+   "enfants": true,
+   "texte": "L'ancienne place du marché, avec sa colonne de la Justice où l'on attachait les mauvais payeurs, devient chaque soir le salon à ciel ouvert de Bari : terrasses, apéritifs, « sgagliozze » (polenta frite) achetées au coin de la rue et jeunesse qui déborde sur la piazza del Ferrarese voisine.",
+   "site_officiel": "https://www.comune.bari.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Enric",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3A327_Piazza_Mercantile_%28Bari%29%2C_amb_el_Palazzo_del_Sedile_dei_Nobili.jpg",
+    "src": "img/activites/BRI/mercantile.jpg"
+   }
+  },
+  {
+   "id": "pane-pomodoro",
+   "nom": "Plage de Pane e Pomodoro",
+   "emoji": "🏖️",
+   "type": "plage",
+   "quartier": "Japigia",
+   "lat": 41.11737,
+   "lng": 16.89484,
+   "prix": 0,
+   "prix_detail": [
+    [
+     "Plage publique",
+     "gratuit"
+    ],
+    [
+     "À pied depuis la vieille ville (≈ 30 min)",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 0,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "De juin à septembre pour la baignade ; venez avant 10 h l'été, elle est vite pleine",
+   "enfants": true,
+   "texte": "La plage des Barois, à 30 minutes à pied de la vieille ville par le lungomare : sable fin, eau claire, douches et sauveteurs, gratuite. Son nom, « pain et tomate », vient du casse-croûte que les familles y apportaient. Pas la plus sauvage des Pouilles, mais une baignade en ville, dans une mer limpide.",
+   "site_officiel": "https://www.comune.bari.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Clamend",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASpiaggia_Pane_e_Pomodoro_Bari.jpg",
+    "src": "img/activites/BRI/pane-pomodoro.jpg"
+   }
+  },
+  {
+   "id": "torre-a-mare",
+   "nom": "Torre a Mare, le village de pêcheurs",
+   "emoji": "⚓",
+   "type": "balade",
+   "quartier": "Torre a Mare",
+   "lat": 41.08857,
+   "lng": 16.99999,
+   "prix": 2,
+   "prix_detail": [
+    [
+     "Train régional depuis Bari Centrale (≈ 15 min)",
+     "≈ 2 €"
+    ],
+    [
+     "Accès au port et aux criques",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 2,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "Un dimanche midi, quand les Barois viennent y manger le poisson ; ou au coucher du soleil sur le petit port",
+   "enfants": true,
+   "texte": "À quinze minutes de train, un petit port de pêcheurs gardé par sa tour du XVIe siècle, des barques colorées et des criques rocheuses où se baigner l'été. L'échappée la plus simple depuis Bari, loin des visiteurs, avec de bons restaurants de poisson.",
+   "site_officiel": "https://www.comune.bari.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Giugi30",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATorre_Pelosa_a_Torre_a_Mare%2C_Bari%2C_Italia.jpg",
+    "src": "img/activites/BRI/torre-a-mare.jpg"
+   }
+  },
+  {
+   "id": "match-bari",
+   "nom": "Match du Bari au stade San Nicola",
+   "emoji": "⚽",
+   "type": "sport",
+   "quartier": "Stade San Nicola",
+   "lat": 41.08473,
+   "lng": 16.84014,
+   "prix": 12,
+   "prix_detail": [
+    [
+     "Virage nord (11 € + 1 € de prévente)",
+     "12 €"
+    ],
+    [
+     "Tribune est",
+     "18 €"
+    ],
+    [
+     "Tribune ouest",
+     "22 €"
+    ],
+    [
+     "De 8 à 17 ans",
+     "≈ 10 €"
+    ],
+    [
+     "Moins de 8 ans (tribunes)",
+     "≈ 3 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 12,
+    "enfants": [
+     [
+      7,
+      3
+     ],
+     [
+      17,
+      10
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "en prévente sur le site du club ou dans les points TicketOne, quelques jours avant",
+   "duree": "3 h",
+   "moment": "Les soirs et dimanches de match ; arrivez 1 h avant pour l'ambiance",
+   "enfants": true,
+   "club": "Bari",
+   "texte": "Le stade dessiné par Renzo Piano pour la Coupe du monde 1990 ressemble à une fleur posée dans la campagne : ses gradins s'ouvrent comme des pétales. Même en Serie C cette saison, les « Galletti » rassemblent des milliers de supporters, avec chants et fumigènes. Une sortie insolite, à 25 min de bus du centre.",
+   "site_officiel": "https://www.sscalciobari.it/",
+   "note": "Billets nominatifs : pièce d'identité demandée. Les moins de 14 ans entrent parfois gratuitement avec un parent (selon les matchs).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Fbio87 (Wikipédia en italien)",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStadio_San_Nicola_Bari_2009.jpg",
+    "src": "img/activites/BRI/match-bari.jpg"
+   }
+  },
+  {
+   "id": "polignano",
+   "nom": "Polignano a Mare",
+   "emoji": "🏝️",
+   "type": "nature",
+   "quartier": "Polignano a Mare",
+   "lat": 40.99639,
+   "lng": 17.21813,
+   "prix": 3.1,
+   "prix_detail": [
+    [
+     "Train régional depuis Bari Centrale (≈ 30 min)",
+     "≈ 3,10 €"
+    ],
+    [
+     "Visite du village et de la crique",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3.1,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "Le matin avant l'arrivée des cars, ou en fin de journée pour le coucher de soleil ; baignade de juin à septembre",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Un village blanc perché sur une falaise percée de grottes, au-dessus d'une crique turquoise, la Lama Monachile, nichée entre deux murs de roche : c'est la carte postale des Pouilles, et l'une des images les plus partagées d'Italie. On s'y promène de belvédère en belvédère, avant un plongeon dans l'eau cristalline.",
+   "site_officiel": "https://www.comune.polignanoamare.ba.it/",
+   "note": "La plage de galets est minuscule et prise d'assaut l'été : venez tôt.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Calogero77",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALama_Monachile.jpg",
+    "src": "img/activites/BRI/polignano.jpg"
+   }
+  },
+  {
+   "id": "polignano-bateau",
+   "nom": "Grottes marines de Polignano en bateau",
+   "emoji": "🚤",
+   "type": "nature",
+   "quartier": "Polignano a Mare",
+   "lat": 40.99462,
+   "lng": 17.22064,
+   "prix": 30,
+   "prix_detail": [
+    [
+     "Tour partagé (≈ 1 h 30 à 2 h)",
+     "≈ 30 €"
+    ],
+    [
+     "Bateau privé",
+     "à partir de ≈ 150 €"
+    ],
+    [
+     "Train depuis Bari (aller)",
+     "≈ 3,10 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 30,
+    "enfants": []
+   },
+   "reservation": "conseille",
+   "reservation_delai": "la veille l'été (sorties annulées par mer agitée)",
+   "duree": "1 h 30 à 2 h",
+   "moment": "D'avril à octobre, par mer calme ; la lumière dans les grottes est plus belle le matin",
+   "enfants": true,
+   "texte": "Vue de la mer, Polignano dévoile ce qu'on ne voit pas d'en haut : la falaise est creusée de grottes où l'eau prend des reflets bleu électrique, dont la célèbre grotte Palazzese sous le village. Les bateaux entrent dans les cavités, s'arrêtent pour une baignade dans les criques et longent les maisons suspendues au-dessus du vide.",
+   "site_officiel": "https://www.comune.polignanoamare.ba.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Marzano Enrico",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APolignano_a_Mare_-_lama_Monachile_-_202109150511.jpg",
+    "src": "img/activites/BRI/polignano-bateau.jpg"
+   }
+  },
+  {
+   "id": "monopoli",
+   "nom": "Monopoli et son vieux port",
+   "emoji": "⛵",
+   "type": "nature",
+   "quartier": "Monopoli",
+   "lat": 40.95302,
+   "lng": 17.30404,
+   "prix": 3.5,
+   "prix_detail": [
+    [
+     "Train régional depuis Bari Centrale (≈ 35 min)",
+     "≈ 3,50 €"
+    ],
+    [
+     "Vieille ville et remparts",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3.5,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "En fin de matinée pour le marché et les barques, puis le soir pour l'apéritif sur les remparts",
+   "enfants": true,
+   "texte": "Moins connue que Polignano, plus vivante : une vieille ville blanche serrée autour de son port aux barques bleues, des remparts face à l'Adriatique, une cathédrale baroque et de petites criques où se baigner. La ville pour ceux qui veulent une étape des Pouilles authentique, à 35 minutes de train.",
+   "site_officiel": "https://www.comune.monopoli.ba.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Hagai Agmon-Snir",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMonopoli-ItalyiDec052021.jpg_13.jpg",
+    "src": "img/activites/BRI/monopoli.jpg"
+   }
+  },
+  {
+   "id": "alberobello",
+   "nom": "Alberobello et ses trulli",
+   "emoji": "🏡",
+   "type": "nature",
+   "quartier": "Alberobello",
+   "lat": 40.78321,
+   "lng": 17.23562,
+   "prix": 5,
+   "prix_detail": [
+    [
+     "Train FSE depuis Bari (≈ 1 h 30)",
+     "≈ 5 €"
+    ],
+    [
+     "Quartier des trulli",
+     "gratuit"
+    ],
+    [
+     "Trullo Sovrano (maison-musée)",
+     "2 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Journée",
+   "moment": "Tôt le matin ou le soir quand les trulli s'illuminent ; évitez le milieu de journée l'été",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Plus de 1 500 trulli, ces maisons rondes de pierre sèche coiffées d'un cône gris : le quartier des Monti, classé par l'UNESCO, ressemble à un village de lutins. Montez au belvédère Santa Lucia pour la vue sur les toits, entrez dans un trullo habité et découvrez le Trullo Sovrano, le seul à deux étages.",
+   "site_officiel": "https://www.comune.alberobello.ba.it/",
+   "note": "Beaucoup de trulli sont des boutiques qui vous invitent à entrer : rien n'oblige à acheter.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAlberobello_BW_2016-10-16_13-44-51.jpg",
+    "src": "img/activites/BRI/alberobello.jpg"
+   }
+  },
+  {
+   "id": "matera",
+   "nom": "Matera et ses Sassi",
+   "emoji": "🪨",
+   "type": "nature",
+   "quartier": "Matera",
+   "lat": 40.6618,
+   "lng": 16.61222,
+   "prix": 5.3,
+   "prix_detail": [
+    [
+     "Train FAL depuis Bari (≈ 1 h 45, changement à Altamura)",
+     "≈ 5,30 €"
+    ],
+    [
+     "Ruelles des Sassi",
+     "gratuit"
+    ],
+    [
+     "Maison troglodyte ou église rupestre",
+     "≈ 3 à 7 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 5.3,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Journée",
+   "moment": "Toute la journée ; restez jusqu'à la nuit, quand les Sassi s'allument comme une crèche",
+   "enfants": true,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "L'une des plus vieilles villes habitées du monde : des milliers de maisons et d'églises creusées dans la roche d'un ravin, longtemps désertées puis ressuscitées, au point de devenir capitale européenne de la culture en 2019. Décor de films bibliques et de James Bond, Matera laisse sans voix depuis le belvédère.",
+   "site_officiel": "https://www.comune.matera.it/",
+   "note": "Matera est en Basilicate, la région voisine ; la gare FAL est à côté de la gare centrale de Bari, dans un bâtiment à part.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Jules Verne Times Two",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AView_of_Sassi_di_Matera%2C_Matera%2C_Italy_%28PPL3-Altered%29_julesvernex2.jpg",
+    "src": "img/activites/BRI/matera.jpg"
+   }
+  },
+  {
+   "id": "castellana",
+   "nom": "Grottes de Castellana",
+   "emoji": "🦇",
+   "type": "nature",
+   "quartier": "Castellana Grotte",
+   "lat": 40.8762,
+   "lng": 17.149,
+   "prix": 25,
+   "prix_detail": [
+    [
+     "Visite complète (3 km, 1 h 40, grotte Blanche)",
+     "25 €"
+    ],
+    [
+     "Visite partielle (1 km, 50 min)",
+     "22 €"
+    ],
+    [
+     "De 6 à 14 ans (complète)",
+     "22 €"
+    ],
+    [
+     "Moins de 6 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 25,
+    "enfants": [
+     [
+      5,
+      0
+     ],
+     [
+      14,
+      22
+     ]
+    ]
+   },
+   "reservation": "conseille",
+   "reservation_delai": "en ligne, au plus tard la veille (pas de vente en ligne le jour même)",
+   "duree": "Demi-journée",
+   "moment": "Toute l'année (13 °C sous terre) ; visites guidées en italien et en anglais à heures fixes",
+   "enfants": true,
+   "texte": "À 70 mètres sous terre, un monde de stalactites et de concrétions qui s'étire sur 3 kilomètres, de la Grave, gouffre immense ouvert sur le ciel, jusqu'à la grotte Blanche, d'une blancheur d'albâtre, considérée comme l'une des plus belles du monde. Un spectacle naturel à une heure de Bari.",
+   "site_officiel": "https://www.grottedicastellana.it/",
+   "note": "Train FSE jusqu'à Castellana Grotte, puis navette ; ou voiture (45 min).",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Alessandro e Damiano",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACastellana%27s_caves_wolf.jpg",
+    "src": "img/activites/BRI/castellana.jpg"
+   }
+  },
+  {
+   "id": "castel-del-monte",
+   "nom": "Castel del Monte",
+   "emoji": "🏰",
+   "type": "nature",
+   "quartier": "Andria",
+   "lat": 41.0806,
+   "lng": 16.27291,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Plein tarif",
+     "10 €"
+    ],
+    [
+     "Avec le château de Trani",
+     "15 €"
+    ],
+    [
+     "De 18 à 25 ans (Union européenne)",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "Demi-journée",
+   "moment": "Tous les jours (9 h à 17 h 45 d'octobre à mars, 10 h à 18 h 45 d'avril à septembre) ; la lumière de fin de journée est la plus belle",
+   "enfants": true,
+   "texte": "Un château octogonal parfait, posé seul au sommet d'une colline : huit tours à huit côtés, huit salles par étage. Frédéric II l'a voulu au XIIIe siècle sans qu'on sache vraiment pourquoi, ce qui nourrit toutes les légendes. Classé par l'UNESCO, c'est le monument figurant sur les pièces italiennes d'un centime.",
+   "site_officiel": "https://museipuglia.cultura.gov.it/",
+   "note": "Pas de train : voiture de location (≈ 1 h) ou excursion organisée.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Berthold Werner",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACastel_del_Monte_BW_2016-10-14_13-15-58.jpg",
+    "src": "img/activites/BRI/castel-del-monte.jpg"
+   }
+  },
+  {
+   "id": "trani",
+   "nom": "Trani et sa cathédrale sur la mer",
+   "emoji": "⛪",
+   "type": "nature",
+   "quartier": "Trani",
+   "lat": 41.2822,
+   "lng": 16.41836,
+   "prix": 3.5,
+   "prix_detail": [
+    [
+     "Train régional depuis Bari Centrale (≈ 40 min)",
+     "≈ 3,50 €"
+    ],
+    [
+     "Cathédrale",
+     "gratuit"
+    ],
+    [
+     "Château souabe",
+     "8 €"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 3.5,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Demi-journée",
+   "moment": "L'après-midi, pour voir la cathédrale dorée par le soleil couchant, puis dîner sur le port",
+   "enfants": true,
+   "texte": "La « reine des cathédrales des Pouilles » se dresse seule au bord de l'eau, sur une esplanade face à la mer : une image qu'on n'oublie pas. Autour, un port élégant bordé de palais, une ancienne juiverie aux synagogues médiévales et un château de Frédéric II. Une ville raffinée, à 40 minutes de train.",
+   "site_officiel": "https://www.comune.trani.bt.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Isiwal",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATrani_Cattedrale_di_San_Nicola_Pellegrino-2804.jpg",
+    "src": "img/activites/BRI/trani.jpg"
+   }
+  },
+  {
+   "id": "ostuni",
+   "nom": "Ostuni, la ville blanche",
+   "emoji": "🤍",
+   "type": "nature",
+   "quartier": "Ostuni",
+   "lat": 40.73415,
+   "lng": 17.57883,
+   "prix": 7,
+   "prix_detail": [
+    [
+     "Train régional depuis Bari Centrale (≈ 1 h)",
+     "≈ 7 €"
+    ],
+    [
+     "Vieille ville",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 7,
+    "enfants": []
+   },
+   "reservation": "libre",
+   "duree": "Journée",
+   "moment": "En fin d'après-midi, quand les façades chaulées deviennent roses ; la gare est à 2,5 km du centre (bus ou taxi)",
+   "enfants": true,
+   "texte": "Toute blanche, enroulée sur sa colline au milieu d'une mer d'oliviers centenaires : Ostuni brille de loin. On se perd dans ses escaliers et ses ruelles chaulées jusqu'à la cathédrale gothique, puis on admire la plaine qui descend jusqu'à l'Adriatique.",
+   "site_officiel": "https://www.comune.ostuni.br.it/",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "ParisTaras",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOstuni_col_drone.jpg",
+    "src": "img/activites/BRI/ostuni.jpg"
+   }
+  },
+  {
+   "id": "egnazia",
+   "nom": "Parc archéologique d'Egnazia",
+   "emoji": "🏛️",
+   "type": "nature",
+   "quartier": "Fasano",
+   "lat": 40.88726,
+   "lng": 17.38881,
+   "prix": 10,
+   "prix_detail": [
+    [
+     "Musée et parc",
+     "10 €"
+    ],
+    [
+     "Musée seul",
+     "8 €"
+    ],
+    [
+     "De 18 à 25 ans (Union européenne)",
+     "2 €"
+    ],
+    [
+     "Moins de 18 ans",
+     "gratuit"
+    ]
+   ],
+   "tarifs": {
+    "adulte": 10,
+    "enfants": [
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "reservation": "sur_place",
+   "duree": "2 h",
+   "moment": "Le matin (le parc ferme à 13 h 30 en basse saison) ; à combiner avec Monopoli ou une baignade",
+   "enfants": true,
+   "texte": "Une cité messapienne puis romaine au bord de la mer : la via Traiana pavée, le forum, la basilique et les murailles qui plongent dans l'eau. Le musée montre la vaisselle peinte qui a fait la gloire d'Egnazia. Calme, au milieu des oliviers, avec la mer en toile de fond.",
+   "site_officiel": "https://museipuglia.cultura.gov.it/",
+   "note": "Voiture conseillée (≈ 50 min) ; en train, descendre à Fasano puis prendre un taxi.",
+   "a_verifier": false,
+   "photo": {
+    "auteur": "Sailko",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AScavi_di_egnazia%2C_via_traiana_01.jpg",
+    "src": "img/activites/BRI/egnazia.jpg"
+   }
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "fiore",
+   "nom": "Panificio Fiore",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Focaccia barese, boulangerie",
+   "quartier": "Bari Vecchia",
+   "adresse": "Strada Palazzo di Città 38, 70122 Bari",
+   "lat": 41.12978,
+   "lng": 16.8709,
+   "prix": "2 à 8 €",
+   "prix_min": 2,
+   "badges": [
+    "institution",
+    "tendance"
+   ],
+   "texte": "Un four installé dans une église désacralisée de 1508, entre colonnes romaines et statues de saints, où l'on fait la queue pour la vraie focaccia barese : moelleuse, huilée, couverte de tomates cerises et d'olives. Ajoutez un « panzerotto » ou des « sgagliozze » et mangez dans la ruelle, comme les Barois.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; fermé de 14 h à 17 h 30, venez avant midi pour la focaccia tout juste sortie du four",
+   "photo": {
+    "auteur": "Elfmir",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFocacciaBarese.jpg",
+    "src": "img/restos/BRI/fiore.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "mastro-ciccio",
+   "nom": "Mastro Ciccio",
+   "emoji": "🥪",
+   "gamme": "petit",
+   "genre": "Panini géants, street food",
+   "quartier": "Bari Vecchia",
+   "adresse": "Corso Vittorio Emanuele II 15, 70122 Bari",
+   "lat": 41.12626,
+   "lng": 16.8712,
+   "prix": "8 à 15 €",
+   "prix_min": 8,
+   "badges": [
+    "tendance"
+   ],
+   "texte": "Des panini généreux garnis de produits des Pouilles, burrata, mortadelle, poulpe ou « bombette » de viande, servis à toute vitesse au comptoir de l'entrée de la vieille ville. L'adresse que tous les visiteurs partagent, et que les Barois fréquentent aussi.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; file d'attente rapide, plus calme avant 12 h 30",
+   "photo": {
+    "auteur": "Nikodem Nijaki",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMortadella_IMGP0978.jpg",
+    "src": "img/restos/BRI/mastro-ciccio.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "rustico",
+   "nom": "Il Rustico",
+   "emoji": "🍕",
+   "gamme": "petit",
+   "genre": "Pizzeria populaire",
+   "quartier": "Murat",
+   "adresse": "Via Quintino Sella 95, 70122 Bari",
+   "lat": 41.12269,
+   "lng": 16.86421,
+   "prix": "5 à 15 €",
+   "prix_min": 5,
+   "texte": "La pizzeria où tout Bari a mangé au moins une fois : pizzas fines et croustillantes, panzerotti frits et bière, à des prix d'un autre temps, dans une ambiance de cantine bruyante et joyeuse. On commande au comptoir et on cherche une place.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvre à 19 h, venez tôt le week-end",
+   "photo": {
+    "auteur": "Shisma",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMargherita_pizza_on_plate_2.jpg",
+    "src": "img/restos/BRI/rustico.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "chiringuito",
+   "nom": "El Chiringuito",
+   "emoji": "🦪",
+   "gamme": "petit",
+   "genre": "Crudo de la mer et bière, au bord de l'eau",
+   "quartier": "Molo San Nicola",
+   "adresse": "Molo San Nicola, 70121 Bari",
+   "lat": 41.12584,
+   "lng": 16.87415,
+   "prix": "10 à 25 €",
+   "prix_min": 10,
+   "badges": [
+    "tendance",
+    "institution"
+   ],
+   "texte": "Au bout du môle des pêcheurs, la tradition baroise du « crudo » : oursins, poulpe frisé, moules et huîtres vendus à peine pêchés, à déguster avec une Peroni face au coucher de soleil. Un rituel du dimanche pour les Barois, en toute simplicité.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; le crudo est meilleur le matin et en fin de journée",
+   "photo": {
+    "auteur": "Enric",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3A038_El_port_vell_de_Bari_i_el_Teatro_Margherita%2C_des_del_mercat_del_peix_del_Molo_San_Nicola.jpg",
+    "src": "img/restos/BRI/chiringuito.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "martinelli",
+   "nom": "Martinelli Fish O'Clock",
+   "emoji": "🐟",
+   "gamme": "petit",
+   "genre": "Friture de poisson à emporter",
+   "quartier": "Bari Vecchia",
+   "adresse": "Strada San Giuseppe 32, 70122 Bari",
+   "lat": 41.12713,
+   "lng": 16.8691,
+   "prix": "8 à 18 €",
+   "prix_min": 8,
+   "texte": "Cornets de « frittura » de calamars, crevettes et petits poissons, panini au poisson et tartare, préparés minute par une famille de poissonniers. Croustillant, frais et à petit prix, à manger en se promenant dans la vieille ville.",
+   "reservation": "sur_place",
+   "reservation_delai": "pas de réservation ; ouvert dès 10 h 30",
+   "photo": {
+    "auteur": "Tamorlan",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APescado_frito_diverso.jpg",
+    "src": "img/restos/BRI/martinelli.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "locanda-elfo",
+   "nom": "La Locanda dell'Elfo",
+   "emoji": "🍝",
+   "gamme": "petit",
+   "genre": "Trattoria baroise",
+   "quartier": "Bari Vecchia",
+   "adresse": "Strada dei Gesuiti 28/30, 70122 Bari",
+   "lat": 41.12856,
+   "lng": 16.87105,
+   "prix": "15 à 30 €",
+   "prix_min": 15,
+   "texte": "Une trattoria de quartier tenue en famille, où l'on mange la cuisine des grands-mères baroises sans se ruiner : orecchiette aux « cime di rapa », « braciole » au ragù, riz-pommes de terre-moules. Nappes à carreaux et accueil chaleureux.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille ou le jour même pour le dîner",
+   "photo": {
+    "auteur": "Florixc",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOrecchiette_con_le_cime_di_rapa_nel_pentolone.jpeg",
+    "src": "img/restos/BRI/locanda-elfo.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "le-nicchie",
+   "nom": "Le Nicchie",
+   "emoji": "🍝",
+   "gamme": "moyen",
+   "genre": "Cuisine des Pouilles dans la vieille ville",
+   "quartier": "Bari Vecchia",
+   "adresse": "Vico Corsioli 11b, 70122 Bari",
+   "lat": 41.12874,
+   "lng": 16.87213,
+   "prix": "25 à 40 €",
+   "prix_min": 25,
+   "texte": "Dans une ruelle de Bari Vecchia, quelques tables sous des voûtes de pierre et une cuisine des Pouilles soignée : purée de fèves et chicorée, orecchiette, poulpe, burrata. L'une des tables les plus aimées de la vieille ville, à la fois simple et généreuse.",
+   "reservation": "conseille",
+   "reservation_delai": "1 à 2 jours avant pour le dîner, surtout le week-end",
+   "photo": {
+    "auteur": "Popo le Chien",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABurrata2.jpg",
+    "src": "img/restos/BRI/le-nicchie.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "sorso-preferito",
+   "nom": "Al Sorso Preferito",
+   "emoji": "🐙",
+   "gamme": "moyen",
+   "genre": "Trattoria historique de la mer",
+   "quartier": "Murat",
+   "adresse": "Via Vito Nicola De Nicolò 40, 70121 Bari",
+   "lat": 41.12359,
+   "lng": 16.8749,
+   "prix": "30 à 50 €",
+   "prix_min": 30,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une maison baroise de toujours, avec ses murs couverts de souvenirs : antipasti de la mer à n'en plus finir, « tiella » de riz, pommes de terre et moules, poisson du jour grillé. L'adresse où les familles fêtent les grandes occasions.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, surtout le dimanche midi",
+   "photo": {
+    "auteur": "Markx89",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APatate_riso_e_cozze.jpg",
+    "src": "img/restos/BRI/sorso-preferito.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "pescobar",
+   "nom": "Pescobar",
+   "emoji": "🦐",
+   "gamme": "moyen",
+   "genre": "Poissonnerie et bar à crudo",
+   "quartier": "Murat",
+   "adresse": "Largo Adua 29, 70121 Bari",
+   "lat": 41.12333,
+   "lng": 16.87667,
+   "prix": "30 à 50 €",
+   "prix_min": 30,
+   "texte": "Une poissonnerie qui fait aussi restaurant, face au lungomare : on choisit le poisson à l'étal, on goûte les crudi, les tartares et les fritures, avec un verre de vin des Pouilles. Branché, animé et d'une fraîcheur imbattable.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille pour le dîner",
+   "photo": {
+    "auteur": "Italo Greco",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AIl_crudo_di_mare_%2815902301060%29.jpg",
+    "src": "img/restos/BRI/pescobar.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "badu",
+   "nom": "Badù, bistrot du Palazzo Calò",
+   "emoji": "🥟",
+   "gamme": "moyen",
+   "genre": "Fusion sino-baroise",
+   "quartier": "Bari Vecchia",
+   "adresse": "Largo Maurelli, 70122 Bari",
+   "lat": 41.12469,
+   "lng": 16.86769,
+   "prix": "35 à 50 €",
+   "prix_min": 35,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gambero Rosso 2027 : « Due Gamberi »",
+   "texte": "Une cheffe à moitié chinoise, à moitié baroise, qui marie les deux cuisines dans un palais de la vieille ville : bao, raviolis et dumplings garnis aux produits des Pouilles. Une adresse originale, saluée par le guide Gambero Rosso.",
+   "reservation": "conseille",
+   "reservation_delai": "1 à 2 jours avant (petite salle)",
+   "photo": {
+    "auteur": "Andy Li",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADumplings_and_bao_-_Pink_Moon_2025-04-29.jpg",
+    "src": "img/restos/BRI/badu.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "mostofiore",
+   "nom": "Mostofiore",
+   "emoji": "🍷",
+   "gamme": "moyen",
+   "genre": "Bar à vin, planches et petits plats",
+   "quartier": "Murat",
+   "adresse": "Via Roberto da Bari 128, 70122 Bari",
+   "lat": 41.12225,
+   "lng": 16.86843,
+   "prix": "25 à 40 €",
+   "prix_min": 25,
+   "texte": "Un bar à vin chaleureux, tout en bois, pour découvrir les vins des Pouilles (Primitivo, Negroamaro, Nero di Troia) avec des planches de fromages et charcuteries, et quelques plats du jour. Parfait pour un apéritif qui se prolonge.",
+   "reservation": "conseille",
+   "reservation_delai": "le jour même ; ouvre en fin d'après-midi",
+   "photo": {
+    "auteur": "Saggittarius A",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABicchiere_di_Primitivo.jpg",
+    "src": "img/restos/BRI/mostofiore.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "giotto",
+   "nom": "Giotto",
+   "emoji": "🍕",
+   "gamme": "moyen",
+   "genre": "Pizza napolitaine contemporaine",
+   "quartier": "Poggiofranco",
+   "adresse": "Via Orfeo Mazzitelli 178, 70124 Bari",
+   "lat": 41.10455,
+   "lng": 16.85296,
+   "prix": "20 à 35 €",
+   "prix_min": 20,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gambero Rosso, guide des pizzerias : « Due Spicchi »",
+   "texte": "La pizzeria la plus reconnue de Bari : pâte longuement maturée, bords gonflés, garnitures de produits des Pouilles et frits napolitains. Dans un quartier résidentiel au sud du centre, à 10 min de taxi.",
+   "reservation": "conseille",
+   "reservation_delai": "1 à 2 jours avant le week-end",
+   "photo": {
+    "auteur": "Lombroso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APizza_Margherita_%28%29.JPG",
+    "src": "img/restos/BRI/giotto.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "la-bul",
+   "nom": "La Bul",
+   "emoji": "⭐",
+   "gamme": "haut",
+   "genre": "Cuisine d'auteur",
+   "quartier": "Murat",
+   "adresse": "Via Pasquale Villari 52, 70122 Bari",
+   "lat": 41.12639,
+   "lng": 16.86444,
+   "prix": "60 à 90 €",
+   "prix_min": 60,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gambero Rosso 2027 : « Due Forchette », meilleure note de Bari ; sélection du guide Michelin",
+   "texte": "La table gastronomique de Bari, sélectionnée par le guide Michelin : le chef Antonio Scalera revisite le poisson des Pouilles avec des techniques françaises, dans une salle intime. Menus dégustation en 5 ou 7 étapes, carte des vins soignée.",
+   "reservation": "conseille",
+   "reservation_delai": "quelques jours avant, une semaine le week-end",
+   "photo": {
+    "auteur": "Andy Li",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABurrata%2C_Pea_Cream_%26_Smoked_Bacon_Petals_-_La_Terrasse%2C_Rouen_2026-05-10.jpg",
+    "src": "img/restos/BRI/la-bul.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "biancofiore",
+   "nom": "Biancofiore",
+   "emoji": "🐟",
+   "gamme": "haut",
+   "genre": "Cuisine de la mer contemporaine",
+   "quartier": "Bari Vecchia",
+   "adresse": "Corso Vittorio Emanuele II 13, 70122 Bari",
+   "lat": 41.12627,
+   "lng": 16.87129,
+   "prix": "60 à 80 €",
+   "prix_min": 60,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gambero Rosso 2027 : « Una Forchetta »",
+   "texte": "Entre murs de pierre blanche et touches de bleu, une cuisine de la mer qui part de la tradition des Pouilles et l'allège : crudi, pâtes aux fruits de mer, poisson du jour. Menus dégustation de la mer ou de la terre à 60 €.",
+   "reservation": "conseille",
+   "reservation_delai": "2 à 3 jours avant",
+   "photo": {
+    "auteur": "The New Foxy",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACeviche_yucateco%2C_Mazatl%C3%A1n%2C_6_de_diciembre_de_2022_02.jpg",
+    "src": "img/restos/BRI/biancofiore.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "hagakure",
+   "nom": "Hagakure Noh Samba",
+   "emoji": "🍣",
+   "gamme": "haut",
+   "genre": "Cuisine nikkei (Japon-Pérou)",
+   "quartier": "Madonnella",
+   "adresse": "Via Salvatore Cognetti 29, 70121 Bari",
+   "lat": 41.12314,
+   "lng": 16.87341,
+   "prix": "50 à 80 €",
+   "prix_min": 50,
+   "badges": [
+    "recompense"
+   ],
+   "recompense": "Gambero Rosso 2027 : « Una Forchetta »",
+   "texte": "Quand le Japon rencontre le Pérou au bord de l'Adriatique : ceviches, tiraditos et sushis créatifs préparés avec le poisson cru de Bari, réputé dans toute l'Italie. Cadre élégant et cocktails au pisco.",
+   "reservation": "conseille",
+   "reservation_delai": "2 à 3 jours avant le week-end",
+   "photo": {
+    "auteur": "FalcãoTKD",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANikkei_Style_Jalea.jpg",
+    "src": "img/restos/BRI/hagakure.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "ghiottoni",
+   "nom": "Ai 2 Ghiottoni",
+   "emoji": "🦞",
+   "gamme": "haut",
+   "genre": "Grands classiques de la mer",
+   "quartier": "Murat",
+   "adresse": "Via Nicolò Putignani 11, 70121 Bari",
+   "lat": 41.12361,
+   "lng": 16.87175,
+   "prix": "50 à 80 €",
+   "prix_min": 50,
+   "badges": [
+    "institution"
+   ],
+   "texte": "Une maison historique où la bourgeoisie baroise vient manger le poisson depuis des décennies : grand buffet d'antipasti et de crudi, homard, poisson du jour à la braise, service à l'ancienne. Le classique de Bari.",
+   "reservation": "conseille",
+   "reservation_delai": "la veille, 2-3 jours avant le week-end",
+   "photo": {
+    "auteur": "thefoodplace.co.uk",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALobster_Thermidor.jpg",
+    "src": "img/restos/BRI/ghiottoni.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "sensi",
+   "nom": "Sensi",
+   "emoji": "✨",
+   "gamme": "haut",
+   "genre": "Cuisine contemporaine des Pouilles",
+   "quartier": "Poggiofranco",
+   "adresse": "Via Orfeo Mazzitelli 258c, 70124 Bari",
+   "lat": 41.10645,
+   "lng": 16.85245,
+   "prix": "50 à 70 €",
+   "prix_min": 50,
+   "texte": "Une jeune table qui réinvente les produits des Pouilles avec audace : assiettes graphiques, saveurs franches, desserts surprenants. Plébiscitée par les Barois, dans un quartier résidentiel à 10 min de taxi du centre.",
+   "reservation": "conseille",
+   "reservation_delai": "2 à 3 jours avant",
+   "photo": {
+    "auteur": "Calliroe69",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APiatto_gourmet.jpg",
+    "src": "img/restos/BRI/sensi.jpg"
+   },
+   "illustration": true
+  },
+  {
+   "id": "giannino",
+   "nom": "Giannino",
+   "emoji": "🌅",
+   "gamme": "haut",
+   "genre": "Terrasse sur la mer, cuisine méditerranéenne",
+   "quartier": "Torre a Mare",
+   "adresse": "Via Giacomo Leopardi 38, 70126 Torre a Mare (Bari)",
+   "lat": 41.08721,
+   "lng": 16.99881,
+   "prix": "50 à 80 €",
+   "prix_min": 50,
+   "texte": "Dans le petit port de Torre a Mare, une salle et une terrasse posées sur les rochers, face à la mer : poisson du jour, pâtes aux fruits de mer et coucher de soleil sur l'Adriatique. L'adresse pour un dîner romantique, à 15 min du centre.",
+   "reservation": "conseille",
+   "reservation_delai": "2 à 3 jours avant l'été, en terrasse",
+   "photo": {
+    "auteur": "Francesco Falconetti",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATorre_a_Mare_%28porto%29.jpg",
+    "src": "img/restos/BRI/giannino.jpg"
+   },
+   "illustration": true
+  }
+ ],
+ "quartiers": [
+  {
+   "id": "bari-vecchia",
+   "nom": "Bari Vecchia (vieille ville)",
+   "lat": 41.129,
+   "lng": 16.8698,
+   "texte": "Au cœur des ruelles, entre la basilique Saint-Nicolas, la cathédrale et le château : tout se fait à pied, et la mer est au bout de chaque rue. Logements dans de vieilles maisons, souvent petits et sans ascenseur ; animé le soir autour de la piazza Mercantile."
+  },
+  {
+   "id": "murat",
+   "nom": "Murat (centre moderne)",
+   "lat": 41.1225,
+   "lng": 16.8695,
+   "texte": "La ville en damier, entre la gare centrale et la vieille ville : rues commerçantes, palais Art nouveau, restaurants et théâtre Petruzzelli. Pratique pour les trains vers Polignano, Alberobello ou Matera, et à 10 min à pied de Bari Vecchia."
+  },
+  {
+   "id": "madonnella",
+   "nom": "Madonnella (bord de mer)",
+   "lat": 41.12,
+   "lng": 16.8805,
+   "texte": "Le quartier du lungomare, à l'est du centre : vue sur la mer, promenade du soir, pinacothèque et plage de Pane e Pomodoro à 15 min à pied. Plus calme que la vieille ville, avec des immeubles des années 1930."
+  },
+  {
+   "id": "liberta",
+   "nom": "Libertà (près de la gare)",
+   "lat": 41.123,
+   "lng": 16.858,
+   "texte": "Quartier populaire et vivant à l'ouest de la gare centrale, où les prix sont plus doux. À 15-20 min à pied de la vieille ville ; moins de charme, mais pratique pour les excursions en train."
+  },
+  {
+   "id": "torre-a-mare",
+   "nom": "Torre a Mare (village de pêcheurs)",
+   "lat": 41.0885,
+   "lng": 16.9995,
+   "texte": "Un petit port à 15 min de train au sud de Bari, avec des criques et des restaurants de poisson. Pour un séjour au calme, au bord de l'eau, en allant visiter Bari ou Polignano en train."
+  }
+ ]
+}
