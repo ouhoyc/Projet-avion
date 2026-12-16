@@ -7,7 +7,7 @@
     "lon": 5.080334
   },
   "currency": "EUR",
-  "updated_at": "2026-12-16T00:25:26.718Z",
+  "updated_at": "2026-12-16T15:25:38.740Z",
   "months": [
     "2026-12",
     "2027-01",
@@ -22,7 +22,7 @@
     "2027-10",
     "2027-11"
   ],
-  "count": 86,
+  "count": 88,
   "destinations": [
     {
       "code": "STN",
@@ -65,6 +65,166 @@
       }
     },
     {
+      "code": "BHX",
+      "city_code": "BHX",
+      "city": "Birmingham",
+      "airport": "Birmingham",
+      "country_code": "GB",
+      "country": "Royaume-Uni",
+      "lat": 52.45252,
+      "lon": -1.733256,
+      "price": 22,
+      "date": "2026-12-26T11:40:00+01:00",
+      "airline_code": "FR",
+      "airline": "Ryanair",
+      "flight_number": "FR1621",
+      "duration": 110,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS2612BHX1?t=FR17982852001798288200000110GNBBHX_1ebb0a8db6ff126138dc019ff94dfee8_1946&search_date=16122026&expected_price_uuid=01a27f5f-c48d-8030-e876-5e618536bce9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1gnq4vxJUINwoXxUZEZT_Q&expected_price_source=share&expected_price_currency=eur&expected_price=22&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 22,
+          "date": "2026-12-26T11:40:00+01:00",
+          "airline_code": "FR",
+          "airline": "Ryanair",
+          "flight_number": "FR1621",
+          "duration": 110,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS2612BHX1?t=FR17982852001798288200000110GNBBHX_1ebb0a8db6ff126138dc019ff94dfee8_1946&search_date=16122026&expected_price_uuid=01a27f5f-c48d-8030-e876-5e618536bce9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1gnq4vxJUINwoXxUZEZT_Q&expected_price_source=share&expected_price_currency=eur&expected_price=22&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
+      "code": "MAD",
+      "city_code": "MAD",
+      "city": "Madrid",
+      "airport": "Barajas",
+      "country_code": "ES",
+      "country": "Espagne",
+      "lat": 40.46515,
+      "lon": -3.570209,
+      "price": 25,
+      "date": "2027-01-01T19:20:00+01:00",
+      "airline_code": "V7",
+      "airline": "Volotea",
+      "flight_number": "V72660",
+      "duration": 120,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS0101MAD1?t=V717988312001798838400000120LYSMAD_f45750eb265be55527cb4fc9c1fa8903_2223&search_date=16122026&expected_price_uuid=01a27f42-e081-8030-e465-8d12a850b1f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C-Yv3aAbtMsUb91aG5IRQQ&expected_price_source=share&expected_price_currency=eur&expected_price=25&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 51,
+          "date": "2026-12-31T19:15:00+01:00",
+          "airline_code": "IB",
+          "airline": "Iberia",
+          "flight_number": "IB1184",
+          "duration": 120,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS3112MAD1?t=VY17987445001798751700000120LYSMAD_6e3b03eff16ba74dc2fd6f888d8e0b38_4537&search_date=16122026&expected_price_uuid=01a27f41-ce17-8030-6b98-ae6eac513d24&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cZYo8TLhjHGH9_aZJGfovA&expected_price_source=share&expected_price_currency=eur&expected_price=51&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 25,
+          "date": "2027-01-01T19:20:00+01:00",
+          "airline_code": "V7",
+          "airline": "Volotea",
+          "flight_number": "V72660",
+          "duration": 120,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS0101MAD1?t=V717988312001798838400000120LYSMAD_f45750eb265be55527cb4fc9c1fa8903_2223&search_date=16122026&expected_price_uuid=01a27f42-e081-8030-e465-8d12a850b1f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C-Yv3aAbtMsUb91aG5IRQQ&expected_price_source=share&expected_price_currency=eur&expected_price=25&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 30,
+          "date": "2027-02-08T10:35:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24389",
+          "duration": 115,
+          "found_at": "2026-12-10",
+          "link": "https://www.aviasales.fr/search/LYS0802MAD1?t=U218020829001802089800000115LYSMAD_89ca0290ad6caad4a339472edf5ba228_2634&search_date=10122026&expected_price_uuid=01a25e2e-5ebe-8030-6f80-a1e4c9459410&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1AibiOAt-1lF0qgTatpv6A&expected_price_source=share&expected_price_currency=eur&expected_price=30&currency=eur&marker=787111"
+        },
+        "2027-03": {
+          "price": 36,
+          "date": "2027-03-01T06:45:00+01:00",
+          "airline_code": "V7",
+          "airline": "Volotea",
+          "flight_number": "V72660",
+          "duration": 120,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS0103MAD1?t=V718038835001803890700000120LYSMAD_331a3b55bbb64f0c0f62708ef0cdc740_3216&search_date=15122026&expected_price_uuid=01a27bfd-0283-8030-2b8b-4d6c2626f29f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7kiOPsvDYmzqEZmH3B1pZg&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111"
+        },
+        "2027-04": {
+          "price": 103,
+          "date": "2027-04-01T06:10:00+02:00",
+          "airline_code": "YW",
+          "airline": "Iberia Regional by Air Nostrum",
+          "flight_number": "YW1186",
+          "duration": 120,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS0104MAD1?t=IB18065598001806567000000120LYSMAD_04f41e009eaee994b5391b579f3c7586_9226&search_date=13122026&expected_price_uuid=01a27003-5037-8030-6927-41c9fd8e5e75&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vy44tOh9-wSKdTFLFz4gwg&expected_price_source=share&expected_price_currency=eur&expected_price=103&currency=eur&marker=787111"
+        },
+        "2027-05": {
+          "price": 154,
+          "date": "2027-05-01T06:10:00+02:00",
+          "airline_code": "YW",
+          "airline": "Iberia Regional by Air Nostrum",
+          "flight_number": "YW1186",
+          "duration": 120,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS0105MAD1?t=IB18091518001809159000000120LYSMAD_5a8aaf6577a6e826d52786b16d5d1f21_13795&search_date=13122026&expected_price_uuid=01a2701e-836d-8031-642f-c384a5b05610&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vy44tOh9-wSKdTFLFz4gwg&expected_price_source=share&expected_price_currency=eur&expected_price=154&currency=eur&marker=787111"
+        },
+        "2027-06": {
+          "price": 50,
+          "date": "2027-06-26T12:30:00+02:00",
+          "airline_code": "IB",
+          "airline": "Iberia",
+          "flight_number": "IB5775",
+          "duration": 120,
+          "found_at": "2026-12-11",
+          "link": "https://www.aviasales.fr/search/LYS2606MAD1?t=VY18140130001814020200000120LYSMAD_edf74431771eb7806ae9d5bad8a721f2_4427&search_date=11122026&expected_price_uuid=01a26497-13ab-8031-210c-341a17d06ccf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gCAHZM9F1wp0qrWTcIB0mw&expected_price_source=share&expected_price_currency=eur&expected_price=50&currency=eur&marker=787111"
+        },
+        "2027-07": {
+          "price": 158,
+          "date": "2027-07-01T06:10:00+02:00",
+          "airline_code": "YW",
+          "airline": "Iberia Regional by Air Nostrum",
+          "flight_number": "YW1186",
+          "duration": 120,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS0107MAD1?t=IB18144222001814429400000120LYSMAD_fe8d92183b4be4643b7aca1ce9fa80c5_14120&search_date=13122026&expected_price_uuid=01a27023-4646-8030-eabf-b2d0d9d23303&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vy44tOh9-wSKdTFLFz4gwg&expected_price_source=share&expected_price_currency=eur&expected_price=158&currency=eur&marker=787111"
+        },
+        "2027-08": {
+          "price": 125,
+          "date": "2027-08-01T19:15:00+02:00",
+          "airline_code": "YW",
+          "airline": "Iberia Regional by Air Nostrum",
+          "flight_number": "YW1184",
+          "duration": 120,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS0108MAD1?t=IB18171477001817154900000120LYSMAD_5e89b836824e7c8e8b92c4c53f2f74d1_11232&search_date=13122026&expected_price_uuid=01a27057-e0ab-8030-a4f4-d068a5d3fd00&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Ii_ZnJZVLKhtWoD6nMfsxw&expected_price_source=share&expected_price_currency=eur&expected_price=125&currency=eur&marker=787111"
+        },
+        "2027-09": {
+          "price": 56,
+          "date": "2027-09-01T06:10:00+02:00",
+          "airline_code": "YW",
+          "airline": "Iberia Regional by Air Nostrum",
+          "flight_number": "YW5787",
+          "duration": 120,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS0109MAD1?t=IB18197790001819786200000120LYSMAD_6f4e25422b1b29a6d2e5142df5bf1c0c_4988&search_date=13122026&expected_price_uuid=01a27043-bc76-8031-6ed6-7f9b966fc70d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vy44tOh9-wSKdTFLFz4gwg&expected_price_source=share&expected_price_currency=eur&expected_price=56&currency=eur&marker=787111"
+        },
+        "2027-10": {
+          "price": 56,
+          "date": "2027-10-01T19:15:00+02:00",
+          "airline_code": "YW",
+          "airline": "Iberia Regional by Air Nostrum",
+          "flight_number": "YW5779",
+          "duration": 120,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS0110MAD1?t=IB18224181001822425300000120LYSMAD_67146ea77e853d48f5a451a12065eeb0_4988&search_date=13122026&expected_price_uuid=01a26ffd-6355-8031-66aa-0d36e0d7e7c9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Ii_ZnJZVLKhtWoD6nMfsxw&expected_price_source=share&expected_price_currency=eur&expected_price=56&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
       "code": "PRG",
       "city_code": "PRG",
       "city": "Prague",
@@ -83,14 +243,14 @@
       "link": "https://www.aviasales.fr/search/LYS0501PRG1?t=V717991777001799183700000100LYSPRG_db14e8bdb395f4e18da667bc781d42a0_2284&search_date=14122026&expected_price_uuid=01a274ad-8707-8030-a19f-5969f71c0dd0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dyXXI4hbw6B7s3OW1jco_w&expected_price_source=share&expected_price_currency=eur&expected_price=26&currency=eur&marker=787111",
       "months": {
         "2026-12": {
-          "price": 78,
-          "date": "2026-12-16T10:40:00+01:00",
+          "price": 82,
+          "date": "2026-12-17T10:15:00+01:00",
           "airline_code": "U2",
           "airline": "easyJet",
           "flight_number": "U24491",
           "duration": 100,
-          "found_at": "2026-12-11",
-          "link": "https://www.aviasales.fr/search/LYS1612PRG1?t=U217974176001797423600000100LYSPRG_751620b965d0a24c698e711f9c99b61c_6912&search_date=11122026&expected_price_uuid=01a2628f-3338-8040-607e-8258fd9bfcfc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mfd4BVxKIhepSN4RxuXWIw&expected_price_source=share&expected_price_currency=eur&expected_price=78&currency=eur&marker=787111"
+          "found_at": "2026-12-12",
+          "link": "https://www.aviasales.fr/search/LYS1712PRG1?t=U217975025001797508500000100LYSPRG_711c0760b8183cf41f7b781003f18a69_7329&search_date=12122026&expected_price_uuid=01a26a3a-867f-8030-616a-ed0e5d465a6d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oDBHxEWV5mH5g3CUT9d4zA&expected_price_source=share&expected_price_currency=eur&expected_price=82&currency=eur&marker=787111"
         },
         "2027-01": {
           "price": 26,
@@ -191,16 +351,6 @@
           "duration": 140,
           "found_at": "2026-12-09",
           "link": "https://www.aviasales.fr/search/LYS1504WAW1?t=W618077787001807787100000140LYSWAW_eab4ff60af74d462c503c2c67b4e6f9c_4471&search_date=09122026&expected_price_uuid=01a25c0c-93f4-8030-e0c8-786f24e773c3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sEXJaZoRwJ7GpYTr23ZbvA&expected_price_source=share&expected_price_currency=eur&expected_price=50&currency=eur&marker=787111"
-        },
-        "2027-06": {
-          "price": 37,
-          "date": "2027-06-13T09:05:00+02:00",
-          "airline_code": "W6",
-          "airline": "Wizz Air",
-          "flight_number": "W61306",
-          "duration": 140,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS1306WAW1?t=W618128775001812885900000140LYSWAW_5aa8535ea94d3f4c72db3420512f86ae_3309&search_date=09122026&expected_price_uuid=01a25a0a-d507-8030-a0f4-d91d0e9dfe2f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ACNo4lPSpVXqaDcj53G9lA&expected_price_source=share&expected_price_currency=eur&expected_price=37&currency=eur&marker=787111"
         }
       }
     },
@@ -275,312 +425,42 @@
       }
     },
     {
-      "code": "DUB",
-      "city_code": "DUB",
-      "city": "Dublin",
-      "airport": "Dublin",
-      "country_code": "IE",
-      "country": "Irlande",
-      "lat": 53.42728,
-      "lon": -6.24357,
-      "price": 30,
-      "date": "2026-12-20T10:30:00+01:00",
-      "airline_code": "FR",
-      "airline": "Ryanair",
-      "flight_number": "FR1379",
-      "duration": 135,
-      "found_at": "2026-12-09",
-      "link": "https://www.aviasales.fr/search/LYS2012DUB1?t=FR17977626001797767100000135GNBDUB_ee1aeb493c5bf31a475f6516858c9ffc_2700&search_date=09122026&expected_price_uuid=01a25a3d-40a3-8030-ac5a-7b2bdac4cf0d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MxQnkYOgTZVhErmkb0rdLA&expected_price_source=share&expected_price_currency=eur&expected_price=30&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 30,
-          "date": "2026-12-20T10:30:00+01:00",
-          "airline_code": "FR",
-          "airline": "Ryanair",
-          "flight_number": "FR1379",
-          "duration": 135,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS2012DUB1?t=FR17977626001797767100000135GNBDUB_ee1aeb493c5bf31a475f6516858c9ffc_2700&search_date=09122026&expected_price_uuid=01a25a3d-40a3-8030-ac5a-7b2bdac4cf0d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MxQnkYOgTZVhErmkb0rdLA&expected_price_source=share&expected_price_currency=eur&expected_price=30&currency=eur&marker=787111"
-        },
-        "2027-02": {
-          "price": 123,
-          "date": "2027-02-07T11:10:00+01:00",
-          "airline_code": "EI",
-          "airline": "Aer Lingus",
-          "flight_number": "EI551",
-          "duration": 135,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0702DUB1?t=EI18019986001802003100000135LYSDUB_53dc2c565b34f88a937a286dae30009a_10986&search_date=13122026&expected_price_uuid=01a27091-00bb-8030-22a8-96c7c8fe764c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6Pistd7mtWLn27vbhW1NZQ&expected_price_source=share&expected_price_currency=eur&expected_price=123&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
-      "code": "BOD",
-      "city_code": "BOD",
-      "city": "Bordeaux",
-      "airport": "aéroport de Bordeaux-Mérignac",
-      "country_code": "FR",
-      "country": "France",
-      "lat": 44.83102,
-      "lon": -0.70217,
-      "price": 31,
-      "date": "2027-02-08T10:40:00+01:00",
-      "airline_code": "U2",
-      "airline": "easyJet",
-      "flight_number": "U24311",
-      "duration": 70,
-      "found_at": "2026-12-15",
-      "link": "https://www.aviasales.fr/search/LYS0802BOD1?t=U218020832001802087400000070LYSBOD_4d8ca48f51163542846589e2b1380dc4_2816&search_date=15122026&expected_price_uuid=01a27925-34c9-8030-679f-8fab20293d26&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=XAFLdSKrnl_xj-oB_TI1Ag&expected_price_source=share&expected_price_currency=eur&expected_price=31&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 78,
-          "date": "2026-12-17T07:00:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24309",
-          "duration": 70,
-          "found_at": "2026-12-14",
-          "link": "https://www.aviasales.fr/search/LYS1712BOD1?t=U217974908001797495000000070LYSBOD_a0363a2ae51c115a65768b672b441945_6964&search_date=14122026&expected_price_uuid=01a275b6-9fca-8030-e606-30bac170c360&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gZmx_3u5TFxDyvuF1zZJMA&expected_price_source=share&expected_price_currency=eur&expected_price=78&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 34,
-          "date": "2027-01-06T07:00:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24309",
-          "duration": 70,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0601BOD1?t=U217992188001799223000000070LYSBOD_bdc1a8b8116e2f226329456af3793793_3044&search_date=13122026&expected_price_uuid=01a26fd8-78dc-8031-2556-4d8970192cc6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gZmx_3u5TFxDyvuF1zZJMA&expected_price_source=share&expected_price_currency=eur&expected_price=34&currency=eur&marker=787111"
-        },
-        "2027-02": {
-          "price": 31,
-          "date": "2027-02-08T10:40:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24311",
-          "duration": 70,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS0802BOD1?t=U218020832001802087400000070LYSBOD_4d8ca48f51163542846589e2b1380dc4_2816&search_date=15122026&expected_price_uuid=01a27925-34c9-8030-679f-8fab20293d26&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=XAFLdSKrnl_xj-oB_TI1Ag&expected_price_source=share&expected_price_currency=eur&expected_price=31&currency=eur&marker=787111"
-        },
-        "2027-08": {
-          "price": 43,
-          "date": "2027-08-19T13:25:00+02:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U21818",
-          "duration": 70,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS1908BOD1?t=U218186819001818686100000070LYSBOD_3fa1a7b74afb37adfc90061f58bceb5a_3822&search_date=15122026&expected_price_uuid=01a279fc-e68c-8031-6cec-e0ce1b74f7aa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cGK1yUzZpQlwli1-RUpDig&expected_price_source=share&expected_price_currency=eur&expected_price=43&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
-      "code": "LGW",
+      "code": "LTN",
       "city_code": "LON",
       "city": "Londres",
-      "airport": "Gatwick",
+      "airport": "Luton Airport",
       "country_code": "GB",
       "country": "Royaume-Uni",
-      "lat": 51.156807,
-      "lon": -0.161863,
-      "price": 31,
-      "date": "2026-12-20T17:55:00+01:00",
+      "lat": 51.87977,
+      "lon": -0.376232,
+      "price": 30,
+      "date": "2026-12-24T22:25:00+01:00",
       "airline_code": "W9",
       "airline": "Wizz Air UK",
-      "flight_number": "W95766",
-      "duration": 100,
-      "found_at": "2026-12-14",
-      "link": "https://www.aviasales.fr/search/LYS2012LON1?t=W917977893001797791700000100GNBLGW_16d52e1cc4ea948c52ccca63cd5c691f_2728&search_date=14122026&expected_price_uuid=01a27574-203f-8031-2cfd-769cf38a0710&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z6cy01lpAM3qzGCehThwqg&expected_price_source=share&expected_price_currency=eur&expected_price=30&currency=eur&marker=787111",
+      "flight_number": "W95426",
+      "duration": 105,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS2412LON1?t=W917981511001798153800000105LYSLTN_bc9f70e570afece5497e065e98ae52be_2648&search_date=16122026&expected_price_uuid=01a27e7f-d501-8030-a558-3293f80a44b9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RQHDm-xJ3PZt8fFafM35Ew&expected_price_source=share&expected_price_currency=eur&expected_price=30&currency=eur&marker=787111",
       "months": {
         "2026-12": {
-          "price": 31,
-          "date": "2026-12-20T17:55:00+01:00",
+          "price": 30,
+          "date": "2026-12-24T22:25:00+01:00",
           "airline_code": "W9",
           "airline": "Wizz Air UK",
-          "flight_number": "W95766",
-          "duration": 100,
-          "found_at": "2026-12-14",
-          "link": "https://www.aviasales.fr/search/LYS2012LON1?t=W917977893001797791700000100GNBLGW_16d52e1cc4ea948c52ccca63cd5c691f_2728&search_date=14122026&expected_price_uuid=01a27574-203f-8031-2cfd-769cf38a0710&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z6cy01lpAM3qzGCehThwqg&expected_price_source=share&expected_price_currency=eur&expected_price=30&currency=eur&marker=787111"
-        },
-        "2027-09": {
-          "price": 71,
-          "date": "2027-09-05T07:00:00+02:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U28430",
-          "duration": 100,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS0509LON1?t=U218201276001820130000000100LYSLGW_50027b9e63256397d85f8d307acc56ad_6351&search_date=15122026&expected_price_uuid=01a27b03-6079-8030-606c-0314e81dd7d6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vfFlSe_CUDZhkNJPMHHbaA&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
-      "code": "LPA",
-      "city_code": "LPA",
-      "city": "Las Palmas de Gran Canaria",
-      "airport": "aéroport de Gran Canaria",
-      "country_code": "ES",
-      "country": "Espagne",
-      "lat": 27.938944,
-      "lon": -15.389351,
-      "price": 32,
-      "date": "2027-03-10T06:05:00+01:00",
-      "airline_code": "U2",
-      "airline": "easyJet",
-      "flight_number": "U24399",
-      "duration": 245,
-      "found_at": "2026-12-11",
-      "link": "https://www.aviasales.fr/search/LYS1003LPA1?t=U218046587001804669800000245LYSLPA_fdaf3ee1562d709aa5eba40c109c1610_2815&search_date=11122026&expected_price_uuid=01a26630-c089-8031-61cd-61036e4aeb50&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x7f6OIIPRWZgBeyKixXDWg&expected_price_source=share&expected_price_currency=eur&expected_price=32&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 352,
-          "date": "2026-12-19T15:20:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24399",
-          "duration": 245,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS1912LPA1?t=U217976936001797704700000245LYSLPA_d73112919236742632cefb229f5edac3_31461&search_date=09122026&expected_price_uuid=01a25ca2-77ad-8030-ac35-d7c724fff4f6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JlSnBdB6vbM9uPG7K3Q7IA&expected_price_source=share&expected_price_currency=eur&expected_price=352&currency=eur&marker=787111"
-        },
-        "2027-03": {
-          "price": 32,
-          "date": "2027-03-10T06:05:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24399",
-          "duration": 245,
-          "found_at": "2026-12-11",
-          "link": "https://www.aviasales.fr/search/LYS1003LPA1?t=U218046587001804669800000245LYSLPA_fdaf3ee1562d709aa5eba40c109c1610_2815&search_date=11122026&expected_price_uuid=01a26630-c089-8031-61cd-61036e4aeb50&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x7f6OIIPRWZgBeyKixXDWg&expected_price_source=share&expected_price_currency=eur&expected_price=32&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
-      "code": "MAD",
-      "city_code": "MAD",
-      "city": "Madrid",
-      "airport": "Barajas",
-      "country_code": "ES",
-      "country": "Espagne",
-      "lat": 40.46515,
-      "lon": -3.570209,
-      "price": 36,
-      "date": "2027-03-01T06:45:00+01:00",
-      "airline_code": "V7",
-      "airline": "Volotea",
-      "flight_number": "V72660",
-      "duration": 120,
-      "found_at": "2026-12-15",
-      "link": "https://www.aviasales.fr/search/LYS0103MAD1?t=V718038835001803890700000120LYSMAD_331a3b55bbb64f0c0f62708ef0cdc740_3216&search_date=15122026&expected_price_uuid=01a27bfd-0283-8030-2b8b-4d6c2626f29f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7kiOPsvDYmzqEZmH3B1pZg&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 52,
-          "date": "2026-12-16T14:25:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24381",
-          "duration": 120,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS1612MAD1?t=U217974311001797438300000120LYSMAD_dbd9b22dbe91fce9cc4220a8860f13f1_4654&search_date=12122026&expected_price_uuid=01a26a98-22c2-8030-ef5c-8b2e4d60cecb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ghpGQfHXn0II-CsaK150DQ&expected_price_source=share&expected_price_currency=eur&expected_price=52&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 28,
-          "date": "2027-01-01T19:20:00+01:00",
-          "airline_code": "V7",
-          "airline": "Volotea",
-          "flight_number": "V72660",
-          "duration": 120,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0101MAD1?t=V717988312001798838400000120LYSMAD_f45750eb265be55527cb4fc9c1fa8903_2495&search_date=13122026&expected_price_uuid=01a27004-fa1c-8030-e356-42799b51ecd6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C-Yv3aAbtMsUb91aG5IRQQ&expected_price_source=share&expected_price_currency=eur&expected_price=28&currency=eur&marker=787111"
-        },
-        "2027-02": {
-          "price": 30,
-          "date": "2027-02-08T10:35:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24389",
-          "duration": 115,
-          "found_at": "2026-12-10",
-          "link": "https://www.aviasales.fr/search/LYS0802MAD1?t=U218020829001802089800000115LYSMAD_89ca0290ad6caad4a339472edf5ba228_2634&search_date=10122026&expected_price_uuid=01a25e2e-5ebe-8030-6f80-a1e4c9459410&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1AibiOAt-1lF0qgTatpv6A&expected_price_source=share&expected_price_currency=eur&expected_price=30&currency=eur&marker=787111"
-        },
-        "2027-03": {
-          "price": 36,
-          "date": "2027-03-01T06:45:00+01:00",
-          "airline_code": "V7",
-          "airline": "Volotea",
-          "flight_number": "V72660",
-          "duration": 120,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS0103MAD1?t=V718038835001803890700000120LYSMAD_331a3b55bbb64f0c0f62708ef0cdc740_3216&search_date=15122026&expected_price_uuid=01a27bfd-0283-8030-2b8b-4d6c2626f29f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7kiOPsvDYmzqEZmH3B1pZg&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111"
-        },
-        "2027-04": {
-          "price": 103,
-          "date": "2027-04-01T06:10:00+02:00",
-          "airline_code": "YW",
-          "airline": "Iberia Regional by Air Nostrum",
-          "flight_number": "YW1186",
-          "duration": 120,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0104MAD1?t=IB18065598001806567000000120LYSMAD_04f41e009eaee994b5391b579f3c7586_9226&search_date=13122026&expected_price_uuid=01a27003-5037-8030-6927-41c9fd8e5e75&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vy44tOh9-wSKdTFLFz4gwg&expected_price_source=share&expected_price_currency=eur&expected_price=103&currency=eur&marker=787111"
-        },
-        "2027-05": {
-          "price": 154,
-          "date": "2027-05-01T06:10:00+02:00",
-          "airline_code": "YW",
-          "airline": "Iberia Regional by Air Nostrum",
-          "flight_number": "YW1186",
-          "duration": 120,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0105MAD1?t=IB18091518001809159000000120LYSMAD_5a8aaf6577a6e826d52786b16d5d1f21_13795&search_date=13122026&expected_price_uuid=01a2701e-836d-8031-642f-c384a5b05610&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vy44tOh9-wSKdTFLFz4gwg&expected_price_source=share&expected_price_currency=eur&expected_price=154&currency=eur&marker=787111"
+          "flight_number": "W95426",
+          "duration": 105,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS2412LON1?t=W917981511001798153800000105LYSLTN_bc9f70e570afece5497e065e98ae52be_2648&search_date=16122026&expected_price_uuid=01a27e7f-d501-8030-a558-3293f80a44b9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RQHDm-xJ3PZt8fFafM35Ew&expected_price_source=share&expected_price_currency=eur&expected_price=30&currency=eur&marker=787111"
         },
         "2027-06": {
-          "price": 50,
-          "date": "2027-06-26T12:30:00+02:00",
-          "airline_code": "IB",
-          "airline": "Iberia",
-          "flight_number": "IB5775",
-          "duration": 120,
-          "found_at": "2026-12-11",
-          "link": "https://www.aviasales.fr/search/LYS2606MAD1?t=VY18140130001814020200000120LYSMAD_edf74431771eb7806ae9d5bad8a721f2_4427&search_date=11122026&expected_price_uuid=01a26497-13ab-8031-210c-341a17d06ccf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gCAHZM9F1wp0qrWTcIB0mw&expected_price_source=share&expected_price_currency=eur&expected_price=50&currency=eur&marker=787111"
-        },
-        "2027-07": {
-          "price": 158,
-          "date": "2027-07-01T06:10:00+02:00",
-          "airline_code": "YW",
-          "airline": "Iberia Regional by Air Nostrum",
-          "flight_number": "YW1186",
-          "duration": 120,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0107MAD1?t=IB18144222001814429400000120LYSMAD_fe8d92183b4be4643b7aca1ce9fa80c5_14120&search_date=13122026&expected_price_uuid=01a27023-4646-8030-eabf-b2d0d9d23303&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vy44tOh9-wSKdTFLFz4gwg&expected_price_source=share&expected_price_currency=eur&expected_price=158&currency=eur&marker=787111"
-        },
-        "2027-08": {
-          "price": 125,
-          "date": "2027-08-01T19:15:00+02:00",
-          "airline_code": "YW",
-          "airline": "Iberia Regional by Air Nostrum",
-          "flight_number": "YW1184",
-          "duration": 120,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0108MAD1?t=IB18171477001817154900000120LYSMAD_5e89b836824e7c8e8b92c4c53f2f74d1_11232&search_date=13122026&expected_price_uuid=01a27057-e0ab-8030-a4f4-d068a5d3fd00&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Ii_ZnJZVLKhtWoD6nMfsxw&expected_price_source=share&expected_price_currency=eur&expected_price=125&currency=eur&marker=787111"
-        },
-        "2027-09": {
-          "price": 56,
-          "date": "2027-09-01T06:10:00+02:00",
-          "airline_code": "YW",
-          "airline": "Iberia Regional by Air Nostrum",
-          "flight_number": "YW5787",
-          "duration": 120,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0109MAD1?t=IB18197790001819786200000120LYSMAD_6f4e25422b1b29a6d2e5142df5bf1c0c_4988&search_date=13122026&expected_price_uuid=01a27043-bc76-8031-6ed6-7f9b966fc70d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vy44tOh9-wSKdTFLFz4gwg&expected_price_source=share&expected_price_currency=eur&expected_price=56&currency=eur&marker=787111"
-        },
-        "2027-10": {
-          "price": 56,
-          "date": "2027-10-01T19:15:00+02:00",
-          "airline_code": "YW",
-          "airline": "Iberia Regional by Air Nostrum",
-          "flight_number": "YW5779",
-          "duration": 120,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0110MAD1?t=IB18224181001822425300000120LYSMAD_67146ea77e853d48f5a451a12065eeb0_4988&search_date=13122026&expected_price_uuid=01a26ffd-6355-8031-66aa-0d36e0d7e7c9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Ii_ZnJZVLKhtWoD6nMfsxw&expected_price_source=share&expected_price_currency=eur&expected_price=56&currency=eur&marker=787111"
+          "price": 37,
+          "date": "2027-06-08T22:05:00+02:00",
+          "airline_code": "W9",
+          "airline": "Wizz Air UK",
+          "flight_number": "W95426",
+          "duration": 105,
+          "found_at": "2026-12-14",
+          "link": "https://www.aviasales.fr/search/LYS0806LON1?t=W918124923001812495000000105LYSLTN_8c7cea47570a121127a20880440875b7_3313&search_date=14122026&expected_price_uuid=01a2754a-fe1b-8040-2ef0-a90a59781a34&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_xSuytoYnP0L46xw0tXt_A&expected_price_source=share&expected_price_currency=eur&expected_price=37&currency=eur&marker=787111"
         }
       }
     },
@@ -593,14 +473,14 @@
       "country": "Espagne",
       "lat": 41.30303,
       "lon": 2.07593,
-      "price": 36,
-      "date": "2027-05-04T22:20:00+02:00",
+      "price": 31,
+      "date": "2027-06-01T17:15:00+02:00",
       "airline_code": "VY",
       "airline": "Vueling",
-      "flight_number": "VY8131",
-      "duration": 90,
-      "found_at": "2026-12-14",
-      "link": "https://www.aviasales.fr/search/LYS0405BCN1?t=VY18094692001809474600000090LYSBCN_75a553a8f155d025e44043029c8a1825_3250&search_date=14122026&expected_price_uuid=01a275d7-2049-8030-edcf-0da08f10c6b1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Yz7LAt4LbOoGzJcfPX3nyA&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111",
+      "flight_number": "VY8129",
+      "duration": 80,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS0106BCN1?t=VY18118701001811874900000080LYSBCN_be5c2e0571dd558e4b2607e75d9c2fc6_2804&search_date=16122026&expected_price_uuid=01a27e1b-d713-8030-ed50-1d359162a53b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Il215VSB4LXKvEbN9JySBw&expected_price_source=share&expected_price_currency=eur&expected_price=31&currency=eur&marker=787111",
       "months": {
         "2026-12": {
           "price": 80,
@@ -609,8 +489,8 @@
           "airline": "Vueling",
           "flight_number": "VY8131",
           "duration": 85,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS2612BCN1?t=VY17983197001798324800000085LYSBCN_60da52c75e06150a9b482827e75beeb8_7114&search_date=15122026&expected_price_uuid=01a27b15-119b-8031-682a-f3b3745ca5d0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nv6XMLOJZ5bwDJKiGahEUg&expected_price_source=share&expected_price_currency=eur&expected_price=80&currency=eur&marker=787111"
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS2612BCN1?t=VY17983197001798324800000085LYSBCN_60da52c75e06150a9b482827e75beeb8_7207&search_date=16122026&expected_price_uuid=01a27f54-694c-8030-a378-a5956951f61d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nv6XMLOJZ5bwDJKiGahEUg&expected_price_source=share&expected_price_currency=eur&expected_price=80&currency=eur&marker=787111"
         },
         "2027-01": {
           "price": 34,
@@ -663,14 +543,14 @@
           "link": "https://www.aviasales.fr/search/LYS0405BCN1?t=VY18094692001809474600000090LYSBCN_75a553a8f155d025e44043029c8a1825_3250&search_date=14122026&expected_price_uuid=01a275d7-2049-8030-edcf-0da08f10c6b1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Yz7LAt4LbOoGzJcfPX3nyA&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111"
         },
         "2027-06": {
-          "price": 33,
+          "price": 31,
           "date": "2027-06-01T17:15:00+02:00",
           "airline_code": "VY",
           "airline": "Vueling",
           "flight_number": "VY8129",
           "duration": 80,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0106BCN1?t=VY18118701001811874900000080LYSBCN_be5c2e0571dd558e4b2607e75d9c2fc6_2989&search_date=13122026&expected_price_uuid=01a270e1-7c54-8030-e603-f33360a2517c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Il215VSB4LXKvEbN9JySBw&expected_price_source=share&expected_price_currency=eur&expected_price=33&currency=eur&marker=787111"
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS0106BCN1?t=VY18118701001811874900000080LYSBCN_be5c2e0571dd558e4b2607e75d9c2fc6_2804&search_date=16122026&expected_price_uuid=01a27e1b-d713-8030-ed50-1d359162a53b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Il215VSB4LXKvEbN9JySBw&expected_price_source=share&expected_price_currency=eur&expected_price=31&currency=eur&marker=787111"
         },
         "2027-08": {
           "price": 71,
@@ -685,72 +565,112 @@
       }
     },
     {
-      "code": "ATH",
-      "city_code": "ATH",
-      "city": "Athènes",
-      "airport": "Eleftherios V.",
-      "country_code": "GR",
-      "country": "Grèce",
-      "lat": 37.93635,
-      "lon": 23.946486,
-      "price": 36,
-      "date": "2027-02-01T09:20:00+01:00",
+      "code": "BOD",
+      "city_code": "BOD",
+      "city": "Bordeaux",
+      "airport": "aéroport de Bordeaux-Mérignac",
+      "country_code": "FR",
+      "country": "France",
+      "lat": 44.83102,
+      "lon": -0.70217,
+      "price": 31,
+      "date": "2027-02-08T10:40:00+01:00",
       "airline_code": "U2",
       "airline": "easyJet",
-      "flight_number": "U24393",
-      "duration": 170,
-      "found_at": "2026-12-11",
-      "link": "https://www.aviasales.fr/search/LYS0102ATH1?t=U218014736001801487400000170LYSATH_9b946eae0913947695f2f5f1aaecbca0_3213&search_date=11122026&expected_price_uuid=01a265d6-c194-8031-6571-70ea4e924e72&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ww1lxhDxAkkExeQZqLU6bw&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111",
+      "flight_number": "U24311",
+      "duration": 70,
+      "found_at": "2026-12-15",
+      "link": "https://www.aviasales.fr/search/LYS0802BOD1?t=U218020832001802087400000070LYSBOD_4d8ca48f51163542846589e2b1380dc4_2816&search_date=15122026&expected_price_uuid=01a27925-34c9-8030-679f-8fab20293d26&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=XAFLdSKrnl_xj-oB_TI1Ag&expected_price_source=share&expected_price_currency=eur&expected_price=31&currency=eur&marker=787111",
       "months": {
         "2026-12": {
-          "price": 129,
-          "date": "2026-12-18T18:30:00+01:00",
-          "airline_code": "GQ",
-          "airline": "Sky Express Greece",
-          "flight_number": "GQ925",
-          "duration": 160,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS1812ATH1?t=GQ17976186001797631800000160LYSATH_71a1501f1ed1839e352d66782b96920f_11560&search_date=12122026&expected_price_uuid=01a269bf-0a85-8030-6bf4-4b7c7a2404ed&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CoAM1Z95mMmBC-9oq8UttA&expected_price_source=share&expected_price_currency=eur&expected_price=129&currency=eur&marker=787111"
-        },
-        "2027-02": {
-          "price": 36,
-          "date": "2027-02-01T09:20:00+01:00",
+          "price": 78,
+          "date": "2026-12-17T07:00:00+01:00",
           "airline_code": "U2",
           "airline": "easyJet",
-          "flight_number": "U24393",
-          "duration": 170,
-          "found_at": "2026-12-11",
-          "link": "https://www.aviasales.fr/search/LYS0102ATH1?t=U218014736001801487400000170LYSATH_9b946eae0913947695f2f5f1aaecbca0_3213&search_date=11122026&expected_price_uuid=01a265d6-c194-8031-6571-70ea4e924e72&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ww1lxhDxAkkExeQZqLU6bw&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111"
+          "flight_number": "U24309",
+          "duration": 70,
+          "found_at": "2026-12-14",
+          "link": "https://www.aviasales.fr/search/LYS1712BOD1?t=U217974908001797495000000070LYSBOD_a0363a2ae51c115a65768b672b441945_6964&search_date=14122026&expected_price_uuid=01a275b6-9fca-8030-e606-30bac170c360&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gZmx_3u5TFxDyvuF1zZJMA&expected_price_source=share&expected_price_currency=eur&expected_price=78&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 34,
+          "date": "2027-01-06T07:00:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24309",
+          "duration": 70,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS0601BOD1?t=U217992188001799223000000070LYSBOD_bdc1a8b8116e2f226329456af3793793_3044&search_date=13122026&expected_price_uuid=01a26fd8-78dc-8031-2556-4d8970192cc6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gZmx_3u5TFxDyvuF1zZJMA&expected_price_source=share&expected_price_currency=eur&expected_price=34&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 31,
+          "date": "2027-02-08T10:40:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24311",
+          "duration": 70,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS0802BOD1?t=U218020832001802087400000070LYSBOD_4d8ca48f51163542846589e2b1380dc4_2816&search_date=15122026&expected_price_uuid=01a27925-34c9-8030-679f-8fab20293d26&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=XAFLdSKrnl_xj-oB_TI1Ag&expected_price_source=share&expected_price_currency=eur&expected_price=31&currency=eur&marker=787111"
+        },
+        "2027-04": {
+          "price": 46,
+          "date": "2027-04-08T08:40:00+02:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U21816",
+          "duration": 70,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS0804BOD1?t=EC18071736001807177800000070LYSBOD_9534a9892e08df43b09c31bf92fa7268_4141&search_date=16122026&expected_price_uuid=01a27e6d-9d3f-8030-eb77-d243633592be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_8MtyY8NFHGKTeFXYGhjXQ&expected_price_source=share&expected_price_currency=eur&expected_price=46&currency=eur&marker=787111"
+        },
+        "2027-08": {
+          "price": 43,
+          "date": "2027-08-19T13:25:00+02:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U21818",
+          "duration": 70,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS1908BOD1?t=U218186819001818686100000070LYSBOD_3fa1a7b74afb37adfc90061f58bceb5a_3822&search_date=15122026&expected_price_uuid=01a279fc-e68c-8031-6cec-e0ce1b74f7aa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cGK1yUzZpQlwli1-RUpDig&expected_price_source=share&expected_price_currency=eur&expected_price=43&currency=eur&marker=787111"
         }
       }
     },
     {
-      "code": "BHX",
-      "city_code": "BHX",
-      "city": "Birmingham",
-      "airport": "Birmingham",
-      "country_code": "GB",
-      "country": "Royaume-Uni",
-      "lat": 52.45252,
-      "lon": -1.733256,
-      "price": 36,
-      "date": "2026-12-20T12:40:00+01:00",
-      "airline_code": "LS",
-      "airline": "Jet2.com",
-      "flight_number": "LS1232",
-      "duration": 115,
-      "found_at": "2026-12-14",
-      "link": "https://www.aviasales.fr/search/LYS2012BHX1?t=LS17977704001797773700000115GNBBHX_561c5c0936de37c88b1cae87564a0e05_3224&search_date=14122026&expected_price_uuid=01a274a5-817d-8030-e244-5f35bb69fc5b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1gon0wYc72FZBDasGl8ksQ&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111",
+      "code": "FLR",
+      "city_code": "FLR",
+      "city": "Florence",
+      "airport": "Peretola",
+      "country_code": "IT",
+      "country": "Italie",
+      "lat": 43.802128,
+      "lon": 11.201989,
+      "price": 34,
+      "date": "2027-01-06T12:25:00+01:00",
+      "airline_code": "V7",
+      "airline": "Volotea",
+      "flight_number": "V72716",
+      "duration": 80,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS0601FLR1?t=V717992383001799243100000080LYSFLR_1970bd224641cf6ab220c3d390612ffa_3002&search_date=16122026&expected_price_uuid=01a27ed7-07d8-8030-ad41-6b6834383975&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gXiqQdx4JU1SLsv-QX0xWA&expected_price_source=share&expected_price_currency=eur&expected_price=34&currency=eur&marker=787111",
       "months": {
         "2026-12": {
-          "price": 36,
-          "date": "2026-12-20T12:40:00+01:00",
-          "airline_code": "LS",
-          "airline": "Jet2.com",
-          "flight_number": "LS1232",
-          "duration": 115,
-          "found_at": "2026-12-14",
-          "link": "https://www.aviasales.fr/search/LYS2012BHX1?t=LS17977704001797773700000115GNBBHX_561c5c0936de37c88b1cae87564a0e05_3224&search_date=14122026&expected_price_uuid=01a274a5-817d-8030-e244-5f35bb69fc5b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1gon0wYc72FZBDasGl8ksQ&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111"
+          "price": 83,
+          "date": "2026-12-21T16:55:00+01:00",
+          "airline_code": "V7",
+          "airline": "Volotea",
+          "flight_number": "V72716",
+          "duration": 80,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS2112FLR1?t=V717978721001797876900000080LYSFLR_2fba1441a301fb5a260abcd4b42a4c92_7424&search_date=15122026&expected_price_uuid=01a27b29-9fac-8030-a340-e6bbd8396846&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dRLxN5kTBneN-Gs5cN3eQw&expected_price_source=share&expected_price_currency=eur&expected_price=83&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 34,
+          "date": "2027-01-06T12:25:00+01:00",
+          "airline_code": "V7",
+          "airline": "Volotea",
+          "flight_number": "V72716",
+          "duration": 80,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS0601FLR1?t=V717992383001799243100000080LYSFLR_1970bd224641cf6ab220c3d390612ffa_3002&search_date=16122026&expected_price_uuid=01a27ed7-07d8-8030-ad41-6b6834383975&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gXiqQdx4JU1SLsv-QX0xWA&expected_price_source=share&expected_price_currency=eur&expected_price=34&currency=eur&marker=787111"
         }
       }
     },
@@ -805,36 +725,6 @@
       }
     },
     {
-      "code": "LTN",
-      "city_code": "LON",
-      "city": "Londres",
-      "airport": "Luton Airport",
-      "country_code": "GB",
-      "country": "Royaume-Uni",
-      "lat": 51.87977,
-      "lon": -0.376232,
-      "price": 37,
-      "date": "2027-06-08T22:05:00+02:00",
-      "airline_code": "W9",
-      "airline": "Wizz Air UK",
-      "flight_number": "W95426",
-      "duration": 105,
-      "found_at": "2026-12-14",
-      "link": "https://www.aviasales.fr/search/LYS0806LON1?t=W918124923001812495000000105LYSLTN_8c7cea47570a121127a20880440875b7_3313&search_date=14122026&expected_price_uuid=01a2754a-fe1b-8040-2ef0-a90a59781a34&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_xSuytoYnP0L46xw0tXt_A&expected_price_source=share&expected_price_currency=eur&expected_price=37&currency=eur&marker=787111",
-      "months": {
-        "2027-06": {
-          "price": 37,
-          "date": "2027-06-08T22:05:00+02:00",
-          "airline_code": "W9",
-          "airline": "Wizz Air UK",
-          "flight_number": "W95426",
-          "duration": 105,
-          "found_at": "2026-12-14",
-          "link": "https://www.aviasales.fr/search/LYS0806LON1?t=W918124923001812495000000105LYSLTN_8c7cea47570a121127a20880440875b7_3313&search_date=14122026&expected_price_uuid=01a2754a-fe1b-8040-2ef0-a90a59781a34&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_xSuytoYnP0L46xw0tXt_A&expected_price_source=share&expected_price_currency=eur&expected_price=37&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
       "code": "OTP",
       "city_code": "BUH",
       "city": "Bucarest",
@@ -871,6 +761,46 @@
           "duration": 160,
           "found_at": "2026-12-12",
           "link": "https://www.aviasales.fr/search/LYS2201BUH1?t=W418006543001800667500000160LYSOTP_c6bad24e79fed77477ec8c7f0c815ae7_3042&search_date=12122026&expected_price_uuid=01a26ba3-9e9a-8030-e856-a9947cdd9c28&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ADGOM-Lzw8CsKGcVnRrP-w&expected_price_source=share&expected_price_currency=eur&expected_price=34&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
+      "code": "DUB",
+      "city_code": "DUB",
+      "city": "Dublin",
+      "airport": "Dublin",
+      "country_code": "IE",
+      "country": "Irlande",
+      "lat": 53.42728,
+      "lon": -6.24357,
+      "price": 39,
+      "date": "2026-12-27T10:30:00+01:00",
+      "airline_code": "FR",
+      "airline": "Ryanair",
+      "flight_number": "FR1379",
+      "duration": 135,
+      "found_at": "2026-12-13",
+      "link": "https://www.aviasales.fr/search/LYS2712DUB1?t=FR17983674001798371900000135GNBDUB_4d5e059dc5ef9ddc175d2ca20592ba56_3468&search_date=13122026&expected_price_uuid=01a26f08-7971-8030-e59c-dcace0f8ce17&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MxQnkYOgTZVhErmkb0rdLA&expected_price_source=share&expected_price_currency=eur&expected_price=39&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 39,
+          "date": "2026-12-27T10:30:00+01:00",
+          "airline_code": "FR",
+          "airline": "Ryanair",
+          "flight_number": "FR1379",
+          "duration": 135,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS2712DUB1?t=FR17983674001798371900000135GNBDUB_4d5e059dc5ef9ddc175d2ca20592ba56_3468&search_date=13122026&expected_price_uuid=01a26f08-7971-8030-e59c-dcace0f8ce17&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MxQnkYOgTZVhErmkb0rdLA&expected_price_source=share&expected_price_currency=eur&expected_price=39&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 123,
+          "date": "2027-02-07T11:10:00+01:00",
+          "airline_code": "EI",
+          "airline": "Aer Lingus",
+          "flight_number": "EI551",
+          "duration": 135,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS0702DUB1?t=EI18019986001802003100000135LYSDUB_53dc2c565b34f88a937a286dae30009a_10986&search_date=13122026&expected_price_uuid=01a27091-00bb-8030-22a8-96c7c8fe764c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6Pistd7mtWLn27vbhW1NZQ&expected_price_source=share&expected_price_currency=eur&expected_price=123&currency=eur&marker=787111"
         }
       }
     },
@@ -1175,6 +1105,96 @@
       }
     },
     {
+      "code": "LIS",
+      "city_code": "LIS",
+      "city": "Lisbonne",
+      "airport": "Lisboa",
+      "country_code": "PT",
+      "country": "Portugal",
+      "lat": 38.770042,
+      "lon": -9.128165,
+      "price": 41,
+      "date": "2027-05-18T18:25:00+02:00",
+      "airline_code": "U2",
+      "airline": "easyJet",
+      "flight_number": "U24425",
+      "duration": 150,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS1805LIS1?t=U218106647001810670100000150LYSLIS_b07200281460541e1371d338ef23edfe_3700&search_date=16122026&expected_price_uuid=01a27e2a-0f6c-8030-22fc-610b2cdb4057&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UG-Dt8XqNoVMcFAoSjOwtQ&expected_price_source=share&expected_price_currency=eur&expected_price=41&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 126,
+          "date": "2026-12-25T10:10:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U27614",
+          "duration": 155,
+          "found_at": "2026-12-14",
+          "link": "https://www.aviasales.fr/search/LYS2512LIS1?t=U217981934001798199100000155LYSLIS_32623aab9a2a3069878ff083972204b6_11251&search_date=14122026&expected_price_uuid=01a275cd-f4cb-8030-6a0f-e6590f98b92b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ntEDYUyNXSMe89Lguu-p3g&expected_price_source=share&expected_price_currency=eur&expected_price=126&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 35,
+          "date": "2027-01-09T07:25:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24425",
+          "duration": 155,
+          "found_at": "2026-12-12",
+          "link": "https://www.aviasales.fr/search/LYS0901LIS1?t=U217994795001799485200000155LYSLIS_7adf4a091800652b10a1fc8d904c76ba_3119&search_date=12122026&expected_price_uuid=01a26a38-f1c6-8031-28da-3fcd74df40c0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DZ7SBahslIsbEu3uh6ROqw&expected_price_source=share&expected_price_currency=eur&expected_price=35&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 35,
+          "date": "2027-02-24T15:35:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24427",
+          "duration": 155,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS2402LIS1?t=U218034833001803489000000155LYSLIS_799533e17606e29f087aa0c5fd65c328_3120&search_date=13122026&expected_price_uuid=01a26fb5-dd92-8031-226c-ed95d8190e6e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lYe5WnA-dZtL3fNN5cyENg&expected_price_source=share&expected_price_currency=eur&expected_price=35&currency=eur&marker=787111"
+        },
+        "2027-04": {
+          "price": 61,
+          "date": "2027-04-18T21:35:00+02:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U27604",
+          "duration": 150,
+          "found_at": "2026-12-09",
+          "link": "https://www.aviasales.fr/search/LYS1804LIS1?t=U218080841001808089500000150LYSLIS_449e4ecd526f0847b757e5139d93a7c4_5486&search_date=09122026&expected_price_uuid=01a25d09-27a4-8030-edf0-2c829ab5fdd5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=a6HwYCV-qfBuF_a3-VrhMw&expected_price_source=share&expected_price_currency=eur&expected_price=61&currency=eur&marker=787111"
+        },
+        "2027-05": {
+          "price": 41,
+          "date": "2027-05-18T18:25:00+02:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24425",
+          "duration": 150,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS1805LIS1?t=U218106647001810670100000150LYSLIS_b07200281460541e1371d338ef23edfe_3700&search_date=16122026&expected_price_uuid=01a27e2a-0f6c-8030-22fc-610b2cdb4057&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UG-Dt8XqNoVMcFAoSjOwtQ&expected_price_source=share&expected_price_currency=eur&expected_price=41&currency=eur&marker=787111"
+        },
+        "2027-08": {
+          "price": 46,
+          "date": "2027-08-28T13:50:00+02:00",
+          "airline_code": "EC",
+          "airline": "easyJet",
+          "flight_number": "EC4425",
+          "duration": 155,
+          "found_at": "2026-12-14",
+          "link": "https://www.aviasales.fr/search/LYS2808LIS1?t=U218194610001819466700000155LYSLIS_ef6262ef29f987655f0f78a1ee8816f5_4115&search_date=14122026&expected_price_uuid=01a276b7-a458-8040-63e8-87a564b395e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qcOjebyr5ywm7CQvnQee9A&expected_price_source=share&expected_price_currency=eur&expected_price=46&currency=eur&marker=787111"
+        },
+        "2027-09": {
+          "price": 58,
+          "date": "2027-09-03T06:30:00+02:00",
+          "airline_code": "EC",
+          "airline": "easyJet",
+          "flight_number": "EC4425",
+          "duration": 150,
+          "found_at": "2026-12-14",
+          "link": "https://www.aviasales.fr/search/LYS0309LIS1?t=U218199530001819958400000150LYSLIS_b7cd34f0271c32340a17aa1b82e3b734_5219&search_date=14122026&expected_price_uuid=01a276b7-ee18-8040-afa7-1cca5cc940b2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8rKXfhKnnNPlRkkWUeaRBA&expected_price_source=share&expected_price_currency=eur&expected_price=58&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
       "code": "OPO",
       "city_code": "OPO",
       "city": "Porto",
@@ -1193,24 +1213,24 @@
       "link": "https://www.aviasales.fr/search/LYS1105OPO1?t=U218100317001810036200000135LYSOPO_4c576aad229c0d9c739995c0e6dc386c_3680&search_date=15122026&expected_price_uuid=01a27a65-b439-8030-6e3c-bafab95c0e4f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fztZwmJdy7HKxFVFzWLjWA&expected_price_source=share&expected_price_currency=eur&expected_price=41&currency=eur&marker=787111",
       "months": {
         "2026-12": {
-          "price": 141,
+          "price": 144,
           "date": "2026-12-18T10:00:00+01:00",
           "airline_code": "U2",
           "airline": "easyJet",
           "flight_number": "U26804",
           "duration": 130,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS1812OPO1?t=EC17975880001797592200000130LYSOPO_224e8fc1b55941df913c89f2e467fd34_12686&search_date=09122026&expected_price_uuid=01a25a4d-52ed-8040-2e75-046520194016&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BF0LQ2QGJ7Hhw09jR3axHQ&expected_price_source=share&expected_price_currency=eur&expected_price=141&currency=eur&marker=787111"
+          "found_at": "2026-12-10",
+          "link": "https://www.aviasales.fr/search/LYS1812OPO1?t=U217975880001797592200000130LYSOPO_224e8fc1b55941df913c89f2e467fd34_12744&search_date=10122026&expected_price_uuid=01a26110-39b1-8040-2f78-136dbd300c3b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MSUaq9TjHYL6oOKe5lZOTg&expected_price_source=share&expected_price_currency=eur&expected_price=144&currency=eur&marker=787111"
         },
         "2027-01": {
-          "price": 38,
-          "date": "2027-01-06T22:00:00+01:00",
+          "price": 39,
+          "date": "2027-01-17T22:10:00+01:00",
           "airline_code": "U2",
           "airline": "easyJet",
-          "flight_number": "U26808",
+          "flight_number": "U26804",
           "duration": 130,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS0601OPO1?t=U217992728001799277000000130LYSOPO_ba424c3382f6fc9fce074d8bd13a51e3_3416&search_date=09122026&expected_price_uuid=01a25b10-eead-8030-2d03-5e9f58c309b9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e95hCNpwBHyAP2T3XquvRA&expected_price_source=share&expected_price_currency=eur&expected_price=38&currency=eur&marker=787111"
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS1701OPO1?t=U218002238001800228000000130LYSOPO_e4b823ff9be800d7ea59878d87c6864b_3487&search_date=13122026&expected_price_uuid=01a26fde-7218-8031-6337-61de4070e5e0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HfSsEGQIUXMrO1O5qsIK8g&expected_price_source=share&expected_price_currency=eur&expected_price=39&currency=eur&marker=787111"
         },
         "2027-02": {
           "price": 36,
@@ -1382,6 +1402,16 @@
       "found_at": "2026-12-15",
       "link": "https://www.aviasales.fr/search/LYS0702TCI1?t=V718019800001801992000000260LYSTFS_b9c8e4f6e7f6497902e0855763603eb2_3948&search_date=15122026&expected_price_uuid=01a27a99-a491-8030-ed12-66100faeaa3c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=duo18a3nMm_EpJv1Wu7FDw&expected_price_source=share&expected_price_currency=eur&expected_price=44&currency=eur&marker=787111",
       "months": {
+        "2026-12": {
+          "price": 218,
+          "date": "2026-12-26T14:10:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24385",
+          "duration": 255,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS2612TCI1?t=U217982942001798305900000255LYSTFS_b1bc86380e4e78e5e5be069bee4e617b_19392&search_date=16122026&expected_price_uuid=01a27e9e-3713-8030-2d23-c5d39fa1eb30&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=E6tFJATxTdO63AerMMaCCQ&expected_price_source=share&expected_price_currency=eur&expected_price=218&currency=eur&marker=787111"
+        },
         "2027-01": {
           "price": 48,
           "date": "2027-01-31T06:00:00+01:00",
@@ -1401,96 +1431,6 @@
           "duration": 260,
           "found_at": "2026-12-15",
           "link": "https://www.aviasales.fr/search/LYS0702TCI1?t=V718019800001801992000000260LYSTFS_b9c8e4f6e7f6497902e0855763603eb2_3948&search_date=15122026&expected_price_uuid=01a27a99-a491-8030-ed12-66100faeaa3c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=duo18a3nMm_EpJv1Wu7FDw&expected_price_source=share&expected_price_currency=eur&expected_price=44&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
-      "code": "LIS",
-      "city_code": "LIS",
-      "city": "Lisbonne",
-      "airport": "Lisboa",
-      "country_code": "PT",
-      "country": "Portugal",
-      "lat": 38.770042,
-      "lon": -9.128165,
-      "price": 46,
-      "date": "2027-08-28T13:50:00+02:00",
-      "airline_code": "EC",
-      "airline": "easyJet",
-      "flight_number": "EC4425",
-      "duration": 155,
-      "found_at": "2026-12-14",
-      "link": "https://www.aviasales.fr/search/LYS2808LIS1?t=U218194610001819466700000155LYSLIS_ef6262ef29f987655f0f78a1ee8816f5_4115&search_date=14122026&expected_price_uuid=01a276b7-a458-8040-63e8-87a564b395e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qcOjebyr5ywm7CQvnQee9A&expected_price_source=share&expected_price_currency=eur&expected_price=46&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 85,
-          "date": "2026-12-16T15:35:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24427",
-          "duration": 155,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS1612LIS1?t=U217974353001797441000000155LYSLIS_bc3b4faca4ce57ec897ffa18031b8329_7634&search_date=13122026&expected_price_uuid=01a26df5-d777-8031-6859-9d462ec8de21&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lYe5WnA-dZtL3fNN5cyENg&expected_price_source=share&expected_price_currency=eur&expected_price=85&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 35,
-          "date": "2027-01-09T07:25:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24425",
-          "duration": 155,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS0901LIS1?t=U217994795001799485200000155LYSLIS_7adf4a091800652b10a1fc8d904c76ba_3119&search_date=12122026&expected_price_uuid=01a26a38-f1c6-8031-28da-3fcd74df40c0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DZ7SBahslIsbEu3uh6ROqw&expected_price_source=share&expected_price_currency=eur&expected_price=35&currency=eur&marker=787111"
-        },
-        "2027-02": {
-          "price": 35,
-          "date": "2027-02-24T15:35:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24427",
-          "duration": 155,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS2402LIS1?t=U218034833001803489000000155LYSLIS_799533e17606e29f087aa0c5fd65c328_3120&search_date=13122026&expected_price_uuid=01a26fb5-dd92-8031-226c-ed95d8190e6e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lYe5WnA-dZtL3fNN5cyENg&expected_price_source=share&expected_price_currency=eur&expected_price=35&currency=eur&marker=787111"
-        },
-        "2027-04": {
-          "price": 61,
-          "date": "2027-04-18T21:35:00+02:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U27604",
-          "duration": 150,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS1804LIS1?t=U218080841001808089500000150LYSLIS_449e4ecd526f0847b757e5139d93a7c4_5486&search_date=09122026&expected_price_uuid=01a25d09-27a4-8030-edf0-2c829ab5fdd5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=a6HwYCV-qfBuF_a3-VrhMw&expected_price_source=share&expected_price_currency=eur&expected_price=61&currency=eur&marker=787111"
-        },
-        "2027-05": {
-          "price": 41,
-          "date": "2027-05-25T18:25:00+02:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24425",
-          "duration": 150,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS2505LIS1?t=EC18112695001811274900000150LYSLIS_b1b99b199ff8db3af99ac69db5666fa0_3730&search_date=09122026&expected_price_uuid=01a25970-2744-8040-a31f-e5bde94f6a4f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=atNAa7RBrCCYePPSpufx6A&expected_price_source=share&expected_price_currency=eur&expected_price=41&currency=eur&marker=787111"
-        },
-        "2027-08": {
-          "price": 46,
-          "date": "2027-08-28T13:50:00+02:00",
-          "airline_code": "EC",
-          "airline": "easyJet",
-          "flight_number": "EC4425",
-          "duration": 155,
-          "found_at": "2026-12-14",
-          "link": "https://www.aviasales.fr/search/LYS2808LIS1?t=U218194610001819466700000155LYSLIS_ef6262ef29f987655f0f78a1ee8816f5_4115&search_date=14122026&expected_price_uuid=01a276b7-a458-8040-63e8-87a564b395e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qcOjebyr5ywm7CQvnQee9A&expected_price_source=share&expected_price_currency=eur&expected_price=46&currency=eur&marker=787111"
-        },
-        "2027-09": {
-          "price": 58,
-          "date": "2027-09-03T06:30:00+02:00",
-          "airline_code": "EC",
-          "airline": "easyJet",
-          "flight_number": "EC4425",
-          "duration": 150,
-          "found_at": "2026-12-14",
-          "link": "https://www.aviasales.fr/search/LYS0309LIS1?t=U218199530001819958400000150LYSLIS_b7cd34f0271c32340a17aa1b82e3b734_5219&search_date=14122026&expected_price_uuid=01a276b7-ee18-8040-afa7-1cca5cc940b2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8rKXfhKnnNPlRkkWUeaRBA&expected_price_source=share&expected_price_currency=eur&expected_price=58&currency=eur&marker=787111"
         }
       }
     },
@@ -1715,6 +1655,116 @@
       }
     },
     {
+      "code": "SAW",
+      "city_code": "IST",
+      "city": "Istanbul",
+      "airport": "Sabiha Gokcen",
+      "country_code": "TR",
+      "country": "Turquie",
+      "lat": 40.904675,
+      "lon": 29.309189,
+      "price": 52,
+      "date": "2027-01-14T14:35:00+01:00",
+      "airline_code": "VF",
+      "airline": "Ajet",
+      "flight_number": "VF82",
+      "duration": 205,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS1401IST1?t=VF17999373001799956800000205LYSSAW_a034f99c6208df960fd0b72b7b540b03_4658&search_date=16122026&expected_price_uuid=01a27ea4-81d5-8031-6e4d-b1fbd5424d48&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xn6NSyBDoLtQD_DsY9xfTg&expected_price_source=share&expected_price_currency=eur&expected_price=52&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 90,
+          "date": "2026-12-31T14:45:00+01:00",
+          "airline_code": "VF",
+          "airline": "Ajet",
+          "flight_number": "VF082",
+          "duration": 200,
+          "found_at": "2026-12-11",
+          "link": "https://www.aviasales.fr/search/LYS3112IST1?t=VF17987283001798747500000200LYSSAW_ca43e146b80a58999aadac91ace4d049_8042&search_date=11122026&expected_price_uuid=01a26610-e8b1-8030-a053-e0e16cd835b4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FMt5dcADEHj4pRqGA7YiYQ&expected_price_source=share&expected_price_currency=eur&expected_price=90&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 52,
+          "date": "2027-01-14T14:35:00+01:00",
+          "airline_code": "VF",
+          "airline": "Ajet",
+          "flight_number": "VF82",
+          "duration": 205,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS1401IST1?t=VF17999373001799956800000205LYSSAW_a034f99c6208df960fd0b72b7b540b03_4658&search_date=16122026&expected_price_uuid=01a27ea4-81d5-8031-6e4d-b1fbd5424d48&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xn6NSyBDoLtQD_DsY9xfTg&expected_price_source=share&expected_price_currency=eur&expected_price=52&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 57,
+          "date": "2027-02-13T14:35:00+01:00",
+          "airline_code": "VF",
+          "airline": "Ajet",
+          "flight_number": "VF82",
+          "duration": 205,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS1302IST1?t=VF18025293001802548800000205LYSSAW_503abc90af4437b049416bbf71a4ba7a_5074&search_date=15122026&expected_price_uuid=01a27ac0-a1e0-8031-66f1-e8a767572106&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xn6NSyBDoLtQD_DsY9xfTg&expected_price_source=share&expected_price_currency=eur&expected_price=57&currency=eur&marker=787111"
+        },
+        "2027-03": {
+          "price": 61,
+          "date": "2027-03-27T12:55:00+01:00",
+          "airline_code": "PC",
+          "airline": "Pegasus Airlines",
+          "flight_number": "PC1142",
+          "duration": 185,
+          "found_at": "2026-12-10",
+          "link": "https://www.aviasales.fr/search/LYS2703IST1?t=PC18061521001806170400000185LYSSAW_46caaa2a15a1107d442d0089cc9707da_5369&search_date=10122026&expected_price_uuid=01a2600f-d6f4-8030-a7dd-4aea0625458c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ntQPTWyoYpYX7OACIsIENw&expected_price_source=share&expected_price_currency=eur&expected_price=61&currency=eur&marker=787111"
+        },
+        "2027-04": {
+          "price": 113,
+          "date": "2027-04-27T14:40:00+02:00",
+          "airline_code": "PC",
+          "airline": "Pegasus Airlines",
+          "flight_number": "PC1142",
+          "duration": 185,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS2704IST1?t=PC18088368001808851500000185LYSSAW_926dccdfe521acc0b5ced60162a013ea_10115&search_date=15122026&expected_price_uuid=01a27a34-e6c7-8030-2f09-06bcafe6bf79&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7KtY2QGmpnXyLrR1ihL1yA&expected_price_source=share&expected_price_currency=eur&expected_price=113&currency=eur&marker=787111"
+        },
+        "2027-05": {
+          "price": 102,
+          "date": "2027-05-09T13:50:00+02:00",
+          "airline_code": "VF",
+          "airline": "Ajet",
+          "flight_number": "VF082",
+          "duration": 190,
+          "found_at": "2026-12-14",
+          "link": "https://www.aviasales.fr/search/LYS0905IST1?t=VF18098706001809885600000190LYSSAW_d67fac7d319c7842ad144d3c97c959e4_9123&search_date=14122026&expected_price_uuid=01a27640-2c17-8030-2198-350a00036089&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Jp2vdts9b1WmcjEc6vLfg&expected_price_source=share&expected_price_currency=eur&expected_price=102&currency=eur&marker=787111"
+        },
+        "2027-06": {
+          "price": 184,
+          "date": "2027-06-26T13:40:00+02:00",
+          "airline_code": "VF",
+          "airline": "Ajet",
+          "flight_number": "VF82",
+          "duration": 190,
+          "found_at": "2026-12-12",
+          "link": "https://www.aviasales.fr/search/LYS2606IST1?t=VF18140172001814032200000190LYSSAW_4582760c88dbfd070c43faa797018a19_16457&search_date=12122026&expected_price_uuid=01a26bca-796c-8031-6a7f-5eaa9475ee7c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V4pOTxKwd-clD25E_yjycw&expected_price_source=share&expected_price_currency=eur&expected_price=184&currency=eur&marker=787111"
+        },
+        "2027-07": {
+          "price": 235,
+          "date": "2027-07-15T14:40:00+02:00",
+          "airline_code": "PC",
+          "airline": "Pegasus Airlines",
+          "flight_number": "PC1142",
+          "duration": 185,
+          "found_at": "2026-12-14",
+          "link": "https://www.aviasales.fr/search/LYS1507IST1?t=PC18156624001815677100000185LYSSAW_62f30099b9e66405dfb6d178914d2737_20967&search_date=14122026&expected_price_uuid=01a27202-c701-8030-2dec-f13b00513e35&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=7KtY2QGmpnXyLrR1ihL1yA&expected_price_source=share&expected_price_currency=eur&expected_price=235&currency=eur&marker=787111"
+        },
+        "2027-09": {
+          "price": 92,
+          "date": "2027-09-26T14:40:00+02:00",
+          "airline_code": "PC",
+          "airline": "Pegasus Airlines",
+          "flight_number": "PC1142",
+          "duration": 185,
+          "found_at": "2026-12-10",
+          "link": "https://www.aviasales.fr/search/LYS2609IST1?t=PC18219696001821984300000185LYSSAW_582993754ecb9c47b037918f73095999_8108&search_date=10122026&expected_price_uuid=01a25e4e-afc5-8030-642d-ab6061bd9bb1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7KtY2QGmpnXyLrR1ihL1yA&expected_price_source=share&expected_price_currency=eur&expected_price=92&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
       "code": "HRG",
       "city_code": "HRG",
       "city": "Hurghada",
@@ -1831,116 +1881,6 @@
           "duration": 135,
           "found_at": "2026-12-15",
           "link": "https://www.aviasales.fr/search/LYS0501ORN1?t=TO17991288001799136900000135LYSORN_922149ae8405b4089221406f965be8bb_4829&search_date=15122026&expected_price_uuid=01a27b6b-b7b5-8040-63f5-cd09d957d9b8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=cl67oLqXz10dvFR3y3bX5w&expected_price_source=share&expected_price_currency=eur&expected_price=54&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
-      "code": "SAW",
-      "city_code": "IST",
-      "city": "Istanbul",
-      "airport": "Sabiha Gokcen",
-      "country_code": "TR",
-      "country": "Turquie",
-      "lat": 40.904675,
-      "lon": 29.309189,
-      "price": 54,
-      "date": "2027-01-14T14:35:00+01:00",
-      "airline_code": "VF",
-      "airline": "Ajet",
-      "flight_number": "VF82",
-      "duration": 205,
-      "found_at": "2026-12-15",
-      "link": "https://www.aviasales.fr/search/LYS1401IST1?t=VF17999373001799956800000205LYSSAW_a034f99c6208df960fd0b72b7b540b03_4858&search_date=15122026&expected_price_uuid=01a27b6d-e2af-8031-292e-a2345830c648&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xn6NSyBDoLtQD_DsY9xfTg&expected_price_source=share&expected_price_currency=eur&expected_price=54&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 90,
-          "date": "2026-12-31T14:45:00+01:00",
-          "airline_code": "VF",
-          "airline": "Ajet",
-          "flight_number": "VF082",
-          "duration": 200,
-          "found_at": "2026-12-11",
-          "link": "https://www.aviasales.fr/search/LYS3112IST1?t=VF17987283001798747500000200LYSSAW_ca43e146b80a58999aadac91ace4d049_8042&search_date=11122026&expected_price_uuid=01a26610-e8b1-8030-a053-e0e16cd835b4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FMt5dcADEHj4pRqGA7YiYQ&expected_price_source=share&expected_price_currency=eur&expected_price=90&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 54,
-          "date": "2027-01-14T14:35:00+01:00",
-          "airline_code": "VF",
-          "airline": "Ajet",
-          "flight_number": "VF82",
-          "duration": 205,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS1401IST1?t=VF17999373001799956800000205LYSSAW_a034f99c6208df960fd0b72b7b540b03_4858&search_date=15122026&expected_price_uuid=01a27b6d-e2af-8031-292e-a2345830c648&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xn6NSyBDoLtQD_DsY9xfTg&expected_price_source=share&expected_price_currency=eur&expected_price=54&currency=eur&marker=787111"
-        },
-        "2027-02": {
-          "price": 57,
-          "date": "2027-02-13T14:35:00+01:00",
-          "airline_code": "VF",
-          "airline": "Ajet",
-          "flight_number": "VF82",
-          "duration": 205,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS1302IST1?t=VF18025293001802548800000205LYSSAW_503abc90af4437b049416bbf71a4ba7a_5074&search_date=15122026&expected_price_uuid=01a27ac0-a1e0-8031-66f1-e8a767572106&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xn6NSyBDoLtQD_DsY9xfTg&expected_price_source=share&expected_price_currency=eur&expected_price=57&currency=eur&marker=787111"
-        },
-        "2027-03": {
-          "price": 61,
-          "date": "2027-03-27T12:55:00+01:00",
-          "airline_code": "PC",
-          "airline": "Pegasus Airlines",
-          "flight_number": "PC1142",
-          "duration": 185,
-          "found_at": "2026-12-10",
-          "link": "https://www.aviasales.fr/search/LYS2703IST1?t=PC18061521001806170400000185LYSSAW_46caaa2a15a1107d442d0089cc9707da_5369&search_date=10122026&expected_price_uuid=01a2600f-d6f4-8030-a7dd-4aea0625458c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ntQPTWyoYpYX7OACIsIENw&expected_price_source=share&expected_price_currency=eur&expected_price=61&currency=eur&marker=787111"
-        },
-        "2027-04": {
-          "price": 113,
-          "date": "2027-04-27T14:40:00+02:00",
-          "airline_code": "PC",
-          "airline": "Pegasus Airlines",
-          "flight_number": "PC1142",
-          "duration": 185,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS2704IST1?t=PC18088368001808851500000185LYSSAW_926dccdfe521acc0b5ced60162a013ea_10115&search_date=15122026&expected_price_uuid=01a27a34-e6c7-8030-2f09-06bcafe6bf79&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7KtY2QGmpnXyLrR1ihL1yA&expected_price_source=share&expected_price_currency=eur&expected_price=113&currency=eur&marker=787111"
-        },
-        "2027-05": {
-          "price": 102,
-          "date": "2027-05-09T13:50:00+02:00",
-          "airline_code": "VF",
-          "airline": "Ajet",
-          "flight_number": "VF082",
-          "duration": 190,
-          "found_at": "2026-12-14",
-          "link": "https://www.aviasales.fr/search/LYS0905IST1?t=VF18098706001809885600000190LYSSAW_d67fac7d319c7842ad144d3c97c959e4_9123&search_date=14122026&expected_price_uuid=01a27640-2c17-8030-2198-350a00036089&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Jp2vdts9b1WmcjEc6vLfg&expected_price_source=share&expected_price_currency=eur&expected_price=102&currency=eur&marker=787111"
-        },
-        "2027-06": {
-          "price": 184,
-          "date": "2027-06-26T13:40:00+02:00",
-          "airline_code": "VF",
-          "airline": "Ajet",
-          "flight_number": "VF82",
-          "duration": 190,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS2606IST1?t=VF18140172001814032200000190LYSSAW_4582760c88dbfd070c43faa797018a19_16457&search_date=12122026&expected_price_uuid=01a26bca-796c-8031-6a7f-5eaa9475ee7c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V4pOTxKwd-clD25E_yjycw&expected_price_source=share&expected_price_currency=eur&expected_price=184&currency=eur&marker=787111"
-        },
-        "2027-07": {
-          "price": 235,
-          "date": "2027-07-15T14:40:00+02:00",
-          "airline_code": "PC",
-          "airline": "Pegasus Airlines",
-          "flight_number": "PC1142",
-          "duration": 185,
-          "found_at": "2026-12-14",
-          "link": "https://www.aviasales.fr/search/LYS1507IST1?t=PC18156624001815677100000185LYSSAW_62f30099b9e66405dfb6d178914d2737_20967&search_date=14122026&expected_price_uuid=01a27202-c701-8030-2dec-f13b00513e35&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=7KtY2QGmpnXyLrR1ihL1yA&expected_price_source=share&expected_price_currency=eur&expected_price=235&currency=eur&marker=787111"
-        },
-        "2027-09": {
-          "price": 92,
-          "date": "2027-09-26T14:40:00+02:00",
-          "airline_code": "PC",
-          "airline": "Pegasus Airlines",
-          "flight_number": "PC1142",
-          "duration": 185,
-          "found_at": "2026-12-10",
-          "link": "https://www.aviasales.fr/search/LYS2609IST1?t=PC18219696001821984300000185LYSSAW_582993754ecb9c47b037918f73095999_8108&search_date=10122026&expected_price_uuid=01a25e4e-afc5-8030-642d-ab6061bd9bb1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7KtY2QGmpnXyLrR1ihL1yA&expected_price_source=share&expected_price_currency=eur&expected_price=92&currency=eur&marker=787111"
         }
       }
     },
@@ -2275,6 +2215,46 @@
       }
     },
     {
+      "code": "AGA",
+      "city_code": "AGA",
+      "city": "Agadir",
+      "airport": "Agadir Almassira",
+      "country_code": "MA",
+      "country": "Maroc",
+      "lat": 30.378326,
+      "lon": -9.555895,
+      "price": 69,
+      "date": "2027-01-02T06:00:00+01:00",
+      "airline_code": "U2",
+      "airline": "easyJet",
+      "flight_number": "U24493",
+      "duration": 200,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS0201AGA1?t=U217988696001798878000000200LYSAGA_fbd2cd605237f00c327c74b15abe96c4_6191&search_date=16122026&expected_price_uuid=01a27f52-f7a6-8040-2e77-cc3710a6977a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LQkd9s9Kczaz5vN6j-rLrw&expected_price_source=share&expected_price_currency=eur&expected_price=69&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 76,
+          "date": "2026-12-17T06:55:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24493",
+          "duration": 200,
+          "found_at": "2026-12-12",
+          "link": "https://www.aviasales.fr/search/LYS1712AGA1?t=U217974905001797498900000200LYSAGA_7d24a2ad17929613c7e5b3d203f7db28_6800&search_date=12122026&expected_price_uuid=01a26b32-785e-8030-6901-26fdc60f3f92&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6jCnx2RO3pqrQNvESkL3Fw&expected_price_source=share&expected_price_currency=eur&expected_price=76&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 69,
+          "date": "2027-01-02T06:00:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24493",
+          "duration": 200,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS0201AGA1?t=U217988696001798878000000200LYSAGA_fbd2cd605237f00c327c74b15abe96c4_6191&search_date=16122026&expected_price_uuid=01a27f52-f7a6-8040-2e77-cc3710a6977a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LQkd9s9Kczaz5vN6j-rLrw&expected_price_source=share&expected_price_currency=eur&expected_price=69&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
       "code": "TNG",
       "city_code": "TNG",
       "city": "Tanger",
@@ -2335,46 +2315,6 @@
       }
     },
     {
-      "code": "AGA",
-      "city_code": "AGA",
-      "city": "Agadir",
-      "airport": "Agadir Almassira",
-      "country_code": "MA",
-      "country": "Maroc",
-      "lat": 30.378326,
-      "lon": -9.555895,
-      "price": 71,
-      "date": "2027-01-05T08:50:00+01:00",
-      "airline_code": "U2",
-      "airline": "easyJet",
-      "flight_number": "U24493",
-      "duration": 200,
-      "found_at": "2026-12-13",
-      "link": "https://www.aviasales.fr/search/LYS0501AGA1?t=U217991390001799147400000200LYSAGA_cc798bc016fa238fa49fd35e59b3aafc_6352&search_date=13122026&expected_price_uuid=01a270d0-5a48-8031-6446-266068e7b09a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4o1zLWzL-drvGMBpc27rdA&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 76,
-          "date": "2026-12-17T06:55:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24493",
-          "duration": 200,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS1712AGA1?t=U217974905001797498900000200LYSAGA_7d24a2ad17929613c7e5b3d203f7db28_6800&search_date=12122026&expected_price_uuid=01a26b32-785e-8030-6901-26fdc60f3f92&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6jCnx2RO3pqrQNvESkL3Fw&expected_price_source=share&expected_price_currency=eur&expected_price=76&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 71,
-          "date": "2027-01-05T08:50:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24493",
-          "duration": 200,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS0501AGA1?t=U217991390001799147400000200LYSAGA_cc798bc016fa238fa49fd35e59b3aafc_6352&search_date=13122026&expected_price_uuid=01a270d0-5a48-8031-6446-266068e7b09a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4o1zLWzL-drvGMBpc27rdA&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
       "code": "CLY",
       "city_code": "CLY",
       "city": "Calvi",
@@ -2414,13 +2354,13 @@
       "lat": 52.30907,
       "lon": 4.763385,
       "price": 71,
-      "date": "2027-05-14T06:30:00+02:00",
+      "date": "2027-02-19T14:15:00+01:00",
       "airline_code": "KL",
       "airline": "KLM",
-      "flight_number": "KL8316",
-      "duration": 95,
-      "found_at": "2026-12-15",
-      "link": "https://www.aviasales.fr/search/LYS1405AMS1?t=KL18102762001810281900000095LYSAMS_89739815f258425174e97bdd8c505bc0_6374&search_date=15122026&expected_price_uuid=01a27b74-e9ab-8030-a1e3-20d07c57e0e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IZvZH84EziQ8T3aPfmwS7w&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111",
+      "flight_number": "KL3223",
+      "duration": 100,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS1902AMS1?t=KL18030465001803052500000100LYSAMS_731e685002225c4786762ac8d98c8435_6388&search_date=16122026&expected_price_uuid=01a27f03-0ea4-8030-6597-7f4535df43cc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EIJEs32XJfvSNxKaBpZWww&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111",
       "months": {
         "2026-12": {
           "price": 125,
@@ -2442,6 +2382,16 @@
           "found_at": "2026-12-12",
           "link": "https://www.aviasales.fr/search/LYS0201AMS1?t=KL17988705001798876800000105LYSAMS_db8595c82fa7f14d6c56a5a550a9c4cc_11617&search_date=12122026&expected_price_uuid=01a26bdd-374c-8030-e4c5-2ffba05b4c71&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9OF7LN1UkfmyYg8yIGXdCQ&expected_price_source=share&expected_price_currency=eur&expected_price=130&currency=eur&marker=787111"
         },
+        "2027-02": {
+          "price": 71,
+          "date": "2027-02-19T14:15:00+01:00",
+          "airline_code": "KL",
+          "airline": "KLM",
+          "flight_number": "KL3223",
+          "duration": 100,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS1902AMS1?t=KL18030465001803052500000100LYSAMS_731e685002225c4786762ac8d98c8435_6388&search_date=16122026&expected_price_uuid=01a27f03-0ea4-8030-6597-7f4535df43cc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EIJEs32XJfvSNxKaBpZWww&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111"
+        },
         "2027-05": {
           "price": 71,
           "date": "2027-05-14T06:30:00+02:00",
@@ -2451,6 +2401,36 @@
           "duration": 95,
           "found_at": "2026-12-15",
           "link": "https://www.aviasales.fr/search/LYS1405AMS1?t=KL18102762001810281900000095LYSAMS_89739815f258425174e97bdd8c505bc0_6374&search_date=15122026&expected_price_uuid=01a27b74-e9ab-8030-a1e3-20d07c57e0e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IZvZH84EziQ8T3aPfmwS7w&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
+      "code": "LGW",
+      "city_code": "LON",
+      "city": "Londres",
+      "airport": "Gatwick",
+      "country_code": "GB",
+      "country": "Royaume-Uni",
+      "lat": 51.156807,
+      "lon": -0.161863,
+      "price": 71,
+      "date": "2027-09-05T07:00:00+02:00",
+      "airline_code": "U2",
+      "airline": "easyJet",
+      "flight_number": "U28430",
+      "duration": 100,
+      "found_at": "2026-12-15",
+      "link": "https://www.aviasales.fr/search/LYS0509LON1?t=U218201276001820130000000100LYSLGW_50027b9e63256397d85f8d307acc56ad_6351&search_date=15122026&expected_price_uuid=01a27b03-6079-8030-606c-0314e81dd7d6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vfFlSe_CUDZhkNJPMHHbaA&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111",
+      "months": {
+        "2027-09": {
+          "price": 71,
+          "date": "2027-09-05T07:00:00+02:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U28430",
+          "duration": 100,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS0509LON1?t=U218201276001820130000000100LYSLGW_50027b9e63256397d85f8d307acc56ad_6351&search_date=15122026&expected_price_uuid=01a27b03-6079-8030-606c-0314e81dd7d6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vfFlSe_CUDZhkNJPMHHbaA&expected_price_source=share&expected_price_currency=eur&expected_price=71&currency=eur&marker=787111"
         }
       }
     },
@@ -2495,32 +2475,112 @@
       }
     },
     {
-      "code": "BUD",
-      "city_code": "BUD",
-      "city": "Budapest",
-      "airport": "Ferihegy",
-      "country_code": "HU",
-      "country": "Hongrie",
-      "lat": 47.433037,
-      "lon": 19.261621,
+      "code": "CPH",
+      "city_code": "CPH",
+      "city": "Copenhague",
+      "airport": "Kastrup Copenhagen",
+      "country_code": "DK",
+      "country": "Danemark",
+      "lat": 55.62905,
+      "lon": 12.647601,
       "price": 74,
-      "date": "2027-01-08T13:05:00+01:00",
-      "airline_code": "U2",
-      "airline": "easyJet",
-      "flight_number": "U24489",
-      "duration": 125,
-      "found_at": "2026-12-11",
-      "link": "https://www.aviasales.fr/search/LYS0801BUD1?t=U217994135001799421000000125LYSBUD_58354150cff8b9b74f375fa0264275cf_6605&search_date=11122026&expected_price_uuid=01a26482-e4e8-8030-2830-eef4a3572551&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s2KkoJ3vihTQBZ6mztTJhQ&expected_price_source=share&expected_price_currency=eur&expected_price=74&currency=eur&marker=787111",
+      "date": "2027-04-14T20:00:00+02:00",
+      "airline_code": "SK",
+      "airline": "SAS Scandinavian",
+      "flight_number": "SK1794",
+      "duration": 130,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS1404CPH1?t=SK18077328001807740600000130LYSCPH_8d15a0650336271923c591a0603284ad_6569&search_date=16122026&expected_price_uuid=01a27e05-6c99-8030-e2c8-36bb66748e59&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WbJJTRcEQbYzIHqQmQQV0w&expected_price_source=share&expected_price_currency=eur&expected_price=74&currency=eur&marker=787111",
       "months": {
-        "2027-01": {
-          "price": 74,
-          "date": "2027-01-08T13:05:00+01:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24489",
+        "2026-12": {
+          "price": 136,
+          "date": "2026-12-26T11:05:00+01:00",
+          "airline_code": "D8",
+          "airline": "Norwegian Air Sweden",
+          "flight_number": "D8743",
           "duration": 125,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS2612CPH1?t=D817982831001798290600000125LYSCPH_afeb5970a7b04f80f44ed1575f651c25_12118&search_date=15122026&expected_price_uuid=01a27b7d-296b-8030-6a1b-337cd4987367&static_fare_key=TY%7CP1_JW%7CH0%7CL1_1_20%7CCH1%7CR0%7CTBC1&itinerary_key=EoH-U1pnVxp4W2-jBSSV7Q&expected_price_source=share&expected_price_currency=eur&expected_price=136&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 75,
+          "date": "2027-01-25T14:25:00+01:00",
+          "airline_code": "SZS",
+          "airline": "SZS",
+          "flight_number": "SZS1794",
+          "duration": 125,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS2501CPH1?t=SK18008871001800894600000125LYSCPH_9a9b601885b57b718c55c49f3e2ae6e9_6738&search_date=13122026&expected_price_uuid=01a27189-1251-8031-2a63-660868c56fe4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=zVnJt3lE3_ZeZnVSnSU8gQ&expected_price_source=share&expected_price_currency=eur&expected_price=75&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 70,
+          "date": "2027-02-15T14:25:00+01:00",
+          "airline_code": "SK",
+          "airline": "SAS Scandinavian",
+          "flight_number": "SK1794",
+          "duration": 125,
+          "found_at": "2026-12-10",
+          "link": "https://www.aviasales.fr/search/LYS1502CPH1?t=SK18027015001802709000000125LYSCPH_8d96f524f15ae0201bd9010eefb94b9e_6173&search_date=10122026&expected_price_uuid=01a25f08-59a3-8030-6c7f-a19a7f072be8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zVnJt3lE3_ZeZnVSnSU8gQ&expected_price_source=share&expected_price_currency=eur&expected_price=70&currency=eur&marker=787111"
+        },
+        "2027-04": {
+          "price": 74,
+          "date": "2027-04-14T20:00:00+02:00",
+          "airline_code": "SK",
+          "airline": "SAS Scandinavian",
+          "flight_number": "SK1794",
+          "duration": 130,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS1404CPH1?t=SK18077328001807740600000130LYSCPH_8d15a0650336271923c591a0603284ad_6569&search_date=16122026&expected_price_uuid=01a27e05-6c99-8030-e2c8-36bb66748e59&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WbJJTRcEQbYzIHqQmQQV0w&expected_price_source=share&expected_price_currency=eur&expected_price=74&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
+      "code": "TLV",
+      "city_code": "TLV",
+      "city": "Tel Aviv",
+      "airport": "Ben Gurion Intl",
+      "country_code": "IL",
+      "country": "Israël",
+      "lat": 32.000454,
+      "lon": 34.870743,
+      "price": 74,
+      "date": "2027-02-02T12:30:00+01:00",
+      "airline_code": "TO",
+      "airline": "Transavia France",
+      "flight_number": "TO3460",
+      "duration": 250,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS0202TLV1?t=TO18015714001801590000000250LYSTLV_05341c0624da711cb64839a294a8c29c_6604&search_date=16122026&expected_price_uuid=01a27d58-1766-8031-6ffa-2c15e32e034a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YbIn4EHPcB_yrukAWuaVsg&expected_price_source=share&expected_price_currency=eur&expected_price=74&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 172,
+          "date": "2026-12-24T12:10:00+01:00",
+          "airline_code": "TO",
+          "airline": "Transavia France",
+          "flight_number": "TO3460",
+          "duration": 250,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS2412TLV1?t=TO17981142001798132800000250LYSTLV_74c7526036e217d20c8d82acd354f203_15413&search_date=13122026&expected_price_uuid=01a26fe5-87e3-8031-297a-e08812bf33f4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=w5WGrsmCimxpkQAdsCXx1Q&expected_price_source=share&expected_price_currency=eur&expected_price=172&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 114,
+          "date": "2027-01-28T12:10:00+01:00",
+          "airline_code": "TO",
+          "airline": "Transavia France",
+          "flight_number": "TO3460",
+          "duration": 250,
           "found_at": "2026-12-11",
-          "link": "https://www.aviasales.fr/search/LYS0801BUD1?t=U217994135001799421000000125LYSBUD_58354150cff8b9b74f375fa0264275cf_6605&search_date=11122026&expected_price_uuid=01a26482-e4e8-8030-2830-eef4a3572551&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s2KkoJ3vihTQBZ6mztTJhQ&expected_price_source=share&expected_price_currency=eur&expected_price=74&currency=eur&marker=787111"
+          "link": "https://www.aviasales.fr/search/LYS2801TLV1?t=TO18011382001801156800000250LYSTLV_4bc344f87cdc0989fee589762ff4ce8a_10211&search_date=11122026&expected_price_uuid=01a2668f-45df-8030-615c-51a2a48ef3fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=w5WGrsmCimxpkQAdsCXx1Q&expected_price_source=share&expected_price_currency=eur&expected_price=114&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 74,
+          "date": "2027-02-02T12:30:00+01:00",
+          "airline_code": "TO",
+          "airline": "Transavia France",
+          "flight_number": "TO3460",
+          "duration": 250,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS0202TLV1?t=TO18015714001801590000000250LYSTLV_05341c0624da711cb64839a294a8c29c_6604&search_date=16122026&expected_price_uuid=01a27d58-1766-8031-6ffa-2c15e32e034a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YbIn4EHPcB_yrukAWuaVsg&expected_price_source=share&expected_price_currency=eur&expected_price=74&currency=eur&marker=787111"
         }
       }
     },
@@ -2611,46 +2671,56 @@
           "duration": 130,
           "found_at": "2026-12-14",
           "link": "https://www.aviasales.fr/search/LYS0101MIR1?t=TO17988276001798835400000130LYSMIR_a43cd19faa09207da1a0f1796c4aae14_6708&search_date=14122026&expected_price_uuid=01a276da-2d50-8040-a2fd-00a1288f7a9d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=7l-gSvKHess2H95rZhBmLg&expected_price_source=share&expected_price_currency=eur&expected_price=75&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 79,
+          "date": "2027-02-01T09:00:00+01:00",
+          "airline_code": "TU",
+          "airline": "Tunisair",
+          "flight_number": "TU463",
+          "duration": 125,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS0102MIR1?t=TU18014724001801479900000125LYSMIR_dcee1180a3a93feee3f42d79b7b160f3_7054&search_date=16122026&expected_price_uuid=01a27cb9-1d55-8040-6611-efb15b5df236&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8M5TUIBAJPETQtnjoL7eEg&expected_price_source=share&expected_price_currency=eur&expected_price=79&currency=eur&marker=787111"
         }
       }
     },
     {
-      "code": "DJE",
-      "city_code": "DJE",
-      "city": "Djerba",
-      "airport": "Melita",
-      "country_code": "TN",
-      "country": "Tunisie",
-      "lat": 33.87118,
-      "lon": 10.775145,
+      "code": "ATH",
+      "city_code": "ATH",
+      "city": "Athènes",
+      "airport": "Eleftherios V.",
+      "country_code": "GR",
+      "country": "Grèce",
+      "lat": 37.93635,
+      "lon": 23.946486,
       "price": 78,
-      "date": "2027-01-30T06:15:00+01:00",
-      "airline_code": "TO",
-      "airline": "Transavia France",
-      "flight_number": "TO8556",
-      "duration": 145,
-      "found_at": "2026-12-12",
-      "link": "https://www.aviasales.fr/search/LYS3001DJE1?t=TO18012897001801298400000145LYSDJE_7202a2983a3c6f778312115496dff683_6980&search_date=12122026&expected_price_uuid=01a26b12-3dc3-8040-a54b-9a60fd649f6b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gOSYfzwN_3y3AF5wjBYjBQ&expected_price_source=share&expected_price_currency=eur&expected_price=78&currency=eur&marker=787111",
+      "date": "2026-12-21T10:20:00+01:00",
+      "airline_code": "GQ",
+      "airline": "Sky Express Greece",
+      "flight_number": "GQ925",
+      "duration": 160,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS2112ATH1?t=GQ17978484001797861600000160LYSATH_e621384eed8699f3d7899f08631ca9a8_6942&search_date=16122026&expected_price_uuid=01a27e4d-3d84-8030-6d88-5368740c132d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Rm7XQFDJqrY5t5H_UXuAA&expected_price_source=share&expected_price_currency=eur&expected_price=78&currency=eur&marker=787111",
       "months": {
         "2026-12": {
-          "price": 95,
-          "date": "2026-12-31T19:15:00+01:00",
-          "airline_code": "BJ",
-          "airline": "Nouvelair",
-          "flight_number": "BJ575",
-          "duration": 135,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS3112DJE1?t=BJ17987445001798752600000135LYSDJE_f5741e01d63cfdc06a1186089b7318fe_8492&search_date=13122026&expected_price_uuid=01a26eab-749e-8031-6ae8-1731043bb34d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-SndilLFV9xrYGq8_UcQ7Q&expected_price_source=share&expected_price_currency=eur&expected_price=95&currency=eur&marker=787111"
-        },
-        "2027-01": {
           "price": 78,
-          "date": "2027-01-30T06:15:00+01:00",
-          "airline_code": "TO",
-          "airline": "Transavia France",
-          "flight_number": "TO8556",
-          "duration": 145,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS3001DJE1?t=TO18012897001801298400000145LYSDJE_7202a2983a3c6f778312115496dff683_6980&search_date=12122026&expected_price_uuid=01a26b12-3dc3-8040-a54b-9a60fd649f6b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gOSYfzwN_3y3AF5wjBYjBQ&expected_price_source=share&expected_price_currency=eur&expected_price=78&currency=eur&marker=787111"
+          "date": "2026-12-21T10:20:00+01:00",
+          "airline_code": "GQ",
+          "airline": "Sky Express Greece",
+          "flight_number": "GQ925",
+          "duration": 160,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS2112ATH1?t=GQ17978484001797861600000160LYSATH_e621384eed8699f3d7899f08631ca9a8_6942&search_date=16122026&expected_price_uuid=01a27e4d-3d84-8030-6d88-5368740c132d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Rm7XQFDJqrY5t5H_UXuAA&expected_price_source=share&expected_price_currency=eur&expected_price=78&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 36,
+          "date": "2027-02-01T09:20:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24393",
+          "duration": 170,
+          "found_at": "2026-12-11",
+          "link": "https://www.aviasales.fr/search/LYS0102ATH1?t=U218014736001801487400000170LYSATH_9b946eae0913947695f2f5f1aaecbca0_3213&search_date=11122026&expected_price_uuid=01a265d6-c194-8031-6571-70ea4e924e72&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ww1lxhDxAkkExeQZqLU6bw&expected_price_source=share&expected_price_currency=eur&expected_price=36&currency=eur&marker=787111"
         }
       }
     },
@@ -2695,6 +2765,136 @@
       }
     },
     {
+      "code": "TUN",
+      "city_code": "TUN",
+      "city": "Tunis",
+      "airport": "Carthage",
+      "country_code": "TN",
+      "country": "Tunisie",
+      "lat": 36.847622,
+      "lon": 10.21709,
+      "price": 79,
+      "date": "2027-02-03T10:05:00+01:00",
+      "airline_code": "TU",
+      "airline": "Tunisair",
+      "flight_number": "TU751",
+      "duration": 115,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS0302TUN1?t=TU18016491001801656000000115LYSTUN_3c21e33d93e60ede47b056c99a0224d5_7053&search_date=16122026&expected_price_uuid=01a27e51-0287-8040-292f-16a1132c20ce&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2HJzASZluSG_-_LW8t7zXw&expected_price_source=share&expected_price_currency=eur&expected_price=79&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 120,
+          "date": "2026-12-28T18:00:00+01:00",
+          "airline_code": "TO",
+          "airline": "Transavia France",
+          "flight_number": "TO8776",
+          "duration": 120,
+          "found_at": "2026-12-12",
+          "link": "https://www.aviasales.fr/search/LYS2812TUN1?t=TO17984808001798488000000120LYSTUN_0c6a6f82f7ae9311bde13308fecfa912_10736&search_date=12122026&expected_price_uuid=01a26b27-b63f-8040-acf2-bfc71f27d40f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6DRq7_iyUApWEocehThXWg&expected_price_source=share&expected_price_currency=eur&expected_price=120&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 67,
+          "date": "2027-01-04T18:00:00+01:00",
+          "airline_code": "TO",
+          "airline": "Transavia France",
+          "flight_number": "TO8776",
+          "duration": 120,
+          "found_at": "2026-12-12",
+          "link": "https://www.aviasales.fr/search/LYS0401TUN1?t=TO17990856001799092800000120LYSTUN_a22815146198e843f90b247c6a8b95d1_5996&search_date=12122026&expected_price_uuid=01a26900-b17f-8040-a77b-3d93fc6a92da&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6DRq7_iyUApWEocehThXWg&expected_price_source=share&expected_price_currency=eur&expected_price=67&currency=eur&marker=787111"
+        },
+        "2027-02": {
+          "price": 79,
+          "date": "2027-02-03T10:05:00+01:00",
+          "airline_code": "TU",
+          "airline": "Tunisair",
+          "flight_number": "TU751",
+          "duration": 115,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS0302TUN1?t=TU18016491001801656000000115LYSTUN_3c21e33d93e60ede47b056c99a0224d5_7053&search_date=16122026&expected_price_uuid=01a27e51-0287-8040-292f-16a1132c20ce&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2HJzASZluSG_-_LW8t7zXw&expected_price_source=share&expected_price_currency=eur&expected_price=79&currency=eur&marker=787111"
+        },
+        "2027-03": {
+          "price": 80,
+          "date": "2027-03-01T18:40:00+01:00",
+          "airline_code": "TU",
+          "airline": "Tunisair",
+          "flight_number": "TU851",
+          "duration": 115,
+          "found_at": "2026-12-10",
+          "link": "https://www.aviasales.fr/search/LYS0103TUN1?t=TU18039264001803933300000115LYSTUN_b7a4e719d308cfa8063239aa7c1547e4_7085&search_date=10122026&expected_price_uuid=01a26088-fcfa-8040-2a7d-94e86fed9145&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NxSaGLlMtG07ZuEaNIgG8w&expected_price_source=share&expected_price_currency=eur&expected_price=80&currency=eur&marker=787111"
+        },
+        "2027-05": {
+          "price": 111,
+          "date": "2027-05-14T09:45:00+02:00",
+          "airline_code": "BJ",
+          "airline": "Nouvelair",
+          "flight_number": "BJ599",
+          "duration": 115,
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS1405TUN1?t=BJ18102879001810291200000115LYSTUN_93920df3d7acf0f3a1aa1801a89d0386_9937&search_date=13122026&expected_price_uuid=01a26eba-3320-8040-6aea-2d38318e9d19&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iDt157m6bMLFN48X-mxenA&expected_price_source=share&expected_price_currency=eur&expected_price=111&currency=eur&marker=787111"
+        },
+        "2027-08": {
+          "price": 90,
+          "date": "2027-08-29T10:00:00+02:00",
+          "airline_code": "BJ",
+          "airline": "Nouvelair",
+          "flight_number": "BJ599",
+          "duration": 115,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS2908TUN1?t=BJ18195336001819536900000115LYSTUN_2be869f6b9d2851017e7b1fd3fba2ba7_8021&search_date=15122026&expected_price_uuid=01a279ad-df4f-8040-a002-ef484dbfa0b9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gxiJzv1Ye_5HofzFXXemDA&expected_price_source=share&expected_price_currency=eur&expected_price=90&currency=eur&marker=787111"
+        },
+        "2027-09": {
+          "price": 90,
+          "date": "2027-09-01T09:45:00+02:00",
+          "airline_code": "BJ",
+          "airline": "Nouvelair",
+          "flight_number": "BJ599",
+          "duration": 115,
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS0109TUN1?t=BJ18197919001819795200000115LYSTUN_21f0d3336eb9f372495ce298966e6b35_8023&search_date=15122026&expected_price_uuid=01a279ae-527b-8040-a9d7-92cf70a7692a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iDt157m6bMLFN48X-mxenA&expected_price_source=share&expected_price_currency=eur&expected_price=90&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
+      "code": "DJE",
+      "city_code": "DJE",
+      "city": "Djerba",
+      "airport": "Melita",
+      "country_code": "TN",
+      "country": "Tunisie",
+      "lat": 33.87118,
+      "lon": 10.775145,
+      "price": 81,
+      "date": "2026-12-31T17:55:00+01:00",
+      "airline_code": "TU",
+      "airline": "Tunisair",
+      "flight_number": "TU589",
+      "duration": 140,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS3112DJE1?t=TU17987397001798748100000140LYSDJE_2a9ae58a1dbf8abe89ec11080ee79f5b_7185&search_date=16122026&expected_price_uuid=01a27e8f-e6cd-8031-6e62-bee9a760aa03&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gab5c30nLOnf5l90xwyuJQ&expected_price_source=share&expected_price_currency=eur&expected_price=81&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 81,
+          "date": "2026-12-31T17:55:00+01:00",
+          "airline_code": "TU",
+          "airline": "Tunisair",
+          "flight_number": "TU589",
+          "duration": 140,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS3112DJE1?t=TU17987397001798748100000140LYSDJE_2a9ae58a1dbf8abe89ec11080ee79f5b_7185&search_date=16122026&expected_price_uuid=01a27e8f-e6cd-8031-6e62-bee9a760aa03&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gab5c30nLOnf5l90xwyuJQ&expected_price_source=share&expected_price_currency=eur&expected_price=81&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 78,
+          "date": "2027-01-30T06:15:00+01:00",
+          "airline_code": "TO",
+          "airline": "Transavia France",
+          "flight_number": "TO8556",
+          "duration": 145,
+          "found_at": "2026-12-12",
+          "link": "https://www.aviasales.fr/search/LYS3001DJE1?t=TO18012897001801298400000145LYSDJE_7202a2983a3c6f778312115496dff683_6980&search_date=12122026&expected_price_uuid=01a26b12-3dc3-8040-a54b-9a60fd649f6b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gOSYfzwN_3y3AF5wjBYjBQ&expected_price_source=share&expected_price_currency=eur&expected_price=78&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
       "code": "SSH",
       "city_code": "SSH",
       "city": "Charm el-Cheikh",
@@ -2731,56 +2931,6 @@
           "duration": 265,
           "found_at": "2026-12-13",
           "link": "https://www.aviasales.fr/search/LYS0902SSH1?t=U218021564001802175900000265LYSSSH_389dab8503594850b51afbda91537153_3803&search_date=13122026&expected_price_uuid=01a26f6e-3acb-8030-6603-8bdee385aed8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=8H8z1jKZmpbA-jmNkb9jFA&expected_price_source=share&expected_price_currency=eur&expected_price=42&currency=eur&marker=787111"
-        },
-        "2027-04": {
-          "price": 288,
-          "date": "2027-04-10T15:55:00+02:00",
-          "airline_code": "U2",
-          "airline": "easyJet",
-          "flight_number": "U24463",
-          "duration": 265,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS1004SSH1?t=U218073725001807388400000265LYSSSH_96d6d44bd7db0bde9c62b08d19315891_25897&search_date=09122026&expected_price_uuid=01a25b15-e15d-8030-6830-0bd4bf6e3a48&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bLtJr2HiCUwqxjWwbD_ZBQ&expected_price_source=share&expected_price_currency=eur&expected_price=288&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
-      "code": "FLR",
-      "city_code": "FLR",
-      "city": "Florence",
-      "airport": "Peretola",
-      "country_code": "IT",
-      "country": "Italie",
-      "lat": 43.802128,
-      "lon": 11.201989,
-      "price": 83,
-      "date": "2026-12-21T16:55:00+01:00",
-      "airline_code": "V7",
-      "airline": "Volotea",
-      "flight_number": "V72716",
-      "duration": 80,
-      "found_at": "2026-12-15",
-      "link": "https://www.aviasales.fr/search/LYS2112FLR1?t=V717978721001797876900000080LYSFLR_2fba1441a301fb5a260abcd4b42a4c92_7424&search_date=15122026&expected_price_uuid=01a27b29-9fac-8030-a340-e6bbd8396846&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dRLxN5kTBneN-Gs5cN3eQw&expected_price_source=share&expected_price_currency=eur&expected_price=83&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 83,
-          "date": "2026-12-21T16:55:00+01:00",
-          "airline_code": "V7",
-          "airline": "Volotea",
-          "flight_number": "V72716",
-          "duration": 80,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS2112FLR1?t=V717978721001797876900000080LYSFLR_2fba1441a301fb5a260abcd4b42a4c92_7424&search_date=15122026&expected_price_uuid=01a27b29-9fac-8030-a340-e6bbd8396846&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dRLxN5kTBneN-Gs5cN3eQw&expected_price_source=share&expected_price_currency=eur&expected_price=83&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 25,
-          "date": "2027-01-06T12:25:00+01:00",
-          "airline_code": "V7",
-          "airline": "Volotea",
-          "flight_number": "V72716",
-          "duration": 80,
-          "found_at": "2026-12-11",
-          "link": "https://www.aviasales.fr/search/LYS0601FLR1?t=V717992383001799243100000080LYSFLR_1970bd224641cf6ab220c3d390612ffa_2268&search_date=11122026&expected_price_uuid=01a264ad-2678-8030-661b-be2c372cbed0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gXiqQdx4JU1SLsv-QX0xWA&expected_price_source=share&expected_price_currency=eur&expected_price=25&currency=eur&marker=787111"
         }
       }
     },
@@ -2845,86 +2995,6 @@
       }
     },
     {
-      "code": "TUN",
-      "city_code": "TUN",
-      "city": "Tunis",
-      "airport": "Carthage",
-      "country_code": "TN",
-      "country": "Tunisie",
-      "lat": 36.847622,
-      "lon": 10.21709,
-      "price": 90,
-      "date": "2027-08-29T10:00:00+02:00",
-      "airline_code": "BJ",
-      "airline": "Nouvelair",
-      "flight_number": "BJ599",
-      "duration": 115,
-      "found_at": "2026-12-15",
-      "link": "https://www.aviasales.fr/search/LYS2908TUN1?t=BJ18195336001819536900000115LYSTUN_2be869f6b9d2851017e7b1fd3fba2ba7_8021&search_date=15122026&expected_price_uuid=01a279ad-df4f-8040-a002-ef484dbfa0b9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gxiJzv1Ye_5HofzFXXemDA&expected_price_source=share&expected_price_currency=eur&expected_price=90&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 86,
-          "date": "2026-12-31T06:15:00+01:00",
-          "airline_code": "TO",
-          "airline": "Transavia France",
-          "flight_number": "TO8776",
-          "duration": 120,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS3112TUN1?t=TO17986977001798704900000120LYSTUN_d45fcc21e8c64ace8596e4de4a9398cf_7725&search_date=09122026&expected_price_uuid=01a25ae0-b78f-8030-6101-6d3ae89496b1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=kwMUf7klIuSCKVDuMYEnzg&expected_price_source=share&expected_price_currency=eur&expected_price=86&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 67,
-          "date": "2027-01-04T18:00:00+01:00",
-          "airline_code": "TO",
-          "airline": "Transavia France",
-          "flight_number": "TO8776",
-          "duration": 120,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS0401TUN1?t=TO17990856001799092800000120LYSTUN_a22815146198e843f90b247c6a8b95d1_5996&search_date=12122026&expected_price_uuid=01a26900-b17f-8040-a77b-3d93fc6a92da&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6DRq7_iyUApWEocehThXWg&expected_price_source=share&expected_price_currency=eur&expected_price=67&currency=eur&marker=787111"
-        },
-        "2027-03": {
-          "price": 80,
-          "date": "2027-03-01T18:40:00+01:00",
-          "airline_code": "TU",
-          "airline": "Tunisair",
-          "flight_number": "TU851",
-          "duration": 115,
-          "found_at": "2026-12-10",
-          "link": "https://www.aviasales.fr/search/LYS0103TUN1?t=TU18039264001803933300000115LYSTUN_b7a4e719d308cfa8063239aa7c1547e4_7085&search_date=10122026&expected_price_uuid=01a26088-fcfa-8040-2a7d-94e86fed9145&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NxSaGLlMtG07ZuEaNIgG8w&expected_price_source=share&expected_price_currency=eur&expected_price=80&currency=eur&marker=787111"
-        },
-        "2027-05": {
-          "price": 111,
-          "date": "2027-05-14T09:45:00+02:00",
-          "airline_code": "BJ",
-          "airline": "Nouvelair",
-          "flight_number": "BJ599",
-          "duration": 115,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS1405TUN1?t=BJ18102879001810291200000115LYSTUN_93920df3d7acf0f3a1aa1801a89d0386_9937&search_date=13122026&expected_price_uuid=01a26eba-3320-8040-6aea-2d38318e9d19&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iDt157m6bMLFN48X-mxenA&expected_price_source=share&expected_price_currency=eur&expected_price=111&currency=eur&marker=787111"
-        },
-        "2027-08": {
-          "price": 90,
-          "date": "2027-08-29T10:00:00+02:00",
-          "airline_code": "BJ",
-          "airline": "Nouvelair",
-          "flight_number": "BJ599",
-          "duration": 115,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS2908TUN1?t=BJ18195336001819536900000115LYSTUN_2be869f6b9d2851017e7b1fd3fba2ba7_8021&search_date=15122026&expected_price_uuid=01a279ad-df4f-8040-a002-ef484dbfa0b9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gxiJzv1Ye_5HofzFXXemDA&expected_price_source=share&expected_price_currency=eur&expected_price=90&currency=eur&marker=787111"
-        },
-        "2027-09": {
-          "price": 90,
-          "date": "2027-09-01T09:45:00+02:00",
-          "airline_code": "BJ",
-          "airline": "Nouvelair",
-          "flight_number": "BJ599",
-          "duration": 115,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS0109TUN1?t=BJ18197919001819795200000115LYSTUN_21f0d3336eb9f372495ce298966e6b35_8023&search_date=15122026&expected_price_uuid=01a279ae-527b-8040-a9d7-92cf70a7692a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iDt157m6bMLFN48X-mxenA&expected_price_source=share&expected_price_currency=eur&expected_price=90&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
       "code": "MLA",
       "city_code": "MLA",
       "city": "Malte",
@@ -2982,16 +3052,6 @@
           "found_at": "2026-12-12",
           "link": "https://www.aviasales.fr/search/LYS0401MRS1?t=AF17990664001799069700000055LYSMRS_a000c6b70750b79955214db81d2a20b4_9657&search_date=12122026&expected_price_uuid=01a26c9a-406b-8031-2968-659fd0aff0f5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=g1aUj2g8UoEVUOO0o-_duA&expected_price_source=share&expected_price_currency=eur&expected_price=108&currency=eur&marker=787111"
         },
-        "2027-04": {
-          "price": 100,
-          "date": "2027-04-12T12:35:00+02:00",
-          "airline_code": "A5",
-          "airline": "HOP!",
-          "flight_number": "A56164",
-          "duration": 55,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS1204MRS1?t=AF18075333001807536600000055LYSMRS_24c4f2d4af95088647ea821fbe0a614d_9015&search_date=09122026&expected_price_uuid=01a2597d-7ebb-8030-218e-6045f4514584&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h3KK9HNSuVbnTtufNDoiBA&expected_price_source=share&expected_price_currency=eur&expected_price=100&currency=eur&marker=787111"
-        },
         "2027-05": {
           "price": 97,
           "date": "2027-05-28T21:25:00+02:00",
@@ -3021,56 +3081,6 @@
           "duration": 55,
           "found_at": "2026-12-13",
           "link": "https://www.aviasales.fr/search/LYS2209MRS1?t=AF18216165001821619800000055LYSMRS_6f7ab0d213b16e89eee6828ba9f0dd9b_9657&search_date=13122026&expected_price_uuid=01a26f07-6d0e-8030-e3f2-3ed36b451f63&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h3KK9HNSuVbnTtufNDoiBA&expected_price_source=share&expected_price_currency=eur&expected_price=108&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
-      "code": "TLV",
-      "city_code": "TLV",
-      "city": "Tel Aviv",
-      "airport": "Ben Gurion Intl",
-      "country_code": "IL",
-      "country": "Israël",
-      "lat": 32.000454,
-      "lon": 34.870743,
-      "price": 99,
-      "date": "2027-02-04T12:10:00+01:00",
-      "airline_code": "TO",
-      "airline": "Transavia France",
-      "flight_number": "TO3460",
-      "duration": 250,
-      "found_at": "2026-12-15",
-      "link": "https://www.aviasales.fr/search/LYS0402TLV1?t=TO18017430001801761600000250LYSTLV_722b469580051616033527b0fb784ded_8875&search_date=15122026&expected_price_uuid=01a2790d-95d4-8030-68c6-3852195514ec&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=w5WGrsmCimxpkQAdsCXx1Q&expected_price_source=share&expected_price_currency=eur&expected_price=99&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 172,
-          "date": "2026-12-24T12:10:00+01:00",
-          "airline_code": "TO",
-          "airline": "Transavia France",
-          "flight_number": "TO3460",
-          "duration": 250,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS2412TLV1?t=TO17981142001798132800000250LYSTLV_74c7526036e217d20c8d82acd354f203_15413&search_date=13122026&expected_price_uuid=01a26fe5-87e3-8031-297a-e08812bf33f4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=w5WGrsmCimxpkQAdsCXx1Q&expected_price_source=share&expected_price_currency=eur&expected_price=172&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 69,
-          "date": "2027-01-07T12:10:00+01:00",
-          "airline_code": "TO",
-          "airline": "Transavia France",
-          "flight_number": "TO3460",
-          "duration": 250,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS0701TLV1?t=TO17993238001799342400000250LYSTLV_be68243b4e1a18d62cd150b6919c12e5_6239&search_date=09122026&expected_price_uuid=01a2589f-7c18-8030-e5c0-4c5379cf6375&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=w5WGrsmCimxpkQAdsCXx1Q&expected_price_source=share&expected_price_currency=eur&expected_price=69&currency=eur&marker=787111"
-        },
-        "2027-02": {
-          "price": 99,
-          "date": "2027-02-04T12:10:00+01:00",
-          "airline_code": "TO",
-          "airline": "Transavia France",
-          "flight_number": "TO3460",
-          "duration": 250,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS0402TLV1?t=TO18017430001801761600000250LYSTLV_722b469580051616033527b0fb784ded_8875&search_date=15122026&expected_price_uuid=01a2790d-95d4-8030-68c6-3852195514ec&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=w5WGrsmCimxpkQAdsCXx1Q&expected_price_source=share&expected_price_currency=eur&expected_price=99&currency=eur&marker=787111"
         }
       }
     },
@@ -3173,14 +3183,14 @@
       "link": "https://www.aviasales.fr/search/LYS2702PAR1?t=AF18037404001803744900000075LYSCDG_18def11b9177a991d55f81e03d4ef62c_9562&search_date=14122026&expected_price_uuid=01a27529-88dc-8031-2047-040fcf38547e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AwAhxk6MYUYbvjzj9nlGdg&expected_price_source=share&expected_price_currency=eur&expected_price=107&currency=eur&marker=787111",
       "months": {
         "2026-12": {
-          "price": 142,
-          "date": "2026-12-29T06:55:00+01:00",
+          "price": 145,
+          "date": "2026-12-25T11:35:00+01:00",
           "airline_code": "AF",
           "airline": "Air France",
-          "flight_number": "AF7371",
+          "flight_number": "AF7363",
           "duration": 75,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS2912PAR1?t=AF17985273001798531800000075LYSCDG_dd3db045d2f12b0bd0b8451fd9ddfd25_12809&search_date=09122026&expected_price_uuid=01a25aca-185a-8030-20a0-cd0b2b5b3c95&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=p52eJBpXro4sk6aQ-ROAjg&expected_price_source=share&expected_price_currency=eur&expected_price=142&currency=eur&marker=787111"
+          "found_at": "2026-12-12",
+          "link": "https://www.aviasales.fr/search/LYS2512PAR1?t=AF17981985001798203000000075LYSCDG_8b5fb6b8876e679f4581476b45037cd8_12997&search_date=12122026&expected_price_uuid=01a269fe-e02d-8030-ea3f-d280c50a2497&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IWk36HssPp8G3RehLvCKLg&expected_price_source=share&expected_price_currency=eur&expected_price=145&currency=eur&marker=787111"
         },
         "2027-01": {
           "price": 137,
@@ -3211,6 +3221,16 @@
           "duration": 75,
           "found_at": "2026-12-10",
           "link": "https://www.aviasales.fr/search/LYS2103PAR1?t=AF18056391001805643600000075LYSCDG_7bc9254d99dabda95ff0197daef2a64c_8782&search_date=10122026&expected_price_uuid=01a25d4e-7639-8030-24e7-d1b39e5cd1f9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0HQbX69DAdkg3ajrRN3Gow&expected_price_source=share&expected_price_currency=eur&expected_price=99&currency=eur&marker=787111"
+        },
+        "2027-04": {
+          "price": 109,
+          "date": "2027-04-26T11:45:00+02:00",
+          "airline_code": "AF",
+          "airline": "Air France",
+          "flight_number": "AF7365",
+          "duration": 70,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS2604PAR1?t=AF18087399001808744100000070LYSCDG_253119ddd6b8d3f497df6b16ab5ea03e_9737&search_date=16122026&expected_price_uuid=01a27e11-6b9a-8031-62ca-6c96bb6a948c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=om2y4-UrwN31cBcMywgVgA&expected_price_source=share&expected_price_currency=eur&expected_price=109&currency=eur&marker=787111"
         }
       }
     },
@@ -3262,16 +3282,6 @@
       "found_at": "2026-12-12",
       "link": "https://www.aviasales.fr/search/LYS0903JED1?t=TO18045783001804605900000340LYSJED_8d0258cf963d3f00b9952c22fe01fc73_10289&search_date=12122026&expected_price_uuid=01a26a15-40cf-8030-6a2d-7f49a936be1c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=IhnWK7VsxDxJjVLt7667ZQ&expected_price_source=share&expected_price_currency=eur&expected_price=115&currency=eur&marker=787111",
       "months": {
-        "2027-02": {
-          "price": 418,
-          "date": "2027-02-27T07:45:00+01:00",
-          "airline_code": "TO",
-          "airline": "Transavia France",
-          "flight_number": "TO8078",
-          "duration": 340,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS2702JED1?t=TO18037143001803741900000340LYSJED_92476cd56589cc7c94f7f6d912105dbe_37634&search_date=09122026&expected_price_uuid=01a25982-d9b7-8030-a487-6a4f047de9f9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=IhnWK7VsxDxJjVLt7667ZQ&expected_price_source=share&expected_price_currency=eur&expected_price=418&currency=eur&marker=787111"
-        },
         "2027-03": {
           "price": 115,
           "date": "2027-03-09T07:45:00+01:00",
@@ -3425,66 +3435,6 @@
       }
     },
     {
-      "code": "CPH",
-      "city_code": "CPH",
-      "city": "Copenhague",
-      "airport": "Kastrup Copenhagen",
-      "country_code": "DK",
-      "country": "Danemark",
-      "lat": 55.62905,
-      "lon": 12.647601,
-      "price": 136,
-      "date": "2026-12-26T11:05:00+01:00",
-      "airline_code": "D8",
-      "airline": "Norwegian Air Sweden",
-      "flight_number": "D8743",
-      "duration": 125,
-      "found_at": "2026-12-15",
-      "link": "https://www.aviasales.fr/search/LYS2612CPH1?t=D817982831001798290600000125LYSCPH_afeb5970a7b04f80f44ed1575f651c25_12118&search_date=15122026&expected_price_uuid=01a27b7d-296b-8030-6a1b-337cd4987367&static_fare_key=TY%7CP1_JW%7CH0%7CL1_1_20%7CCH1%7CR0%7CTBC1&itinerary_key=EoH-U1pnVxp4W2-jBSSV7Q&expected_price_source=share&expected_price_currency=eur&expected_price=136&currency=eur&marker=787111",
-      "months": {
-        "2026-12": {
-          "price": 136,
-          "date": "2026-12-26T11:05:00+01:00",
-          "airline_code": "D8",
-          "airline": "Norwegian Air Sweden",
-          "flight_number": "D8743",
-          "duration": 125,
-          "found_at": "2026-12-15",
-          "link": "https://www.aviasales.fr/search/LYS2612CPH1?t=D817982831001798290600000125LYSCPH_afeb5970a7b04f80f44ed1575f651c25_12118&search_date=15122026&expected_price_uuid=01a27b7d-296b-8030-6a1b-337cd4987367&static_fare_key=TY%7CP1_JW%7CH0%7CL1_1_20%7CCH1%7CR0%7CTBC1&itinerary_key=EoH-U1pnVxp4W2-jBSSV7Q&expected_price_source=share&expected_price_currency=eur&expected_price=136&currency=eur&marker=787111"
-        },
-        "2027-01": {
-          "price": 75,
-          "date": "2027-01-25T14:25:00+01:00",
-          "airline_code": "SZS",
-          "airline": "SZS",
-          "flight_number": "SZS1794",
-          "duration": 125,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS2501CPH1?t=SK18008871001800894600000125LYSCPH_9a9b601885b57b718c55c49f3e2ae6e9_6738&search_date=13122026&expected_price_uuid=01a27189-1251-8031-2a63-660868c56fe4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=zVnJt3lE3_ZeZnVSnSU8gQ&expected_price_source=share&expected_price_currency=eur&expected_price=75&currency=eur&marker=787111"
-        },
-        "2027-02": {
-          "price": 70,
-          "date": "2027-02-15T14:25:00+01:00",
-          "airline_code": "SK",
-          "airline": "SAS Scandinavian",
-          "flight_number": "SK1794",
-          "duration": 125,
-          "found_at": "2026-12-10",
-          "link": "https://www.aviasales.fr/search/LYS1502CPH1?t=SK18027015001802709000000125LYSCPH_8d96f524f15ae0201bd9010eefb94b9e_6173&search_date=10122026&expected_price_uuid=01a25f08-59a3-8030-6c7f-a19a7f072be8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zVnJt3lE3_ZeZnVSnSU8gQ&expected_price_source=share&expected_price_currency=eur&expected_price=70&currency=eur&marker=787111"
-        },
-        "2027-04": {
-          "price": 73,
-          "date": "2027-04-14T20:00:00+02:00",
-          "airline_code": "SK",
-          "airline": "SAS Scandinavian",
-          "flight_number": "SK1794",
-          "duration": 130,
-          "found_at": "2026-12-13",
-          "link": "https://www.aviasales.fr/search/LYS1404CPH1?t=SK18077328001807740600000130LYSCPH_8d15a0650336271923c591a0603284ad_6574&search_date=13122026&expected_price_uuid=01a26f46-f1e5-8030-ef5e-5ea866800cef&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WbJJTRcEQbYzIHqQmQQV0w&expected_price_source=share&expected_price_currency=eur&expected_price=73&currency=eur&marker=787111"
-        }
-      }
-    },
-    {
       "code": "RHO",
       "city_code": "RHO",
       "city": "Rhodes",
@@ -3545,6 +3495,46 @@
       }
     },
     {
+      "code": "LPA",
+      "city_code": "LPA",
+      "city": "Las Palmas de Gran Canaria",
+      "airport": "aéroport de Gran Canaria",
+      "country_code": "ES",
+      "country": "Espagne",
+      "lat": 27.938944,
+      "lon": -15.389351,
+      "price": 157,
+      "date": "2026-12-26T15:20:00+01:00",
+      "airline_code": "U2",
+      "airline": "easyJet",
+      "flight_number": "U24399",
+      "duration": 245,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS2612LPA1?t=U217982984001798309500000245LYSLPA_4595e04351df3941045090d0c6790cc0_14094&search_date=16122026&expected_price_uuid=01a27f2b-fbb7-8030-6379-e951fc5c84bc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JlSnBdB6vbM9uPG7K3Q7IA&expected_price_source=share&expected_price_currency=eur&expected_price=157&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 157,
+          "date": "2026-12-26T15:20:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24399",
+          "duration": 245,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS2612LPA1?t=U217982984001798309500000245LYSLPA_4595e04351df3941045090d0c6790cc0_14094&search_date=16122026&expected_price_uuid=01a27f2b-fbb7-8030-6379-e951fc5c84bc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JlSnBdB6vbM9uPG7K3Q7IA&expected_price_source=share&expected_price_currency=eur&expected_price=157&currency=eur&marker=787111"
+        },
+        "2027-03": {
+          "price": 32,
+          "date": "2027-03-10T06:05:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24399",
+          "duration": 245,
+          "found_at": "2026-12-11",
+          "link": "https://www.aviasales.fr/search/LYS1003LPA1?t=U218046587001804669800000245LYSLPA_fdaf3ee1562d709aa5eba40c109c1610_2815&search_date=11122026&expected_price_uuid=01a26630-c089-8031-61cd-61036e4aeb50&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x7f6OIIPRWZgBeyKixXDWg&expected_price_source=share&expected_price_currency=eur&expected_price=32&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
       "code": "IST",
       "city_code": "IST",
       "city": "Istanbul",
@@ -3553,24 +3543,24 @@
       "country": "Turquie",
       "lat": 40.9769,
       "lon": 28.82055,
-      "price": 152,
-      "date": "2027-11-26T18:10:00+01:00",
+      "price": 159,
+      "date": "2027-11-16T18:10:00+01:00",
       "airline_code": "TK",
       "airline": "Turkish Airlines",
       "flight_number": "TK1810",
       "duration": 195,
-      "found_at": "2026-12-09",
-      "link": "https://www.aviasales.fr/search/LYS2611IST1?t=TK18272526001827271500000195LYSIST_75ebe5479e021ab0098f66ab1a1e4a3a_13672&search_date=09122026&expected_price_uuid=01a25910-771b-8040-2028-75fabbde53a0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HSZcSaxyCjYPGvbK0U-hPg&expected_price_source=share&expected_price_currency=eur&expected_price=152&currency=eur&marker=787111",
+      "found_at": "2026-12-13",
+      "link": "https://www.aviasales.fr/search/LYS1611IST1?t=TK18263886001826407500000195LYSIST_ae570dcc7f84bc1ab2c4909206d2773e_14237&search_date=13122026&expected_price_uuid=01a26ea5-3765-8031-6a13-0d42da11efd3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HSZcSaxyCjYPGvbK0U-hPg&expected_price_source=share&expected_price_currency=eur&expected_price=159&currency=eur&marker=787111",
       "months": {
         "2027-11": {
-          "price": 152,
-          "date": "2027-11-26T18:10:00+01:00",
+          "price": 159,
+          "date": "2027-11-16T18:10:00+01:00",
           "airline_code": "TK",
           "airline": "Turkish Airlines",
           "flight_number": "TK1810",
           "duration": 195,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS2611IST1?t=TK18272526001827271500000195LYSIST_75ebe5479e021ab0098f66ab1a1e4a3a_13672&search_date=09122026&expected_price_uuid=01a25910-771b-8040-2028-75fabbde53a0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HSZcSaxyCjYPGvbK0U-hPg&expected_price_source=share&expected_price_currency=eur&expected_price=152&currency=eur&marker=787111"
+          "found_at": "2026-12-13",
+          "link": "https://www.aviasales.fr/search/LYS1611IST1?t=TK18263886001826407500000195LYSIST_ae570dcc7f84bc1ab2c4909206d2773e_14237&search_date=13122026&expected_price_uuid=01a26ea5-3765-8031-6a13-0d42da11efd3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HSZcSaxyCjYPGvbK0U-hPg&expected_price_source=share&expected_price_currency=eur&expected_price=159&currency=eur&marker=787111"
         }
       }
     },
@@ -3611,6 +3601,66 @@
           "duration": 85,
           "found_at": "2026-12-13",
           "link": "https://www.aviasales.fr/search/LYS2602FRA1?t=4Y18036234001803628500000085LYSFRA_7d751efc2bd1697a179b0e23c9bdcb24_14502&search_date=13122026&expected_price_uuid=01a27013-51ff-8040-2249-96302bfedc36&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wc4mN1YMUScRNO0Rnj0qNw&expected_price_source=share&expected_price_currency=eur&expected_price=162&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
+      "code": "EMA",
+      "city_code": "NQT",
+      "city": "Nottingham",
+      "airport": "East Midlands",
+      "country_code": "GB",
+      "country": "Royaume-Uni",
+      "lat": 52.82587,
+      "lon": -1.330595,
+      "price": 165,
+      "date": "2026-12-26T17:55:00+01:00",
+      "airline_code": "BY",
+      "airline": "TUI Airways",
+      "flight_number": "BY7637",
+      "duration": 115,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS2612NQT1?t=BY17983077001798311000000115LYSEMA_3d15dc47e01546fe7e490cff77479166_14733&search_date=16122026&expected_price_uuid=01a27ea9-2d53-8031-629a-6432e871054f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z5aYMjlhAO2TXMAyb8ZNHA&expected_price_source=share&expected_price_currency=eur&expected_price=165&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 165,
+          "date": "2026-12-26T17:55:00+01:00",
+          "airline_code": "BY",
+          "airline": "TUI Airways",
+          "flight_number": "BY7637",
+          "duration": 115,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS2612NQT1?t=BY17983077001798311000000115LYSEMA_3d15dc47e01546fe7e490cff77479166_14733&search_date=16122026&expected_price_uuid=01a27ea9-2d53-8031-629a-6432e871054f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z5aYMjlhAO2TXMAyb8ZNHA&expected_price_source=share&expected_price_currency=eur&expected_price=165&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
+      "code": "CAI",
+      "city_code": "CAI",
+      "city": "Le Caire",
+      "airport": "Aéroport international du Caire",
+      "country_code": "EG",
+      "country": "Égypte",
+      "lat": 30.120106,
+      "lon": 31.40647,
+      "price": 178,
+      "date": "2026-12-31T12:45:00+01:00",
+      "airline_code": "TO",
+      "airline": "Transavia France",
+      "flight_number": "TO8042",
+      "duration": 260,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS3112CAI1?t=TO17987211001798740300000260LYSCAI_db516133138b3e6b3180e736fd818cce_15779&search_date=16122026&expected_price_uuid=01a27d37-a53b-8030-e468-19f3b80977ba&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sjpOpfXqOFi4QyCwyTUTnw&expected_price_source=share&expected_price_currency=eur&expected_price=178&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 178,
+          "date": "2026-12-31T12:45:00+01:00",
+          "airline_code": "TO",
+          "airline": "Transavia France",
+          "flight_number": "TO8042",
+          "duration": 260,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS3112CAI1?t=TO17987211001798740300000260LYSCAI_db516133138b3e6b3180e736fd818cce_15779&search_date=16122026&expected_price_uuid=01a27d37-a53b-8030-e468-19f3b80977ba&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sjpOpfXqOFi4QyCwyTUTnw&expected_price_source=share&expected_price_currency=eur&expected_price=178&currency=eur&marker=787111"
         }
       }
     },
@@ -3794,13 +3844,13 @@
         },
         "2027-02": {
           "price": 195,
-          "date": "2027-02-14T19:55:00+01:00",
+          "date": "2027-02-10T13:00:00+01:00",
           "airline_code": "4Y",
           "airline": "Discover Airlines",
-          "flight_number": "4Y4277",
+          "flight_number": "4Y4267",
           "duration": 80,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS1402MUC1?t=4Y18026349001802639700000080LYSMUC_c2b3eb66e1e2184043d8b48f811da8d5_17412&search_date=12122026&expected_price_uuid=01a26ba0-220d-8030-67bb-9a5c552f6293&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MQ6OZq6usSmrky0A9PzW4w&expected_price_source=share&expected_price_currency=eur&expected_price=195&currency=eur&marker=787111"
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS1002MUC1?t=4Y18022644001802269200000080LYSMUC_9eec8fb4f7f4b8055b582e94738185c5_17468&search_date=16122026&expected_price_uuid=01a27ee8-9930-8030-a50f-4ace2c0c936f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vzg38zWAangzX7pJdlcd5A&expected_price_source=share&expected_price_currency=eur&expected_price=195&currency=eur&marker=787111"
         }
       }
     },
@@ -3863,14 +3913,14 @@
       "link": "https://www.aviasales.fr/search/LYS1001VIE1?t=OS17995854001799591400000100LYSVIE_a156823209876f4f5685a754b498bb3a_19061&search_date=14122026&expected_price_uuid=01a27438-910a-8030-a262-27d0f4497e49&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jr1HQXDriQwZ7SaB2lf4Qg&expected_price_source=share&expected_price_currency=eur&expected_price=213&currency=eur&marker=787111",
       "months": {
         "2026-12": {
-          "price": 309,
-          "date": "2026-12-16T12:50:00+01:00",
+          "price": 347,
+          "date": "2026-12-21T12:50:00+01:00",
           "airline_code": "EN",
           "airline": "AirDolomiti",
-          "flight_number": "EN0354",
+          "flight_number": "EN354",
           "duration": 100,
-          "found_at": "2026-12-12",
-          "link": "https://www.aviasales.fr/search/LYS1612VIE1?t=OS17974254001797431400000100LYSVIE_49c1212aef323aa5203dd81826cc0895_27607&search_date=12122026&expected_price_uuid=01a26a90-102c-8031-692b-4a8efd3e2a2c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jr1HQXDriQwZ7SaB2lf4Qg&expected_price_source=share&expected_price_currency=eur&expected_price=309&currency=eur&marker=787111"
+          "found_at": "2026-12-15",
+          "link": "https://www.aviasales.fr/search/LYS2112VIE1?t=OS17978574001797863400000100LYSVIE_75c53a40c91d0d7985f6fe863bb9d376_31020&search_date=15122026&expected_price_uuid=01a27a87-84d0-8030-e3f3-04a4a579dc5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jr1HQXDriQwZ7SaB2lf4Qg&expected_price_source=share&expected_price_currency=eur&expected_price=347&currency=eur&marker=787111"
         },
         "2027-01": {
           "price": 213,
@@ -3881,16 +3931,6 @@
           "duration": 100,
           "found_at": "2026-12-14",
           "link": "https://www.aviasales.fr/search/LYS1001VIE1?t=OS17995854001799591400000100LYSVIE_a156823209876f4f5685a754b498bb3a_19061&search_date=14122026&expected_price_uuid=01a27438-910a-8030-a262-27d0f4497e49&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jr1HQXDriQwZ7SaB2lf4Qg&expected_price_source=share&expected_price_currency=eur&expected_price=213&currency=eur&marker=787111"
-        },
-        "2027-03": {
-          "price": 169,
-          "date": "2027-03-01T12:50:00+01:00",
-          "airline_code": "EN",
-          "airline": "AirDolomiti",
-          "flight_number": "EN0354",
-          "duration": 100,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS0103VIE1?t=OS18039054001803911400000100LYSVIE_d279053393b5a278d9fe7f6b30474f21_15164&search_date=09122026&expected_price_uuid=01a25aec-e791-8030-a0a4-acf332223e82&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jr1HQXDriQwZ7SaB2lf4Qg&expected_price_source=share&expected_price_currency=eur&expected_price=169&currency=eur&marker=787111"
         },
         "2027-05": {
           "price": 173,
@@ -3985,6 +4025,46 @@
       }
     },
     {
+      "code": "BUD",
+      "city_code": "BUD",
+      "city": "Budapest",
+      "airport": "Ferihegy",
+      "country_code": "HU",
+      "country": "Hongrie",
+      "lat": 47.433037,
+      "lon": 19.261621,
+      "price": 320,
+      "date": "2026-12-18T13:05:00+01:00",
+      "airline_code": "U2",
+      "airline": "easyJet",
+      "flight_number": "U24489",
+      "duration": 125,
+      "found_at": "2026-12-16",
+      "link": "https://www.aviasales.fr/search/LYS1812BUD1?t=U217975991001797606600000125LYSBUD_c98bec32a2b0b6a6777e8c5c37e1504a_28671&search_date=16122026&expected_price_uuid=01a27f60-2216-8030-25f0-5d4455f419d0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s2KkoJ3vihTQBZ6mztTJhQ&expected_price_source=share&expected_price_currency=eur&expected_price=320&currency=eur&marker=787111",
+      "months": {
+        "2026-12": {
+          "price": 320,
+          "date": "2026-12-18T13:05:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24489",
+          "duration": 125,
+          "found_at": "2026-12-16",
+          "link": "https://www.aviasales.fr/search/LYS1812BUD1?t=U217975991001797606600000125LYSBUD_c98bec32a2b0b6a6777e8c5c37e1504a_28671&search_date=16122026&expected_price_uuid=01a27f60-2216-8030-25f0-5d4455f419d0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s2KkoJ3vihTQBZ6mztTJhQ&expected_price_source=share&expected_price_currency=eur&expected_price=320&currency=eur&marker=787111"
+        },
+        "2027-01": {
+          "price": 74,
+          "date": "2027-01-08T13:05:00+01:00",
+          "airline_code": "U2",
+          "airline": "easyJet",
+          "flight_number": "U24489",
+          "duration": 125,
+          "found_at": "2026-12-11",
+          "link": "https://www.aviasales.fr/search/LYS0801BUD1?t=U217994135001799421000000125LYSBUD_58354150cff8b9b74f375fa0264275cf_6605&search_date=11122026&expected_price_uuid=01a26482-e4e8-8030-2830-eef4a3572551&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s2KkoJ3vihTQBZ6mztTJhQ&expected_price_source=share&expected_price_currency=eur&expected_price=74&currency=eur&marker=787111"
+        }
+      }
+    },
+    {
       "code": "CZL",
       "city_code": "CZL",
       "city": "Constantine",
@@ -4032,16 +4112,6 @@
       "found_at": "2026-12-10",
       "link": "https://www.aviasales.fr/search/LYS2909MIL1?t=T718222012001822204800000060LYSMXP_429abb9c40ca74c4fec5c9fe0c573cad_32381&search_date=10122026&expected_price_uuid=01a26028-21d1-8030-6229-9635a045cbe9&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=8mUqF7fG6-iguBACNT9pDQ&expected_price_source=share&expected_price_currency=eur&expected_price=366&currency=eur&marker=787111",
       "months": {
-        "2027-01": {
-          "price": 383,
-          "date": "2027-01-28T18:25:00+01:00",
-          "airline_code": "T7",
-          "airline": "Twin Jet",
-          "flight_number": "T75417",
-          "duration": 60,
-          "found_at": "2026-12-09",
-          "link": "https://www.aviasales.fr/search/LYS2801MIL1?t=T718011607001801164300000060LYSMXP_4f8a2e46928b5baf0f3f825460c41fef_34456&search_date=09122026&expected_price_uuid=01a25a81-00ea-8030-69e0-8d335cceabed&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=WXg0J-5bpXDykYnSZnBXxA&expected_price_source=share&expected_price_currency=eur&expected_price=383&currency=eur&marker=787111"
-        },
         "2027-09": {
           "price": 366,
           "date": "2027-09-29T07:00:00+02:00",
@@ -4132,16 +4202,6 @@
       "found_at": "2026-12-10",
       "link": "https://www.aviasales.fr/search/LYS0601SXB1?t=T717992680001799272200000070LYSSXB_18f13f16ddd5311b80dc523d075f9ca7_46410&search_date=10122026&expected_price_uuid=01a25fed-b9e4-8030-284c-92fcdaea5652&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=j-ZcBgUvPswiYTmJcFjIyA&expected_price_source=share&expected_price_currency=eur&expected_price=524&currency=eur&marker=787111",
       "months": {
-        "2026-12": {
-          "price": 533,
-          "date": "2026-12-16T08:35:00+01:00",
-          "airline_code": "T7",
-          "airline": "Twin Jet",
-          "flight_number": "T72912",
-          "duration": 70,
-          "found_at": "2026-12-10",
-          "link": "https://www.aviasales.fr/search/LYS1612SXB1?t=T717974101001797414300000070LYSSXB_c1ad1c65699b3d774e1d3774618646da_47318&search_date=10122026&expected_price_uuid=01a261dd-8193-8040-2ce1-d63286f3f382&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=usF9c3AQtMbwxQvSvc0gZA&expected_price_source=share&expected_price_currency=eur&expected_price=533&currency=eur&marker=787111"
-        },
         "2027-01": {
           "price": 524,
           "date": "2027-01-06T20:40:00+01:00",
